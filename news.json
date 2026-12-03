@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T12:50:23Z",
+"generated_at": "2026-12-03T12:55:20Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 83
+"n": 82
 },
 {
 "source": "فرانس 24 رياضة",
@@ -46,7 +46,7 @@
 "link": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a14e/live/f9984160-ef16-11f1-ac3d-8f9cc99cd63e.png",
 "source": "بي بي سي عربي",
-"time": "2026-12-03T12:45:19Z"
+"time": "2026-12-03T12:51:30Z"
 },
 {
 "id": "b829f30c7155",
@@ -389,6 +389,16 @@
 "time": "2026-12-03T09:42:21Z"
 },
 {
+"id": "1a2444a78287",
+"sec": "world",
+"title": "عاجل | مراسل الجزيرة: البرلمان الإثيوبي يقر تعديلات دستورية باعتماد النظام الرئاسي بدل البرلماني",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/3/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-03T09:39:44Z"
+},
+{
 "id": "d620125bbe2a",
 "sec": "world",
 "title": "هيمنة مغربية على جوائز الكاف 2026: حكيمي أحسن لاعب وبونو أفضل حارس وأسود الأطلس بصدارة الترتيب",
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/PIc-298942820-1795979805.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-03T09:23:00Z"
-},
-{
-"id": "1609d9195a96",
-"sec": "world",
-"title": "فرنسا.. لوبان تتعهد بإلغاء الاعتراف بفلسطين إذا فازت بالرئاسة",
-"summary": "تعهدت زعيمة اليمين المتطرف في فرنسا مارين لوبان بإلغاء اعتراف بلادها بدولة فلسطين، الذي أقره الرئيس إيمانويل ماكرون العام الماضي، وذلك إذا فازت بالانتخابات الرئاسية المقررة العام المقبل.",
-"link": "https://www.aljazeera.net/news/2026/12/3/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d9%84%d9%88%d8%a8%d8%a7%d9%86-%d8%aa%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b11582c873f4-1796298796.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-03T09:17:36Z"
 },
 {
 "id": "e150353eb9b6",
