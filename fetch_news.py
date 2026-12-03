@@ -139,10 +139,27 @@ def main():
         else:
             it.pop("image", None)  # try again next run
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    data = {"generated_at": now, "feeds": status, "items": out}
+    # matches: refresh at most every 15 min; keep the previous list if the source fails
+    matches, matches_at = old.get("matches", []), old.get("matches_at")
+    try:
+        mage = (datetime.now(timezone.utc) - datetime.strptime(matches_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).total_seconds()
+    except Exception:
+        mage = 10 ** 9
+    if mage > 15 * 60:
+        try:
+            import fetch_matches
+            nm = fetch_matches.build(matches)
+            if nm:
+                matches, matches_at = nm, now
+                print("matches", len(nm))
+            else:
+                print("matches: source returned nothing, kept previous")
+        except Exception as e:
+            print("matches failed:", e)
+    data = {"generated_at": now, "feeds": status, "items": out, "matches": matches, "matches_at": matches_at}
     # skip rewrite if nothing changed and heartbeat is recent
     try:
-        same = old.get("items") == out
+        same = old.get("items") == out and old.get("matches") == matches
         age = (datetime.now(timezone.utc) - datetime.strptime(old["generated_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).total_seconds()
         if same and age < 25 * 60:
             print("no change"); return

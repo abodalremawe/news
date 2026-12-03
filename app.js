@@ -1,12 +1,15 @@
 (function () {
   var SECS = [["all", "الكل"], ["ai", "ذكاء اصطناعي"], ["sports", "رياضة"], ["tech", "تقنية"], ["world", "العالم"]];
   var LABEL = { ai: "ذكاء اصطناعي", sports: "رياضة", tech: "تقنية", world: "العالم" };
+  var MF = [["all", "كل المباريات"], ["arab", "عربية"], ["eu", "أوروبية"], ["nat", "منتخبات"], ["other", "أخرى"]];
+  var LOGO = "https://semedia.filgoal.com/Photos/Team/Medium/";
   var POLL_MS = 60000, FRESH_MIN = 60;
   var nf = new Intl.NumberFormat("ar-EG");
-  var cur = "all", data = null, fetchOk = false, lastOk = 0;
+  var cur = "all", view = "news", mday = 0, mfilt = "all", data = null, fetchOk = false, lastOk = 0, loaded = false;
   var seen = {}; try { seen = JSON.parse(localStorage.getItem("seen") || "{}"); } catch (e) {}
   var firstRun = Object.keys(seen).length === 0;
   var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML; }
 
   function ago(iso) {
     var m = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
@@ -17,35 +20,109 @@
     var d = Math.floor(h / 24);
     return "قبل " + nf.format(d) + (d === 1 ? " يوم" : d === 2 ? " يومين" : d <= 10 ? " أيام" : " يوماً");
   }
-  function tabs() {
-    $("tabs").innerHTML = "";
-    SECS.forEach(function (s) {
+  function chips(el, list, curKey, fn, cls) {
+    el.innerHTML = "";
+    list.forEach(function (s) {
       var b = document.createElement("button");
-      b.className = "tab" + (s[0] === cur ? " on" : ""); b.textContent = s[1];
-      b.onclick = function () { cur = s[0]; tabs(); render(); };
-      $("tabs").appendChild(b);
+      b.className = "chip" + (cls ? " " + cls : "") + (s[0] === curKey ? " on" : "");
+      b.innerHTML = esc(s[1]) + (s[2] ? '<span class="d">' + esc(s[2]) + "</span>" : "");
+      b.onclick = function () { fn(s[0]); };
+      el.appendChild(b);
     });
   }
-  function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
+  function tabs() { chips($("tabs"), SECS, cur, function (k) { cur = k; tabs(); render(); }); }
+
+  /* ---------- news ---------- */
+  function skeleton(n) { var s = ""; for (var i = 0; i < n; i++) s += '<div class="sk"></div>'; return s; }
   function render() {
-    if (!data) { $("list").innerHTML = '<div class="empty">لا توجد أخبار بعد</div>'; return; }
+    if (!data) { $("list").innerHTML = loaded ? '<div class="empty">لا توجد أخبار بعد</div>' : skeleton(5); return; }
     var its = data.items.filter(function (i) { return cur === "all" || i.sec === cur || (cur === "tech" && i.sec === "ai"); });
     if (!its.length) { $("list").innerHTML = '<div class="empty">لا توجد أخبار في هذا القسم الآن</div>'; return; }
-    $("list").innerHTML = its.map(function (i) {
+    $("list").innerHTML = its.map(function (i, n) {
       var img = i.image ? '<div class="thumb"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="' + esc(i.image) + '"></div>' : "";
-      return '<a class="card" target="_blank" rel="noopener" href="' + esc(i.link) + '"><div class="body"><div class="meta"><span class="tag">' + (LABEL[i.sec] || "") + '</span><span>' + ago(i.time) + '</span>' + (i._new ? '<span class="new">جديد</span>' : "") + '</div><div class="h">' + esc(i.title) + '</div>' + (i.summary ? '<div class="p">' + esc(i.summary) + '</div>' : "") + '<div class="src">' + esc(i.source) + '</div></div>' + img + '</a>';
+      return '<a class="card" style="--i:' + Math.min(n, 12) + '" target="_blank" rel="noopener" href="' + esc(i.link) + '"><div class="body"><div class="meta"><span class="tag">' + (LABEL[i.sec] || "") + '</span><span>' + ago(i.time) + '</span>' + (i._new ? '<span class="new">جديد</span>' : "") + '</div><div class="h">' + esc(i.title) + '</div>' + (i.summary ? '<div class="p">' + esc(i.summary) + '</div>' : "") + '<div class="src">' + esc(i.source) + '</div></div>' + img + '</a>';
     }).join("");
     Array.prototype.forEach.call($("list").querySelectorAll(".thumb img"), function (im) {
+      im.addEventListener("load", function () { im.className = "ld"; });
+      if (im.complete && im.naturalWidth) im.className = "ld";
       im.addEventListener("error", function () { var t = im.parentNode; if (t && t.parentNode) t.parentNode.removeChild(t); });
     });
   }
+
+  /* ---------- matches ---------- */
+  var RX_NAT = /تصفيات|كأس العالم(?! للأندية)|كأس الأمم|أمم|ودية|منتخب|اليورو|كأس العرب|كأس الخليج|كأس آسيا|تحت\s*\d+|الأولمبي|دوري الأمم|الكونكاكاف الذهبية/;
+  var RX_EU = /أوروبا|الأوروبي|الإنجليزي|الانجليزي|الإسباني|الاسباني|الإيطالي|الايطالي|الألماني|الالماني|الفرنسي|الاسكتلندي|السويسري|البرتغالي|الهولندي|التركي|البلجيكي|اليوناني|كأس إيطاليا|كأس إنجلترا|كأس إسبانيا|كأس ألمانيا|كأس فرنسا|كأس سويسرا|كأس الرابطة|كأس الاتحاد الإنجليزي|السوبر الأوروبي/;
+  var RX_AR = /السعودي|الأردني|المصري|الإماراتي|قطر|العراق|البحريني|التونسية|الجزائرية|المغربية|الكويتي|العماني|اللبناني|السوري|الليبي|السوداني|الفلسطيني|اليمني|العربية|كأس مصر|كأس عاصمة مصر|كأس الملك|الخليج|إفريقيا|الكونفدرالية|آسيا|السوبر المصري|السوبر السعودي|كأس العرش/;
+  function cat(c) { c = c || ""; if (RX_NAT.test(c)) return "nat"; if (RX_EU.test(c)) return "eu"; if (RX_AR.test(c)) return "arab"; return "other"; }
+  function dkey(d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  function days() {
+    var out = [], t = new Date();
+    for (var i = 0; i < 8; i++) {
+      var d = new Date(t.getFullYear(), t.getMonth(), t.getDate() + i);
+      var w = i === 0 ? "اليوم" : i === 1 ? "غداً" : d.toLocaleDateString("ar", { weekday: "long" });
+      out.push([i, w, d.toLocaleDateString("ar", { day: "numeric", month: "short" }), dkey(d)]);
+    }
+    return out;
+  }
+  function logo(id, flag, name) {
+    var ini = esc((name || "?").charAt(0));
+    if (!id) return '<div class="lgo">' + ini + "</div>";
+    return '<div class="lgo' + (flag ? " flag" : "") + '" data-i="' + ini + '"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="' + LOGO + id + '.png"></div>';
+  }
+  function timeStr(d) { return d.toLocaleTimeString("ar", { hour: "numeric", minute: "2-digit" }); }
+  function matchCard(m, n) {
+    var k = new Date(m.k), now = Date.now(), el = (now - k.getTime()) / 60000;
+    var flag = cat(m.c) === "nat";
+    var hasScore = /^\d+$/.test(m.hs || "") && /^\d+$/.test(m["as"] || "");
+    var mid, past = false;
+    if (hasScore) {
+      mid = '<div class="sc">' + esc(m.hs) + " - " + esc(m["as"]) + '</div><div class="stt' + (el >= 0 && el < 150 ? " live" : "") + '">' + (el >= 0 && el < 150 ? "جارية" : "انتهت") + "</div>";
+      past = el >= 150;
+    } else if (el < 0) {
+      mid = '<div class="tmv">' + esc(timeStr(k)) + '</div><div class="stt">' + (el > -60 ? "تبدأ بعد " + nf.format(Math.ceil(-el)) + " د" : "موعد البداية") + "</div>";
+    } else if (el < 150) {
+      mid = '<div class="tmv">' + esc(timeStr(k)) + '</div><div class="stt live">بدأت، النتيجة غير متوفرة</div>';
+    } else {
+      mid = '<div class="tmv">' + esc(timeStr(k)) + '</div><div class="stt">مضى موعدها، النتيجة غير متوفرة</div>'; past = true;
+    }
+    var tv = '<svg width="14" height="14" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    var ch = m.ch ? '<span class="ch">' + tv + esc(m.ch) + "</span>" : '<span class="ch un">' + tv + "القناة: غير معروفة</span>";
+    return '<div class="m' + (past ? " past" : "") + '" style="--i:' + Math.min(n, 14) + '"><div class="mt"><div class="tm">' + logo(m.hl, flag, m.h) + "<span>" + esc(m.h) + "</span></div><div class=\"ctr\">" + mid + '</div><div class="tm">' + logo(m.al, flag, m.a) + "<span>" + esc(m.a) + '</span></div></div><div class="chr">' + ch + '</div><div class="occ">المناسبة: ' + esc(m.o || m.c) + (m.st ? " · " + esc(m.st) : "") + "</div></div>";
+  }
+  function renderMatches() {
+    var ds = days();
+    chips($("days"), ds, mday, function (k) { mday = k; renderMatches(); }, "day");
+    chips($("mfilter"), MF, mfilt, function (k) { mfilt = k; renderMatches(); });
+    var box = $("mlist");
+    if (!data || !data.matches) { box.innerHTML = loaded ? '<div class="empty">قائمة المباريات غير متوفرة بعد</div>' : skeleton(4); $("mfoot").textContent = ""; return; }
+    var key = ds[mday][3];
+    var ms = data.matches.filter(function (m) {
+      return dkey(new Date(m.k)) === key && (mfilt === "all" || cat(m.c) === mfilt);
+    });
+    if (!ms.length) { box.innerHTML = '<div class="empty">لا توجد مباريات في هذا اليوم ضمن هذا التصنيف</div>'; }
+    else {
+      if (mday === 0) { var nowT = Date.now(); ms = ms.filter(function (m) { return new Date(m.k).getTime() >= nowT - 150 * 60000; }).concat(ms.filter(function (m) { return new Date(m.k).getTime() < nowT - 150 * 60000; })); }
+      var groups = [], idx = {};
+      ms.forEach(function (m) { if (!(m.c in idx)) { idx[m.c] = groups.length; groups.push({ c: m.c, l: [] }); } groups[idx[m.c]].l.push(m); });
+      var n = 0;
+      box.innerHTML = groups.map(function (g) {
+        return '<div class="lg">' + esc(g.c) + "</div>" + g.l.map(function (m) { return matchCard(m, n++); }).join("");
+      }).join("");
+      Array.prototype.forEach.call(box.querySelectorAll(".lgo img"), function (im) {
+        im.addEventListener("error", function () { var p = im.parentNode; p.textContent = p.getAttribute("data-i") || ""; });
+      });
+    }
+    $("mfoot").innerHTML = "مصدر المباريات: موقع في الجول (FilGoal).<br>الأوقات تُعرض حسب توقيت جهازك. القناة الناقلة تظهر فقط عندما يذكرها المصدر، وإلا تُكتب «غير معروفة».<br>" + (data.matches_at ? "آخر تحديث للمباريات " + ago(data.matches_at) : "");
+  }
+
+  /* ---------- status / loading ---------- */
   function status() {
     var pill = $("pill"), warn = $("warn"), sub = $("sub");
     var online = navigator.onLine !== false && fetchOk;
     if (!online) {
       pill.className = "st off"; $("pilltxt").textContent = "انقطع الاتصال";
       warn.hidden = false; warn.className = "warn";
-      warn.textContent = "لا يوجد اتصال. الأخبار المعروضة قديمة وسيتم التحديث تلقائياً عند عودة الاتصال.";
+      warn.textContent = "لا يوجد اتصال. المعروض قديم وسيتم التحديث تلقائياً عند عودة الاتصال.";
       sub.textContent = data ? "آخر تحديث للأخبار " + ago(data.generated_at) : "لم تُحمَّل أخبار بعد";
       return;
     }
@@ -60,26 +137,33 @@
     sub.textContent = "آخر تحديث للأخبار " + ago(data.generated_at) + " · آخر فحص " + ago(new Date(lastOk).toISOString());
   }
   function toast(t) { var e = $("toast"); e.textContent = t; e.hidden = false; setTimeout(function () { e.hidden = true; }, 4000); }
+  function paint() { if (view === "news") render(); else renderMatches(); }
   function load() {
     return fetch("news.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error(r.status); return r.json();
     }).then(function (d) {
-      fetchOk = true; lastOk = Date.now();
+      fetchOk = true; lastOk = Date.now(); loaded = true;
       var fresh = 0;
-      d.items.forEach(function (i) {
-        i._new = !firstRun && !seen[i.id];
-        if (i._new) fresh++;
-      });
+      d.items.forEach(function (i) { i._new = !firstRun && !seen[i.id]; if (i._new) fresh++; });
       if (data && fresh > (data.items.filter(function (i) { return i._new; }).length)) toast("وصل خبر جديد");
-      data = d; render(); status();
+      data = d; paint(); status();
       setTimeout(function () { d.items.forEach(function (i) { seen[i.id] = 1; }); try { localStorage.setItem("seen", JSON.stringify(seen)); } catch (e) {} firstRun = false; }, 15000);
-    }).catch(function () { fetchOk = false; status(); });
+    }).catch(function () { fetchOk = false; loaded = true; status(); if (!data) paint(); });
   }
+  function show(v) {
+    view = v;
+    $("v-news").hidden = v !== "news"; $("v-matches").hidden = v !== "matches";
+    $("nb-news").className = v === "news" ? "on" : ""; $("nb-matches").className = v === "matches" ? "on" : "";
+    window.scrollTo(0, 0); paint();
+  }
+  $("nb-news").onclick = function () { show("news"); };
+  $("nb-matches").onclick = function () { show("matches"); };
   window.addEventListener("online", load);
   window.addEventListener("offline", function () { fetchOk = false; status(); });
   document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
   setInterval(function () { if (!document.hidden) load(); else status(); }, POLL_MS);
-  setInterval(function () { if (data) { render(); status(); } }, 30000);
-  tabs(); load();
+  setInterval(function () { if (data) { paint(); status(); } }, 30000);
+  tabs(); render(); load();
+  if (location.hash === "#matches") show("matches");
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 })();
