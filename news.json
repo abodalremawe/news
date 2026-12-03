@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T12:45:25Z",
+"generated_at": "2026-12-03T12:50:23Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "9fd5d0aedfd9",
+"sec": "world",
+"title": "مقتل وإصابة ضباط سوريين في المملكة العربية السعودية إثر \"خطأ عرضي\"",
+"summary": "نقلت وكالة رويترز عن مصدر عسكري سوري قوله إن القتلى ضباط بمناصب رفيعة في القوات البحرية والحرس الرئاسي السوري",
+"link": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a14e/live/f9984160-ef16-11f1-ac3d-8f9cc99cd63e.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-03T12:45:19Z"
+},
 {
 "id": "b829f30c7155",
 "sec": "world",
@@ -157,16 +167,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_highly_detailed_cinematic_abstract_scientific-a3ddc40b828d.png",
 "source": "البوابة التقنية",
 "time": "2026-12-03T11:40:42Z"
-},
-{
-"id": "9fd5d0aedfd9",
-"sec": "world",
-"title": "عاجل: مقتل وإصابة ضباط سوريين في المملكة العربية السعودية إثر \"خطأ عرضي\"",
-"summary": "وزارة الدفاع السورية تقول إن خطأ عرضياً وقع خلال وجود فريق سوري رسمي لمتابعة سير التدريبات في أحد المعسكرات البحرية السعودية، أسفر عن مقتل وإصابة عدد من الضباط السوريين.",
-"link": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6af6/live/7f84dfb0-58a4-11ef-8288-f5114e2851cf.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-03T11:40:41Z"
 },
 {
 "id": "4c3b971faa82",
