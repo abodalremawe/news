@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T14:25:23Z",
+"generated_at": "2026-12-03T14:30:34Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 80
+"n": 81
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "9fd5d0aedfd9",
+"sec": "world",
+"title": "مقتل وإصابة ضباط سوريين في المملكة العربية السعودية إثر \"خطأ عرضي\"",
+"summary": "نقلت وكالة رويترز عن مصدر عسكري سوري قوله إن القتلى ضباط بمناصب رفيعة في القوات البحرية والحرس الرئاسي السوري",
+"link": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a14e/live/f9984160-ef16-11f1-ac3d-8f9cc99cd63e.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-03T14:28:22Z"
+},
+{
+"id": "821d98f0f686",
+"sec": "world",
+"title": "ترامب يحسم الجدل بشأن مصير وزير الحرب هيغسيث",
+"summary": "كشف دونالد ترامب، الخميس، عن موقفه بشأن ما نشرته صحيفة \"واشنطن بوست\" عن بحث الرئيس الأميركي مع مساعديه وحلفائه عن البدائل المحتملة لوزير الدفاع بيت هيغسيث.",
+"link": "https://www.skynewsarabia.com/world/1908827-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D8%B5%D9%8A%D8%B1-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908826/640/360/1-1908826.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-03T14:24:54Z"
+},
 {
 "id": "45146ba1d5b0",
 "sec": "world",
@@ -127,16 +147,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908812/640/360/1-1908812.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T13:01:31Z"
-},
-{
-"id": "9fd5d0aedfd9",
-"sec": "world",
-"title": "مقتل وإصابة ضباط سوريين في المملكة العربية السعودية إثر \"خطأ عرضي\"",
-"summary": "نقلت وكالة رويترز عن مصدر عسكري سوري قوله إن القتلى ضباط بمناصب رفيعة في القوات البحرية والحرس الرئاسي السوري",
-"link": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a14e/live/f9984160-ef16-11f1-ac3d-8f9cc99cd63e.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-03T12:51:30Z"
 },
 {
 "id": "b829f30c7155",
@@ -467,16 +477,6 @@
 "image": "https://s.france24.com/media/display/2a0c361c-eefe-11f1-bace-abf6b28f8633/w:1024/p:16x9/images-musique.jpg",
 "source": "فرانس 24",
 "time": "2026-12-03T10:18:39Z"
-},
-{
-"id": "301b13741f9d",
-"sec": "world",
-"title": "الجيش المصري يحبط تهريب مخدرات وأسلحة عبر الحدود",
-"summary": "أعلنت القوات المسلحة المصرية، الخميس، إحباط محاولتي تهريب كميات كبيرة من المواد المخدرة والأسلحة والذخائر، في إطار جهود تأمين الحدود البرية والساحلية للبلاد.",
-"link": "https://www.skynewsarabia.com/middle-east/1908768-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%AD%D8%A8%D8%B7-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908767/640/360/1-1908767.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-03T10:15:58Z"
 },
 {
 "id": "84604691a532",
