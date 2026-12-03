@@ -1,0 +1,29 @@
+*{box-sizing:border-box;font-family:system-ui,"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+body{margin:0;background:#f3f4f6;color:#111827;padding-bottom:env(safe-area-inset-bottom)}
+.top{background:#0f172a;color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:5}
+.row{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:21px;margin:0}
+.st{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border-radius:20px;padding:5px 12px;font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%;background:#9ca3af}
+.st.ok .dot{background:#16a34a;box-shadow:0 0 0 4px #16a34a44}
+.st.late .dot{background:#f59e0b;box-shadow:0 0 0 4px #f59e0b44}
+.st.off .dot{background:#dc2626;box-shadow:0 0 0 4px #dc262644}
+.sub{font-size:12px;color:#cbd5e1;margin-top:8px}
+.tabs{display:flex;gap:8px;padding:10px 12px;overflow-x:auto;background:#fff;border-bottom:1px solid #e5e7eb;position:sticky;top:72px;z-index:4}
+.tab{white-space:nowrap;padding:7px 14px;border-radius:18px;background:#e5e7eb;font-size:14px;color:#111827;border:0}
+.tab.on{background:#2563eb;color:#fff}
+.warn{background:#fee2e2;color:#991b1b;padding:10px 14px;font-size:13px;line-height:1.6}
+.warn.late{background:#fef3c7;color:#92400e}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:9px 18px;border-radius:20px;font-size:14px;z-index:9}
+.card{display:flex;gap:12px;align-items:flex-start;background:#fff;margin:10px 12px;border-radius:12px;padding:12px 14px;box-shadow:0 1px 3px #0002;text-decoration:none;color:inherit}
+.meta{display:flex;gap:10px;align-items:center;font-size:11px;color:#6b7280;margin-bottom:6px;flex-wrap:wrap}
+.tag{background:#dbeafe;color:#1d4ed8;padding:2px 8px;border-radius:8px}
+.new{background:#fef3c7;color:#92400e;padding:2px 8px;border-radius:8px;margin-inline-start:auto}
+.h{font-size:16px;font-weight:700;line-height:1.55}
+.p{font-size:13px;color:#4b5563;margin-top:4px;line-height:1.65}
+.src{font-size:11px;color:#9ca3af;margin-top:6px}
+.empty{text-align:center;color:#6b7280;padding:40px 16px}
+.body{flex:1;min-width:0}
+.thumb{flex:0 0 96px;width:96px;height:96px;border-radius:10px;overflow:hidden;background:#e5e7eb}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.h{overflow-wrap:anywhere}
