@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T10:46:52Z",
+"generated_at": "2026-12-03T10:50:18Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -79,16 +79,6 @@
 "time": "2026-12-03T10:18:52Z"
 },
 {
-"id": "99d661cbcb5a",
-"sec": "world",
-"title": "اليونسكو تدرج آلة العود على قائمة التراث الثقافي غير المادي عبر ملف عربي مشترك ضم 16 دولة",
-"summary": "بمشاركة 16 دولة عربية، أُدرجت آلة العود والممارسات والمهارات والفنون الأدائية المرتبطة بها في القائمة التمثيلية للتراث الثقافي غير المادي لليونسكو لعام 2026. وتم ذلك عبر ملف مشترك قاده العراق، وأُقر خلال اجتماعات اللجنة ",
-"link": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261203-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88-%D8%A2%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D9%88%D8%AF-%D9%85%D9%85%D8%A7%D8%B1%D8%B3%D8%A7%D8%AA-%D9%81%D9%86%D9%8A%D8%A9-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D9%8A-%D8%AF%D9%88%D9%84-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89",
-"image": "https://s.france24.com/media/display/2a0c361c-eefe-11f1-bace-abf6b28f8633/w:1024/p:16x9/images-musique.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T10:18:39Z"
-},
-{
 "id": "301b13741f9d",
 "sec": "world",
 "title": "الجيش المصري يحبط تهريب مخدرات وأسلحة عبر الحدود",
@@ -99,16 +89,6 @@
 "time": "2026-12-03T10:15:58Z"
 },
 {
-"id": "4dc2ce94c24a",
-"sec": "world",
-"title": "تعز اليمنية بين الحصار والعطش.. تحذيرات أممية من كارثة إنسانية",
-"summary": "تتفاقم الأزمة الإنسانية في مدينة تعز اليمنية، مع استمرار القيود على حركة الأشخاص والبضائع، وتراجع إمدادات المياه والغذاء والدواء، وسط مخاوف من تفشّي الأوبئة وانتشار الأمراض وتحذيرات أممية من تداعيات خطيرة على حياة المدني",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D8%AA%D8%B9%D8%B2-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%B7%D8%B4-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%85%D9%86-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9",
-"image": "https://s.france24.com/media/display/75b57aec-eef4-11f1-a089-abf6b28f8633/w:1024/p:16x9/AR-20261203-083454-083626-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T10:10:50Z"
-},
-{
 "id": "9412bc38192f",
 "sec": "world",
 "title": "غزة تواجه شتاء قاسيا.. تحذيرات من كارثة إنسانية",
@@ -117,16 +97,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/02/1908668/640/360/1-1908668.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T10:10:13Z"
-},
-{
-"id": "9043a14d2694",
-"sec": "world",
-"title": "هل تلوح موسكو باستهداف دول أوروبية بأسلحة نووية؟.. محادثة مسربة أم حملة دعائية روسية؟",
-"summary": "تناولت الصحف خسائر الجيش الأمريكي في مضيق هرمز، وسط تقارير عن إسقاط إيران 69 مسيرة أمريكية تتجاوز قيمتها مليار دولار. في السودان، ربطت صحف بريطانية انسحاب الإمارات من الرباعية بطموحها لترشيح لانا نسيبة للأمم المتحدة. أوك",
-"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/20261203-%D9%87%D9%84-%D8%AA%D9%84%D9%88%D8%AD-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AF%D9%88%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D8%B3%D8%B1%D8%A8%D8%A9-%D8%A3%D9%85-%D8%AD%D9%85%D9%84%D8%A9-%D8%AF%D8%B9%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
-"image": "https://s.france24.com/media/display/9d1e5132-eef7-11f1-86d1-bb901a9e300d/w:1024/p:16x9/capture-f69bc7dc.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T10:03:24Z"
 },
 {
 "id": "6f5c8a4d705d",
@@ -169,16 +139,6 @@
 "time": "2026-12-03T09:50:54Z"
 },
 {
-"id": "4121990b3d93",
-"sec": "world",
-"title": "غزة: خيام النازحين والمستشفيات تحت أمطار شتاء لا يرحم",
-"summary": "أغرقت الأمطار الغزيرة التي تتهاطل على قطاع غزة خيم النازحين الذين حاولوا تصريف المياه وإقامة سواتر من التراب تمنعها من دخول ملاجئهم الموقتة، بحسب ما أظهرت صور لوكالة فرانس برس، وقالت حركة حماس إن أكثر من 20 ألف خيمة تضرر",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D8%BA%D8%B2%D8%A9-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%AA%D8%AD%D8%AA-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B4%D8%AA%D8%A7%D8%A1-%D9%84%D8%A7-%D9%8A%D8%B1%D8%AD%D9%85",
-"image": "https://s.france24.com/media/display/a5e5e2e2-eef4-11f1-b864-7347ce762d59/w:1024/p:16x9/AR-20261203-080422-080606-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T09:49:16Z"
-},
-{
 "id": "ceaa6a1227e5",
 "sec": "world",
 "title": "انفجار وحريق في ناقلة نفط شرقي مضيق هرمز",
@@ -187,36 +147,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908755/640/360/1-1908755.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T09:48:35Z"
-},
-{
-"id": "6b578c8410b6",
-"sec": "world",
-"title": "نواب من كتلة بينيت يعلنون مواصلة المفاوضات مع آيزنكوت بصفة مستقلة \"بهدف تشكيل حكومة\" إسرائيلية",
-"summary": "في تطور جديد للمفاوضات الرامية إلى تشكيل حكومة إسرائيلية، قرر النواب الستة المنتمون إلى كتلة رئيس الوزراء السابق نفتالي بينيت، الخميس، مواصلة مفاوضاتهم بشكل مستقل مع غادي آيزنكوت، المكلف بتشكيل الحكومة. وتأتي هذه الخطوة،",
-"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261203-%D9%86%D9%88%D8%A7%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A8%D9%8A%D9%86%D9%8A%D8%AA-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9",
-"image": "https://s.france24.com/media/display/16651c46-eeef-11f1-8db0-abf6b28f8633/w:1024/p:16x9/2026-12-01T133535Z-1651682334-RC2L5OAR7KKZ-RTRMADP-3-ISRAEL-POLITICS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T09:43:29Z"
-},
-{
-"id": "0c47402acb24",
-"sec": "world",
-"title": "الجزائر.. أداة حادة على شكل قلم بحوزة تلميذ تثير القلق",
-"summary": "تستعرض هذه الحلقة من باب الويب العناوين التالية: الجزائر.. أداة حادة على شكل قلم بحوزة تلميذ تثير القلق. المغرب.. أستاذ يكتشف سبب تأخر تلميذه الى المدرسة. اليمن.. أب يخطئ في اسم ابنه العريس خلال الخطوبة. العراق.. أستاذ ج",
-"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D9%8A%D8%A8/20261203-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A3%D8%AF%D8%A7%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%B4%D9%83%D9%84-%D9%82%D9%84%D9%85-%D8%A8%D8%AD%D9%88%D8%B2%D8%A9-%D8%AA%D9%84%D9%85%D9%8A%D8%B0-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%84%D9%82",
-"image": "https://s.france24.com/media/display/25446862-eefd-11f1-a3e7-3d6b480227b1/w:1024/p:16x9/capture-a79a0b87.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T09:42:21Z"
-},
-{
-"id": "d620125bbe2a",
-"sec": "world",
-"title": "جوائز كرة القدم الأفريقية 2026.. حكيمي أحسن لاعب وبونو أفضل حارس وأسود الأطلس بصدارة الترتيب",
-"summary": "اختير قائد المنتخب المغربي لكرة القدم أشرف حكيمي افضل لاعب في إفريقيا للعام الثاني تواليا الأربعاء في لاغوس خلال حفل لجوائز الاتحاد الافريقي للعبة (كاف) شهد هيمنة للكرة المغربية. وتفوق حكيمي الذي بات أول لاعب مغربي ينال ",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-2026-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%A3%D8%AD%D8%B3%D9%86-%D9%84%D8%A7%D8%B9%D8%A8-%D9%88%D8%A8%D9%88%D9%86%D9%88-%D8%A3%D9%81%D8%B6%D9%84-%D8%AD%D8%A7%D8%B1%D8%B3-%D9%88%D8%A3%D8%B3%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3-%D8%A8%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8",
-"image": "https://s.france24.com/media/display/681f2d32-eef5-11f1-8981-39135063a4e7/w:1024/p:16x9/AR-20261203-092155-092317-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-03T09:35:41Z"
 },
 {
 "id": "98754b725995",
@@ -242,7 +172,7 @@
 "id": "e150353eb9b6",
 "sec": "ai",
 "title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
-"summary": "The post نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55295",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
 "source": "عرب هاردوير",
@@ -262,7 +192,7 @@
 "id": "caa88b800bdd",
 "sec": "tech",
 "title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
-"summary": "The post خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55294",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
 "source": "عرب هاردوير",
@@ -459,6 +389,76 @@
 "time": "2026-12-03T06:57:37Z"
 },
 {
+"id": "84e006c20511",
+"sec": "world",
+"title": "سوريا.. تفكيك 21 شبكة وضبط 2.4 مليون حبة كبتاغون خلال شهر",
+"summary": "أعلنت إدارة مكافحة المخدرات السورية تنفيذ 145 عملية في نوفمبر/تشرين الثاني، فككت خلالها 21 شبكة وضبطت 2.4 مليون حبة كبتاغون و162 كيلوغراما من الحشيش و3.1 كيلوغرام من الكريستال.",
+"link": "https://www.aljazeera.net/news/2026/12/3/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%81%d9%83%d9%8a%d9%83-21-%d8%b4%d8%a8%d9%83%d8%a9-%d9%88%d8%b6%d8%a8%d8%b7-2-4-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%ad%d8%a8%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/sdfg-1785588725.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-03T06:56:59Z"
+},
+{
+"id": "b7410fdca7f6",
+"sec": "world",
+"title": "لغز \"الكتف المتجمدة\".. علماء يكتشفون سببا محتملا",
+"summary": "توصل باحثون من جامعة \"جيلين\" في الصين، مؤخرا، إلى سبب محتمل يفسر كون بعض الأشخاص أكثر عرضة للإصابة بـ\"الكتف المتجمدة\".",
+"link": "https://www.skynewsarabia.com/technology/1908723-%D9%84%D8%BA%D8%B2-%D8%A7%D9%84%D9%83%D8%AA%D9%81-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D9%85%D8%AF%D8%A9-%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D9%8A%D9%83%D8%AA%D8%B4%D9%81%D9%88%D9%86-%D8%B3%D8%A8%D8%A8%D8%A7-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908722/640/360/1-1908722.png",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-03T06:55:54Z"
+},
+{
+"id": "52b8c9080a2c",
+"sec": "world",
+"title": "بقرار حكومي.. نيبال تعتبر 3915 مفقودا في الفيضانات متوفين",
+"summary": "ارتفعت الحصيلة الإجمالية لضحايا كارثة 26 أغسطس/آب في البلدين إلى 5409، في حين لا يزال مئات الأشخاص في عداد المفقودين.",
+"link": "https://www.aljazeera.net/news/2026/12/3/%d8%a8%d9%82%d8%b1%d8%a7%d8%b1-%d8%ad%d9%83%d9%88%d9%85%d9%8a-%d9%86%d9%8a%d8%a8%d8%a7%d9%84-%d8%aa%d8%b9%d8%aa%d8%a8%d8%b1-3915-%d9%85%d9%81%d9%82%d9%88%d8%af%d8%a7-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b11245e-1796285534.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-03T06:53:52Z"
+},
+{
+"id": "c6e08d9a02fa",
+"sec": "world",
+"title": "وجه آخر للإبادة.. 50 ألف شخص من ذوي الإعاقة في غزة والحصار يعرقل تأهيلهم",
+"summary": "تتصدر إصابات الأطراف قائمة الإصابات الجسيمة الناجمة عن الإبادة الإسرائيلية في غزة، إذ قدرت منظمة الصحة العالمية في مايو/أيار الماضي عددها بأكثر من 22 ألف حالة، فيما تجاوزت حالات البتر 5 آلاف.",
+"link": "https://www.aljazeera.net/politics/2026/12/3/%d8%ad%d8%b5%d8%a7%d8%b1-%d8%a5%d8%b9%d8%a7%d9%82%d8%a9-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%ba%d8%b2%d8%a9-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/12-1788938928.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-03T06:52:09Z"
+},
+{
+"id": "ddf985aafd39",
+"sec": "world",
+"title": "من \"أرسلوا كل ما يطير\" إلى الفيتو.. أسرار المظلة الأمريكية لإسرائيل",
+"summary": "أعاد حريق اندلع بميناء مارغيرا الإيطالي في شحنة خردة قادمة من إسرائيل فتح التساؤلات بشأن منشأ الحديد المتداول، وسط فرضيات حول احتمال ارتباط بعضه بأنقاض غزة.",
+"link": "https://www.aljazeera.net/politics/2026/12/3/%d9%85%d9%86-%d8%a3%d8%b1%d8%b3%d9%84%d9%88%d8%a7-%d9%83%d9%84-%d9%85%d8%a7-%d9%8a%d8%b7%d9%8a%d8%b1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%81%d9%8a%d8%aa%d9%88-%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/89899898-1796289598.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-03T06:41:46Z"
+},
+{
+"id": "131a75cc6948",
+"sec": "world",
+"title": "اتهامات للحوثيين باستهداف نازحين في لحج ومطالب دولية برفع حصار تعز",
+"summary": "اتهمت القوات الحكومية اليمنية الحوثيين باستهداف أسرة نازحة في لحج بمسيّرة، مما أسفر عن مقتل 4 أطفال وإصابة 6، في حين طالبت 42 دولة ومنظمة مجلس الأمن بالرفع الفوري للحصار الحوثي عن تعز.",
+"link": "https://www.aljazeera.net/news/2026/12/3/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d9%84%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%8a%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/179623917255121192-1796283694.jpeg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-03T06:39:40Z"
+},
+{
+"id": "fbe704021d99",
+"sec": "world",
+"title": "بعد خسارة الانتخابات.. اتهامات خطيرة تلاحق بيدرو سانشيز",
+"summary": "اتهم تقرير للحرس المدني الإسباني، نشر الأربعاء، رئيس الوزراء المنتهية ولايته بيدرو سانشيز بالاضطلاع بدور \"محوري\" في عرقلة تحقيقات قضائية استهدفت مقربين منه، داعيا إلى فتح تحقيق بحقه، فيما نفى سانشيز الاتهامات ووصفها بأنه",
+"link": "https://www.skynewsarabia.com/world/1908721-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%AA%D9%84%D8%A7%D8%AD%D9%82-%D8%A8%D9%8A%D8%AF%D8%B1%D9%88-%D8%B3%D8%A7%D9%86%D8%B4%D9%8A%D8%B2",
+"image": "https://images.skynewsarabia.com/images/v1/2025/09/23/1822365/640/360/1-1822365.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-03T06:39:05Z"
+},
+{
 "id": "fca9ada94c5c",
 "sec": "sports",
 "title": "هالاند يكتب التاريخ مع مانشستر سيتي.. وأغويرو آخر العقبات",
@@ -492,7 +492,7 @@
 "id": "5164c6fa4f77",
 "sec": "tech",
 "title": "كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟",
-"summary": "The post كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟ appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55293",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
 "source": "عرب هاردوير",
@@ -542,7 +542,7 @@
 "id": "65c19e17cbfc",
 "sec": "tech",
 "title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
-"summary": "The post إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55292",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
 "source": "عرب هاردوير",
@@ -552,7 +552,7 @@
 "id": "3cf2eaf3dfe6",
 "sec": "tech",
 "title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
-"summary": "The post Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55291",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
 "source": "عرب هاردوير",
@@ -562,7 +562,7 @@
 "id": "c5a02ba6541a",
 "sec": "tech",
 "title": "تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا",
-"summary": "The post تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55290",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
 "source": "عرب هاردوير",
@@ -612,7 +612,7 @@
 "id": "87dd1c164128",
 "sec": "tech",
 "title": "لعبة Subnautica 2 تحصل على أول تحديث محتوى رئيسي بعنوان Tar Trek",
-"summary": "The post لعبة Subnautica 2 تحصل على أول تحديث محتوى رئيسي بعنوان Tar Trek appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55289",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b1029651271c.su1.jpgmain6b10296520b1a.webp",
 "source": "عرب هاردوير",
@@ -622,7 +622,7 @@
 "id": "a70fd4066de9",
 "sec": "tech",
 "title": "مراجعة لعبة Rayman Legends Retold| رايمان يعود من جديد",
-"summary": "The post مراجعة لعبة Rayman Legends Retold| رايمان يعود من جديد appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55283",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b0e83a751429.r1.jpgmain6b0e83a765ae2.webp",
 "source": "عرب هاردوير",
@@ -642,7 +642,7 @@
 "id": "b186c73ecb86",
 "sec": "tech",
 "title": "لعبة Sonic Racing: CrossWorlds تحصل على تعريب مميز | إليك تجربتنا",
-"summary": "The post لعبة Sonic Racing: CrossWorlds تحصل على تعريب مميز | إليك تجربتنا appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55288",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b0ff78321e91.s.jpgmain6b0ff783321aa.webp",
 "source": "عرب هاردوير",
@@ -682,7 +682,7 @@
 "id": "0f4e09e7406a",
 "sec": "tech",
 "title": "ظهور هاتف vivo X500 E رسميًا ببطارية 7200 مللي أمبير وكاميرا تقريب",
-"summary": "The post ظهور هاتف vivo X500 E رسميًا ببطارية 7200 مللي أمبير وكاميرا تقريب appeared first on عرب هاردوير .",
+"summary": "",
 "link": "https://arabhardware.net/post-55287",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b0efe1e64dcf.e3a43044-7b04-417d-8764-65393fcecf01.pngmain6b0efe1e8d51e.webp",
 "source": "عرب هاردوير",
