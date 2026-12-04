@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T04:15:25Z",
+"generated_at": "2026-12-04T04:30:28Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 83
+"n": 82
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "01213af171b7",
+"sec": "world",
+"title": "الملك تشارلز وإدريس إلبا يجتمعان في فيلم وثائقي عن العمل الخيري",
+"summary": "يظهر الملك تشارلز الثالث والممثل إدريس إلبا معاً في فيلم وثائقي لنتفليكس، بمناسبة الذكرى الخمسين لتأسيس مؤسسة \"كينغز تراست\" الخيرية، التي ساعدت نحو 1.5 مليون شاب، من بينهم إلبا نفسه، الذي استفاد من دعمها في بداية مسيرته ",
+"link": "https://www.bbc.com/arabic/articles/c3y0x99xq8z2o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1595/live/1072a370-ef95-11f1-aaff-df8dfec6ed8b.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-04T04:26:49Z"
+},
 {
 "id": "964f9c4a460d",
 "sec": "sports",
@@ -567,16 +577,6 @@
 "image": "https://s.france24.com/media/display/5a9e6fd2-ef4b-11f1-8f2c-39135063a4e7/w:1024/p:16x9/Arabe-2026-12-03T18-11-43-957Z.jpg",
 "source": "فرانس 24",
 "time": "2026-12-03T19:55:03Z"
-},
-{
-"id": "9f2ca4ce8411",
-"sec": "world",
-"title": "النقاش",
-"summary": "2026-12-03 19:10 النقاش",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261203-%D8%A7%D9%84%D9%86%D9%82%D8%A7%D8%B4",
-"image": "https://s.france24.com/media/display/89918b6e-db7e-11e9-8f51-005056bf87d6/w:1024/p:16x9/2019-09-20_0116_politique_okok.jpeg",
-"source": "فرانس 24",
-"time": "2026-12-03T19:55:02Z"
 },
 {
 "id": "e9e778c03fd0",
@@ -5036,5 +5036,5 @@
 "k": "2026-12-11T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-04T04:15:25Z"
+"matches_at": "2026-12-04T04:30:28Z"
 }
