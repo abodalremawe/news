@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T22:45:27Z",
+"generated_at": "2026-12-04T22:55:22Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 86
+"n": 85
 },
 {
 "source": "فرانس 24 رياضة",
@@ -187,6 +187,16 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/ai-chip-distribution-export-controls-62db675be7cf.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-04T19:39:25Z"
+},
+{
+"id": "72e3b8c7e13b",
+"sec": "world",
+"title": "هل يكشف إرجاء القمة التركية الأفريقية انقسامات معسكر طرابلس؟",
+"summary": "أثار تأجيل القمة التركية الأفريقية التي كانت مقررة في طرابلس هذا الشهر تساؤلات بشأن حجم الانقسامات ليس بين شرق ليبيا وغربها فقط، وإنما بين حكومة الوحدة الوطنية والمجلس الرئاسي.",
+"link": "https://www.aljazeera.net/news/2026/12/5/%d9%87%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%a5%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a7%d9%84%d9%82%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2021/03/Untitled-3-5.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-04T19:34:30Z"
 },
 {
 "id": "f9493b5cebd0",
@@ -477,16 +487,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/youtube-android-auto-parked-video-03a395ae44ad.png",
 "source": "البوابة التقنية",
 "time": "2026-12-04T17:49:10Z"
-},
-{
-"id": "7b307879de14",
-"sec": "world",
-"title": "تحرك أوروبي لتضييق الخناق على \"أسطول الظل\" الروسي",
-"summary": "اتفق وزراء خارجية من مختلف أنحاء أوروبا، خلال اجتماع في باريس، على تكثيف عمليات اعتراض السفن التابعة لأسطول الظل الروسي.",
-"link": "https://www.skynewsarabia.com/world/1909093-%D8%AA%D8%AD%D8%B1%D9%83-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%84%D8%AA%D8%B6%D9%8A%D9%8A%D9%82-%D8%A7%D9%84%D8%AE%D9%86%D8%A7%D9%82-%D8%A3%D8%B3%D8%B7%D9%88%D9%84-%D8%A7%D9%84%D8%B8%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/04/1909092/640/360/1-1909092.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-04T17:48:56Z"
 },
 {
 "id": "f14e85e4b430",
