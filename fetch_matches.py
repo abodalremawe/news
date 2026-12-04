@@ -9,6 +9,8 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
       "Accept-Language": "ar,en;q=0.8"}
 SRC_TZ = ZoneInfo("Africa/Cairo")  # filgoal prints kickoff in Cairo time (verified against UTC kickoff of a Premier League match)
 DAYS = 8
+BACK = 2            # re-read the last days too, so final scores get captured
+KEEP_DAYS = 30      # finished matches older than the window are kept this long
 BASE = "https://www.filgoal.com/matches?date="
 
 def fetch(url):
@@ -74,12 +76,37 @@ def detail_occasion(mid):
     m = re.search(r"في بطولة (.+)$", clean(m.group(1))) if m else None
     return m.group(1).strip() if m else ""
 
+# --- Jordanian Pro League: filgoal does not list it, so it comes from 365scores' public JSON ---
+J_API = "https://webws.365scores.com/web/games/%s/?appTypeId=5&langId=1&timezoneName=UTC&userCountryId=6&competitions=565&showOdds=false"
+J_NAMES = {8276: "الفيصلي", 8275: "الوحدات", 8281: "الرمثا", 8277: "شباب الأردن", 8283: "الجزيرة",
+           8285: "الحسين إربد", 15387: "السلط", 8282: "العربي", 76783: "دوقرة", 8279: "البقعة"}
+J_COMP = "الدوري الأردني للمحترفين"
+
+def jordan(now_utc):
+    out = []
+    for kind in ("results", "fixtures"):
+        req = urllib.request.Request(J_API % kind, headers=UA)
+        d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
+        for g in d.get("games", []):
+            h, a = g["homeCompetitor"], g["awayCompetitor"]
+            if h["id"] not in J_NAMES or a["id"] not in J_NAMES:
+                print("jordan: unknown team, skipped", h["name"], a["name"], file=sys.stderr); continue
+            k = datetime.fromisoformat(g["startTime"]).astimezone(timezone.utc)
+            if k < now_utc - timedelta(days=KEEP_DAYS) or k > now_utc + timedelta(days=DAYS):
+                continue
+            hs, as_ = h.get("score", -1), a.get("score", -1)
+            has = g.get("statusGroup") in (3, 4) and hs >= 0 and as_ >= 0
+            out.append({"i": "j%d" % g["id"], "c": J_COMP, "o": J_COMP, "h": J_NAMES[h["id"]], "a": J_NAMES[a["id"]],
+                        "hl": "", "al": "", "hs": str(int(hs)) if has else "", "as": str(int(as_)) if has else "",
+                        "s": "", "st": "", "ch": None, "k": k.strftime("%Y-%m-%dT%H:%M:%SZ")})
+    return out
+
 def build(prev):
     """prev: list of previously stored (compact) matches. Returns the new compact list or None if the source failed."""
     prev_by = {p["i"]: p for p in (prev or [])}
     today = datetime.now(SRC_TZ).date()
     seen, rows, ok_days = set(), [], 0
-    for k in range(DAYS):
+    for k in range(-BACK, DAYS):
         d = (today + timedelta(days=k)).isoformat()
         try:
             for mt in parse_day(fetch(BASE + d), d):
@@ -92,6 +119,7 @@ def build(prev):
         time.sleep(0.4)
     if ok_days == 0 or not rows:
         return None
+    now_utc = datetime.now(timezone.utc)
     budget = DETAIL_BUDGET
     out = []
     for mt in sorted(rows, key=lambda m: m["kickoff"]):
@@ -106,6 +134,20 @@ def build(prev):
                     "hl": logo_id(mt["homeLogo"]), "al": logo_id(mt["awayLogo"]),
                     "hs": mt["homeScore"], "as": mt["awayScore"], "s": mt["status"], "st": mt["stadium"],
                     "ch": mt["channel"], "k": mt["kickoff"]})
+    try:
+        jm = jordan(now_utc)
+        have = {m["i"] for m in out}
+        out += [m for m in jm if m["i"] not in have]
+        print("jordan matches", len(jm), file=sys.stderr)
+    except Exception as e:
+        print("jordan failed, keeping previous ones", e, file=sys.stderr)
+        out += [p for p in (prev or []) if str(p["i"]).startswith("j")]
+    # keep older finished matches (history) so results stay findable
+    win_start = (now_utc - timedelta(days=BACK + 1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cut = (now_utc - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    have = {m["i"] for m in out}
+    out += [p for p in (prev or []) if p["i"] not in have and cut <= p["k"] < win_start]
+    out.sort(key=lambda m: m["k"])
     return out
 
 if __name__ == "__main__":

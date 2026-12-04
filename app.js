@@ -57,9 +57,9 @@
   function dkey(d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
   function days() {
     var out = [], t = new Date();
-    for (var i = 0; i < 8; i++) {
+    for (var i = -7; i < 8; i++) {
       var d = new Date(t.getFullYear(), t.getMonth(), t.getDate() + i);
-      var w = i === 0 ? "اليوم" : i === 1 ? "غداً" : d.toLocaleDateString("ar", { weekday: "long" });
+      var w = i === 0 ? "اليوم" : i === 1 ? "غداً" : i === -1 ? "أمس" : d.toLocaleDateString("ar", { weekday: "long" });
       out.push([i, w, d.toLocaleDateString("ar", { day: "numeric", month: "short" }), dkey(d)]);
     }
     return out;
@@ -92,10 +92,11 @@
   function renderMatches() {
     var ds = days();
     chips($("days"), ds, mday, function (k) { mday = k; renderMatches(); }, "day");
+    var onc = $("days").querySelector(".on"); if (onc && onc.scrollIntoView) { try { onc.scrollIntoView({ inline: "center", block: "nearest" }); } catch (e) {} }
     chips($("mfilter"), MF, mfilt, function (k) { mfilt = k; renderMatches(); });
     var box = $("mlist");
     if (!data || !data.matches) { box.innerHTML = loaded ? '<div class="empty">قائمة المباريات غير متوفرة بعد</div>' : skeleton(4); $("mfoot").textContent = ""; return; }
-    var key = ds[mday][3];
+    var key = ds.filter(function (x) { return x[0] === mday; })[0][3];
     var ms = data.matches.filter(function (m) {
       return dkey(new Date(m.k)) === key && (mfilt === "all" || cat(m.c) === mfilt);
     });
@@ -112,7 +113,7 @@
         im.addEventListener("error", function () { var p = im.parentNode; p.textContent = p.getAttribute("data-i") || ""; });
       });
     }
-    $("mfoot").innerHTML = "مصدر المباريات: موقع في الجول (FilGoal).<br>الأوقات تُعرض حسب توقيت جهازك. القناة الناقلة تظهر فقط عندما يذكرها المصدر، وإلا تُكتب «غير معروفة».<br>" + (data.matches_at ? "آخر تحديث للمباريات " + ago(data.matches_at) : "");
+    $("mfoot").innerHTML = "مصدر المباريات: موقع في الجول (FilGoal)، والدوري الأردني من 365Scores.<br>نتائج المباريات المنتهية تُحفظ 30 يوماً وتجدها في أيام «أمس» وما قبله.<br>الأوقات تُعرض حسب توقيت جهازك. القناة الناقلة تظهر فقط عندما يذكرها المصدر، وإلا تُكتب «غير معروفة».<br>" + (data.matches_at ? "آخر تحديث للمباريات " + ago(data.matches_at) : "");
   }
 
 
