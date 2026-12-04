@@ -115,6 +115,87 @@
     $("mfoot").innerHTML = "مصدر المباريات: موقع في الجول (FilGoal).<br>الأوقات تُعرض حسب توقيت جهازك. القناة الناقلة تظهر فقط عندما يذكرها المصدر، وإلا تُكتب «غير معروفة».<br>" + (data.matches_at ? "آخر تحديث للمباريات " + ago(data.matches_at) : "");
   }
 
+
+  /* ---------- chat ---------- */
+  var FIREBASE_CFG = {apiKey:"AIzaSyAVNfQ22PtIEfdTk1yPl9hBR3Enhmw35aU",authDomain:"akhbar-awal-bi-awal.firebaseapp.com",databaseURL:"https://akhbar-awal-bi-awal-default-rtdb.europe-west1.firebasedatabase.app",projectId:"akhbar-awal-bi-awal",appId:"1:276713521939:web:03a6ea10de2f837052d0e6"};
+  var chatInit = false, chatDb = null, chatName = "", chatCid = "", chatLastSend = 0, chatCount = 0;
+  try { chatName = localStorage.getItem("chatname") || ""; } catch (e) {}
+  try { chatCid = localStorage.getItem("chatcid") || ""; } catch (e) {}
+  if (!chatCid) { chatCid = "c" + Math.random().toString(36).slice(2) + Date.now().toString(36); try { localStorage.setItem("chatcid", chatCid); } catch (e) {} }
+  var CH_COLORS = ["#2563eb", "#7c3aed", "#db2777", "#ea580c", "#16a34a", "#0891b2", "#b45309", "#dc2626"];
+  function nameColor(n) { var h = 0; for (var i = 0; i < n.length; i++) h = (h * 31 + n.charCodeAt(i)) >>> 0; return CH_COLORS[h % CH_COLORS.length]; }
+  function chatNoteName() {
+    var b = $("chname");
+    b.textContent = chatName ? "اسمك: " + chatName + " (تغيير)" : "اختر اسماً للمشاركة";
+  }
+  function chatTime(ts) { return new Date(ts).toLocaleTimeString("ar", { hour: "numeric", minute: "2-digit" }); }
+  function chatBubble(m) {
+    var own = m.cid && m.cid === chatCid;
+    return '<div class="cmsg' + (own ? " own" : "") + '" style="--i:0"><div class="cmh"><span class="cmn" style="color:' + nameColor(String(m.name || "")) + '">' + esc(m.name) + '</span><span class="cmt">' + (m.ts ? chatTime(m.ts) : "") + '</span></div><div class="cmb">' + esc(m.text) + "</div></div>";
+  }
+  function chatScroll() {
+    var c = $("clist"), nearBottom = (c.scrollHeight - c.scrollTop - c.clientHeight) < 220;
+    if (nearBottom || chatCount < 20) window.scrollTo(0, document.body.scrollHeight);
+  }
+  function chatSetStatus(on, txt) {
+    var d = $("cdot");
+    d.className = "cdot " + (on ? "on" : "off");
+    if (txt) $("cnote-t").textContent = txt;
+  }
+  function chatAskName() {
+    $("clist").innerHTML = '<div class="cask"><div class="cask-t">أهلاً بك في الشات العام</div><div class="cask-p">كل من يفتح التطبيق يستطيع القراءة والكتابة هنا. اختر اسماً يظهر مع رسائلك:</div><input id="cask-in" type="text" maxlength="30" placeholder="اسمك في الشات"><button id="cask-go" class="cask-go" type="button">حفظ والدخول</button></div>';
+    $("cform").style.display = "none";
+    function save() {
+      var v = $("cask-in").value.trim().slice(0, 30);
+      if (!v) { $("cask-in").focus(); return; }
+      chatName = v; try { localStorage.setItem("chatname", v); } catch (e) {}
+      chatNoteName(); chatStart();
+    }
+    $("cask-go").onclick = save;
+    $("cask-in").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); save(); } });
+  }
+  function chatStart() {
+    $("cform").style.display = "";
+    if (chatInit) { return; }
+    if (typeof firebase === "undefined") { $("clist").innerHTML = '<div class="empty">تعذر تحميل الشات. تحقق من الاتصال وأعد فتح التطبيق.</div>'; return; }
+    chatInit = true;
+    $("clist").innerHTML = '<div class="empty">جارٍ الاتصال بالشات...</div>';
+    try {
+      if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CFG);
+      chatDb = firebase.database();
+      chatDb.ref(".info/connected").on("value", function (snap) {
+        var on = !!snap.val();
+        chatSetStatus(on, on ? "شات عام لكل مستخدمي التطبيق" : "الشات غير متصل الآن");
+      });
+      var first = true;
+      chatDb.ref("messages").limitToLast(120).on("child_added", function (snap) {
+        var m = snap.val(); if (!m || !m.text) return;
+        if (first) { $("clist").innerHTML = ""; first = false; }
+        var div = document.createElement("div");
+        div.innerHTML = chatBubble(m);
+        $("clist").appendChild(div.firstChild);
+        chatCount++;
+        chatScroll();
+      });
+    } catch (e) {
+      $("clist").innerHTML = '<div class="empty">حدث خطأ في تشغيل الشات</div>';
+    }
+  }
+  function chatSend(e) {
+    e.preventDefault();
+    var inp = $("cinput"), t = inp.value.trim();
+    if (!t) return;
+    if (!chatName) { chatAskName(); return; }
+    if (!chatDb) { toast("الشات غير متصل بعد"); return; }
+    var now = Date.now();
+    if (now - chatLastSend < 2000) { toast("مهلة قصيرة بين الرسائل"); return; }
+    chatLastSend = now;
+    var msg = { name: chatName, text: t.slice(0, 500), ts: firebase.database.ServerValue.TIMESTAMP, cid: chatCid };
+    inp.value = "";
+    chatDb.ref("messages").push(msg, function (err) { if (err) { toast("لم تُرسل الرسالة، حاول مجدداً"); inp.value = t; } });
+    inp.focus();
+  }
+
   /* ---------- status / loading ---------- */
   function status() {
     var pill = $("pill"), warn = $("warn"), sub = $("sub");
@@ -137,7 +218,7 @@
     sub.textContent = "آخر تحديث للأخبار " + ago(data.generated_at) + " · آخر فحص " + ago(new Date(lastOk).toISOString());
   }
   function toast(t) { var e = $("toast"); e.textContent = t; e.hidden = false; setTimeout(function () { e.hidden = true; }, 4000); }
-  function paint() { if (view === "news") render(); else renderMatches(); }
+  function paint() { if (view === "news") render(); else if (view === "matches") renderMatches(); }
   function load() {
     return fetch("news.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error(r.status); return r.json();
@@ -152,12 +233,16 @@
   }
   function show(v) {
     view = v;
-    $("v-news").hidden = v !== "news"; $("v-matches").hidden = v !== "matches";
-    $("nb-news").className = v === "news" ? "on" : ""; $("nb-matches").className = v === "matches" ? "on" : "";
+    $("v-news").hidden = v !== "news"; $("v-matches").hidden = v !== "matches"; $("v-chat").hidden = v !== "chat";
+    $("nb-news").className = v === "news" ? "on" : ""; $("nb-matches").className = v === "matches" ? "on" : ""; $("nb-chat").className = v === "chat" ? "on" : "";
     window.scrollTo(0, 0); paint();
+    if (v === "chat") { chatNoteName(); if (!chatName) chatAskName(); else chatStart(); }
   }
   $("nb-news").onclick = function () { show("news"); };
   $("nb-matches").onclick = function () { show("matches"); };
+  $("nb-chat").onclick = function () { show("chat"); };
+  $("cform").addEventListener("submit", chatSend);
+  $("chname").onclick = function () { chatName = ""; try { localStorage.removeItem("chatname"); } catch (e) {} chatNoteName(); chatAskName(); };
   window.addEventListener("online", load);
   window.addEventListener("offline", function () { fetchOk = false; status(); });
   document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
@@ -165,5 +250,6 @@
   setInterval(function () { if (data) { paint(); status(); } }, 30000);
   tabs(); render(); load();
   if (location.hash === "#matches") show("matches");
+  if (location.hash === "#chat") show("chat");
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 })();

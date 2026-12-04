@@ -75,3 +75,29 @@ h1{font-size:21px;margin:0;font-weight:800;letter-spacing:.2px}
 .m.past{opacity:.7}
 .foot{font-size:11px;color:var(--mut);text-align:center;margin:16px 20px;line-height:1.8}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#splash{display:none}}
+/* ---------- chat ---------- */
+.cnote{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--mut);padding:12px 16px 4px;flex-wrap:wrap}
+.cdot{width:9px;height:9px;border-radius:50%;background:#9ca3af;flex:0 0 auto}
+.cdot.on{background:#22c55e;animation:pulse 2s infinite}
+.cdot.off{background:#ef4444}
+.linkbtn{border:0;background:none;color:var(--acc);font-size:12px;font-weight:700;padding:0;cursor:pointer;text-decoration:underline}
+#clist{padding:8px 0 70px;display:flex;flex-direction:column;gap:2px}
+.cmsg{margin:4px 12px;background:var(--card);border-radius:16px;padding:9px 13px;box-shadow:var(--shadow);animation:rise .3s both;max-width:88%;align-self:flex-start}
+.cmsg.own{align-self:flex-end;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff}
+.cmsg.own .cmt{color:rgba(255,255,255,.75)}
+.cmsg.own .cmn{color:#fff!important}
+.cmh{display:flex;gap:8px;align-items:baseline;margin-bottom:2px}
+.cmn{font-size:12px;font-weight:800}
+.cmt{font-size:10px;color:var(--mut)}
+.cmb{font-size:14.5px;line-height:1.65;overflow-wrap:anywhere;white-space:pre-wrap}
+.cform{position:fixed;bottom:calc(70px + env(safe-area-inset-bottom));left:0;right:0;display:flex;gap:8px;padding:8px 12px;background:var(--bg);z-index:7}
+.cform input{flex:1;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:22px;padding:11px 16px;font-size:14.5px;outline:none;min-width:0}
+.cform input:focus{border-color:var(--acc)}
+.cform button{flex:0 0 46px;width:46px;height:46px;border:0;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .15s}
+.cform button:active{transform:scale(.9)}
+.cform button svg{width:20px;height:20px;transform:scaleX(-1)}
+.cask{background:var(--card);margin:16px 12px;border-radius:18px;padding:20px 16px;box-shadow:var(--shadow);text-align:center;animation:rise .4s both}
+.cask-t{font-size:17px;font-weight:800;margin-bottom:8px}
+.cask-p{font-size:13px;color:var(--mut);line-height:1.7;margin-bottom:14px}
+.cask input{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--tx);border-radius:14px;padding:11px 14px;font-size:15px;outline:none;text-align:center;margin-bottom:12px}
+.cask-go{border:0;border-radius:14px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-size:15px;font-weight:700;padding:11px 26px;cursor:pointer}
