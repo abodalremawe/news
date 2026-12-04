@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T05:46:03Z",
+"generated_at": "2026-12-04T05:55:23Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -33,8 +33,8 @@
 },
 {
 "source": "عرب هاردوير",
-"ok": false,
-"err": "TimeoutError"
+"ok": true,
+"n": 15
 }
 ],
 "items": [
@@ -287,6 +287,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/09/22/1893739/640/360/1-1893739.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-04T02:39:13Z"
+},
+{
+"id": "13ebb0eb67c3",
+"sec": "world",
+"title": "مليون دولار وختم رئاسي.. هل فتحت واشنطن باب الحرب السيبرانية للقطاع الخاص؟",
+"summary": "من \"خطابات التفويض\" التي كانت تمنح السفن الخاصة حق مهاجمة أعداء الدولة، إلى شركات القرصنة الرقمية اليوم، تعيد واشنطن رسم حدود القوة بين الدولة والقطاع الخاص في الفضاء السيبراني.",
+"link": "https://www.aljazeera.net/politics/2026/12/4/%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%88%d8%ae%d8%aa%d9%85-%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a-%d9%87%d9%84-%d9%81%d8%aa%d8%ad%d8%aa-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/AFP__20170ce-1791376494.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-04T02:27:46Z"
 },
 {
 "id": "448abf8db45c",
@@ -547,16 +557,6 @@
 "image": "https://final.arabhardware.net/storage/uploads/2026-12/6b11c121e4e59.nfki5uvco2vhppsaitcswa.jpgmain6b11c1220663a.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T21:29:35Z"
-},
-{
-"id": "8acbe468b7ce",
-"sec": "world",
-"title": "آيزنكوت يتجاوز عراقيل بينيت ويحبط آمال نتنياهو في تشكيل الحكومة",
-"summary": "حقق غادي آيزنكوت تقدما في مشاوراته لتشكيل حكومة ائتلافية رغم إعلان حليف رئيسي له سحب دعمه لتحالفه، ليحبط بذلك آمال رئيس حكومة تصريف الأعمال بنيامين نتنياهو في استمراره في منصبه.",
-"link": "https://www.aljazeera.net/news/2026/12/4/%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%8a%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d9%85%d8%b7%d8%a8-%d8%a8%d9%8a%d9%86%d9%8a%d8%aa-%d9%88%d9%8a%d8%ad%d8%a8%d8%b7-%d8%a2%d9%85%d8%a7%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b11f91866d8-1796339992.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-03T21:17:30Z"
 },
 {
 "id": "3c0e3299301d",
