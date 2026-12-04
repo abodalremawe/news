@@ -260,6 +260,7 @@
   }
   function closeReader() { var rd = $("reader"); if (rd && !rd.hidden) { rd.hidden = true; rd.innerHTML = ""; document.body.classList.remove("rd-open"); } }
   window.addEventListener("popstate", closeReader);
+  setTimeout(loadArts, 2500);
   $("list").addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest("a.card") : null;
     if (!a) return;
