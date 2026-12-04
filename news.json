@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T03:05:21Z",
+"generated_at": "2026-12-04T03:15:23Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 83
+"n": 84
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "02007064d53a",
+"sec": "world",
+"title": "بدء أعمال ترميم تمثال \"الكباش\" في القاهرة بعد تعرضه للتخريب",
+"summary": "بدأ فريق من مرممي المجلس الأعلى للآثار في مصر، خلال ساعات الليل، أعمال ترميم تمثال \"الكباش\" بميدان التحرير، لإزالة آثار الحريق الذي تعرض له عقب محاولة تخريب من جانب أحد الأشخاص.",
+"link": "https://www.skynewsarabia.com/varieties/1908904-%D8%A8%D8%AF%D8%A1-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%AA%D8%B1%D9%85%D9%8A%D9%85-%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B4-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B9%D8%B1%D8%B6%D9%87-%D9%84%D9%84%D8%AA%D8%AE%D8%B1%D9%8A%D8%A8",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/04/1908903/640/360/1-1908903.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-04T03:13:33Z"
+},
 {
 "id": "a5adcc07b9d7",
 "sec": "world",
@@ -261,12 +271,22 @@
 {
 "id": "05bd45844a8d",
 "sec": "world",
-"title": "فيضانات غزة تثير صدمة غوتيريش ودعوات لإسرائيل للإفراج الفوري عن المساعدات",
+"title": "شتاء غزة.. وفاة طفل وغرق آلاف الخيام وغوتيريش يطالب بإدخال المساعدات",
 "summary": "أعرب الأمين العام للأمم المتحدة عن قلقه البالغ من الوضع المدمر للفيضانات في غزة ومعاناة الفلسطينيين في الخيام، داعيا إسرائيل الى الالتزام الفوري بالقانون الدولي والافراج عن المساعدات نحو القطاع.",
 "link": "https://www.aljazeera.net/news/2026/12/4/%d8%b9%d8%a7%d8%ac%d9%84-%d8%ba%d9%88%d8%aa%d9%8a%d8%b1%d9%8a%d8%b4-%d9%85%d9%86-%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%88%d9%84-%d8%a3%d9%86-%d9%8a%d9%88%d8%a7%d8%ac%d9%87?traffic_source=rss",
 "image": "",
 "source": "الجزيرة نت",
 "time": "2026-12-03T22:12:48Z"
+},
+{
+"id": "6f3d43163f1c",
+"sec": "tech",
+"title": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
+"summary": "",
+"link": "https://arabhardware.net/post-55300",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b11c794d6fd2.171fa99d-0e3f-4b19-a0f5-d4577b4a38b9.pngmain6b11c794e4015.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T21:55:51Z"
 },
 {
 "id": "da97f7dbf9e6",
@@ -297,6 +317,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/04/1908894/640/360/1-1908894.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T21:40:02Z"
+},
+{
+"id": "f93647b1b541",
+"sec": "tech",
+"title": "تطبيق Gemini قد يعرض المحادثات دون إنترنت والردود في فقاعات عائمة",
+"summary": "",
+"link": "https://arabhardware.net/post-55299",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b11c121e4e59.nfki5uvco2vhppsaitcswa.jpgmain6b11c1220663a.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T21:29:35Z"
 },
 {
 "id": "b6567faf167c",
@@ -337,6 +367,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/09/30/1895351/640/360/1-1895351.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T21:12:48Z"
+},
+{
+"id": "3c0e3299301d",
+"sec": "tech",
+"title": "وكالات أمنية وشركات تقنية تدعو لاعتماد تشفير مقاوم للحوسبة الكمية",
+"summary": "",
+"link": "https://arabhardware.net/post-55298",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b11bc2a9de01.06d860f4-c428-4d29-b72c-28861f6a6622.pngmain6b11bc2aab279.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T21:06:05Z"
 },
 {
 "id": "ee51df039a66",
@@ -429,16 +469,6 @@
 "time": "2026-12-03T20:01:55Z"
 },
 {
-"id": "6f3d43163f1c",
-"sec": "tech",
-"title": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
-"summary": "",
-"link": "https://arabhardware.net/post-55300",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11c794d6fd2.171fa99d-0e3f-4b19-a0f5-d4577b4a38b9.pngmain6b11c794e4015.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T19:55:51Z"
-},
-{
 "id": "31ba6521c4de",
 "sec": "world",
 "title": "فرانس24: ما الذي غيرته القنوات الإخبارية بعد 20 عاما؟",
@@ -519,24 +549,14 @@
 "time": "2026-12-03T19:45:55Z"
 },
 {
-"id": "fff68f0d1d0f",
-"sec": "world",
-"title": "اليونان تعتزم بناء أول ملجأ للغارات الجوية منذ 80 عاما",
-"summary": "أعلن وزير الدفاع اليوناني نيكوس ديندياس، الخميس، اعتزام بلاده بناء أول ملجأ للوقاية من الغارات الجوية منذ أكثر من 80 عاما، في موقع صالة رياضية أولمبية دمرها حريق أخيرا.",
-"link": "https://www.skynewsarabia.com/world/1908888-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%84%D8%AC%D8%A3-%D9%84%D9%84%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-80-%D8%B9%D8%A7%D9%85%D8%A7",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908887/640/360/1-1908887.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-03T19:37:01Z"
-},
-{
-"id": "f93647b1b541",
+"id": "e9e778c03fd0",
 "sec": "tech",
-"title": "تطبيق Gemini قد يعرض المحادثات دون إنترنت والردود في فقاعات عائمة",
+"title": "\"Mini PC\" بمواصفات واعدة.. مراجعة GEEKOM A5 2027",
 "summary": "",
-"link": "https://arabhardware.net/post-55299",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11c121e4e59.nfki5uvco2vhppsaitcswa.jpgmain6b11c1220663a.webp",
+"link": "https://arabhardware.net/post-55297",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
 "source": "عرب هاردوير",
-"time": "2026-12-03T19:29:35Z"
+"time": "2026-12-03T19:24:17Z"
 },
 {
 "id": "60dbe4c3d6b8",
@@ -547,16 +567,6 @@
 "image": "https://final.arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T19:24:17Z"
-},
-{
-"id": "3c0e3299301d",
-"sec": "tech",
-"title": "وكالات أمنية وشركات تقنية تدعو لاعتماد تشفير مقاوم للحوسبة الكمية",
-"summary": "",
-"link": "https://arabhardware.net/post-55298",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11bc2a9de01.06d860f4-c428-4d29-b72c-28861f6a6622.pngmain6b11bc2aab279.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T19:06:05Z"
 },
 {
 "id": "5208fb421ac8",
@@ -577,16 +587,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908882/640/360/1-1908882.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T18:26:46Z"
-},
-{
-"id": "e9e778c03fd0",
-"sec": "tech",
-"title": "\"Mini PC\" بمواصفات واعدة.. مراجعة GEEKOM A5 2027",
-"summary": "",
-"link": "https://arabhardware.net/post-55297",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T17:24:17Z"
 },
 {
 "id": "d798dcb46d4f",
@@ -639,6 +639,16 @@
 "time": "2026-12-03T11:27:01Z"
 },
 {
+"id": "84604691a532",
+"sec": "tech",
+"title": "Amazon Ergo نموذج مفتوح الأوزان للبرمجة بسعر يبدأ من دولار واحد",
+"summary": "",
+"link": "https://arabhardware.net/post-55296",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b11347155896.6024e9e0-b40f-43be-a000-7403827100c4.jpgmain6b1134715dd50.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T11:27:00Z"
+},
+{
 "id": "dc8afc66bc3c",
 "sec": "tech",
 "title": "Amazon Ergo نموذج مفتوح الأوزان للبرمجة بسعر يبدأ من دولار واحد",
@@ -659,6 +669,16 @@
 "time": "2026-12-03T11:07:32Z"
 },
 {
+"id": "e150353eb9b6",
+"sec": "ai",
+"title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
+"summary": "",
+"link": "https://arabhardware.net/post-55295",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T10:45:42Z"
+},
+{
 "id": "47c6f9c19f16",
 "sec": "ai",
 "title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
@@ -667,6 +687,16 @@
 "image": "https://final.arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T10:45:42Z"
+},
+{
+"id": "caa88b800bdd",
+"sec": "tech",
+"title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
+"summary": "",
+"link": "https://arabhardware.net/post-55294",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T10:27:16Z"
 },
 {
 "id": "f30df45c2f5f",
@@ -679,36 +709,6 @@
 "time": "2026-12-03T10:27:16Z"
 },
 {
-"id": "84604691a532",
-"sec": "tech",
-"title": "Amazon Ergo نموذج مفتوح الأوزان للبرمجة بسعر يبدأ من دولار واحد",
-"summary": "",
-"link": "https://arabhardware.net/post-55296",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11347155896.6024e9e0-b40f-43be-a000-7403827100c4.jpgmain6b1134715dd50.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T09:27:00Z"
-},
-{
-"id": "e150353eb9b6",
-"sec": "ai",
-"title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
-"summary": "",
-"link": "https://arabhardware.net/post-55295",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T08:45:42Z"
-},
-{
-"id": "caa88b800bdd",
-"sec": "tech",
-"title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
-"summary": "",
-"link": "https://arabhardware.net/post-55294",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T08:27:16Z"
-},
-{
 "id": "fca9ada94c5c",
 "sec": "sports",
 "title": "هالاند يكتب التاريخ مع مانشستر سيتي.. وأغويرو آخر العقبات",
@@ -717,6 +717,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908709/640/360/1-1908709.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T05:41:06Z"
+},
+{
+"id": "5164c6fa4f77",
+"sec": "tech",
+"title": "كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟",
+"summary": "",
+"link": "https://arabhardware.net/post-55293",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-03T04:18:27Z"
 },
 {
 "id": "ec9f55df0c59",
@@ -749,16 +759,6 @@
 "time": "2026-12-03T03:07:42Z"
 },
 {
-"id": "5164c6fa4f77",
-"sec": "tech",
-"title": "كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟",
-"summary": "",
-"link": "https://arabhardware.net/post-55293",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T02:18:27Z"
-},
-{
 "id": "d16c05671f70",
 "sec": "ai",
 "title": "إدارة ترامب تتعهد بمحاسبة المتورطين في أي تهريب لرقائق إنفيديا إلى الصين",
@@ -789,6 +789,16 @@
 "time": "2026-12-02T20:08:07Z"
 },
 {
+"id": "65c19e17cbfc",
+"sec": "tech",
+"title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
+"summary": "",
+"link": "https://arabhardware.net/post-55292",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-02T19:18:49Z"
+},
+{
 "id": "67fe485b959a",
 "sec": "tech",
 "title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
@@ -799,6 +809,16 @@
 "time": "2026-12-02T19:18:49Z"
 },
 {
+"id": "3cf2eaf3dfe6",
+"sec": "tech",
+"title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
+"summary": "",
+"link": "https://arabhardware.net/post-55291",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-02T18:16:16Z"
+},
+{
 "id": "99f7482d7876",
 "sec": "tech",
 "title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
@@ -807,6 +827,16 @@
 "image": "https://final.arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-02T18:16:16Z"
+},
+{
+"id": "c5a02ba6541a",
+"sec": "tech",
+"title": "تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا",
+"summary": "",
+"link": "https://arabhardware.net/post-55290",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-02T17:56:55Z"
 },
 {
 "id": "79e9b24ded95",
@@ -829,14 +859,14 @@
 "time": "2026-12-02T17:22:42Z"
 },
 {
-"id": "65c19e17cbfc",
+"id": "87dd1c164128",
 "sec": "tech",
-"title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
+"title": "لعبة Subnautica 2 تحصل على أول تحديث محتوى رئيسي بعنوان Tar Trek",
 "summary": "",
-"link": "https://arabhardware.net/post-55292",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
+"link": "https://arabhardware.net/post-55289",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b1029651271c.su1.jpgmain6b10296520b1a.webp",
 "source": "عرب هاردوير",
-"time": "2026-12-02T17:18:49Z"
+"time": "2026-12-02T16:22:34Z"
 },
 {
 "id": "2d7b0af68122",
@@ -849,24 +879,14 @@
 "time": "2026-12-02T16:22:34Z"
 },
 {
-"id": "3cf2eaf3dfe6",
+"id": "a70fd4066de9",
 "sec": "tech",
-"title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
+"title": "مراجعة لعبة Rayman Legends Retold| رايمان يعود من جديد",
 "summary": "",
-"link": "https://arabhardware.net/post-55291",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
+"link": "https://arabhardware.net/post-55283",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b0e83a751429.r1.jpgmain6b0e83a765ae2.webp",
 "source": "عرب هاردوير",
-"time": "2026-12-02T16:16:16Z"
-},
-{
-"id": "c5a02ba6541a",
-"sec": "tech",
-"title": "تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا",
-"summary": "",
-"link": "https://arabhardware.net/post-55290",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T15:56:55Z"
+"time": "2026-12-02T15:27:47Z"
 },
 {
 "id": "4d1aa2b9c4a1",
@@ -919,24 +939,14 @@
 "time": "2026-12-02T14:53:39Z"
 },
 {
-"id": "87dd1c164128",
+"id": "b186c73ecb86",
 "sec": "tech",
-"title": "لعبة Subnautica 2 تحصل على أول تحديث محتوى رئيسي بعنوان Tar Trek",
+"title": "لعبة Sonic Racing: CrossWorlds تحصل على تعريب مميز | إليك تجربتنا",
 "summary": "",
-"link": "https://arabhardware.net/post-55289",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1029651271c.su1.jpgmain6b10296520b1a.webp",
+"link": "https://arabhardware.net/post-55288",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b0ff78321e91.s.jpgmain6b0ff783321aa.webp",
 "source": "عرب هاردوير",
-"time": "2026-12-02T14:22:34Z"
-},
-{
-"id": "a70fd4066de9",
-"sec": "tech",
-"title": "مراجعة لعبة Rayman Legends Retold| رايمان يعود من جديد",
-"summary": "",
-"link": "https://arabhardware.net/post-55283",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b0e83a751429.r1.jpgmain6b0e83a765ae2.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T13:27:47Z"
+"time": "2026-12-02T13:10:22Z"
 },
 {
 "id": "e650f99a9aa0",
@@ -959,16 +969,6 @@
 "time": "2026-12-02T11:52:20Z"
 },
 {
-"id": "b186c73ecb86",
-"sec": "tech",
-"title": "لعبة Sonic Racing: CrossWorlds تحصل على تعريب مميز | إليك تجربتنا",
-"summary": "",
-"link": "https://arabhardware.net/post-55288",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b0ff78321e91.s.jpgmain6b0ff783321aa.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T11:10:22Z"
-},
-{
 "id": "de66d2125e14",
 "sec": "sports",
 "title": "النجم البرازيلي نيمار يكشف أسرار رحيله عن باريس سان جرمان وتدهور علاقته مع مبابي",
@@ -989,6 +989,16 @@
 "time": "2026-12-01T23:39:38Z"
 },
 {
+"id": "0f4e09e7406a",
+"sec": "tech",
+"title": "ظهور هاتف vivo X500 E رسميًا ببطارية 7200 مللي أمبير وكاميرا تقريب",
+"summary": "",
+"link": "https://arabhardware.net/post-55287",
+"image": "https://arabhardware.net/storage/uploads/2026-12/6b0efe1e64dcf.e3a43044-7b04-417d-8764-65393fcecf01.pngmain6b0efe1e8d51e.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-01T19:12:34Z"
+},
+{
 "id": "2a7b057c50ac",
 "sec": "tech",
 "title": "ظهور هاتف vivo X500 E رسميًا ببطارية 7200 مللي أمبير وكاميرا تقريب",
@@ -1007,16 +1017,6 @@
 "image": "https://s.france24.com/media/display/8e89300e-ecce-11f1-bd44-1991d4929b54/w:1024/p:16x9/main-ballon-or-afrique.png",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-01T18:29:41Z"
-},
-{
-"id": "0f4e09e7406a",
-"sec": "tech",
-"title": "ظهور هاتف vivo X500 E رسميًا ببطارية 7200 مللي أمبير وكاميرا تقريب",
-"summary": "",
-"link": "https://arabhardware.net/post-55287",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b0efe1e64dcf.e3a43044-7b04-417d-8764-65393fcecf01.pngmain6b0efe1e8d51e.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-01T17:12:34Z"
 },
 {
 "id": "c5de96a1f249",
@@ -5016,5 +5016,5 @@
 "k": "2026-12-11T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-04T02:50:24Z"
+"matches_at": "2026-12-04T03:15:23Z"
 }
