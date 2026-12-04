@@ -101,3 +101,16 @@ h1{font-size:21px;margin:0;font-weight:800;letter-spacing:.2px}
 .cask-p{font-size:13px;color:var(--mut);line-height:1.7;margin-bottom:14px}
 .cask input{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--tx);border-radius:14px;padding:11px 14px;font-size:15px;outline:none;text-align:center;margin-bottom:12px}
 .cask-go{border:0;border-radius:14px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-size:15px;font-weight:700;padding:11px 26px;cursor:pointer}
+
+#reader{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+body.rd-open{overflow:hidden}
+.rd-top{position:sticky;top:0;background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line);z-index:2}
+.rd-back{border:0;background:var(--chip);color:var(--tx);border-radius:14px;padding:8px 16px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.rd-art{max-width:720px;margin:0 auto;padding:14px 16px 40px}
+.rd-meta{font-size:12px;color:var(--mut);margin-bottom:6px}
+.rd-art h1{font-size:21px;line-height:1.5;margin:0 0 12px}
+.rd-img{width:100%;border-radius:14px;margin-bottom:14px;display:block}
+#rd-body p{font-size:17px;line-height:2;margin:0 0 14px}
+.rd-miss{color:var(--mut);font-size:14px!important}
+.rd-note{font-size:12px;color:var(--mut);margin:18px 0 10px}
+.rd-src{display:block;text-align:center;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;text-decoration:none;border-radius:14px;padding:12px;font-weight:700;font-size:15px}

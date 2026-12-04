@@ -156,6 +156,30 @@ def main():
                 print("matches: source returned nothing, kept previous")
         except Exception as e:
             print("matches failed:", e)
+    # full article text for the in-app reader: articles.json {id: {"p": [paragraphs], "n": tries}}; only new items are fetched
+    try:
+        import fetch_article
+        try: arts = json.load(open("articles.json", encoding="utf-8"))
+        except Exception: arts = {}
+        ids = {i["id"] for i in out}
+        arts = {k: v for k, v in arts.items() if k in ids}
+        abudget = int(__import__("os").environ.get("ART_BUDGET", "15"))
+        for it in out:
+            a = arts.get(it["id"])
+            if a and (a.get("p") or a.get("n", 0) >= 4): continue
+            if abudget <= 0: break
+            abudget -= 1; __import__("time").sleep(1)
+            try: ps = fetch_article.extract(it["link"])
+            except Exception: ps = None
+            arts[it["id"]] = {"p": ps or [], "n": (a or {}).get("n", 0) + (0 if ps else 1)}
+        new_txt = json.dumps(arts, ensure_ascii=False, separators=(",", ":"))
+        try: old_txt = open("articles.json", encoding="utf-8").read()
+        except Exception: old_txt = ""
+        if new_txt != old_txt:
+            open("articles.json", "w", encoding="utf-8").write(new_txt)
+            print("articles", sum(1 for v in arts.values() if v["p"]), "with text of", len(arts))
+    except Exception as e:
+        print("articles failed:", e)
     data = {"generated_at": now, "feeds": status, "items": out, "matches": matches, "matches_at": matches_at}
     # skip rewrite if nothing changed and heartbeat is recent
     try:

@@ -40,7 +40,7 @@
     if (!its.length) { $("list").innerHTML = '<div class="empty">لا توجد أخبار في هذا القسم الآن</div>'; return; }
     $("list").innerHTML = its.map(function (i, n) {
       var img = i.image ? '<div class="thumb"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="' + esc(i.image) + '"></div>' : "";
-      return '<a class="card" style="--i:' + Math.min(n, 12) + '" target="_blank" rel="noopener" href="' + esc(i.link) + '"><div class="body"><div class="meta"><span class="tag">' + (LABEL[i.sec] || "") + '</span><span>' + ago(i.time) + '</span>' + (i._new ? '<span class="new">جديد</span>' : "") + '</div><div class="h">' + esc(i.title) + '</div>' + (i.summary ? '<div class="p">' + esc(i.summary) + '</div>' : "") + '<div class="src">' + esc(i.source) + '</div></div>' + img + '</a>';
+      return '<a class="card" data-id="' + esc(i.id) + '" style="--i:' + Math.min(n, 12) + '" href="' + esc(i.link) + '"><div class="body"><div class="meta"><span class="tag">' + (LABEL[i.sec] || "") + '</span><span>' + ago(i.time) + '</span>' + (i._new ? '<span class="new">جديد</span>' : "") + '</div><div class="h">' + esc(i.title) + '</div>' + (i.summary ? '<div class="p">' + esc(i.summary) + '</div>' : "") + '<div class="src">' + esc(i.source) + '</div></div>' + img + '</a>';
     }).join("");
     Array.prototype.forEach.call($("list").querySelectorAll(".thumb img"), function (im) {
       im.addEventListener("load", function () { im.className = "ld"; });
@@ -232,6 +232,39 @@
       setTimeout(function () { d.items.forEach(function (i) { seen[i.id] = 1; }); try { localStorage.setItem("seen", JSON.stringify(seen)); } catch (e) {} firstRun = false; }, 15000);
     }).catch(function () { fetchOk = false; loaded = true; status(); if (!data) paint(); });
   }
+
+  /* ---------- in-app reader ---------- */
+  var arts = null, artsP = null;
+  function loadArts() {
+    if (arts) return Promise.resolve(arts);
+    if (!artsP) artsP = fetch("articles.json?t=" + Date.now()).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { arts = j; return j; }).catch(function () { artsP = null; return {}; });
+    return artsP;
+  }
+  function openReader(id) {
+    var it = (data && data.items || []).filter(function (x) { return x.id === id; })[0];
+    if (!it) return;
+    var rd = $("reader");
+    var head = '<div class="rd-top"><button class="rd-back" id="rd-x" aria-label="رجوع">‹ رجوع</button></div><article class="rd-art"><div class="rd-meta">' + esc(it.source) + " · " + ago(it.time) + '</div><h1>' + esc(it.title) + "</h1>" +
+      (it.image ? '<img class="rd-img" referrerpolicy="no-referrer" alt="" src="' + esc(it.image) + '" onerror="this.remove()">' : "");
+    var src = '<a class="rd-src" target="_blank" rel="noopener" href="' + esc(it.link) + '">فتح الخبر في موقع ' + esc(it.source) + "</a>";
+    rd.innerHTML = head + '<div id="rd-body"><div class="sk"></div><div class="sk"></div></div>' + '<div class="rd-note">النص مأخوذ من موقع ' + esc(it.source) + " وحقوقه لأصحابه.</div>" + src + "</article>";
+    rd.hidden = false; rd.scrollTop = 0; document.body.classList.add("rd-open");
+    history.pushState({ rd: 1 }, "");
+    $("rd-x").onclick = function () { history.back(); };
+    loadArts().then(function (a) {
+      var b = $("rd-body"); if (!b || rd.hidden) return;
+      var p = a[id] && a[id].p;
+      if (p && p.length) b.innerHTML = p.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
+      else b.innerHTML = (it.summary ? "<p>" + esc(it.summary) + "…</p>" : "") + '<p class="rd-miss">النص الكامل غير متوفر داخل التطبيق لهذا الخبر (الموقع لم يسمح بجلبه أو لم يُجلب بعد). يمكنك فتحه في موقع المصدر بالزر أدناه.</p>';
+    });
+  }
+  function closeReader() { var rd = $("reader"); if (rd && !rd.hidden) { rd.hidden = true; rd.innerHTML = ""; document.body.classList.remove("rd-open"); } }
+  window.addEventListener("popstate", closeReader);
+  $("list").addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a.card") : null;
+    if (!a) return;
+    e.preventDefault(); openReader(a.getAttribute("data-id"));
+  });
   function show(v) {
     view = v;
     $("v-news").hidden = v !== "news"; $("v-matches").hidden = v !== "matches"; $("v-chat").hidden = v !== "chat";
