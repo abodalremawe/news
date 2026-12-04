@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T19:40:24Z",
+"generated_at": "2026-12-04T19:45:23Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "f3f4fd631ae4",
+"sec": "tech",
+"title": "كومودور تطلق خدمة اتصالات وتبدأ شحن هاتفها الصدفي «Callback 8020»",
+"summary": "أعلنت كومودور بدء شحن هاتفها الصدفي «Callback 8020» في أسواق محددة وإطلاق خدمة اتصالات لمالكيه في الولايات المتحدة والمملكة المتحدة. نُشر المقال كومودور تطلق خدمة اتصالات وتبدأ شحن هاتفها الصدفي «Callback 8020» أولًا على",
+"link": "https://aitnews.com/2026/12/04/%d9%83%d9%88%d9%85%d9%88%d8%af%d9%88%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%84%d9%87%d8%a7%d8%aa%d9%81%d9%87%d8%a7/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/Commodore-Callback-8020-Hero-Image.jpg",
+"source": "البوابة التقنية",
+"time": "2026-12-04T19:44:06Z"
+},
+{
+"id": "f2e4cca603ad",
+"sec": "sports",
+"title": "الاتحاد السنغالي يحتج رسميا على نتائج جوائز \"كاف\"",
+"summary": "قدم الاتحاد السنغالي لكرة القدم، الجمعة، احتجاجا رسميا إلى رئيس الاتحاد الإفريقي لكرة القدم \"الكاف\" باتريس موتسيبي، اعتراضا على آلية تنظيم ونتائج جوائز الأفضل في إفريقيا لعام 2026.",
+"link": "https://www.skynewsarabia.com/sport/1909110-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D9%8A%D8%AD%D8%AA%D8%AC-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D9%83%D8%A7%D9%81",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/04/1909108/640/360/1-1909108.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-04T19:42:11Z"
+},
 {
 "id": "52754347c0b1",
 "sec": "tech",
@@ -939,16 +959,6 @@
 "time": "2026-12-02T22:17:53Z"
 },
 {
-"id": "eb81af13bfb5",
-"sec": "sports",
-"title": "حكيمي يكتب التاريخ مجددا.. أفضل لاعب بإفريقيا للمرة الثانية",
-"summary": "توّج أشرف حكيمي، ظهير نادي باريس سان جيرمان، بجائزة أفضل لاعب في إفريقيا للعام الثاني تواليا، خلال حفل الاتحاد الإفريقي لكرة القدم (كاف) لعام 2026 الذي أقيم في لاغوس بنيجيريا.",
-"link": "https://www.skynewsarabia.com/sport/1908689-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%A3%D9%81%D8%B6%D9%84-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2026/10/26/1900781/640/360/1-1900781.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-02T22:10:49Z"
-},
-{
 "id": "4bcad96e84df",
 "sec": "tech",
 "title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
@@ -1065,16 +1075,6 @@
 "summary": "",
 "link": "https://arabhardware.net/post-55289",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b1029651271c.su1.jpgmain6b10296520b1a.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T16:22:34Z"
-},
-{
-"id": "2d7b0af68122",
-"sec": "tech",
-"title": "لعبة Subnautica 2 تحصل على أول تحديث محتوى رئيسي بعنوان Tar Trek",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55289",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b1029651271c.su1.jpgmain6b10296520b1a.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-02T16:22:34Z"
 },
