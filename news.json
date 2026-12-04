@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T07:30:32Z",
+"generated_at": "2026-12-04T07:35:19Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "1da9d5baaa9d",
+"sec": "world",
+"title": "\"صلاة موحدة\".. حشود في بغداد تلبية لدعوة الصدر",
+"summary": "توافدت حشود كبيرة إلى ساحة التحرير وسط العاصمة العراقية بغداد، الجمعة، استجابة لدعوة زعيم التيار الصدري مقتدى الصدر، إلى إقامة صلاة الجمعة الموحدة اليوم في ساحة التحرير لجميع محافظات العراق دعماً للإصلاح ومكافحة الفساد.",
+"link": "https://www.skynewsarabia.com/middle-east/1908954-%D8%B5%D9%84%D8%A7%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D8%AD%D8%B4%D9%88%D8%AF-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%84%D8%A8%D9%8A%D8%A9-%D9%84%D8%AF%D8%B9%D9%88%D8%A9-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/04/1908953/640/360/1-1908953.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-04T07:30:56Z"
+},
 {
 "id": "de655057031f",
 "sec": "world",
@@ -507,16 +517,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_realistic_3d_cg_like_editorial_illustration_a_m-6fa277d27eb9.png",
 "source": "البوابة التقنية",
 "time": "2026-12-04T00:06:00Z"
-},
-{
-"id": "80ec31fb7465",
-"sec": "world",
-"title": "النرويج تطيح برئيس لجنة جائزة نوبل للسلام في خطوة نادرة",
-"summary": "قرر حزب العمال الحاكم في النرويج عدم التجديد لرئيس لجنة جائزة نوبل للسلام، يورغن فاتنه فريدنيس، في خطوة غير مسبوقة في تاريخ الجائزة، أثارت مخاوف بشأن استقلالية اللجنة، وسط تجاذبات سياسية داخلية وانتقادات من الرئيس الأمري",
-"link": "https://www.bbc.com/arabic/articles/c60qj47nv1ndo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-03T23:31:21Z"
 },
 {
 "id": "6f3d43163f1c",
