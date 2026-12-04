@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T00:05:27Z",
+"generated_at": "2026-12-04T00:10:38Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "8e1acd7e712f",
+"sec": "ai",
+"title": "تيليجرام تطرح تجريبيًا مساعد «Dictator» لتنفيذ المهام على أجهزة ماك",
+"summary": "تطرح تيليجرام مساعد Dictator التجريبي لأجهزة ماك لتنفيذ المهام وإدارة المحادثات والتفاعل مع تطبيقات أخرى ضمن صلاحيات يحددها المستخدم. نُشر المقال تيليجرام تطرح تجريبيًا مساعد «Dictator» لتنفيذ المهام على أجهزة ماك أولًا ",
+"link": "https://aitnews.com/2026/12/04/%d8%aa%d9%8a%d9%84%d9%8a%d8%ac%d8%b1%d8%a7%d9%85-%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d8%b0%d9%83%d9%8a-%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%85%d8%a7%d9%83/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/a_realistic_3d_cg_like_editorial_illustration_a_m-6fa277d27eb9.png",
+"source": "البوابة التقنية",
+"time": "2026-12-04T00:06:00Z"
+},
 {
 "id": "80ec31fb7465",
 "sec": "world",
@@ -177,16 +187,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/09/30/1895351/640/360/1-1895351.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-03T21:12:48Z"
-},
-{
-"id": "4b44c74cb9aa",
-"sec": "world",
-"title": "130 عاما وما زلنا هنا.. لماذا نحن قادمون في 2027؟",
-"summary": "يشهد عام 2027 تزامن ذكريات محطات مفصلية في تاريخ القضية الفلسطينية، من مؤتمر بازل ووعد بلفور إلى قرار التقسيم وانتفاضة الحجارة، بما يعزز حضور القضية عالميا ويجدد زخم النضال الفلسطيني لاسترداد الحقوق.",
-"link": "https://www.aljazeera.net/opinions/2026/12/4/130-%d8%b9%d8%a7%d9%85%d8%a7-%d9%88%d9%85%d8%a7-%d8%b2%d9%84%d9%86%d8%a7-%d9%87%d9%86%d8%a7-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%86%d8%ad%d9%86-%d9%82%d8%a7%d8%af%d9%85%d9%88%d9%86-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/getty_6acbbc565c-1791736918.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-03T20:53:49Z"
 },
 {
 "id": "fbfb67ac4cd9",
@@ -477,6 +477,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/888-1796332732.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-03T18:37:27Z"
+},
+{
+"id": "3b5c6033846c",
+"sec": "world",
+"title": "\"ليلة باظت خالص\".. أحمد مالك في مواجهة عبثية ليلة العيد",
+"summary": "يخوض المخرج خالد منصور في فيلمه الجديد \"ليلة باظت خالص\" تجربة مختلفة، إذ يتجه إلى الكوميديا العبثية، دون أن يتخلى عن انشغاله بأزمات الشباب المصري وعلاقتهم بمدينة القاهرة.",
+"link": "https://www.aljazeera.net/arts/2026/12/4/%d9%84%d9%8a%d9%84%d8%a9-%d8%a8%d8%a7%d8%b8%d8%aa-%d8%ae%d8%a7%d9%84%d8%b5-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d8%a7%d9%84%d9%83-%d9%81%d9%8a-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/egy543-1796153927.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-03T18:30:40Z"
 },
 {
 "id": "ab53ed358043",
