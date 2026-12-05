@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T11:45:54Z",
+"generated_at": "2026-12-05T11:50:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "16109ebc89bb",
+"sec": "world",
+"title": "هجوم حوثي على ميناء فرسان السعودي، واعتراض صاروخ باتجاه الرياض",
+"summary": "أعلن التحالف بقيادة السعودية، وقوع هجوم صاروخي على ميناء فرسان السعودي في البحر الأحمر، بينما تصدى التحالف لصاروخ بالستي آخر باتجاه العاصمة الرياض واعترض طائرة مسيّرة باتجاه المنطقة الجنوبية، في هجمات لجماعة أنصار الله ا",
+"link": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0231/live/59594e40-f09e-11f1-b498-15026952acad.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-05T11:47:20Z"
+},
 {
 "id": "0d659aac4815",
 "sec": "world",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796463652.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-05T06:41:14Z"
-},
-{
-"id": "f6916833bfe8",
-"sec": "world",
-"title": "طهران وإسلام آباد تبحثان مسارا دبلوماسيا لاحتواء التوترات الإقليمية",
-"summary": "قال الرئيس الإيراني مسعود بزشكيان إن بلاده مستعدة للمحادثات مشيرا، خلال أعمال قمة منظمة التعاون الاقتصادي بطهران، إلى أن مقترحات باكستان جيدة للغاية.",
-"link": "https://www.aljazeera.net/video/2026/12/5/%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d9%88%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d8%a2%d8%a8%d8%a7%d8%af-%d8%aa%d8%a8%d8%ad%d8%ab%d8%a7%d9%86-%d9%85%d8%b3%d8%a7%d8%b1%d8%a7-2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796463481.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-05T06:38:15Z"
 },
 {
 "id": "546fba9cd1dd",
