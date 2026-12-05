@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T19:01:29Z",
+"generated_at": "2026-12-05T19:06:18Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "90262556d17b",
+"sec": "world",
+"title": "سقوط مقاتلة أمريكية قرب مضيق هرمز وإنقاذ قائدها، وطهران تبدي استعدادها \"للحوار المشروط\"",
+"summary": "أعلنت القيادة المركزية للجيش الأمريكي (سنتكوم) في بيان لها أنه تم إنقاذ الطيار التابع لسلاح الجو الأمريكي بنجاح \"بعد عملية قصف من طائرة بالقرب من ساحل عمان\"، مشيرة إلى أن \"السبب الدقيق للحادث قيد التحقيق\".",
+"link": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/fcff/live/9fc0ab40-f075-11f1-99b6-a35a62fa4264.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-05T19:05:06Z"
+},
 {
 "id": "16109ebc89bb",
 "sec": "world",
@@ -257,16 +267,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b14510bb461-1796493579.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-05T15:47:17Z"
-},
-{
-"id": "90262556d17b",
-"sec": "world",
-"title": "سقوط مقاتلة أمريكية قرب مضيق هرمز وإنقاذ قائدها، وطهران تبدي استعدادها \"للحوار المشروط\"",
-"summary": "أعلنت القيادة المركزية للجيش الأمريكي (سنتكوم) في بيان لها أنه تم إنقاذ الطيار التابع لسلاح الجو الأمريكي بنجاح \"بعد عملية قصف من طائرة بالقرب من ساحل عمان\"، مشيرة إلى أن \"السبب الدقيق للحادث قيد التحقيق\".",
-"link": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/fcff/live/9fc0ab40-f075-11f1-99b6-a35a62fa4264.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-05T15:45:37Z"
 },
 {
 "id": "37f1ba95a4ae",
