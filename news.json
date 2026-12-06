@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T00:27:03Z",
+"generated_at": "2026-12-06T00:32:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909246/640/360/1-1909246.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-05T21:20:29Z"
+},
+{
+"id": "2dd5ba858722",
+"sec": "world",
+"title": "\"الرقابة\" أم غياب \"المناظرة\"؟.. إلغاء ندوة روائي إسرائيلي في روما يفجر أزمة ثقافية",
+"summary": "أثار إلغاء مفاجئ للقاء أدبي في قلب العاصمة الإيطالية روما عاصفة من الجدل السياسي والثقافي، وسط تبادل للاتهامات بشأن حرية التعبير وكواليس تنظيم الحوار في اللحظات الأخيرة.",
+"link": "https://www.aljazeera.net/culture/2026/12/6/%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d9%86%d8%af%d9%88%d8%a9-%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%81%d9%8a-%d8%b1%d9%88%d9%85%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/869434-1-1796514824.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-05T21:03:50Z"
 },
 {
 "id": "7a92ffb285ae",
@@ -477,16 +487,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1467a114511-1796499361.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-05T17:39:49Z"
-},
-{
-"id": "732e673c6a12",
-"sec": "world",
-"title": "\"نقاش الساعة\".. تصعيد في شوارع لبنان وجمود في مفاوضات واشنطن وطهران",
-"summary": "تناول برنامج \"نقاش الساعة\" على قناة الجزيرة تصاعد احتجاجات أنصار حزب الله في لبنان، عقب دعوة أمينه العام نعيم قاسم إلى تحرك شعبي اعتراضا على قرارات الحكومة",
-"link": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/5/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d9%81%d9%8a-%d8%b4%d9%88%d8%a7%d8%b1%d8%b9-%d9%84%d8%a8%d9%86%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796502049.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-05T17:26:26Z"
 },
 {
 "id": "da475ffad74e",
