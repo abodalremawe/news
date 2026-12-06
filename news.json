@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T03:40:51Z",
+"generated_at": "2026-12-06T03:50:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 55
+"n": 54
 },
 {
 "source": "فرانس 24 رياضة",
@@ -157,16 +157,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909255/640/360/1-1909255.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T00:51:23Z"
-},
-{
-"id": "ee3810f2461d",
-"sec": "world",
-"title": "سقوط المقاتلة الأمريكية إف-16 قرب هرمز.. 3 فرضيات قيد التحقيق",
-"summary": "تتعدد الفرضيات بشأن سقوط مقاتلة أمريكية من طراز إف-16 قرب مضيق هرمز، بين النيران الصديقة وصاروخ إيراني واحتمال عدم تعرضها للإصابة أصلا، وسط تحقيقات أمريكية لم تحسم ملابسات الحادث بعد.",
-"link": "https://www.aljazeera.net/politics/2026/12/6/%d8%b3%d9%82%d9%88%d8%b7-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d8%aa%d9%84%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%a5%d9%81-16-%d9%82%d8%b1%d8%a8-%d9%87%d8%b1%d9%85%d8%b2-3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/doc-d9kc9g3-1796485203.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T00:27:21Z"
 },
 {
 "id": "e867a43a64b1",
@@ -527,6 +517,16 @@
 "image": "https://images.skynewsarabia.com/images/v4/2026/06/05/1873351/95/53/1-1873351.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-05T18:39:19Z"
+},
+{
+"id": "da5b23f4079c",
+"sec": "world",
+"title": "أمطار غزة.. لماذا أصبحت أكثر غزارة عاما بعد عام؟",
+"summary": "كشف باحث متخصص في الطقس عن تأثيرات الموقع الجغرافي لقطاع غزة في الهطول الغزير للأمطار.",
+"link": "https://www.aljazeera.net/science/2026/12/6/%d8%a3%d9%85%d8%b7%d8%a7%d8%b1-%d8%ba%d8%b2%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a3%d8%b5%d8%a8%d8%ad%d8%aa-%d8%a3%d9%83%d8%ab%d8%b1-%d8%ba%d8%b2%d8%a7%d8%b1%d8%a9-%d8%b9%d8%a7%d9%85%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1177e00cef2-1796306912.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-05T18:39:07Z"
 },
 {
 "id": "da475ffad74e",
