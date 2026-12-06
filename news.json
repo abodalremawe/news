@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T10:41:43Z",
+"generated_at": "2026-12-06T10:46:32Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -239,6 +239,16 @@
 "time": "2026-12-06T07:55:25Z"
 },
 {
+"id": "61da39633d70",
+"sec": "world",
+"title": "الخارجية القطرية: رئيس الوزراء وزير الخارجية شارك في اجتماع ضم إيران والسعودية ومصر وتركيا وباكستان",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/6/%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%88%d8%b2%d9%8a%d8%b1-6?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-06T07:37:14Z"
+},
+{
 "id": "7ae5e904c1ca",
 "sec": "world",
 "title": "لاندو.. حاخام لا يؤمن بإسرائيل لكنه قد يحدد مصيرها",
@@ -427,16 +437,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796549141.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-06T06:25:58Z"
-},
-{
-"id": "a0bdf2ebdc07",
-"sec": "world",
-"title": "إسرائيل تعلن عن مقتل قيادي في القسام بغارة على غزة",
-"summary": "أفادت صحيفة إسرائيلية بأن رئيس الوزراء الإسرائيلي أعلن مقتل قائد كبير في كتائب القسام في غارة على غزة.",
-"link": "https://www.skynewsarabia.com/middle-east/1909279-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%B3%D8%A7%D9%85-%D8%A8%D8%BA%D8%A7%D8%B1%D8%A9-%D8%BA%D8%B2%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909281/640/360/1-1909281.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-06T06:25:28Z"
 },
 {
 "id": "5d5f90bb4054",
