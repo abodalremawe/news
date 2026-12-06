@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T13:06:47Z",
+"generated_at": "2026-12-06T13:11:37Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "df0861579a25",
+"sec": "world",
+"title": "كيف أشعل جلال الدين الرومي سجالاً بين بريطانيا وإيران؟",
+"summary": "\"قل الحق ولو كان مُرّاً\" وأبيات للرومي أشعلتا سجالاً بين رئيسة الاستخبارات البريطانية وإيران، بعدما ردت طهران على اتهاماتها باستحضار الشاعر الفارسي نفسه واتهام لندن بازدواجية المعايير",
+"link": "https://www.bbc.com/arabic/articles/cjn50g51vrq7o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0d71/live/9ca714b0-f171-11f1-b77b-cf755c7e0b43.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-06T13:08:00Z"
+},
 {
 "id": "a8336eb9057b",
 "sec": "sports",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b153916568ce-1796552982.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-06T08:38:41Z"
-},
-{
-"id": "def174bf072d",
-"sec": "world",
-"title": "سلوفينيا.. تصويت على تعديلات ضريبية وصحية مثيرة للجدل",
-"summary": "يصوّت مواطنو سلوفينيا في استفتاء ملزم على قانون يتضمن إصلاحات ضريبية وصحية مثيرة للجدل، وسط انقسام شعبي وتحذيرات من زيادة عجز الموازنة العامة.",
-"link": "https://www.aljazeera.net/news/2026/12/6/%d8%b3%d9%84%d9%88%d9%81%d9%8a%d9%86%d9%8a%d8%a7-%d8%aa%d8%b5%d9%88%d9%8a%d8%aa-%d8%b9%d9%84%d9%89-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b15282006-1796548640.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T08:38:20Z"
 },
 {
 "id": "5d5f90bb4054",
