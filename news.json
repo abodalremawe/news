@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T18:51:41Z",
+"generated_at": "2026-12-06T18:56:35Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 58
+"n": 57
 },
 {
 "source": "فرانس 24 رياضة",
@@ -227,16 +227,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909340/640/360/1-1909340.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T15:38:20Z"
-},
-{
-"id": "2541c4c2e165",
-"sec": "world",
-"title": "بالفيديو.. معركة في المدرجات بين جماهير شالكه ودورتموند تشعل ديربي الرور",
-"summary": "اشتباكات بين جماهير شالكه وبوروسيا دورتموند قبل ديربي الرور في الدوري الألماني، أسفرت عن إصابات واعتقالات واستدعت تدخل شرطة مكافحة الشغب.",
-"link": "https://www.aljazeera.net/sport/2026/12/6/%d8%a7%d8%b4%d8%aa%d8%a8%d8%a7%d9%83%d8%a7%d8%aa-%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1-%d8%b4%d8%a7%d9%84%d9%83%d9%87-%d8%af%d9%88%d8%b1%d8%aa%d9%85%d9%88%d9%86%d8%af-%d8%af%d9%8a%d8%b1%d8%a8%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b15a6a1cfd9e-1796581025.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T15:28:46Z"
 },
 {
 "id": "705bf0126053",
@@ -497,6 +487,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b15650f-1796564239.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-06T14:17:30Z"
+},
+{
+"id": "e31c74b921e8",
+"sec": "world",
+"title": "احتجاجات جماهير مانشستر يونايتد تنهي صمت \"غليزر\"",
+"summary": "رد أفرام غليزر، أحد ملاك مانشستر يونايتد، على احتجاجات الجماهير التي أخرت مباراة الفريق أمام كوفنتري سيتي 95 دقيقة، معربا عن تفهمه غضب المشجعين ورافضا انتقادات الملاك.",
+"link": "https://www.aljazeera.net/sport/2026/12/6/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1-%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b15901f-1796575263.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-06T14:12:50Z"
 },
 {
 "id": "717ec300a2e0",
