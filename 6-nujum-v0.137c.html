@@ -1,0 +1,15 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تحميل نجوم 0.137c</title>
+<body style="font-family:sans-serif;text-align:center;padding:24px;background:#10163a;color:#fff">
+<h2>تطبيق نجوم، النسخة 0.137c</h2>
+<p>إذا كان التطبيق القديم مثبّتًا، احذفه أولًا ثم ثبّت هذه النسخة.</p>
+<button id="b" style="font-size:20px;padding:14px 28px;border-radius:12px;border:0;background:#ffc83d">تحميل التطبيق</button>
+<p id="s"></p>
+<script>window.PARTS_LIST=["1-v0.137c.apk.part-00", "2-v0.137c.apk.part-01", "3-v0.137c.apk.part-02", "4-v0.137c.apk.part-03", "5-v0.137c.apk.part-04"];</script>
+<script>
+const PARTS=window.PARTS_LIST,SHA="fe28521618c0129a9613a05c214d03807f3d5a63a48967019fc3773c0fc357fa",NAME="nujum-study-v0.137c.apk";
+const s=document.getElementById("s");
+document.getElementById("b").onclick=async()=>{try{const bufs=[];for(let i=0;i<PARTS.length;i++){s.textContent="جاري التحميل "+(i+1)+" / "+PARTS.length;const r=await fetch(PARTS[i]);if(!r.ok)throw new Error("part "+i+" "+r.status);bufs.push(await r.arrayBuffer())}
+const blob=new Blob(bufs,{type:"application/vnd.android.package-archive"});const h=await crypto.subtle.digest("SHA-256",await blob.arrayBuffer());const hex=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");
+if(hex!==SHA){s.textContent="فشل التحقق من الملف، أعد المحاولة";window._hex=hex;return}
+const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=NAME;document.body.appendChild(a);a.click();s.textContent="تم التحميل، افتح الملف للتثبيت";window._ok=1}catch(e){s.textContent="تعذر التحميل: "+e.message;window._err=String(e)}};
+</script></body></html>
