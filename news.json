@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T01:27:07Z",
+"generated_at": "2026-12-06T01:32:23Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "69c39aae962e",
+"sec": "tech",
+"title": "وزارة الطاقة الأمريكية تلغي التصريح الأمني لجنسن هوانغ ولا خطط لإعادته",
+"summary": "أفادت سي بي إس نيوز بأن وزارة الطاقة الأمريكية ألغت التصريح الأمني لجنسن هوانغ بعد استقالته من إنفيديا ولم تُعِده مع عودته رئيسًا تنفيذيًا. وقال وزير الطاقة إنه لا خطط لإعادته. نُشر المقال وزارة الطاقة الأمريكية تلغي الت",
+"link": "https://aitnews.com/2026/12/06/%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d8%a3%d9%85%d9%86%d9%8a-%d9%84%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/security-clearance-illustration-00fae665.png",
+"source": "البوابة التقنية",
+"time": "2026-12-06T01:31:07Z"
+},
 {
 "id": "56c1b1057749",
 "sec": "world",
@@ -97,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909248/640/360/1-1909248.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-05T22:45:44Z"
+},
+{
+"id": "4f60f53eaee8",
+"sec": "world",
+"title": "عاجل | نيويورك تايمز عن مسؤول عسكري أمريكي: الصين استخدمت سلاحا فضائيا لاعتراض صاروخ",
+"summary": "نقلت نيويورك تايمز عن مسؤول عسكري أمريكي استخدام الصين سلاحا فضائيا لاعتراض صاروخ من الأرض. التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/6/%d8%b9%d8%a7%d8%ac%d9%84-%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%aa%d8%a7%d9%8a%d9%85%d8%b2-%d8%b9%d9%86-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-2?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-05T22:13:15Z"
 },
 {
 "id": "021d0e2a56dd",
@@ -292,7 +312,7 @@
 "id": "fdfa00e8ae53",
 "sec": "world",
 "title": "غرامات بأكثر من 40 ألف جنيه إسترليني لرجل لا يمتلك سيارة.. ما السبب؟",
-"summary": "بريطاني يقضي عدة شهور لإثبات عدم مسؤوليته عن غرامات تتجاوز 40 ألف جنيه إسترليني لأنه ببساطة لا يمتك سيارة، فما علاقته بالأمر؟",
+"summary": "بريطاني يقضي عدة شهور لإثبات عدم مسؤوليته عن غرامات تتجاوز 40 ألف جنيه إسترليني (نحو 52 ألف دولار) لأنه ببساطة لا يمتلك سيارة، فما علاقته بالأمر؟",
 "link": "https://www.aljazeera.net/misc/2026/12/6/%d8%ba%d8%b1%d8%a7%d9%85%d8%a7%d8%aa-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-40-%d8%a3%d9%84%d9%81-%d8%ac%d9%86%d9%8a%d9%87-%d8%a5%d8%b3%d8%aa%d8%b1%d9%84%d9%8a%d9%86%d9%8a?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/GettyImages-2255429639-1796507905.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -477,16 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/jjjj-1796502197.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-05T18:01:00Z"
-},
-{
-"id": "5bf9e49cedfe",
-"sec": "world",
-"title": "إنتر ينجو من خسارة تاريخية بالدوري الإيطالي.. وفابريغاس يبرر هزيمة كومو (فيديو)",
-"summary": "شهدت الجولة الرابعة عشرة من الدوري الإيطالي لكرة القدم إثارة ومفاجآت في مباراتين سُجلت فيهما 10 أهداف كاملة.",
-"link": "https://www.aljazeera.net/sport/2026/12/6/%d8%a5%d9%86%d8%aa%d8%b1-%d9%81%d8%b1%d9%88%d8%b2%d9%8a%d9%86%d9%8a%d9%86%d9%8a-%d9%83%d9%88%d9%85%d9%88-%d9%81%d8%a7%d8%a8%d8%b1%d9%8a%d8%ac%d8%a7%d8%b3-%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b14730a7b7f-1796502282.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-05T18:00:51Z"
 },
 {
 "id": "da475ffad74e",
@@ -1095,16 +1105,6 @@
 "summary": "",
 "link": "https://arabhardware.net/post-55290",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T17:56:55Z"
-},
-{
-"id": "79e9b24ded95",
-"sec": "tech",
-"title": "تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55290",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-02T17:56:55Z"
 },
