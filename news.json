@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T23:06:53Z",
+"generated_at": "2026-12-06T23:12:15Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -177,6 +177,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/11/29/1907854/640/360/1-1907854.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T20:07:54Z"
+},
+{
+"id": "b270c8c99474",
+"sec": "world",
+"title": "الزلزولي يختتم 11 هدفا في مباراة مجنونة بين أتلتيكو مدريد وبيتيس (فيديو)",
+"summary": "مباراة مجنونة في الدوري الإسباني جمعت أتلتيكو مدريد بريال بيتيس وانتهت بفوز دراماتيكي بستة أهداف لخمسة لمصلحة الفريق الأندلسي.",
+"link": "https://www.aljazeera.net/sport/2026/12/7/%d8%a7%d9%84%d8%b2%d9%84%d8%b2%d9%88%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%aa%d9%85-11-%d9%87%d8%af%d9%81%d8%a7-%d9%81%d9%8a-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%85%d8%ac%d9%86%d9%88%d9%86%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b15e7646dbb-1796597604.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-06T19:55:22Z"
 },
 {
 "id": "d4e49bb78c8d",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b15ca9adc7f-1796590234.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-06T18:01:00Z"
-},
-{
-"id": "e221e7ac54aa",
-"sec": "world",
-"title": "محترف الاتحاد السعودي يكشف موقفه من المشاركة أمام الوصل",
-"summary": "الهولندي ستيفن بيرجوين يؤكد جاهزيته للعودة إلى صفوف الاتحاد أمام الوصل الإماراتي في دوري أبطال آسيا للنخبة، ويترك قرار مشاركته للمدرب.",
-"link": "https://www.aljazeera.net/sport/2026/12/6/%d8%a8%d9%8a%d8%b1%d8%ac%d9%88%d9%8a%d9%86-%d8%ac%d8%a7%d9%87%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d9%88%d8%b5%d9%84-%d8%af%d9%88%d8%b1%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b15cc8d4f-1796590733.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T17:59:30Z"
 },
 {
 "id": "0709ab4e8621",
