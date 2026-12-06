@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T16:16:38Z",
+"generated_at": "2026-12-06T16:21:40Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -34,10 +34,20 @@
 {
 "source": "عرب هاردوير",
 "ok": true,
-"n": 9
+"n": 15
 }
 ],
 "items": [
+{
+"id": "421fb0b60005",
+"sec": "world",
+"title": "نواف سلام: لن نتساهل مع أعمال العنف خلال الاحتجاجات",
+"summary": "أكد رئيس الحكومة اللبنانية نواف سلام، الأحد، أن حكومته ستتصدى لأعمال العنف التي شهدها لبنان خلال الأيام الماضية، مشددا على حماية حق التظاهر السلمي وتطبيق القانون على كل من يخالفه.",
+"link": "https://www.skynewsarabia.com/middle-east/1909337-%D9%86%D9%88%D8%A7%D9%81-%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%AA%D8%B3%D8%A7%D9%87%D9%84-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/05/1909230/640/360/1-1909230.png",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-06T16:18:17Z"
+},
 {
 "id": "19c152152851",
 "sec": "world",
@@ -47,6 +57,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3046/live/0e835f60-f17e-11f1-b8ec-f71800d56289.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-06T16:14:56Z"
+},
+{
+"id": "0709ab4e8621",
+"sec": "ai",
+"title": "قمة جيتكس 2026 تجمع قادة التكنولوجيا لبحث مستقبل الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/gitex-summit-global-technology",
+"image": "https://arabhardware.net/storage/media/2026/12/88359-Os2ydPkd.png",
+"source": "عرب هاردوير",
+"time": "2026-12-06T16:03:34Z"
 },
 {
 "id": "517f74d24a82",
@@ -61,8 +81,8 @@
 {
 "id": "9478894842f6",
 "sec": "world",
-"title": "اغتيال قائد الجناح العسكري لحركة حماس نافذ صبيح بغارة إسرائيلية",
-"summary": "أعلن الجيش الإسرائيلي ولاحقاً حركة حماس مقتل قائد الجناح العسكري لحركة حماس في مدينة غزة، وذلك في غارة شُنّت خلال الليل.",
+"title": "اغتيال قائد الجناح العسكري لحركة حماس نافذ صبيح في غارة إسرائيلية",
+"summary": "أعلن الجيش الإسرائيلي، ولاحقاً حركة حماس، مقتل قائد الجناح العسكري للحركة الفلسطينية في مدينة غزة، وذلك في غارة شُنّت خلال الليل.",
 "link": "https://www.bbc.com/arabic/articles/c6y80197z58mo?at_medium=RSS&at_campaign=rss",
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/48d1/live/71665290-f18d-11f1-9de7-17714087e269.png",
 "source": "بي بي سي عربي",
@@ -97,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2017/01/15/909254/640/360/1-909254.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T15:38:20Z"
+},
+{
+"id": "24046e21d001",
+"sec": "tech",
+"title": "هاتف itel Nano Pro ينطلق بحجم بطاقة مع إطار معدني واتصال بلوتوث",
+"summary": "",
+"link": "https://arabhardware.net/news/itel-nano-pro-phone-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/88335-4iq8n6js.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-06T15:20:55Z"
 },
 {
 "id": "454564620393",
@@ -149,6 +179,16 @@
 "time": "2026-12-06T14:53:25Z"
 },
 {
+"id": "cf2236700a88",
+"sec": "tech",
+"title": "جوجل تطلق النسخة التجريبية الأولى من نظام Android 18 لأجهزة Pixel",
+"summary": "",
+"link": "https://arabhardware.net/news/google-release-android-18-beta",
+"image": "https://arabhardware.net/storage/media/2026/12/88322-5UwKLrge.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-06T14:45:52Z"
+},
+{
 "id": "1fe00307ccf7",
 "sec": "world",
 "title": "كيف ستتعامل الحكومة اللبنانية مع احتجاجات حزب الله؟",
@@ -187,6 +227,36 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909321/640/360/1-1909321.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T13:57:57Z"
+},
+{
+"id": "717ec300a2e0",
+"sec": "tech",
+"title": "Gemini 4 Live يصل بصوت أسرع وترجمة فورية لأكثر من 70 لغة",
+"summary": "",
+"link": "https://arabhardware.net/news/gemini-4-live-translate-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/88312-tF1JakqL.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-06T13:56:35Z"
+},
+{
+"id": "10b64a52b0e9",
+"sec": "tech",
+"title": "إليك أبرز ألعاب شهر ديسمبر 2026| وداعية سنة ألعاب أيقونية",
+"summary": "",
+"link": "https://arabhardware.net/articles/december%202026%20game%20list",
+"image": "https://arabhardware.net/storage/media/2026/12/dysmbr-7u4EgXtS.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-06T13:40:42Z"
+},
+{
+"id": "0de0becc7956",
+"sec": "ai",
+"title": "OpenAI تتيح وكيل Dots لمشتركي ChatGPT Plus عالميًا",
+"summary": "",
+"link": "https://arabhardware.net/news/chatgpt-plus-dots-global",
+"image": "https://arabhardware.net/storage/media/2026/12/88303-QGH8NHp4.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-06T13:35:56Z"
 },
 {
 "id": "12b989f9dd2c",
@@ -237,6 +307,56 @@
 "image": "https://s.france24.com/media/display/de8fdeea-f174-11f1-aeb4-6f4f4903fd92/w:1024/p:16x9/AR-20261206-133401-133646-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-06T13:05:22Z"
+},
+{
+"id": "d35f2bd8c128",
+"sec": "world",
+"title": "من مشروع \"ناسا\".. سرق عجلة لمركبة قمرية وعرضها للبيع على فيسبوك",
+"summary": "إعلان لبيع عجلة مقابل ألفي دولار على \"فيسبوك\" يقود السلطات الأمريكية إلى كشف سرقة معدات تابعة لمشروع فضائي تبلغ تكلفته نحو 600 مليون دولار، ويضع متعاقدا سابقا مع ناسا أمام عقوبة السجن.",
+"link": "https://www.aljazeera.net/misc/2026/12/6/%d9%85%d9%86-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%86%d8%a7%d8%b3%d8%a7-%d8%b3%d8%b1%d9%82-%d8%b9%d8%ac%d9%84%d8%a9-%d9%84%d9%85%d8%b1%d9%83%d8%a8%d8%a9-%d9%82%d9%85%d8%b1%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/nasa-1796565613.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-06T12:55:07Z"
+},
+{
+"id": "7b6a3aa89481",
+"sec": "world",
+"title": "رئيس وزراء قطر لمنتدى الدوحة: لا استقرار في المنطقة من دون حل القضية الفلسطينية",
+"summary": "أكد رئيس الوزراء القطري خلال منتدى الدوحة دعم تنفيذ خطة غزة وحق الفلسطينيين في اختيار قيادتهم، ودعا إلى وقف التصعيد في هرمز، مشددا على الطابع الدفاعي للشراكة مع واشنطن.",
+"link": "https://www.aljazeera.net/politics/2026/12/6/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%82%d8%b7%d8%b1-%d9%84%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a7%d9%84%d8%af%d9%88%d8%ad%d8%a9-%d9%84%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796569466.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-06T12:53:40Z"
+},
+{
+"id": "c47dca7ffa6f",
+"sec": "world",
+"title": "سرق عجلة من \"ناسا\" وعرضها على فيسبوك بألفي دولار ..ما عقابه؟",
+"summary": "عرض متعاقد سابق مع \"ناسا\" عجلة مخصصة لاختبارات مركبة لاستكشاف القمر بألفي دولار على \"ماركت بليس\"، رغم أن قيمتها تتجاوز 40 ألف دولار.",
+"link": "https://www.aljazeera.net/misc/2026/12/6/%d8%b3%d8%b1%d9%82-%d8%b9%d8%ac%d9%84%d8%a9-%d9%85%d9%86-%d9%86%d8%a7%d8%b3%d8%a7-%d9%88%d8%b9%d8%b1%d8%b6%d9%87%d8%a7-%d8%b9%d9%84%d9%89-%d9%81%d9%8a%d8%b3%d8%a8%d9%88%d9%83?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796572367.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-06T12:53:07Z"
+},
+{
+"id": "fc4c3c225dac",
+"sec": "world",
+"title": "أحمد خالدي يتوهج بثنائية ويقود اتحاد الجزائر لـ\"ريمونتادا\" في الكونفيدرالية",
+"summary": "قدم أحمد خالدي مباراة رائعة وقاد فريقه لتحقيق \"ريمونتادا\" مثيرة أمام خصمه بلاك بولز في الكونفيدرالية الأفريقية.",
+"link": "https://www.aljazeera.net/sport/2026/12/6/%d8%a3%d8%ad%d9%85%d8%af-%d8%ae%d8%a7%d9%84%d8%af%d9%8a-%d9%8a%d8%aa%d9%88%d9%87%d8%ac-%d8%a8%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d9%88%d9%8a%d9%82%d9%88%d8%af-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b15845b43caf-1796572251.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-06T12:51:26Z"
+},
+{
+"id": "c80116f48f02",
+"sec": "world",
+"title": "من نفايات المنجم إلى أجساد الصغار.. معركة أطفال زامبيا مع الرصاص",
+"summary": "رغم إغلاق منجم كابوي منذ عام 1994، لا تزال نفاياته السامة تهدد أدمغة الصغار وصحتهم. خطوة حقوقية جديدة تقرب أطفال زامبيا من العدالة في معركتهم ضد التسمم بالرصاص.",
+"link": "https://www.aljazeera.net/news/2026/12/6/%d9%85%d9%86-%d9%86%d9%81%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%86%d8%ac%d9%85-%d8%a5%d9%84%d9%89-%d8%a3%d8%ac%d8%b3%d8%a7%d8%af-%d8%a7%d9%84%d8%b5%d8%ba%d8%a7%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2025/03/%D8%B4%D8%B3%D9%8A%D8%A8%D9%84%D8%A7%D8%B1%D9%88-1741281520.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-06T12:51:15Z"
 },
 {
 "id": "a8336eb9057b",
@@ -409,16 +529,6 @@
 "time": "2026-12-06T12:19:52Z"
 },
 {
-"id": "5ec391722b4f",
-"sec": "world",
-"title": "لماذا يجلس مبابي على دكة البدلاء في مباراة بلباو وريال مدريد؟",
-"summary": "المدرب البرتغالي جوزيه مورينيو آثر ألا يبدأ بنجمه كيليان مبابي أساسيا في مباراة فريقه ريال مدريد أمام أتلتيك بلباو بالدوري الإسباني.",
-"link": "https://www.aljazeera.net/sport/2026/12/6/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ac%d9%84%d8%b3-%d9%85%d8%a8%d8%a7%d8%a8%d9%8a-%d8%b9%d9%84%d9%89-%d8%af%d9%83%d8%a9-%d8%a7%d9%84%d8%a8%d8%af%d9%84%d8%a7%d8%a1-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b157bec39bf-1796570092.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T12:15:25Z"
-},
-{
 "id": "f972a191623e",
 "sec": "sports",
 "title": "اتفاق جديد.. أبوظبي تواصل استضافة سباقات فورمولا 1 حتى 2040",
@@ -429,54 +539,24 @@
 "time": "2026-12-06T12:13:50Z"
 },
 {
-"id": "aa09e7750af5",
-"sec": "world",
-"title": "نيجيريا.. 80 قتيلا ومفقودون بهجمات دامية استمرت 3 أيام",
-"summary": "أعلنت رابطة شباب بيروم مقتل 80 شخصا وتدمير أكثر من ألف منزل بهجمات مسلحة استمرت 3 أيام في ولاية بلاتو وسط نيجيريا.",
-"link": "https://www.aljazeera.net/news/2026/12/6/%d9%86%d9%8a%d8%ac%d9%8a%d8%b1%d9%8a%d8%a7-80-%d9%82%d8%aa%d9%8a%d9%84%d8%a7-%d9%88%d9%85%d9%81%d9%82%d9%88%d8%af%d9%88%d9%86-%d8%a8%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%af%d8%a7%d9%85%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b156301-1796563713.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T12:13:07Z"
+"id": "53c67df9394f",
+"sec": "tech",
+"title": "لعبة Resident Evil Veronica تحصل على عرض في حفل Game Awards",
+"summary": "",
+"link": "https://arabhardware.net/news/Resident%20Evil%20Veronica%20game%20awards%20trailer",
+"image": "https://arabhardware.net/storage/media/2026/12/v1-4y1tlPzy.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-06T11:41:08Z"
 },
 {
-"id": "b7ae847fad8b",
-"sec": "world",
-"title": "الأمطار تغرق خيام النازحين في غزة، وأزمة المأوى تتفاقم",
-"summary": "أكثر من 100 ألف خيمة متضررة في غزة منذ بدء المنخفضات الجوية، والأمم المتحدة تحذر من تفاقم المعاناة ...",
-"link": "https://www.bbc.com/arabic/articles/cmy86lz8zyypo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/ddfb/live/de2b3960-f16d-11f1-b77b-cf755c7e0b43.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-06T12:11:10Z"
-},
-{
-"id": "1441590e372d",
-"sec": "world",
-"title": "لم يصعد إلى تيتانيك.. لكنه ظل بين ضحاياها 114 عاما ومات غريقا",
-"summary": "ظل اسمه شاهدا على واحدة من أشهر كوارث البحر لأكثر من قرن، قبل أن تكشف ورقة قديمة أن حكايته لم تكن كما رُويت. فمن هو البحار الذي نجا من \"تيتانيك\" ثم ابتلعه الماء في مكان آخر؟",
-"link": "https://www.aljazeera.net/misc/2026/12/6/%d8%a8%d8%ad%d9%91%d8%a7%d8%b1-%d8%b8%d9%84-%d8%a8%d9%8a%d9%86-%d8%b6%d8%ad%d8%a7%d9%8a%d8%a7-%d8%aa%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d9%83-114-%d8%b9%d8%a7%d9%85%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1572bf999d1-1796567743.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T12:10:37Z"
-},
-{
-"id": "e75938b72add",
-"sec": "world",
-"title": "مسؤول في تشاتام هاوس للجزيرة نت: سباق الذكاء الاصطناعي يهدد العالم",
-"summary": "يحذر خبير في تشاتام هاوس من مخاطر التسارع في تطوير الذكاء الاصطناعي، داعيا إلى وقف مؤقت للنماذج المتقدمة وتعاون أمريكي صيني، وسط توقعات بتحولات عميقة في الوظائف خلال سنوات قليلة.",
-"link": "https://www.aljazeera.net/tech/2026/12/6/%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d9%81%d9%8a-%d8%aa%d8%b4%d8%a7%d8%aa%d8%a7%d9%85-%d9%87%d8%a7%d9%88%d8%b3-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d8%aa-%d8%b3%d8%a8%d8%a7%d9%82?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1-1796380311.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T12:07:01Z"
-},
-{
-"id": "bdd46ea7fd85",
-"sec": "world",
-"title": "كيف خذلنا أطفال النزاعات المسلحة؟",
-"summary": "ثلاثون عاما مرت على تأسيس الولاية الأممية لحماية الأطفال، لكن الحصيلة اليوم هي الأسوأ على الإطلاق. يكشف هذا المقال بالأرقام والحقائق كيف خذل العالم أطفال الحروب.",
-"link": "https://www.aljazeera.net/news/2026/12/6/%d9%83%d9%8a%d9%81-%d8%ae%d8%b0%d9%84%d9%86%d8%a7-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d8%ad%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2016/08/d55031f8-5387-412d-a706-a32ed4d1cb96.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T12:05:17Z"
+"id": "f76c431df1e0",
+"sec": "tech",
+"title": "الكشف عن لعبة Marvel’s Iron Man | أحدث ألعاب شخصية أيرون مان",
+"summary": "",
+"link": "https://arabhardware.net/news/Marvel%E2%80%99s%20Iron%20Man%20reveal",
+"image": "https://arabhardware.net/storage/media/2026/12/m1-mHvIMt2F.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-06T11:05:47Z"
 },
 {
 "id": "5d5f90bb4054",
@@ -1129,36 +1209,6 @@
 "time": "2026-12-02T18:16:16Z"
 },
 {
-"id": "99f7482d7876",
-"sec": "tech",
-"title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55291",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T18:16:16Z"
-},
-{
-"id": "9a9cce5d3ed5",
-"sec": "tech",
-"title": "تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا",
-"summary": "",
-"link": "https://arabhardware.net/news/android-17-december-update-rollout",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T17:56:55Z"
-},
-{
-"id": "c5a02ba6541a",
-"sec": "tech",
-"title": "تحديث Android 17 لشهر ديسمبر يبدأ الوصول لبعض الأجهزة بهذه المزايا",
-"summary": "",
-"link": "https://arabhardware.net/post-55290",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b103de8da492.header-a17-dec-26-v8width-2200format-main6b103de8f3317.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T17:56:55Z"
-},
-{
 "id": "9f3fe54dc3ee",
 "sec": "sports",
 "title": "كرة القدم: الدولي المغربي أشرف حكيمي يتوج بجائزة أفضل لاعب في أفريقيا للعام 2026",
@@ -1167,26 +1217,6 @@
 "image": "https://s.france24.com/media/display/0304b60c-ee9a-11f1-a6d2-7347ce762d59/w:1024/p:16x9/%D8%A7%D9%94%D8%B4%D8%B1%D9%81.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-02T17:22:42Z"
-},
-{
-"id": "fa92fb432248",
-"sec": "tech",
-"title": "لعبة Subnautica 2 تحصل على أول تحديث محتوى رئيسي بعنوان Tar Trek",
-"summary": "",
-"link": "https://arabhardware.net/news/subnautica-2-tar-trek-update",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1029651271c.su1.jpgmain6b10296520b1a.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T16:22:34Z"
-},
-{
-"id": "78b9dd230989",
-"sec": "tech",
-"title": "مراجعة لعبة Rayman Legends Retold| رايمان يعود من جديد",
-"summary": "",
-"link": "https://arabhardware.net/reviews/rayman-legends-retold-review",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b0e83a751429.r1.jpgmain6b0e83a765ae2.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T15:27:00Z"
 },
 {
 "id": "6a34ba14fc83",
@@ -1227,16 +1257,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_polished_high_detail_realistic_yet_clearly_sty-d7554230bb6c.png",
 "source": "البوابة التقنية",
 "time": "2026-12-02T14:53:39Z"
-},
-{
-"id": "5a4653533449",
-"sec": "tech",
-"title": "لعبة Sonic Racing: CrossWorlds تحصل على تعريب مميز | إليك تجربتنا",
-"summary": "",
-"link": "https://arabhardware.net/articles/sonic-racing-crossworlds-arabic-localization",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b0ff78321e91.s.jpgmain6b0ff783321aa.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T13:10:22Z"
 },
 {
 "id": "ec7d87f58316",
