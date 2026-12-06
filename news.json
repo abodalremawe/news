@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T08:16:48Z",
+"generated_at": "2026-12-06T08:21:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -207,16 +207,6 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/11/30/1908095/95/53/1-1908095.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T05:01:56Z"
-},
-{
-"id": "f80fa8adf0cc",
-"sec": "world",
-"title": "\"غزة في مرآة الماغا\".. هكذا شقت \"حرب الإبادة\" الحركة اليمينية",
-"summary": "تسببت تداعيات حرب غزة في تصدعات داخل حركة \"ماغا\" واليمين الأمريكي، بعد أن تصاعدت انتقادات دعم إسرائيل، وبرزت أصوات محافظة تربط وقف الحرب بمبدأ \"أمريكا أولا\" وحقوق الإنسان.",
-"link": "https://www.aljazeera.net/video/al-jazeeraspecialprograms/2026/12/6/%d8%ba%d8%b2%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d8%a2%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d8%ba%d8%a7-%d9%87%d9%83%d8%b0%d8%a7-%d8%b4%d9%82%d8%aa-%d8%ad%d8%b1%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796543518.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-06T04:54:42Z"
 },
 {
 "id": "c2d8c0ef0385",
@@ -437,6 +427,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0231/live/59594e40-f09e-11f1-b498-15026952acad.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-06T02:46:23Z"
+},
+{
+"id": "676d824b210a",
+"sec": "world",
+"title": "\"أصبح الهواء في مدينتنا ملوثاً إلى درجة أننا نحد من الوقت الذي يقضيه طفلنا خارج المنزل\"",
+"summary": "حتى بالنسبة إلى من يستطيعون تحمل تكاليف وسائل الحماية المتاحة، أعاد تلوث الهواء في دلهي تشكيل تفاصيل حياتهم اليومية.",
+"link": "https://www.bbc.com/arabic/articles/cxr5gl797mzeo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-06T02:37:50Z"
 },
 {
 "id": "5d5f90bb4054",
