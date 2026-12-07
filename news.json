@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T21:01:07Z",
+"generated_at": "2026-12-07T21:06:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b8ee21d978a0",
+"sec": "tech",
+"title": "هيئة الاتصالات السعودية تصدر دليلًا لتفعيل IPv6",
+"summary": "أصدرت هيئة الاتصالات والفضاء والتقنية دليلًا لتفعيل IPv6 في السعودية، يتناول تقييم الجاهزية والتصميم والتنفيذ والاختبار والمراقبة والتشغيل المستدام. نُشر المقال هيئة الاتصالات السعودية تصدر دليلًا لتفعيل IPv6 أولًا على ا",
+"link": "https://aitnews.com/2026/12/08/%d8%af%d9%84%d9%8a%d9%84-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/cst-ipv6-deployment-guide-1200x675-b8b54525eee5.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-07T21:02:48Z"
+},
 {
 "id": "41f9c77844bd",
 "sec": "world",
@@ -1245,16 +1255,6 @@
 "summary": "",
 "link": "https://arabhardware.net/post-55293",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T04:18:27Z"
-},
-{
-"id": "ec9f55df0c59",
-"sec": "tech",
-"title": "كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55293",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T04:18:27Z"
 },
