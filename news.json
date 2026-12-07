@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T03:36:42Z",
+"generated_at": "2026-12-07T03:41:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "411e596b6e30",
+"sec": "world",
+"title": "الحوثيون يتبنون قصف برج الفيصلية في الرياض",
+"summary": "نقلت وكالة رويترز للأنباء عن شاهد عيان قوله إن طائرة مسيّرة استهدفت برج الفيصلية، أحد أبرز المعالم المعمارية للمدينة.",
+"link": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/fb78/live/fc001240-f18a-11f1-a094-5fdc692f3e33.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-07T03:37:48Z"
+},
 {
 "id": "6cfe38c9cf68",
 "sec": "world",
@@ -337,16 +347,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909352/640/360/1-1909352.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-06T20:42:33Z"
-},
-{
-"id": "411e596b6e30",
-"sec": "world",
-"title": "الحوثيون يتبنون قصف برج الفيصلية في الرياض",
-"summary": "نقلت وكالة رويترز للأنباء عن شاهد عيان قوله إن طائرة مسيّرة استهدفت برج الفيصلية، أحد أبرز المعالم المعمارية للمدينة.",
-"link": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/fb78/live/fc001240-f18a-11f1-a094-5fdc692f3e33.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-06T20:32:26Z"
 },
 {
 "id": "0556f8c62854",
@@ -6696,5 +6696,5 @@
 "k": "2026-12-14T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-07T03:21:54Z"
+"matches_at": "2026-12-07T03:41:44Z"
 }
