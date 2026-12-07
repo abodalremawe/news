@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T02:52:15Z",
+"generated_at": "2026-12-07T02:56:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 59
+"n": 60
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "157e546bc752",
+"sec": "tech",
+"title": "أسعار آيفون في مصر والسعودية والإمارات 2026 | كل الموديلات الحالية",
+"summary": "",
+"link": "https://arabhardware.net/articles/iphone-prices-egypt-saudi-uae",
+"image": "https://arabhardware.net/storage/media/2026/12/apple-iphone-18-pro-color-lineup-260909-bigjpglarge-2x-qRY4g1xh.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-07T02:53:38Z"
+},
+{
+"id": "3b6a1f7980d7",
+"sec": "world",
+"title": "كيف عاد مايك والتز إلى دائرة ترامب المقربة؟",
+"summary": "بعد أشهر من محاولاته استعادة ثقة الرئيس الأميركي دونالد ترامب، نجح مايك والتز في تحويل منصبه سفيرا للولايات المتحدة لدى الأمم المتحدة إلى محطة للعودة إلى البيت الأبيض، بعدما اختاره ترامب لتولي منصب السكرتير الصحفي، في تح",
+"link": "https://www.skynewsarabia.com/world/1909380-%D9%85%D8%A7%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D8%AA%D8%B2-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A8%D8%A9",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909379/640/360/1-1909379.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-07T02:52:39Z"
+},
 {
 "id": "28529b9eb4d1",
 "sec": "world",
@@ -477,16 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/8979-1793816404.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-06T18:40:59Z"
-},
-{
-"id": "ea87c20d7f04",
-"sec": "world",
-"title": "كيف يمكن أن تغير البكتيريا شكل الحروب في المستقبل؟",
-"summary": "تجد الاكتشافات العلمية والابتكارات التي تبدو أقرب إلى الخيال العلمي طريقها إلى ساحات القتال لتعيد رسم قواعد الحروب المستقبلية.",
-"link": "https://www.aljazeera.net/politics/2026/12/7/%d9%83%d9%8a%d9%81-%d9%8a%d9%85%d9%83%d9%86-%d8%a3%d9%86-%d8%aa%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d8%a8%d9%83%d8%aa%d9%8a%d8%b1%d9%8a%d8%a7-%d8%b4%d9%83%d9%84-%d8%a7%d9%84%d8%ad%d8%b1%d9%88%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/7777715-1795095999.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-06T18:37:18Z"
 },
 {
 "id": "0709ab4e8621",
@@ -1214,16 +1224,6 @@
 "title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
 "summary": "",
 "link": "https://arabhardware.net/news/dawn-of-war-iv-commander-early-access",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T18:16:16Z"
-},
-{
-"id": "3cf2eaf3dfe6",
-"sec": "tech",
-"title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
-"summary": "",
-"link": "https://arabhardware.net/post-55291",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-02T18:16:16Z"
