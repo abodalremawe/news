@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T13:05:54Z",
+"generated_at": "2026-12-07T13:10:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "013420b10998",
+"sec": "world",
+"title": "آيزنكوت يجري محادثات لتوسيع ائتلافه قبل تصويت قد يطيح بنتنياهو",
+"summary": "آيزنكوت يبلغ الرئيس الإسرائيلي بأنه جاهز لعرض الحكومة الثامنة والثلاثين لإسرائيل على الكنيست، ما يمهد لإزاحة بنيامين نتنياهو من السلطة.",
+"link": "https://www.bbc.com/arabic/articles/cw8r74jv1d0vo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/238c/live/0af908e0-f1ba-11f1-93c9-4597c5220ebb.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-07T13:09:53Z"
+},
 {
 "id": "40c51ec10d5d",
 "sec": "ai",
@@ -357,16 +367,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909509/640/360/1-1909509.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-07T10:13:49Z"
-},
-{
-"id": "013420b10998",
-"sec": "world",
-"title": "آيزنكوت يبلّغ الرئيس الإسرائيلي بنجاحه في تشكيل حكومة جديدة",
-"summary": "آيزنكوت يبلغ الرئيس الإسرائيلي بأنه جاهز لعرض الحكومة الثامنة والثلاثين لإسرائيل على الكنيست، ما يمهد لإزاحة بنيامين نتنياهو من السلطة.",
-"link": "https://www.bbc.com/arabic/articles/cw8r74jv1d0vo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/238c/live/0af908e0-f1ba-11f1-93c9-4597c5220ebb.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-07T10:10:58Z"
 },
 {
 "id": "4d511e2f2265",
