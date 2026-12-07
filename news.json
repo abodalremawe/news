@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T17:45:53Z",
+"generated_at": "2026-12-07T17:55:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 99
+"n": 98
 },
 {
 "source": "فرانس 24 رياضة",
@@ -69,6 +69,16 @@
 "time": "2026-12-07T17:30:14Z"
 },
 {
+"id": "832a82e7eebb",
+"sec": "tech",
+"title": "هاتف Xiaomi 18 قادم في 10 ديسمبر بكاميرتين بدقة 200 ميجابكسل",
+"summary": "",
+"link": "https://arabhardware.net/news/xiaomi-18-december-launch-cameras",
+"image": "https://arabhardware.net/storage/media/2026/12/88575-oZMotXcu.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-07T17:25:48Z"
+},
+{
 "id": "73a57ccb2946",
 "sec": "world",
 "title": "أمين الجامعة العربية: الحرب مع إيران قد تشتد قبل أن تهدأ",
@@ -87,6 +97,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c9ad/live/b7c354d0-f260-11f1-99b6-a35a62fa4264.png",
 "source": "بي بي سي عربي",
 "time": "2026-12-07T17:08:14Z"
+},
+{
+"id": "e256c9a1aa10",
+"sec": "tech",
+"title": "تحديث ColorOS 17 يصل إلى أجهزة OnePlus إضافية خلال ديسمبر",
+"summary": "",
+"link": "https://arabhardware.net/news/oneplus-coloros-december-update-schedule",
+"image": "https://arabhardware.net/storage/media/2026/12/88557-lbUXjgLR.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-07T16:59:44Z"
 },
 {
 "id": "806b729b52ee",
@@ -119,6 +139,16 @@
 "time": "2026-12-07T16:34:31Z"
 },
 {
+"id": "c7a52bd7de8a",
+"sec": "ai",
+"title": "Copilot Code يصل إلى Windows Insiders لبناء تطبيقات دون كتابة الشيفرة",
+"summary": "",
+"link": "https://arabhardware.net/news/copilot-code-windows-insiders",
+"image": "https://arabhardware.net/storage/media/2026/12/88552-CuksTnZI.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-07T16:23:17Z"
+},
+{
 "id": "a389193737f1",
 "sec": "world",
 "title": "إصابة ناقلة بمقذوف مجهول في مضيق هرمز",
@@ -127,6 +157,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/10/12/1897718/640/360/1-1897718.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-07T16:15:57Z"
+},
+{
+"id": "9da8166986ab",
+"sec": "tech",
+"title": "علي بابا تفتح أوزان Qwen4-35B-A3B بسياق مليون رمز",
+"summary": "",
+"link": "https://arabhardware.net/news/qwen4-35b-a3b-open-model",
+"image": "https://arabhardware.net/storage/media/2026/12/88544-v3b3ws5U.png",
+"source": "عرب هاردوير",
+"time": "2026-12-07T16:09:26Z"
 },
 {
 "id": "aaf180acacde",
@@ -1219,16 +1259,6 @@
 "time": "2026-12-03T04:18:27Z"
 },
 {
-"id": "1559677f7f4e",
-"sec": "tech",
-"title": "كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟",
-"summary": "",
-"link": "https://arabhardware.net/articles/how-to-choose-the-right-storage",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T04:18:00Z"
-},
-{
 "id": "16842185f88a",
 "sec": "sports",
 "title": "الدوري الإسباني: لامين يامال يقود برشلونة للفوز على أتلتيكو وريال مدريد يستعيد توازنه برباعية",
@@ -1247,26 +1277,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_crisp_cinematic_high_detail_news_tech_editoria-d0cc276a05da.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-02T22:17:53Z"
-},
-{
-"id": "4bcad96e84df",
-"sec": "tech",
-"title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
-"summary": "",
-"link": "https://arabhardware.net/news/vivo-v80fe-camera-battery-launch",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T19:18:49Z"
-},
-{
-"id": "65c19e17cbfc",
-"sec": "tech",
-"title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
-"summary": "",
-"link": "https://arabhardware.net/post-55292",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T19:18:49Z"
 },
 {
 "id": "9f3fe54dc3ee",
@@ -3825,7 +3835,7 @@
 "al": "2019",
 "hs": "",
 "as": "",
-"s": "الشوط الاول",
+"s": "استراحة",
 "st": "ملعب رجب طيب أردوجان (تركيا)",
 "ch": null,
 "k": "2026-12-07T17:00:00Z"
@@ -7086,5 +7096,5 @@
 "k": "2026-12-14T20:15:00Z"
 }
 ],
-"matches_at": "2026-12-07T17:40:46Z"
+"matches_at": "2026-12-07T17:55:46Z"
 }
