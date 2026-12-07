@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T22:45:41Z",
+"generated_at": "2026-12-07T22:51:03Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -197,6 +197,16 @@
 "image": "https://s.france24.com/media/display/034ea27e-f275-11f1-b951-dbc46eed09f8/w:1024/p:16x9/Arabe-2026-12-07T19-16-48-449Z.jpg",
 "source": "فرانس 24",
 "time": "2026-12-07T19:43:33Z"
+},
+{
+"id": "c86dcff86a83",
+"sec": "world",
+"title": "كل ما تحتاج معرفته عن قضية مخالفات مانشستر سيتي المالية",
+"summary": "تدخل قضية إدانة مانشستر سيتي بـ114 تهمة في \"البريميرليغ\" مرحلتها الحاسمة، بعد أن أصدرت لجنة مستقلة تقريرا من 958 صفحة حول انتهاكات النادي الإنجليزي في أكثر القضايا إثارة للجدل في تاريخ كرة القدم.",
+"link": "https://www.aljazeera.net/sport/2026/12/8/%d9%83%d9%84-%d9%85%d8%a7-%d8%aa%d8%ad%d8%aa%d8%a7%d8%ac-%d9%85%d8%b9%d8%b1%d9%81%d8%aa%d9%87-%d8%b9%d9%86-%d9%82%d8%b6%d9%8a%d8%a9-%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a7%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b16f41f-1796666399.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-07T19:40:00Z"
 },
 {
 "id": "9be2013ae231",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b17075f-1796671327.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-07T17:53:53Z"
-},
-{
-"id": "ca49ee249c2d",
-"sec": "world",
-"title": "بزشكيان: واشنطن وتل أبيب وقعتا في فخ لا تعرفان سبيلا للخروج منه",
-"summary": "أكد الرئيس الإيراني مسعود بزشكيان استعداده للشهادة وعدم استسلام بلاده للضغوط الخارجية، معتبرا أن واشنطن وتل أبيب وأوروبا وقعت في فخ بعد رهانها على تفكك إيران.",
-"link": "https://www.aljazeera.net/news/2026/12/7/10217304?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b170716-1796671254-e1796671356409.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-07T17:53:42Z"
 },
 {
 "id": "832a82e7eebb",
