@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T03:26:50Z",
+"generated_at": "2026-12-07T03:31:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "6cfe38c9cf68",
+"sec": "world",
+"title": "إيران تسمح للنساء بقيادة الدراجات النارية شرط ارتداء الحجاب",
+"summary": "أطلقت طهران برنامجاً يتيح للنساء الحصول على رخصة لقيادة الدراجات النارية، وفق شروط حددتها الشرطة.",
+"link": "https://www.bbc.com/arabic/articles/cqgm3e8j2ry3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-07T03:27:56Z"
+},
 {
 "id": "157e546bc752",
 "sec": "tech",
@@ -127,16 +137,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909368/640/360/1-1909368.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-07T00:25:37Z"
-},
-{
-"id": "d86343764625",
-"sec": "world",
-"title": "مبيعات السلاح تسجل مستوى قياسيا والشركات الأمريكية تتصدر",
-"summary": "ارتفعت إيرادات أكبر 100 شركة سلاح عالميا بنسبة 7.7% لتبلغ مستوى قياسيا قدره 766 مليار دولار في عام 2025، مع استمرار تصدر الشركات الأمريكية القائمة بعائدات بلغت 352 مليار دولار.",
-"link": "https://www.aljazeera.net/news/2026/12/7/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7-%d8%aa%d8%b3%d8%ac%d9%84-%d9%85%d8%b3%d8%aa%d9%88%d9%89?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/afp_6ab23c0b70bf-1790065675.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-07T00:22:58Z"
 },
 {
 "id": "12fad560efad",
