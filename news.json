@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T17:06:13Z",
+"generated_at": "2026-12-07T17:10:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e0634a78997d",
+"sec": "world",
+"title": "رحيل هاني مهنا، الموسيقار الذي جدّد صوت الطرب الشرقي",
+"summary": "غيّب الموت الموسيقار المصري الكبير هاني مهنا، تاركاً خلفه إرثاً فنياً حافلاً بالألحان والتعاونات مع كبار نجوم الغناء العربي.",
+"link": "https://www.bbc.com/arabic/articles/ckm2m9r931q3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c9ad/live/b7c354d0-f260-11f1-99b6-a35a62fa4264.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-07T17:08:14Z"
+},
 {
 "id": "806b729b52ee",
 "sec": "sports",
@@ -447,16 +457,6 @@
 "image": "https://s.france24.com/media/display/1ad0af06-f238-11f1-9a08-7347ce762d59/w:1024/p:16x9/AR-20261207-121008-121155-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-07T13:28:53Z"
-},
-{
-"id": "c1897d569494",
-"sec": "world",
-"title": "أدب الشهادة في زمن حرب الإبادة الإسرائيلية.. شباب غزة ينقلون روايتهم إلى العالم",
-"summary": "وسط الركام والخيام، يروي 18 شابا وشابة من غزة حكاياتهم عن الولادة تحت القصف، وطوابير الخبز، والنجاة اليومية، ليحفظوا صوت الإنسان وكرامته في وجه الإبادة وطمس الذاكرة.",
-"link": "https://www.aljazeera.net/culture/2026/12/7/%d8%a3%d8%af%d8%a8-%d8%a7%d9%84%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d9%81%d9%8a-%d8%b2%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%a5%d8%a8%d8%a7%d8%af%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/879076-1796486355.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-07T13:26:08Z"
 },
 {
 "id": "40c51ec10d5d",
