@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T04:32:04Z",
+"generated_at": "2026-12-07T04:56:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 60
+"n": 59
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "bf47069ce8da",
+"sec": "world",
+"title": "مبادلة والدار تطلقان توسعة كبرى لجزيرة الماريه في 2027",
+"summary": "أعلنت شركة مبادلة للاستثمار (\"مبادلة\")، شركة الاستثمار السيادي في أبوظبي، ومجموعة الدار، الاثنين، أن أعمال توسعة جزيرة الماريه ستنطلق في عام 2027، لتضيف مساحات عمرانية جديدة إلى الجزيرة، التي تحتضن المنطقة المالية الدولي",
+"link": "https://www.skynewsarabia.com/business/1909391-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%AA%D8%B7%D9%84%D9%82%D8%A7%D9%86-%D8%AA%D9%88%D8%B3%D8%B9%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D9%8A%D9%87-2027",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909390/640/360/1-1909390.png",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-07T04:53:10Z"
+},
 {
 "id": "13002d5df7b9",
 "sec": "world",
@@ -87,6 +97,26 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-07T03:27:56Z"
+},
+{
+"id": "b41d979dfc8e",
+"sec": "tech",
+"title": "أسعار كروت الشاشة في مصر والسعودية والإمارات 2026 | وما وراء الارتفاع",
+"summary": "",
+"link": "https://arabhardware.net/articles/gpu-prices-egypt-saudi-uae",
+"image": "https://arabhardware.net/storage/media/2026/12/blackwell-geforce-rtx-50-series-TY3kVQYi.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-07T03:02:41Z"
+},
+{
+"id": "4e141638b729",
+"sec": "tech",
+"title": "أسعار بلايستيشن 5 وXbox وSwitch 2 في مصر والسعودية والإمارات 2026",
+"summary": "",
+"link": "https://arabhardware.net/articles/console-prices-egypt-saudi-uae",
+"image": "https://arabhardware.net/storage/media/2026/12/ps5-all-consoles-range-image-block-02-en-07mar25en-DlQ2ZGR7.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-07T03:01:12Z"
 },
 {
 "id": "157e546bc752",
@@ -477,16 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b15e308-1796596488.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-06T19:37:35Z"
-},
-{
-"id": "f5187644767a",
-"sec": "world",
-"title": "آيزنكوت يعلن نجاحه في تشكيل حكومة إسرائيلية جديدة",
-"summary": "أعلن رئيس حزب \"يشار\"، غادي آيزنكوت، الأحد، نجاحه في تشكيل حكومة إسرائيلية جديدة ستحل محل حكومة بنيامين نتنياهو، وذلك بعد 28 يوما من تكليفه من قبل الرئيس الإسرائيلي إسحاق هرتسوغ بتشكيلها.",
-"link": "https://www.skynewsarabia.com/middle-east/1909349-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%AC%D8%A7%D8%AD%D9%87-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2026/11/27/1907602/640/360/1-1907602.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-06T19:27:18Z"
 },
 {
 "id": "53acce7a063d",
@@ -1207,26 +1227,6 @@
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-02T19:18:49Z"
-},
-{
-"id": "67fe485b959a",
-"sec": "tech",
-"title": "إطلاق هاتف vivo V80 FE بكاميرات ZEISS وبطارية 7000 مللي أمبير",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55292",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b1050b79cac6.051cbf0c-1575-48df-9561-1e4696f46ec9.jpgmain6b1050b7ad5cf.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T19:18:49Z"
-},
-{
-"id": "aceb24cc0348",
-"sec": "tech",
-"title": "Dawn of War IV متاحة مبكرًا.. والنسخة القياسية في 3 ديسمبر",
-"summary": "",
-"link": "https://arabhardware.net/news/dawn-of-war-iv-commander-early-access",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b1042e408c93.warhammer-40-000-dawn-of-war-iv-pc-steam-wallpaper-2.jpgmain6b1042e421420.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-02T18:16:16Z"
 },
 {
 "id": "9f3fe54dc3ee",
@@ -6696,5 +6696,5 @@
 "k": "2026-12-14T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-07T04:22:22Z"
+"matches_at": "2026-12-07T04:56:45Z"
 }
