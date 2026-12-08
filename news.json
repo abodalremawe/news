@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T07:45:43Z",
+"generated_at": "2026-12-08T07:55:39Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,12 +19,12 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 102
+"n": 101
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -57,6 +57,16 @@
 "image": "https://s.france24.com/media/display/707e16a8-f29e-11f1-a4c9-7347ce762d59/w:1024/p:16x9/3b23ab2058250f7dda685a31ebb14dbdc697cc95.jpg",
 "source": "فرانس 24",
 "time": "2026-12-08T07:42:03Z"
+},
+{
+"id": "2862707e2fa3",
+"sec": "tech",
+"title": "Microsoft تحذر: تعريف قديم قد يمنع Windows 11 من الإقلاع",
+"summary": "",
+"link": "https://arabhardware.net/news/windows-11-pxhlpa64-boot-issue",
+"image": "https://arabhardware.net/storage/media/2026/12/88712-MACqBS5o.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-08T07:42:00Z"
 },
 {
 "id": "4b97f78e4ce6",
@@ -97,6 +107,16 @@
 "image": "https://s.france24.com/media/display/5644e814-f2d2-11f1-a242-7347ce762d59/w:1024/p:16x9/000-36XP8GK-1.jpg",
 "source": "فرانس 24",
 "time": "2026-12-08T07:16:41Z"
+},
+{
+"id": "be3310016fd0",
+"sec": "tech",
+"title": "Reolink تطلق كاميرات OMVI 3i بدقة 18 ميجابكسل في الشرق الأوسط",
+"summary": "",
+"link": "https://arabhardware.net/news/reolink-omvi-3i-cameras-middle-east",
+"image": "https://arabhardware.net/storage/media/2026/12/88703-Uimx2QzX.png",
+"source": "عرب هاردوير",
+"time": "2026-12-08T07:14:00Z"
 },
 {
 "id": "0cc52ee8911b",
@@ -1237,26 +1257,6 @@
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T10:27:16Z"
-},
-{
-"id": "f30df45c2f5f",
-"sec": "tech",
-"title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55294",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T10:27:16Z"
-},
-{
-"id": "5164c6fa4f77",
-"sec": "tech",
-"title": "كيف تختار وحدة التخزين المناسبة للألعاب والتصوير والاستخدام اليومي؟",
-"summary": "",
-"link": "https://arabhardware.net/post-55293",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b10cebf49e3f.dsc0801jpg.jpgmain6b10cebf55d94.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T04:18:27Z"
 },
 {
 "id": "16842185f88a",
