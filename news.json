@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T09:51:00Z",
+"generated_at": "2026-12-08T09:55:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2026-12-08T09:48:33Z"
 },
 {
+"id": "362a0d5b70bc",
+"sec": "tech",
+"title": "Plus500 الخليج تطلق خدمة التداول على مدار الساعة في الإمارات",
+"summary": "",
+"link": "https://arabhardware.net/news/plus500-gulf-24-7-trading-uae",
+"image": "https://arabhardware.net/storage/media/2026/12/whatsapp-image-2026-12-07-at-105547-am-LpYvIitm.jpeg",
+"source": "عرب هاردوير",
+"time": "2026-12-08T09:45:57Z"
+},
+{
 "id": "79e8c7aef978",
 "sec": "world",
 "title": "سوريا تحيي الذكرى الثانية لسقوط الأسد... والشرع يتعهد بإعادة بناء البلاد",
@@ -77,6 +87,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/08/1909793/640/360/1-1909793.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-08T09:44:08Z"
+},
+{
+"id": "fb3c4470c7bb",
+"sec": "ai",
+"title": "Sber تطلق GigaChat 4 وتكشف عن جيل جديد من نماذج الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/articles/sber-launches-gigachat-4-open-source",
+"image": "https://arabhardware.net/storage/media/2026/12/image2-jHxajhtN.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-08T09:40:40Z"
 },
 {
 "id": "15d2d8138a6b",
@@ -109,6 +129,16 @@
 "time": "2026-12-08T09:30:24Z"
 },
 {
+"id": "c1845a59bc3b",
+"sec": "tech",
+"title": "معرفة من زار بروفايلك على فيسبوك | الحقيقة وما يمكنك رؤيته فعلًا",
+"summary": "",
+"link": "https://arabhardware.net/articles/facebook-who-viewed-my-profile",
+"image": "https://arabhardware.net/storage/media/2026/12/build-your-facebook-dating-profile-with-instagram-header-XdqOgweJ.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-08T09:18:34Z"
+},
+{
 "id": "4c8db259dbfc",
 "sec": "world",
 "title": "سوريا بعد عامين من سقوط الأسد: الإعمار يتعثر والنازحون يرممون بيوتهم بأيديهم",
@@ -117,6 +147,16 @@
 "image": "https://s.france24.com/media/display/ace7ac54-f2e3-11f1-994a-dbc46eed09f8/w:1024/p:16x9/AR-20261208-093154-093436-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-08T09:15:18Z"
+},
+{
+"id": "1836f05b870e",
+"sec": "tech",
+"title": "هواوي تقدم سماعات HUAWEI FreeBuds Neo بتصميم عصري وقدرات فائقة",
+"summary": "",
+"link": "https://arabhardware.net/news/huawei-freebuds-neo-features",
+"image": "https://arabhardware.net/storage/media/2026/12/h2-p21RkVFk.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-08T09:13:12Z"
 },
 {
 "id": "c5e32f5d1b3d",
@@ -157,6 +197,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-08T08:58:16Z"
+},
+{
+"id": "016410368228",
+"sec": "ai",
+"title": "آبل تدرس تطوير متجر App Store لوكلاء الذكاء الاصطناعي على iPhone",
+"summary": "",
+"link": "https://arabhardware.net/news/apple-app-store-ai-agents",
+"image": "https://arabhardware.net/storage/media/2026/12/88717-18oQJHJQ.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-08T08:56:24Z"
 },
 {
 "id": "5a433e09ccd2",
@@ -1209,16 +1259,6 @@
 "time": "2026-12-03T11:27:00Z"
 },
 {
-"id": "dc8afc66bc3c",
-"sec": "tech",
-"title": "Amazon Ergo نموذج مفتوح الأوزان للبرمجة بسعر يبدأ من دولار واحد",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55296",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b11347155896.6024e9e0-b40f-43be-a000-7403827100c4.jpgmain6b1134715dd50.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T11:27:00Z"
-},
-{
 "id": "c7200689f0c9",
 "sec": "ai",
 "title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
@@ -1247,26 +1287,6 @@
 "image": "https://final.arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T10:45:42Z"
-},
-{
-"id": "3f7d9d6164f6",
-"sec": "tech",
-"title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
-"summary": "",
-"link": "https://arabhardware.net/news/amazon-ec2-p7-nvidia-rubin-availability",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T10:27:16Z"
-},
-{
-"id": "caa88b800bdd",
-"sec": "tech",
-"title": "خوادم Amazon EC2 P7 بمعالجات NVIDIA Rubin متاحة الآن",
-"summary": "",
-"link": "https://arabhardware.net/post-55294",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11269cf0053.nvidia-p7-rubin-thumbnail72f1ad88956729911e09029a10cf7e4ddcbd46c1.jpegmain6b11269d44564.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T10:27:16Z"
 },
 {
 "id": "16842185f88a",
@@ -6376,5 +6396,5 @@
 "k": "2026-12-15T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-08T09:40:46Z"
+"matches_at": "2026-12-08T09:55:50Z"
 }
