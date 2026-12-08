@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T22:30:48Z",
+"generated_at": "2026-12-08T22:40:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -229,6 +229,16 @@
 "time": "2026-12-08T19:23:57Z"
 },
 {
+"id": "4aadb2b9b774",
+"sec": "world",
+"title": "جدل مالي وسياسي في ليبيا وتونس بعد إعلان تراجع احتياطي النقد الأجنبي",
+"summary": "أُعلِن في ليبيا تراجع احتياطي النقد الأجنبي، حيث أثار الملف جدلا في الأوساط المالية والسياسية بعد إعلان رئيس المصرف المركزي الليبي فقدان الاحتياطي الحر أكثر من 10 مليارات دولار.",
+"link": "https://www.aljazeera.net/video/2026/12/9/%d8%ac%d8%af%d9%84-%d9%85%d8%a7%d9%84%d9%8a-%d9%88%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a-%d9%81%d9%8a-%d9%84%d9%8a%d8%a8%d9%8a%d8%a7-%d9%88%d8%aa%d9%88%d9%86%d8%b3-%d8%a8%d8%b9%d8%af?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796768198.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-08T19:16:47Z"
+},
+{
 "id": "36f15b693cbe",
 "sec": "world",
 "title": "من هتافات الجماهير إلى دوي المدافع.. جمال الشريف يروي مأساة ملعب العباسيين",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796756025.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-08T17:54:23Z"
-},
-{
-"id": "d3ef83ead518",
-"sec": "world",
-"title": "هل يغادر النصر؟ تقرير سنغالي يكشف 3 وجهات محتملة لساديو ماني",
-"summary": "تتزايد التكهنات بشأن مستقبل ساديو ماني مع النصر السعودي، وسط تقارير تكشف عن ثلاثة خيارات محتملة أمام النجم السنغالي إذا لم يُجدد عقده.",
-"link": "https://www.aljazeera.net/sport/2026/12/8/%d8%b3%d8%a7%d8%af%d9%8a%d9%88-%d9%85%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%88%d8%ac%d9%87%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/reuters_6afc1823-1794906147.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-08T17:51:16Z"
 },
 {
 "id": "ff75b2b6947c",
