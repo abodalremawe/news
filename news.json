@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T21:36:03Z",
+"generated_at": "2026-12-08T21:41:06Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -219,6 +219,26 @@
 "time": "2026-12-08T18:39:34Z"
 },
 {
+"id": "9ccb9c0ea0d4",
+"sec": "world",
+"title": "ملف شاحنة المتفجرات يصعّد الخلاف بين عون وبري ويهدد بتفجير الشارع",
+"summary": "ناقش ضيوف برنامج \"نقاش الساعة\" تصاعد الأزمة السياسية والميدانية في لبنان في أعقاب إحالة ملف شاحنة المتفجرات إلى المجلس العدلي والدعوات لتحركات شعبية.",
+"link": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/9/%d9%85%d9%84%d9%81-%d8%b4%d8%a7%d8%ad%d9%86%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d9%81%d8%ac%d8%b1%d8%a7%d8%aa-%d9%8a%d8%b5%d8%b9%d8%af-%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d9%81-%d8%a8%d9%8a%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/34653-1796133467.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-08T18:27:24Z"
+},
+{
+"id": "1a8adb9db79d",
+"sec": "world",
+"title": "هدفا رايس في الذاكرة.. أرسنال لتأكيد تفوقه وريال مدريد يتسلح بعودة مبابي في قمة دوري الأبطال",
+"summary": "يحتضن ملعب الإمارات قمة أوروبية مرتقبة تجمع أرسنال وريال مدريد، حيث يتسلح ديكلان رايس ورفاقه بدعم جماهيرهم في مواجهة كورتوا ومبابي وزملائهما.",
+"link": "https://www.aljazeera.net/sport/2026/12/9/%d8%b1%d8%a7%d9%8a%d8%b3-%d9%85%d8%a8%d8%a7%d8%a8%d9%8a-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af-%d8%a3%d8%b1%d8%b3%d9%86%d8%a7%d9%84-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2025/04/UP1EL481KKAEU-1744143985.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-08T18:26:26Z"
+},
+{
 "id": "7365fee63e50",
 "sec": "world",
 "title": "فرنسا: لوكورنو يلجأ لـ49.3 لإقرار مشروع قانون الضمان الاجتماعي والمعارضة تسعى لحجب الثقة عن الحكومة",
@@ -237,6 +257,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/08/1909902/640/360/1-1909902.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-08T18:22:09Z"
+},
+{
+"id": "ba1437ab7d93",
+"sec": "world",
+"title": "بيروت بين السلاح والشارع.. ماذا يريد حزب الله؟",
+"summary": "من احتجاجات بيروت إلى شروط الحوار، تكشف مناظرة جواد سلهب ورامي نعيم خلافا يتجاوز شحنة المتفجرات: هل تتراجع السلطة عن قراراتها، أم يسلم حزب الله سلاحه؟",
+"link": "https://www.aljazeera.net/video/opposite-direction/2026/12/9/%d8%a8%d9%8a%d8%b1%d9%88%d8%aa-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d9%88%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b1%d9%8a%d8%af-%d8%ad%d8%b2%d8%a8?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b186bc4e1ad-1796762564.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-08T18:21:31Z"
 },
 {
 "id": "157afc711e49",
@@ -269,22 +299,22 @@
 "time": "2026-12-08T18:13:29Z"
 },
 {
-"id": "db4e470377e5",
-"sec": "world",
-"title": "اليمن مباشر.. إصابات باستهداف محطة غاز سعودية والتحالف يدمر منصة صواريخ حوثية",
-"summary": "قال الناطق العسكري باسم أنصار الله \"الحوثيين\" أن 133 غارة جوية وهجوما صاروخيا استهدفت صنعاء و8 محافظات خلال 24 ساعة.",
-"link": "https://www.aljazeera.net/news/liveblog/2026/12/9/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a5%d8%b5%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%85%d8%ad%d8%b7%d8%a9-%d8%ba%d8%a7%d8%b2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b0dcb899a63-1796066185.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-08T18:01:00Z"
-},
-{
 "id": "b9425e888243",
 "sec": "world",
 "title": "إيران مباشر.. قطر تطالب طهران بوقف الأعمال العدائية وعراقجي يصل بغداد",
 "summary": "فرضت وزارة الخزانة الأمريكية عقوبات على 11 فردا و22 كيانا وسفينتين، ضمن عملية \"المنبوذ اقتصاديا\" التي تستهدف شبكات قالت واشنطن إنها تساعد طهران في تمرير شحنات غير قانونية.",
 "link": "https://www.aljazeera.net/news/liveblog/2026/12/9/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d8%ae%d8%b2%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d9%81%d8%b1%d8%b6-2?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1654527a84e-1796625490.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-08T18:01:00Z"
+},
+{
+"id": "db4e470377e5",
+"sec": "world",
+"title": "اليمن مباشر.. إصابات باستهداف محطة غاز سعودية والتحالف يدمر منصة صواريخ حوثية",
+"summary": "قال الناطق العسكري باسم أنصار الله \"الحوثيين\" أن 133 غارة جوية وهجوما صاروخيا استهدفت صنعاء و8 محافظات خلال 24 ساعة.",
+"link": "https://www.aljazeera.net/news/liveblog/2026/12/9/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a5%d8%b5%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%85%d8%ad%d8%b7%d8%a9-%d8%ba%d8%a7%d8%b2?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b0dcb899a63-1796066185.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-08T18:01:00Z"
 },
@@ -417,36 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796749735.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-08T17:13:14Z"
-},
-{
-"id": "189a2e4c4c46",
-"sec": "world",
-"title": "حين تصبح المحلية مفتاحا للعالمية.. قراءة في تجارب الرواية العمانية المترجمة",
-"summary": "رحلة الرواية العمانية المترجمة من خلال تجارب هدى حمد وزهران القاسمي ومحمد اليحيائي والناشر علي المجيني، وتحديات الوصول إلى القارئ الأجنبي.",
-"link": "https://www.aljazeera.net/culture/2026/12/8/%d8%ad%d9%8a%d9%86-%d8%aa%d8%b5%d8%a8%d8%ad-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a%d8%a9-%d9%85%d9%81%d8%aa%d8%a7%d8%ad%d8%a7-%d9%84%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/6541-1796758264.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-08T17:12:58Z"
-},
-{
-"id": "1c44196269e3",
-"sec": "world",
-"title": "أبرز عمليات استهداف قوى الأمن والجيش السوريين في نوفمبر 2026",
-"summary": "شهدت عدة مناطق سورية تصعيدا أمنيا تمثل في هجمات استهدفت دوريات ونقاطا تابعة لقوى الأمن الداخلي في ريف دير الزور والسويداء وطرطوس، وأسفرت عن سقوط قتلى وجرحى.",
-"link": "https://www.aljazeera.net/video/2026/12/8/%d8%a3%d8%a8%d8%b1%d8%b2-%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%82%d9%88%d9%89-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d9%88%d8%a7%d9%84%d8%ac%d9%8a%d8%b4?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796749702.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-08T17:12:47Z"
-},
-{
-"id": "dd40b827b23d",
-"sec": "world",
-"title": "الواقع الميداني وخريطة التطورات العسكرية في السودان",
-"summary": "يشهد إقليم النيل الأزرق بالسودان قتالا مستمرا، منذ أشهر، بين الجيش وحلفائه من جهة، وقوات الدعم السريع والحركة الشعبية شمال من الجهة الأخرى، كما يشتد فيه ما يعرف بحرب المسيرات.",
-"link": "https://www.aljazeera.net/video/2026/12/8/%d8%a7%d9%84%d9%88%d8%a7%d9%82%d8%b9-%d8%a7%d9%84%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a-%d9%88%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d8%b1%d8%a7%d8%aa?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796752429.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-08T17:12:17Z"
 },
 {
 "id": "ff75b2b6947c",
