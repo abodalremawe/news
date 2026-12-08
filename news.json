@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T12:55:39Z",
+"generated_at": "2026-12-08T13:01:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "f48d30b437f9",
+"sec": "world",
+"title": "ناسا تنشر أولى صور الكون من تلسكوب فضائي جديد",
+"summary": "نشرت وكالة ناسا أولى صور الكون التي التقطها تلسكوب \"نانسي غريس رومان\" الفضائي، الذي يتمتع بمجال رؤية يفوق تلسكوبي هابل وجيمس ويب بمئة مرة، في مهمة تستهدف كشف أسرار تمدد الكون والمادة والطاقة المظلمتين، واكتشاف كواكب خارج",
+"link": "https://www.bbc.com/arabic/articles/cxvg2z6l9536o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-08T12:56:58Z"
+},
 {
 "id": "1286fe67822d",
 "sec": "world",
@@ -477,16 +487,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/11/09/1903580/640/360/1-1903580.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-08T09:30:24Z"
-},
-{
-"id": "586c088fc23e",
-"sec": "world",
-"title": "39 عاما على انتفاضة الحجارة.. هل يعيد الواقع الفلسطيني إنتاج الشرارة؟",
-"summary": "يعيش الفلسطينيون في الوقت الراهن واقعا مأساويا يعيد إلى الأذهان تلك الأجواء التي سادت قبل اندلاع الشرارة الأولى لانتفاضة الحجارة قبل 39 عاما.",
-"link": "https://www.aljazeera.net/news/2026/12/8/39-%d8%b9%d8%a7%d9%85%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%a7%d8%b1%d8%a9-%d9%87%d9%84-%d9%8a%d8%b9%d9%8a%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Palestinian-INTIFADA-4-1796722612.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-08T09:26:44Z"
 },
 {
 "id": "c1845a59bc3b",
