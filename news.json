@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T22:51:14Z",
+"generated_at": "2026-12-08T22:55:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -217,16 +217,6 @@
 "image": "https://s.france24.com/media/display/923ef138-f33c-11f1-be41-bb901a9e300d/w:1024/p:16x9/AR-20261208-181837-182903-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-08T19:34:08Z"
-},
-{
-"id": "8a689214d7f9",
-"sec": "world",
-"title": "الصين تستعرض قوتها العسكرية بأسلحة متطورة وإنفاق دفاعي متصاعد",
-"summary": "يعرض معرض الصين للطيران والفضاء مقاتلات شبحية وسفنا حربية وروبوتات عسكرية متطورة، في إطار مساعي بكين لتحديث قواتها المسلحة وتعزيز صادرات الأسلحة.",
-"link": "https://www.aljazeera.net/news/2026/12/9/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d9%82%d9%88%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d8%a8%d8%a3%d8%b3%d9%84%d8%ad%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796767942.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-08T19:33:51Z"
 },
 {
 "id": "7ffe815b5767",
@@ -457,6 +447,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/GettyImages-2158055319-1796749650.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-08T18:13:29Z"
+},
+{
+"id": "db4e470377e5",
+"sec": "world",
+"title": "اليمن مباشر.. إصابات باستهداف محطة غاز سعودية والتحالف يدمر منصة صواريخ حوثية",
+"summary": "قال الناطق العسكري باسم أنصار الله \"الحوثيين\" أن 133 غارة جوية وهجوما صاروخيا استهدفت صنعاء و8 محافظات خلال 24 ساعة.",
+"link": "https://www.aljazeera.net/news/liveblog/2026/12/9/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a5%d8%b5%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%85%d8%ad%d8%b7%d8%a9-%d8%ba%d8%a7%d8%b2?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b0dcb899a63-1796066185.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-08T18:01:00Z"
 },
 {
 "id": "ff75b2b6947c",
