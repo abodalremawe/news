@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T05:15:46Z",
+"generated_at": "2026-12-08T05:20:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -167,6 +167,16 @@
 "image": "https://s.france24.com/media/display/f71d4cc2-f250-11f1-ab53-dbc46eed09f8/w:1024/p:16x9/2026-12-07T124534Z-612102942-RC203PACXM3Q-RTRMADP-3-AWARDS-GOLDEN-GLOBES-NOMINATIONS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-08T02:09:03Z"
+},
+{
+"id": "1e8fa70bddf9",
+"sec": "world",
+"title": "مقتل 3 جنود أفغان وإصابة 4 آخرين في غارة باكستانية",
+"summary": "قُتل 3 جنود أفغان وأصيب 4 آخرين في غارة جوية باكستانية استهدفت نقطة تفتيش في مدينة زرنج بولاية نيمروز، وفق ما أفاد مسؤول حكومي للجزيرة.",
+"link": "https://www.aljazeera.net/news/2026/12/8/%d9%85%d9%82%d8%aa%d9%84-3-%d8%ac%d9%86%d9%88%d8%af-%d8%a3%d9%81%d8%ba%d8%a7%d9%86-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-4-%d8%a2%d8%ae%d8%b1%d9%8a%d9%86-%d9%81%d9%8a-%d8%ba%d8%a7%d8%b1%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/02/ap_69a224e7a1729-1772233959.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-08T02:08:47Z"
 },
 {
 "id": "c33d2bdafcad",
@@ -437,16 +447,6 @@
 "image": "https://images.skynewsarabia.com/images/v5/2026/03/09/1857595/95/53/1-1857595.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-07T21:18:21Z"
-},
-{
-"id": "6a9b08e6b19b",
-"sec": "world",
-"title": "ترامب يرفض اتصال نتنياهو وينفي التوجه لضرب إيران",
-"summary": "نفى كبار المسؤولين في البيت الأبيض والمؤسسة الأمنية الأميركية، استعداد رئيس الولايات المتحدة دونالد ترامب لشن هجوم على إيران في وقت مبكر من الأسبوع الجاري، كاشفين أنه رفض الرد على اتصال هاتفي من رئيس الوزراء الإسرائيلي ب",
-"link": "https://www.skynewsarabia.com/world/1909641-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D9%8A%D9%86%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%87-%D9%84%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/08/1909640/640/360/1-1909640.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-07T21:08:56Z"
 },
 {
 "id": "b8ee21d978a0",
