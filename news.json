@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T22:50:45Z",
+"generated_at": "2026-12-09T22:55:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b0f4cade85fa",
+"sec": "world",
+"title": "الحوثيون يتبنّون استهداف برج المملكة في الرياض، وارتفاع حصيلة قتلى غارة على صنعاء إلى 12",
+"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، بينما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
+"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/82d6/live/f28c9d80-f39e-11f1-881e-979425a3c2ba.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-09T22:51:04Z"
+},
 {
 "id": "c7c62d6e96f2",
 "sec": "world",
@@ -407,16 +417,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2025/01/28/1772827/640/360/1-1772827.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T17:52:49Z"
-},
-{
-"id": "b0f4cade85fa",
-"sec": "world",
-"title": "الحوثيون يتبنّون استهداف برج المملكة في الرياض، وارتفاع حصيلة قتلى غارة على صنعاء إلى 12",
-"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، بينما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
-"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/82d6/live/f28c9d80-f39e-11f1-881e-979425a3c2ba.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-09T17:50:04Z"
 },
 {
 "id": "63876eeff9cb",
