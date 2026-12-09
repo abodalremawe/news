@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T12:55:46Z",
+"generated_at": "2026-12-09T13:01:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -57,6 +57,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/82d6/live/f28c9d80-f39e-11f1-881e-979425a3c2ba.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-09T12:32:17Z"
+},
+{
+"id": "74c3b2494097",
+"sec": "tech",
+"title": "جوجل تطلق Nano Banana 3 لتعديل عناصر الصور وفصلها إلى طبقات مستقلة",
+"summary": "",
+"link": "https://arabhardware.net/news/nano-banana-3-image-editing",
+"image": "https://arabhardware.net/storage/media/2026/12/89108-hHdVGFyp.png",
+"source": "عرب هاردوير",
+"time": "2026-12-09T12:15:09Z"
 },
 {
 "id": "ec227c57d451",
@@ -349,26 +359,6 @@
 "time": "2026-12-09T09:43:25Z"
 },
 {
-"id": "a89002c5b8da",
-"sec": "world",
-"title": "الكونغرس يدرج حماية الدعم الأمني لكردستان ضمن قانون الدفاع لعام 2027",
-"summary": "أورد مشروع قانون تفويض الدفاع الأمريكي لعام 2027 بندا ينص على حماية التمويل المخصص لحلفاء واشنطن في مكافحة الإرهاب داخل إقليم كردستان العراق.",
-"link": "https://www.aljazeera.net/news/2026/12/9/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%8a%d8%af%d8%b1%d8%ac-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%a3%d9%85%d9%86%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2017/10/6e5c3ea2-31d5-41df-b568-e15704a7e6fa.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-09T09:43:24Z"
-},
-{
-"id": "0909bca20182",
-"sec": "world",
-"title": "لماذا يرافق علم المغرب لامين جمال في مباريات إسبانيا؟",
-"summary": "تحدث نجم برشلونة لامين جمال عن جوانب من هويته العائلية وعلاقته بجذوره، كاشفا تفاصيل تتعلق بحضوره مع المنتخب الإسباني.",
-"link": "https://www.aljazeera.net/sport/2026/12/9/%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d8%ac%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%b9%d9%84%d9%85-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b194217-1796817431.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-09T09:39:56Z"
-},
-{
 "id": "09a8eed4901c",
 "sec": "world",
 "title": "الكنيست الإسرائيلي يصوت الخميس على منح الثقة لحكومة آيزنكوت",
@@ -487,6 +477,26 @@
 "image": "https://s.france24.com/media/display/923ef138-f33c-11f1-be41-bb901a9e300d/w:1024/p:16x9/AR-20261208-181837-182903-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-09T09:15:45Z"
+},
+{
+"id": "46e2c7309ece",
+"sec": "world",
+"title": "هل تدخل محمد صلاح لإقالة حسام حسن؟ رئيس الاتحاد المصري يحسم الجدل",
+"summary": "رئيس الاتحاد المصري لكرة القدم يوضح حقيقة تدخل محمد صلاح في رحيل حسام حسن، ويكشف تفاصيل الزيارة التي جمعته بقائد المنتخب المصري في تركيا.",
+"link": "https://www.aljazeera.net/sport/2026/12/9/%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d9%84%d8%a7%d8%ad-%d8%ad%d8%b3%d8%a7%d9%85-%d8%ad%d8%b3%d9%86-%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d9%85%d8%b5%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/01/reuters_695c5552-1767658834.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-09T09:12:15Z"
+},
+{
+"id": "bfbdca874293",
+"sec": "world",
+"title": "الخبز والرياضة.. مزيج قد يهدد حياتك",
+"summary": "وجبة من الخبز يتبعها نشاط بدني قد تكون كافية لإثارة تفاعل تحسسي يهدد الحياة لدى بعض الأشخاص، فما أسباب هذه الحالة النادرة؟ وكيف يمكن اكتشافها والوقاية منها؟",
+"link": "https://www.aljazeera.net/health/2026/12/9/%d8%a7%d9%84%d8%ae%d8%a8%d8%b2-%d9%88%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d9%85%d8%b2%d9%8a%d8%ac-%d9%82%d8%af-%d9%8a%d9%87%d8%af%d8%af-%d8%ad%d9%8a%d8%a7%d8%aa%d9%83?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/alqmh-walryadt-1796306958.png?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-09T09:12:00Z"
 },
 {
 "id": "e3aa906f987d",
@@ -1275,16 +1285,6 @@
 "summary": "",
 "link": "https://arabhardware.net/post-55297",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T19:24:17Z"
-},
-{
-"id": "60dbe4c3d6b8",
-"sec": "tech",
-"title": "\"Mini PC\" بمواصفات واعدة.. مراجعة GEEKOM A5 2027",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55297",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T19:24:17Z"
 },
@@ -5821,5 +5821,5 @@
 "k": "2026-12-16T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-09T12:40:48Z"
+"matches_at": "2026-12-09T13:01:01Z"
 }
