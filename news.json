@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T06:10:43Z",
+"generated_at": "2026-12-09T06:15:58Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 99
+"n": 98
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b0f4cade85fa",
+"sec": "world",
+"title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
+"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، فيما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
+"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3cd8/live/bc993870-f374-11f1-b2b9-d3a921f59f4a.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-09T06:11:12Z"
+},
 {
 "id": "a44fdbd8cf2b",
 "sec": "world",
@@ -197,16 +207,6 @@
 "image": "https://s.france24.com/media/display/889a1214-e3ee-11f1-801f-6d75ed565170/w:1024/p:16x9/000-A6BN49E.jpg",
 "source": "فرانس 24",
 "time": "2026-12-09T04:23:12Z"
-},
-{
-"id": "b0f4cade85fa",
-"sec": "world",
-"title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
-"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، فيما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
-"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3cd8/live/bc993870-f374-11f1-b2b9-d3a921f59f4a.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-09T04:08:24Z"
 },
 {
 "id": "2cda4259c547",
@@ -5796,5 +5796,5 @@
 "k": "2026-12-16T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-09T05:56:18Z"
+"matches_at": "2026-12-09T06:15:58Z"
 }
