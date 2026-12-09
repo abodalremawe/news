@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T17:01:36Z",
+"generated_at": "2026-12-09T17:06:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "bcf4c3e81b8f",
+"sec": "world",
+"title": "هجرة تحير العلماء.. أفراس نهر تقطع 250 ميلا باتجاه \"مدغشقر\"",
+"summary": "ما تزال الهجرة القديمة لأفراس النهر إلى جزيرة مدغشقر أحد الألغاز التي حيرت العلماء لأكثر من 150 عاما، في ظل صعوبة تفسير كيفية عبور حيوانات ضخمة لا تجيد السباحة لمسافات شاسعة في المحيط المفتوح.",
+"link": "https://www.skynewsarabia.com/technology/1910162-%D9%87%D8%AC%D8%B1%D8%A9-%D8%AA%D8%AD%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A3%D9%81%D8%B1%D8%A7%D8%B3-%D9%86%D9%87%D8%B1-%D8%AA%D9%82%D8%B7%D8%B9-250-%D9%85%D9%8A%D9%84%D8%A7-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1910161/640/360/1-1910161.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-09T17:05:02Z"
+},
 {
 "id": "3a4ec7b476be",
 "sec": "world",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2022/02/8-11.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-09T12:51:44Z"
-},
-{
-"id": "0cdb467acb72",
-"sec": "world",
-"title": "الاتحاد السعودي يرفع عدد المحترفين الأجانب إلى 16 لاعبا ويعزز مشاركة المواهب الشابة",
-"summary": "الاتحاد السعودي لكرة القدم يقر رفع عدد الأجانب إلى 16 لاعبا بدءا من موسم 2028-2029، مع إلزام الأندية بإشراك المواهب الشابة.",
-"link": "https://www.aljazeera.net/sport/2026/12/9/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d9%8a%d8%b1%d9%81%d8%b9-%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d8%b1%d9%81%d9%8a%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/reuters_6b0099c3-1795201475.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-09T12:50:18Z"
 },
 {
 "id": "74c3b2494097",
