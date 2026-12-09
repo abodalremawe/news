@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T10:35:37Z",
+"generated_at": "2026-12-09T10:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -47,6 +47,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1910080/640/360/1-1910080.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T10:28:36Z"
+},
+{
+"id": "b649048b90b0",
+"sec": "tech",
+"title": "GITEX 2026: نظارات Rokid تنطلق في الشرق الأوسط بدعم اللغة العربية",
+"summary": "",
+"link": "https://arabhardware.net/news/rokid-arabic-glasses-gitex-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/89035-B1QJdrjw.png",
+"source": "عرب هاردوير",
+"time": "2026-12-09T10:17:00Z"
 },
 {
 "id": "100fb4676848",
@@ -1297,16 +1307,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_highly_detailed_cinematic_sci_fi_cybersecurity-67d29ab1e658.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-03T11:27:01Z"
-},
-{
-"id": "9d062e524e80",
-"sec": "tech",
-"title": "Amazon Ergo نموذج مفتوح الأوزان للبرمجة بسعر يبدأ من دولار واحد",
-"summary": "",
-"link": "https://arabhardware.net/news/amazon-ergo-open-weight-coding-model",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11347155896.6024e9e0-b40f-43be-a000-7403827100c4.jpgmain6b1134715dd50.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T11:27:00Z"
 },
 {
 "id": "c7200689f0c9",
@@ -5796,5 +5796,5 @@
 "k": "2026-12-16T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-09T10:20:43Z"
+"matches_at": "2026-12-09T10:40:51Z"
 }
