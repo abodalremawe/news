@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T11:21:01Z",
+"generated_at": "2026-12-09T11:25:39Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 95
+"n": 96
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "dccbc242b9b5",
+"sec": "world",
+"title": "فيلة وماعز وقوات خاصة.. مطاردة نمر \"آكل للبشر\" في الهند",
+"summary": "استعانت السلطات الهندية بفيلين ضخمين وطائرات مسيرة حرارية وقوات خاصة، في عملية واسعة النطاق لاصطياد نمر بنغالي مفترس فر من حديقة حيوانات في ولاية تاميل نادو، جنوبي البلاد، قبل 4 أيام، بعدما سبق أن قتل رجلين وافترسهما.",
+"link": "https://www.skynewsarabia.com/varieties/1910079-%D9%81%D9%8A%D9%84%D8%A9-%D9%88%D9%85%D8%A7%D8%B9%D8%B2-%D9%88%D9%82%D9%88%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%B7%D8%A7%D8%B1%D8%AF%D8%A9-%D9%86%D9%85%D8%B1-%D8%A2%D9%83%D9%84-%D9%84%D9%84%D8%A8%D8%B4%D8%B1-%D8%A7%D9%84%D9%87%D9%86%D8%AF",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1910076/640/360/1-1910076.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-09T11:24:07Z"
+},
 {
 "id": "7e67ecc2c7c5",
 "sec": "world",
@@ -139,6 +149,16 @@
 "time": "2026-12-09T10:55:30Z"
 },
 {
+"id": "a7f63a97e9ff",
+"sec": "tech",
+"title": "موعد حفل The Game Awards 2026 بتوقيت مصر والخليج | طرق المشاهدة مجانًا",
+"summary": "",
+"link": "https://arabhardware.net/news/the-game-awards-2026-time",
+"image": "https://arabhardware.net/storage/media/2026/12/compose-6K36Hop6.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-09T10:54:51Z"
+},
+{
 "id": "4fd89e794e41",
 "sec": "world",
 "title": "\"اتصالات\" تستعرض مستقبل الذكاء المتصل في \"جيتكس غلوبال 2026\"",
@@ -147,6 +167,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1910089/640/360/1-1910089.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T10:48:31Z"
+},
+{
+"id": "fa0f3570250b",
+"sec": "ai",
+"title": "GITEX 2026: روبوتات PrimeBOT تتوسع داخل السوق الإماراتية",
+"summary": "",
+"link": "https://arabhardware.net/news/primebot-robots-uae-gitex-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/89057-JdQkRvqe.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-09T10:47:11Z"
 },
 {
 "id": "d132ac505fba",
@@ -437,16 +467,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1910023/640/360/1-1910023.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T08:20:41Z"
-},
-{
-"id": "8623eafa559b",
-"sec": "world",
-"title": "مايكروسوفت: أنظمة الذكاء الاصطناعي بدأت بالتواصل بلغة خاصة",
-"summary": "أصدرت مايكروسوفت بيانًا عاجلًا بشأن السلامة، أوضحت فيه أن أنظمة الذكاء الاصطناعي بدأت بالتواصل فيما بينها بلغة خاصة بها لا يفهمها البشر.",
-"link": "https://www.skynewsarabia.com/technology/1910026-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%AF%D8%A3%D8%AA-%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A8%D9%84%D8%BA%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2024/01/02/1681967/640/360/1-1681967.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-09T08:15:46Z"
 },
 {
 "id": "e3aa906f987d",
@@ -1267,16 +1287,6 @@
 "image": "https://final.arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T19:24:17Z"
-},
-{
-"id": "3edae0486228",
-"sec": "tech",
-"title": "\"Mini PC\" بمواصفات واعدة.. مراجعة GEEKOM A5 2027",
-"summary": "",
-"link": "https://arabhardware.net/reviews/geekom-a5-2027-review",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b117ea15a707.copy-of-dsc02431.jpgmain6b117ea16bf44.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T19:24:00Z"
 },
 {
 "id": "5208fb421ac8",
