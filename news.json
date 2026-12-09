@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T07:31:11Z",
+"generated_at": "2026-12-09T07:35:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 99
+"n": 98
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "b0f4cade85fa",
+"sec": "world",
+"title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
+"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، بينما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
+"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/82d6/live/f28c9d80-f39e-11f1-881e-979425a3c2ba.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-09T07:33:39Z"
+},
+{
+"id": "8160da2dabad",
+"sec": "world",
+"title": "العراق يسعى إلى إغلاق آخر 18 مخيما للنازحين في 2027",
+"summary": "بعد مرور أكثر من عقد على موجات النزوح الكبرى التي طالت ملايين العراقيين عقب اجتياح تنظيم \"داعش\" الإرهابي ثلث مساحة البلاد في منتصف عام 2014، تدخل الحكومة العراقية منعطفا حاسما في محاولة لإغلاق أحد أعقد الملفات الإنسانية ",
+"link": "https://www.skynewsarabia.com/middle-east/1910007-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B3%D8%B9%D9%89-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A2%D8%AE%D8%B1-18-%D9%85%D8%AE%D9%8A%D9%85%D8%A7-%D9%84%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-2027",
+"image": "https://images.skynewsarabia.com/images/v1/2022/12/12/1579884/640/360/1-1579884.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-09T07:31:21Z"
+},
 {
 "id": "9e6a0e33e9ec",
 "sec": "world",
@@ -167,16 +187,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1909961/640/360/1-1909961.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T06:19:20Z"
-},
-{
-"id": "b0f4cade85fa",
-"sec": "world",
-"title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
-"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، بينما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
-"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/82d6/live/f28c9d80-f39e-11f1-881e-979425a3c2ba.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-09T06:11:12Z"
 },
 {
 "id": "a44fdbd8cf2b",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/03/dubai-market-2-03-1772447526.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-09T03:30:37Z"
-},
-{
-"id": "2467db463363",
-"sec": "world",
-"title": "كثرة المعارف لا تعني عمق العلاقات.. كيف تكتشف أنك \"صديق عائم\"؟",
-"summary": "كثرة الأصدقاء لا تعني بالضرورة وجود علاقات عميقة؛ فقد يجد الإنسان نفسه محاطا بالجميع لكنه لا يشعر بأنه الأقرب إلى أحد أو أنه ينتمي إلى دائرة بعينها.",
-"link": "https://www.aljazeera.net/lifestyle/2026/12/9/%d9%83%d8%ab%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d9%81-%d9%84%d8%a7-%d8%aa%d8%b9%d9%86%d9%8a-%d8%b9%d9%85%d9%82-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa-%d9%83%d9%8a%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/AdobeStock_277307368-1795113377.jpeg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-09T03:24:53Z"
 },
 {
 "id": "9dd48e116c98",
