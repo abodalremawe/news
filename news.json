@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T04:00:52Z",
+"generated_at": "2026-12-09T04:11:05Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b0f4cade85fa",
+"sec": "world",
+"title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
+"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، فيما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
+"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3cd8/live/bc993870-f374-11f1-b2b9-d3a921f59f4a.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-09T04:08:24Z"
+},
 {
 "id": "2cda4259c547",
 "sec": "world",
@@ -79,16 +89,6 @@
 "time": "2026-12-09T02:41:08Z"
 },
 {
-"id": "b0f4cade85fa",
-"sec": "world",
-"title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
-"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، فيما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
-"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3cd8/live/bc993870-f374-11f1-b2b9-d3a921f59f4a.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-09T02:10:24Z"
-},
-{
 "id": "619d8d5220e8",
 "sec": "world",
 "title": "لبنان: احتجاجات أنصار حزب الله تتواصل لليلة الثامنة ودعوات لتوسيع التحركات الأربعاء",
@@ -127,6 +127,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/01/1908192/640/360/1-1908192.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T01:12:56Z"
+},
+{
+"id": "4b774b7e7604",
+"sec": "world",
+"title": "أفغانستان تقصف بلوشستان ردا على غارة باكستانية في نيمروز",
+"summary": "ردا على قصف باكستاني لولاية نيمروز، قالت كابل إنها شنت غارات على بلوشستان أوقعت 24 قتيلا وجريحا من الجيش والاستخبارات الباكستانية، في أحدث فصول تصعيد حدودي مستمر منذ شهور.",
+"link": "https://www.aljazeera.net/news/2026/12/9/%d8%a3%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%82%d8%b5%d9%81-%d8%a8%d9%84%d9%88%d8%b4%d8%b3%d8%aa%d8%a7%d9%86-%d8%b1%d8%af%d8%a7-%d8%b9%d9%84%d9%89-%d8%ba%d8%a7%d8%b1%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b18cc0c2f92-1796787212.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-09T00:50:39Z"
 },
 {
 "id": "de22fd4515e0",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b187a462699b-1796766278.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-08T19:37:59Z"
-},
-{
-"id": "62fccb66b289",
-"sec": "world",
-"title": "حزب الله يصعد ضد الحكومة ويعلنها \"معركة وجود\"",
-"summary": "",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D9%8A%D8%B9%D9%84%D9%86%D9%87%D8%A7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%88%D8%AC%D9%88%D8%AF",
-"image": "https://s.france24.com/media/display/923ef138-f33c-11f1-be41-bb901a9e300d/w:1024/p:16x9/AR-20261208-181837-182903-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-08T19:34:08Z"
 },
 {
 "id": "9064167f45b5",
