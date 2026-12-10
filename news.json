@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T15:55:41Z",
+"generated_at": "2026-12-10T16:00:59Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -117,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v3/2025/01/12/1768322/95/53/1-1768322.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-10T14:13:43Z"
+},
+{
+"id": "a18ada5437ee",
+"sec": "tech",
+"title": "مفاجأة| تسريب عرض دعائي للعبة Knights of the Old Republic",
+"summary": "",
+"link": "https://arabhardware.net/news/knights-of-the-old-republic-trailer-leak",
+"image": "https://arabhardware.net/storage/media/2026/12/st2-7WWjXIf4.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-10T14:12:17Z"
 },
 {
 "id": "521384df0628",
@@ -227,26 +237,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2022/04/09/1513166/640/360/1-1513166.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-10T12:39:52Z"
-},
-{
-"id": "97ce29b61565",
-"sec": "world",
-"title": "الذكاء الاصطناعي ووهم الهيمنة.. هل يصنع الإنسان أدوات هزيمته؟",
-"summary": "بين سباق واشنطن وبكين نحو التفوق في الذكاء الاصطناعي، وتحذيرات من هشاشة ضوابطه والارتهان له، تتساءل تحليلات أمريكية إن كانت التكنولوجيا التي يراهن عليها لصناعة القوة قد تصبح سببا في إضعافها.",
-"link": "https://www.aljazeera.net/politics/2026/12/10/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88%d9%88%d9%87%d9%85-%d8%a7%d9%84%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d9%87%d9%84-%d9%8a%d8%b5%d9%86%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b1a9c826a79-1796906114.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-10T12:36:39Z"
-},
-{
-"id": "5659d0b89622",
-"sec": "world",
-"title": "حرب السرديات في أفريقيا.. حين يعيد الذكاء الاصطناعي تشكيل الحقيقة",
-"summary": "حذر باحثون في مؤتمر بالدوحة من تصاعد حروب السرديات في أفريقيا عبر الذكاء الاصطناعي، وتهديداتها للذاكرة والهوية الأفريقية، مؤكدين أهمية استعادة التراث المعرفي وتعزيز قدرة القارة على صياغة مستقبلها.",
-"link": "https://www.aljazeera.net/news/2026/12/10/%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b3%d8%b1%d8%af%d9%8a%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d8%ad%d9%8a%d9%86-%d9%8a%d8%b9%d9%8a%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/forum-1-1796913941.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-10T12:35:19Z"
 },
 {
 "id": "ac7839ba169c",
@@ -499,6 +489,16 @@
 "time": "2026-12-10T11:13:21Z"
 },
 {
+"id": "33f137449eb4",
+"sec": "world",
+"title": "ثروة ترامب تهوي إلى أدنى مستوياتها منذ بداية العام",
+"summary": "تراجعت ثروة الرئيس الأميركي دونالد ترامب إلى أدنى مستوياتها هذا العام، إثر موجة بيع في سوق العملات المشفرة وانخفاض قيمة استثماراته.",
+"link": "https://www.skynewsarabia.com/world/1910363-%D8%AB%D8%B1%D9%88%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%87%D9%88%D9%8A-%D8%A3%D8%AF%D9%86%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87%D8%A7-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/10/1910361/640/360/1-1910361.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-10T11:08:34Z"
+},
+{
 "id": "c10a7c56b4b6",
 "sec": "tech",
 "title": "أفضل هواتف الفئة الرائدة في 2026 ودليلك للاختيار حسب احتياجك",
@@ -507,6 +507,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/89366-jQKVekJY.png",
 "source": "عرب هاردوير",
 "time": "2026-12-10T11:03:00Z"
+},
+{
+"id": "525357c7a63b",
+"sec": "world",
+"title": "النيران التهمت سيارته بالكامل.. نجاة لاعب منتخب مصر من حادث مروع",
+"summary": "نجاة لاعب منتخب مصر من حادث حريق مروع في القليوبية، بعدما التهمت النيران سيارته بالكامل أثناء سيرها، دون وقوع إصابات بشرية أو خسائر في الأرواح.",
+"link": "https://www.aljazeera.net/sport/2026/12/10/%d8%ad%d8%b1%d9%8a%d9%82-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a9-%d9%85%d9%87%d9%86%d8%af-%d9%84%d8%a7%d8%b4%d9%8a%d9%86-%d8%a8%d9%8a%d8%b1%d8%a7%d9%85%d9%8a%d8%af%d8%b2?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/lasin-1796911230.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-10T11:01:39Z"
 },
 {
 "id": "be2a007529d5",
@@ -1387,16 +1397,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_realistic_3d_cg_like_editorial_illustration_a_m-6fa277d27eb9.png",
 "source": "البوابة التقنية",
 "time": "2026-12-04T00:06:00Z"
-},
-{
-"id": "6f3d43163f1c",
-"sec": "tech",
-"title": "إطلاق هاتف nubia S3 الاقتصادي بمزايا لمتابعة الأطفال وتنبيهات للاحتيال",
-"summary": "",
-"link": "https://arabhardware.net/post-55300",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b11c794d6fd2.171fa99d-0e3f-4b19-a0f5-d4577b4a38b9.pngmain6b11c794e4015.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T21:55:51Z"
 },
 {
 "id": "5208fb421ac8",
@@ -3015,7 +3015,7 @@
 "al": "188",
 "hs": "",
 "as": "",
-"s": "استراحة",
+"s": "مباشر",
 "st": "",
 "ch": null,
 "k": "2026-12-10T14:45:00Z"
@@ -3030,7 +3030,7 @@
 "al": "14234",
 "hs": "",
 "as": "",
-"s": "الشوط الاول",
+"s": "استراحة",
 "st": "",
 "ch": null,
 "k": "2026-12-10T15:00:00Z"
@@ -6666,5 +6666,5 @@
 "k": "2026-12-17T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-10T15:40:52Z"
+"matches_at": "2026-12-10T16:00:59Z"
 }
