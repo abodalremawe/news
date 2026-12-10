@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T14:30:55Z",
+"generated_at": "2026-12-10T14:35:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -349,16 +349,6 @@
 "time": "2026-12-10T11:15:57Z"
 },
 {
-"id": "e5f34e64bc02",
-"sec": "world",
-"title": "القامشلي يترقب الافتتاح.. هكذا تبدو خريطة نهوض المطارات السورية",
-"summary": "هيئة الطيران المدني السوري تعلن جاهزية مطار القامشلي بنسبة 95 في المئة تمهيدا لافتتاحه خلال أسبوعين، بالتوازي مع مشاريع تطوير وتوسعة تشمل 6 مطارات في سوريا.",
-"link": "https://www.aljazeera.net/news/2026/12/10/%d8%a7%d9%84%d9%82%d8%a7%d9%85%d8%b4%d9%84%d9%8a-%d9%8a%d8%aa%d8%b1%d9%82%d8%a8-%d8%a7%d9%84%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d8%a8%d8%af%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/HZG-MvFWoAAemLV-1796904210.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-10T11:13:21Z"
-},
-{
 "id": "981a40c412c4",
 "sec": "world",
 "title": "ليبيا.. تحديات التمويل وإعادة التأهيل تعرقل خطط زيادة إنتاج النفط",
@@ -527,6 +517,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796906066.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-10T10:48:31Z"
+},
+{
+"id": "fea2b01a1587",
+"sec": "world",
+"title": "إيمري وأستون فيلا.. قصة صعود من القاع إلى المجد الأوروبي",
+"summary": "رحلة بدأها أستون فيلا مع المدرب الإسباني أوناي إيمري وسط الشكوك وانتهت بتحول استثنائي جعل النادي الإنجليزي يستعيد مكانته بين كبار الكرة الأوروبية.",
+"link": "https://www.aljazeera.net/sport/2026/12/10/%d8%a3%d9%88%d9%86%d8%a7%d9%8a-%d8%a5%d9%8a%d9%85%d8%b1%d9%8a-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b1a9bb369-1796905907.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-10T10:47:29Z"
 },
 {
 "id": "7ebef9c7e968",
