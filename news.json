@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T19:35:45Z",
+"generated_at": "2026-12-10T19:41:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "16b35aa20916",
+"sec": "world",
+"title": "سلام يدافع عن إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي بعد تأجيل جلسة الحكومة",
+"summary": "رئيس الحكومة اللبنانية نواف سلام، يدافع في كلمة وجّهها إلى اللبنانيين، عن إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، مؤكداً تمسّك حكومته بحصر قرار الحرب والسلم بيد الدولة. ويعلن إرجاء جلسة مجلس الوزراء إلى الأسبوع ",
+"link": "https://www.bbc.com/arabic/articles/cqp86r52dw38o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/39d9/live/e2939a80-f4b8-11f1-8195-9b194497d3ab.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-10T19:40:07Z"
+},
 {
 "id": "4b27019ddb71",
 "sec": "world",
@@ -117,16 +127,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/b782/live/c2204310-ecc6-11f1-99a1-253766e7ad8b.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-10T17:23:50Z"
-},
-{
-"id": "16b35aa20916",
-"sec": "world",
-"title": "لبنان يؤجّل جلسة الحكومة بعد قطع طرق في بيروت خلال احتجاجات لمناصري حزب الله",
-"summary": "أرجأ رئيس الحكومة اللبنانية نواف سلام جلسة مجلس الوزراء بعدما حال قطع طرق في بيروت دون وصول عدد من الوزراء إلى السراي الحكومي.",
-"link": "https://www.bbc.com/arabic/articles/cqp86r52dw38o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/39d9/live/e2939a80-f4b8-11f1-8195-9b194497d3ab.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-10T17:12:43Z"
 },
 {
 "id": "1951226e3b12",
