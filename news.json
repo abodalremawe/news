@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T18:30:53Z",
+"generated_at": "2026-12-10T18:35:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "75aad8bc482a",
+"sec": "world",
+"title": "في خطوة غير مسبوقة.. بريطانيا تعلق تأشيرات الزيارة لمواطني إريتريا",
+"summary": "بريطانيا توقف إصدار تأشيرات دخول المواطنين الإرتريين إلى أراضيها بعد خلاف دبلوماسي حول إعادة المهاجرين.",
+"link": "https://www.bbc.com/arabic/articles/cmqlq1ev7v9xo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a643/live/33a97b90-f4b1-11f1-9c42-6d6f284401b6.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-10T18:30:27Z"
+},
 {
 "id": "d7f3d3b0fd0d",
 "sec": "world",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796922029.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-10T14:14:01Z"
-},
-{
-"id": "71c9cab2d55b",
-"sec": "world",
-"title": "دقلو: حققنا في انتهاكات الفاشر ونتسلح من مخازن الجيش",
-"summary": "اكد قائد قوات الدعم السريع في السودان، محمد حمدان دقلو، أن قواته اجرت التحقيقات اللازمة في الانتهاكات التي جرت بمدينة الفاشر عاصمة إقليم دارفور خلال الأيام التي سبقت سيطرت قواته على المدينة في أكتوبر 2025.",
-"link": "https://www.skynewsarabia.com/middle-east/1910423-%D8%AF%D9%82%D9%84%D9%88-%D8%AD%D9%82%D9%82%D9%86%D8%A7-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%B4%D8%B1-%D9%88%D9%86%D8%AA%D8%B3%D9%84%D8%AD-%D9%85%D8%AE%D8%A7%D8%B2%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4",
-"image": "https://images.skynewsarabia.com/images/v3/2025/01/12/1768322/95/53/1-1768322.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-10T14:13:43Z"
 },
 {
 "id": "a18ada5437ee",
