@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T08:33:40Z",
+"generated_at": "2026-12-10T08:35:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -299,26 +299,6 @@
 "time": "2026-12-10T05:20:48Z"
 },
 {
-"id": "a804627e4483",
-"sec": "world",
-"title": "قضية متفجرات ضهر البيدر تضع لبنان أمام اختبار صعب",
-"summary": "مع قرار الحكومة اللبنانية إحالة أزمة متفجرات ضهر البيدر إلى المجلس العدلي، انتقلت القضية من التحقيق في شحنة متفجرات إلى مواجهة سياسية أوسع بشأن سلطة الدولة وحدود نفوذ حزب الله.",
-"link": "https://www.aljazeera.net/video/2026/12/10/%d9%82%d8%b6%d9%8a%d8%a9-%d9%85%d8%aa%d9%81%d8%ac%d8%b1%d8%a7%d8%aa-%d8%b6%d9%87%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%af%d8%b1-%d8%aa%d8%b6%d8%b9-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d8%a3%d9%85%d8%a7%d9%85?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1796883413.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-10T05:18:34Z"
-},
-{
-"id": "668cafef1d00",
-"sec": "world",
-"title": "بعد 11 عاما.. لوران بلان يكشف ما همس به رونالدو في أذنه",
-"summary": "لقطة أثارت التكهنات لأكثر من عقد تعود إلى الواجهة، بعدما قرر المدرب الفرنسي لوران بلان كشف ما دار في ذلك اللقاء القصير جدا مع النجم كريستيانو رونالدو.",
-"link": "https://www.aljazeera.net/sport/2026/12/10/%d9%84%d9%88%d8%b1%d8%a7%d9%86-%d8%a8%d9%84%d8%a7%d9%86-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d9%8a%d8%a7%d9%86%d9%88-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d8%ad%d8%af%d9%8a%d8%ab?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1mslindmlsind-1796888126.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-10T05:17:03Z"
-},
-{
 "id": "bf24b5e048e2",
 "sec": "ai",
 "title": "درباس: نستعد لطرح جدار حماية للنماذج اللغوية الكبيرة مطلع 2027",
@@ -327,16 +307,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/2026-12-10_kaspersky-darbas-gitex_youtube-cover.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-10T05:15:02Z"
-},
-{
-"id": "d484997f242e",
-"sec": "world",
-"title": "من المنسف إلى البقوليات.. لماذا يقاطع الأردنيون الدجاج؟",
-"summary": "يقاطع أردنيون ومتاجر الدجاجَ بعد قفزة أسعاره، مستبدلين به البقوليات، بينما يعزو المربون الغلاء إلى تراجع الإنتاج والنفوق، وتلوّح الحكومة بسقوف سعرية لحماية المستهلك وضمان استدامة السوق.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/10/%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%81-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%a8%d9%82%d9%88%d9%84%d9%8a%d8%a7%d8%aa-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d9%82%d8%a7%d8%b7%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/2djaj-1796803648.jpeg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-10T05:13:22Z"
 },
 {
 "id": "2dcfc013ea29",
@@ -467,6 +437,36 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/232435-4-1794462398.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-10T04:13:32Z"
+},
+{
+"id": "0e320e80c7a7",
+"sec": "world",
+"title": "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما",
+"summary": "تطالب عائلتا مراهقين بزيادة الوعي حول ما قد يواجهه الشباب في حال تعاملوا مع الذكاء الاصطناعي باعتباره صديقاً.",
+"link": "https://www.bbc.com/arabic/articles/c9x2e13z34k7o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/8b23/live/1e00c280-f3c1-11f1-a094-5fdc692f3e33.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-10T04:11:24Z"
+},
+{
+"id": "1baf3a90af4e",
+"sec": "world",
+"title": "اتفاقية مناهضة التعذيب.. الإطار الأممي لحماية كرامة الإنسان",
+"summary": "معاهدة دولية تهدف لوضع إطار قانوني دولي ملزم لمكافحة التعذيب والمعاملة المهينة غير الإنسانية، وإلزام الدول الأطراف باتخاذ تدابير فعالة لمنعه، والتحقيق في ممارسته، ومحاسبة المسؤولين عنه.",
+"link": "https://www.aljazeera.net/encyclopedia/2026/12/10/%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d9%85%d9%86%d8%a7%d9%87%d8%b6%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d8%b0%d9%8a%d8%a8-%d8%a7%d9%84%d8%a5%d8%b7%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d9%85%d9%85%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/02/getty_699805af59-1771570607.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-10T04:07:59Z"
+},
+{
+"id": "7b70328c6abe",
+"sec": "world",
+"title": "نادٍ إنجليزي يراقب المغربي بلال الخنوس تمهيدا لضمه من شتوتغارت",
+"summary": "تحركات إنجليزية في مدرجات شتوتغارت تضع نجم المغرب بلال الخنوس تحت المجهر، في ظل تألقه اللافت وتزايد الاهتمام بخدماته.",
+"link": "https://www.aljazeera.net/sport/2026/12/10/%d8%a8%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%ae%d9%86%d9%88%d8%b3-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%86%d9%8a%d9%88%d9%83%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b1a47ff9198-1796884479.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-10T04:00:05Z"
 },
 {
 "id": "0c9821f5319b",
