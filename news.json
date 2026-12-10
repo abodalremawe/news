@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T13:10:42Z",
+"generated_at": "2026-12-10T13:15:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "ff9dc6939e9a",
+"sec": "world",
+"title": "التوأم: نسخة واحدة أم شخصيتان مختلفتان؟",
+"summary": "هل يعني الانسجام بين التوأم أن تتشابه رغباتهم وطموحاتهم؟ وماذا يحدث لعلاقتهم حين يختار كل منهم مسارا مختلفا في الحياة؟ هذا هو ما نحاول فهمه في حلقة بي بي سي إكسترا هذا الأسبوع.",
+"link": "https://www.bbc.com/arabic/watch/cxj05g91ezndo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/729f/live/1c2e9880-f49b-11f1-a11e-7d1d67700488.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-10T13:12:45Z"
+},
 {
 "id": "e8d80a6e0af6",
 "sec": "world",
@@ -537,16 +547,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/expand-north-star-2026-ai-business-1200x675-5364f13d5ee5.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-10T09:19:30Z"
-},
-{
-"id": "7fe0581a0569",
-"sec": "world",
-"title": "إيقاف برنامج رياضي جزائري بسبب تصريحات \"عنصرية\"",
-"summary": "قرار حازم من سلطة ضبط السمعي البصري في الجزائر بحق برنامج رياضي بعد تصريحات لأحد ضيوفه أثارت جدلا خلال مناقشة تداعيات مباراة اتحاد العاصمة في موزمبيق.",
-"link": "https://www.aljazeera.net/sport/2026/12/10/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%aa%d9%88%d9%82%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a-%d8%b9%d9%86%d8%b5%d8%b1%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/6sh48s4ysh-1796898818.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-10T09:19:14Z"
 },
 {
 "id": "ac7feefae6c1",
@@ -2985,7 +2985,7 @@
 "al": "428",
 "hs": "",
 "as": "",
-"s": "بعد قليل",
+"s": "الشوط الاول",
 "st": "",
 "ch": null,
 "k": "2026-12-10T13:00:00Z"
@@ -6636,5 +6636,5 @@
 "k": "2026-12-17T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-10T12:55:57Z"
+"matches_at": "2026-12-10T13:15:44Z"
 }
