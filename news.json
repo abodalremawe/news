@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T06:35:44Z",
+"generated_at": "2026-12-10T06:40:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "82d9a9c205e1",
+"sec": "world",
+"title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض",
+"summary": "أفادت وكالة الأنباء \"سبأ\" التابعة للحوثيين بشنّ السعودية غارات على العاصمة اليمنية صنعاء التي يسيطر عليها الحوثيون ومدينة الحديدة الساحلية، بالإضافة إلى محافظتي تعز وذمار",
+"link": "https://www.bbc.com/arabic/articles/cm9q827yq25go?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/729b/live/a66b53a0-f462-11f1-bb58-1d779548f79d.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-10T06:35:27Z"
+},
 {
 "id": "276a840c489f",
 "sec": "world",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2018/04/56944d31-527c-4a87-8755-269d092c6fbc.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-09T22:58:04Z"
-},
-{
-"id": "b0f4cade85fa",
-"sec": "world",
-"title": "الحوثيون يتبنّون استهداف برج المملكة في الرياض، وارتفاع حصيلة قتلى غارة على صنعاء إلى 12",
-"summary": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، بينما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية",
-"link": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/82d6/live/f28c9d80-f39e-11f1-881e-979425a3c2ba.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-09T22:51:04Z"
 },
 {
 "id": "67fca1819138",
