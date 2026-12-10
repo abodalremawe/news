@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T17:55:59Z",
+"generated_at": "2026-12-10T18:01:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -107,6 +107,16 @@
 "image": "https://s.france24.com/media/display/0aff539a-f4b6-11f1-be99-79671445f994/w:1024/p:16x9/Miniature-netanyahu.jpg",
 "source": "فرانس 24",
 "time": "2026-12-10T16:30:46Z"
+},
+{
+"id": "90e8e5849254",
+"sec": "tech",
+"title": "Anker SOLIX تستعرض حلول الطاقة المنزلية والمحمولة في GITEX 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/anker-solix-gitex-energy-solutions",
+"image": "https://arabhardware.net/storage/media/2026/12/89444-9kERHgWu.png",
+"source": "عرب هاردوير",
+"time": "2026-12-10T16:27:56Z"
 },
 {
 "id": "89d48f34cc4c",
@@ -1327,16 +1337,6 @@
 "image": "https://s.france24.com/media/display/05beb892-ef4f-11f1-80f9-bb901a9e300d/w:1024/p:16x9/6223cc5eb12b87440ef8bf445189130e35aad70e.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-04T09:07:01Z"
-},
-{
-"id": "32a94f273aa6",
-"sec": "tech",
-"title": "وارن تعتزم بدء إجراءات إحالة جنسن هوانغ إلى وزارة العدل الأمريكية",
-"summary": "قالت السيناتورة إليزابيث وارن إنها ستبدأ مع أعضاء لجنة المصارف في مجلس الشيوخ بحث إحالة جنسن هوانغ إلى وزارة العدل، متهمةً إياه بالكذب على الكونغرس، فيما تمسّك رئيس إنفيديا بصدق إفاداته. نُشر المقال وارن تعتزم بدء إجراءا",
-"link": "https://aitnews.com/2026/12/04/%d8%a5%d8%ad%d8%a7%d9%84%d8%a9-%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%af%d9%84/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/Senate-Showdown-Over-Tech-Accountability-1130x636.png",
-"source": "البوابة التقنية",
-"time": "2026-12-04T04:10:43Z"
 },
 {
 "id": "4b10a26d1992",
