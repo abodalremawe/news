@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T10:25:55Z",
+"generated_at": "2026-12-11T10:30:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 87
+"n": 86
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "aed8764d413b",
+"sec": "world",
+"title": "حكومة إسرائيلية جديدة بقيادة آيزنكوت.. قطيعة مع عهد نتنياهو؟",
+"summary": "​نتوقف في حلقة اليوم في صدى المشرق عند التغيير في الحكومة الإسرائيلية وهل يمثل ‌تحولا في المشهد السياسي الإسرائيلي الذي هيمن عليه نتنياهو لعقود، في وقت يواجه فيه نزاعات حول الصراعات الخارجية وعنف المستوطنين في الضفة الغر",
+"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B5%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82/20261211-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%82%D8%B7%D9%8A%D8%B9%D8%A9-%D9%85%D8%B9-%D8%B9%D9%87%D8%AF-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+"image": "https://s.france24.com/media/display/cdf98cf4-f54b-11f1-ada7-79671445f994/w:1024/p:16x9/capture-405fe34d.jpg",
+"source": "فرانس 24",
+"time": "2026-12-11T10:16:34Z"
+},
+{
+"id": "cb59732eb1b6",
+"sec": "world",
+"title": "ترامب يهنئ آيزنكوت لتوليه رئاسة الحكومة الإسرائيلية وإيران تشيد برحيل \"جزار غزة\"",
+"summary": "قال مسؤول أمريكي إن ترامب هنّأ الخميس رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، بعد ‌حصوله على موافقة الكنيست لتشكيل الحكومة، فيما قال موقع أكسيوس إن ترامب دعا آيزنكوت لزيارة البيت الأبيض. وفي إيران، أشاد أمين المجلس ",
+"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86",
+"image": "https://s.france24.com/media/display/eb48524c-f53f-11f1-9793-f11af202405b/w:1024/p:16x9/AP26344590479885.jpg",
+"source": "فرانس 24",
+"time": "2026-12-11T10:15:29Z"
+},
 {
 "id": "098b556e802c",
 "sec": "world",
@@ -119,6 +139,16 @@
 "time": "2026-12-11T09:26:21Z"
 },
 {
+"id": "03e123341f58",
+"sec": "tech",
+"title": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/back-4-blood-2-announced",
+"image": "https://arabhardware.net/storage/media/2026/12/89655-LBS9S52R.png",
+"source": "عرب هاردوير",
+"time": "2026-12-11T09:20:50Z"
+},
+{
 "id": "e129a1f0bf50",
 "sec": "world",
 "title": "بعد عامين من سقوط الأسد. ماذا تغير؟",
@@ -137,6 +167,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/01/1908202/640/360/1-1908202.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T09:07:58Z"
+},
+{
+"id": "fe46752ae35a",
+"sec": "tech",
+"title": "إطلاق هاتف Xiaomi 18 رسميًا ببطارية ضخمة وكاميرتين بدقة 200 ميجابكسل",
+"summary": "",
+"link": "https://arabhardware.net/news/xiaomi-18-launch-battery-cameras",
+"image": "https://arabhardware.net/storage/media/2026/12/89642-RpjeIz1Y.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-11T08:52:43Z"
 },
 {
 "id": "80d0a8f675f1",
@@ -277,46 +317,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2022/04/02/1511700/640/360/1-1511700.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T07:16:09Z"
-},
-{
-"id": "6fa1ebb8640c",
-"sec": "world",
-"title": "سوريا.. الاحتلال يحتجز 3 أشخاص خلال توغل بري في ريف درعا",
-"summary": "نفذت قوات الاحتلال الإسرائيلي عملية توغل بري في قرية عابدين بريف درعا، واحتجزت 3 أشخاص بعد حملة تفتيش، تزامنا مع تحليق مكثف لطائرات مروحية واستطلاع في المنطقة.",
-"link": "https://www.aljazeera.net/news/2026/12/11/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%8a%d8%ad%d8%aa%d8%ac%d8%b2-3-%d8%a3%d8%b4%d8%ae%d8%a7%d8%b5-%d8%ae%d9%84%d8%a7%d9%84-%d8%aa%d9%88%d8%ba%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/06/5646-1782682754.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-11T07:14:12Z"
-},
-{
-"id": "c67dfc415926",
-"sec": "world",
-"title": "بعد حرمانه من مونديال 2026.. احتفاء كبير بأول ظهور للحكم الصومالي عرتن بدوري المؤتمر الأوروبي",
-"summary": "الحكم الصومالي عمر عرتن يدشن التاريخ مرة أخرى من خلال ظهوره لأول مرة في مباريات دوري المؤتمر الأوروبي ليصنع حدثا فريدا من نوعه.",
-"link": "https://www.aljazeera.net/sport/2026/12/11/%d8%a8%d8%b9%d8%af-%d8%ad%d8%b1%d9%85%d8%a7%d9%86%d9%87-%d9%85%d9%86-%d9%85%d9%88%d9%86%d8%af%d9%8a%d8%a7%d9%84-2026-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d8%a1-%d9%83%d8%a8%d9%8a%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1bb77251c4d-1796978546.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-11T07:11:39Z"
-},
-{
-"id": "78dd2c5709d7",
-"sec": "world",
-"title": "الغارديان: الشرطة البريطانية تراقب مساجد ضمن برنامج متهم بتأجيج الإسلاموفوبيا",
-"summary": "كشفت الغارديان عن مراقبة الشرطة البريطانية مساجد وجمعيات خيرية ضمن برنامج لمكافحة الإرهاب متهم بتأجيج الإسلاموفوبيا، وسط تهديدات حقوقية بملاحقة السلطات قضائيا بتهمة انتهاك حقوق الإنسان.",
-"link": "https://www.aljazeera.net/politics/2026/12/11/%d8%a7%d9%84%d8%ba%d8%a7%d8%b1%d8%af%d9%8a%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/44-1790355097.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-11T07:07:27Z"
-},
-{
-"id": "50af78f21db5",
-"sec": "world",
-"title": "بدء انتقال السلطة في إسرائيل ونتنياهو يحشد أنصاره ضد حكومة آيزنكوت",
-"summary": "دعا رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو أنصاره إلى التظاهر ضد حكومة خلفه غادي آيزنكوت، بالتزامن مع بدء مراسم التسليم والتسلم بين وزراء الحكومتين، وسط خلاف بشأن تسليم حقيبة الدفاع.",
-"link": "https://www.aljazeera.net/news/2026/12/11/%d8%a8%d8%af%d8%a1-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d8%a9-%d9%81%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%88%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/AFP-9981-1792007414.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-11T07:07:20Z"
 },
 {
 "id": "db3f65da6e32",
@@ -467,6 +467,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/11/13/1904454/640/360/1-1904454.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T05:52:29Z"
+},
+{
+"id": "3cc47fa09cca",
+"sec": "world",
+"title": "مباشر: إغلاق عام جديد في إيران بسبب أزمة الطاقة وانفجارات في ناقلتي نفط بمضيق هرمز",
+"summary": "أعلنت إيران أن السبت، أول أيام أسبوع العمل في البلاد، سيكون عطلة رسمية، ممددة بذلك فترة التعطيل بهدف توفير الوقود و\"الحد من تفشي الإنفلونزا\". وفي مضيق هرمز، قال التلفزيون الرسمي الإيراني الجمعة نقلا عن ‌بحرية الحرس ‌الثو",
+"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A2%D8%AE%D8%B1-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9",
+"image": "https://s.france24.com/media/display/2b7f6bf4-f54d-11f1-a373-79671445f994/w:1024/p:16x9/AP26329632297500.jpg",
+"source": "فرانس 24",
+"time": "2026-12-11T05:50:36Z"
+},
+{
+"id": "2fa8f6c09097",
+"sec": "world",
+"title": "\"كنت في قطر\".. نجم ريال مدريد السابق ينفي تورطه في حادث خطير بإسبانيا",
+"summary": "قضية أثارت جدلا في إسبانيا وضعت أحد نجوم ريال مدريد السابقين تحت الأضواء، ودفعته إلى إصدار بيان رسمي للرد على ما تردد بشأنه.",
+"link": "https://www.aljazeera.net/sport/2026/12/11/%d8%ae%d9%88%d8%b3%d9%8a%d9%84%d9%88-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af-%d9%82%d8%b7%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%84%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b1bb3ca3a-1796977610.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-11T05:45:40Z"
 },
 {
 "id": "f8a26c49ba83",
@@ -1119,16 +1139,6 @@
 "time": "2026-12-08T09:18:34Z"
 },
 {
-"id": "1836f05b870e",
-"sec": "tech",
-"title": "هواوي تقدم سماعات HUAWEI FreeBuds Neo بتصميم عصري وقدرات فائقة",
-"summary": "",
-"link": "https://arabhardware.net/news/huawei-freebuds-neo-features",
-"image": "https://arabhardware.net/storage/media/2026/12/h2-p21RkVFk.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-08T09:13:12Z"
-},
-{
 "id": "016410368228",
 "sec": "ai",
 "title": "آبل تدرس تطوير متجر App Store لوكلاء الذكاء الاصطناعي على iPhone",
@@ -1137,16 +1147,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/88717-18oQJHJQ.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-08T08:56:24Z"
-},
-{
-"id": "2862707e2fa3",
-"sec": "tech",
-"title": "Microsoft تحذر: تعريف قديم قد يمنع Windows 11 من الإقلاع",
-"summary": "",
-"link": "https://arabhardware.net/news/windows-11-pxhlpa64-boot-issue",
-"image": "https://arabhardware.net/storage/media/2026/12/88712-MACqBS5o.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-08T07:42:00Z"
 },
 {
 "id": "c7a52bd7de8a",
