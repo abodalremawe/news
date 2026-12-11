@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T01:00:57Z",
+"generated_at": "2026-12-11T01:26:03Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "a8e7e66047bf",
+"sec": "world",
+"title": "حظر مهن على المصريات بالخارج.. عودة الجدل تحت قبة البرلمان",
+"summary": "لم يعد الجدل حول عمل المصريات في الخارج مقتصرا على طبيعة المهن المتاحة أو ظروف الالتحاق بها، بل امتد إلى سؤال أكثر عمقا يتعلق بالحد الفاصل بين حماية المرأة والانتقاص من حقها في العمل.",
+"link": "https://www.skynewsarabia.com/varieties/1910383-%D8%AD%D8%B8%D8%B1-%D9%85%D9%87%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%82%D8%A8%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/10/1910382/640/360/1-1910382.png",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-11T01:23:43Z"
+},
 {
 "id": "938bdeb5935f",
 "sec": "world",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1b1a86-1796938374.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-10T18:33:13Z"
-},
-{
-"id": "75aad8bc482a",
-"sec": "world",
-"title": "في خطوة غير مسبوقة.. بريطانيا تعلق تأشيرات الزيارة لمواطني إريتريا",
-"summary": "بريطانيا توقف إصدار تأشيرات دخول المواطنين الإرتريين إلى أراضيها بعد خلاف دبلوماسي حول إعادة المهاجرين.",
-"link": "https://www.bbc.com/arabic/articles/cmqlq1ev7v9xo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a643/live/33a97b90-f4b1-11f1-9c42-6d6f284401b6.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-10T18:30:27Z"
 },
 {
 "id": "90e8e5849254",
@@ -7026,5 +7026,5 @@
 "k": "2026-12-18T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-11T00:50:45Z"
+"matches_at": "2026-12-11T01:26:03Z"
 }
