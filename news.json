@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T07:25:40Z",
+"generated_at": "2026-12-11T07:30:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -267,6 +267,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/11/1910496/640/360/1-1910496.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T04:25:14Z"
+},
+{
+"id": "761b9b72465c",
+"sec": "world",
+"title": "بالفيديو.. هدف المغربي عدلي يكلفه سنا ويطلق عملية بحث داخل الملعب",
+"summary": "لقطة غير مألوفة شهدتها مواجهة بورنموث وفيكتوريا بلزن ضمن الجولة السادسة من مرحلة الدوري في الدوري الأوروبي، بعدما تحول احتفال النجم المغربي بهدفه إلى مشهد أثار دهشة زملائه والجماهير.",
+"link": "https://www.aljazeera.net/sport/2026/12/11/%d8%a3%d9%85%d9%8a%d9%86-%d8%b9%d8%af%d9%84%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%b3%d9%86-%d9%85%d9%83%d8%b3%d9%88%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1b9741-1796970305.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-11T04:06:20Z"
 },
 {
 "id": "407c9d652b18",
@@ -547,16 +557,6 @@
 "image": "https://s.france24.com/media/display/232618dc-f50b-11f1-b54a-efe0e62d6892/w:1024/p:16x9/AFP-20261210-E23A7G4-v3-HighRes-TopshotPalestinianIsraelConflictGaza.jpg",
 "source": "فرانس 24",
 "time": "2026-12-11T02:33:49Z"
-},
-{
-"id": "711d21487f6d",
-"sec": "world",
-"title": "شهب التوأميات 2026.. فرصة فريدة لمشاهدة \"وميض السماء\"",
-"summary": "تعد شهب التوأميات، أو ما تعرف أيضا باسم \"الجوزائيات\"، من أغزر وأجمل زخات الشهب السنوية في شهر ديسمبر من كل عام.",
-"link": "https://www.skynewsarabia.com/technology/1910243-%D8%B4%D9%87%D8%A8-%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85%D9%8A%D8%A7%D8%AA-2026-%D9%81%D8%B1%D8%B5%D8%A9-%D9%81%D8%B1%D9%8A%D8%AF%D8%A9-%D9%84%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D9%88%D9%85%D9%8A%D8%B6-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%A1",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/10/1910242/640/360/1-1910242.png",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-11T02:31:18Z"
 },
 {
 "id": "1565dda0bb56",
