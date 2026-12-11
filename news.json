@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T02:50:44Z",
+"generated_at": "2026-12-11T02:55:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -247,6 +247,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/10/1910304/640/360/1-1910304.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-10T23:51:00Z"
+},
+{
+"id": "95c211259cb0",
+"sec": "world",
+"title": "الغنوشي يدخل إضرابا رمزيا عن الطعام ليوم واحد",
+"summary": "أعلنت حركة النهضة التونسية -أمس الخميس- أن رئيسها راشد الغنوشي دخل في إضراب رمزي عن الطعام لمدة يوم واحد داخل سجن المرناقية غربي العاصمة تونس، وذلك بمناسبة اليوم العالمي لحقوق الإنسان.",
+"link": "https://www.aljazeera.net/news/2026/12/11/%d8%a7%d9%84%d8%ba%d9%86%d9%88%d8%b4%d9%8a-%d9%8a%d8%af%d8%ae%d9%84-%d8%a5%d8%b6%d8%b1%d8%a7%d8%a8%d8%a7-%d8%b1%d9%85%d8%b2%d9%8a%d8%a7-%d8%b9%d9%86-%d8%a7%d9%84%d8%b7%d8%b9%d8%a7%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/06/ap_6a1f2dd1172bb-1780428241.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-10T23:44:51Z"
 },
 {
 "id": "2910e475ce78",
@@ -497,16 +507,6 @@
 "image": "https://s.france24.com/media/display/bb8c506a-f4c9-11f1-9d94-efe0e62d6892/w:1024/p:16x9/miniature-israel3.jpg",
 "source": "فرانس 24",
 "time": "2026-12-10T19:56:55Z"
-},
-{
-"id": "50487b837e4a",
-"sec": "world",
-"title": "71 هدفا تشعل الدوري الأوروبي.. انتصار عملاقي إيطاليا وسداسية بنفيكا",
-"summary": "شهدت الجولة السادسة من الدوري الأوروبي مهرجانًا تهديفيًا بـ71 هدفًا في 18 مباراة، أبرزها سداسية بنفيكا وخماسية يوفنتوس، إلى جانب سقوط بورنموث أمام فيكتوريا بلزن.",
-"link": "https://www.aljazeera.net/sport/2026/12/11/%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1b27b7-1796941751.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-10T19:54:56Z"
 },
 {
 "id": "7ce9fa2c5805",
