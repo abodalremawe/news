@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T20:25:40Z",
+"generated_at": "2026-12-11T20:31:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -197,6 +197,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/08/03/1884243/640/360/1-1884243.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T17:31:47Z"
+},
+{
+"id": "dfbe755038e6",
+"sec": "world",
+"title": "أياكس يسعى لاستعارة حمزة عبد الكريم من برشلونة",
+"summary": "يدرس برشلونة إعارة مهاجمه المصري حمزة عبد الكريم في يناير/كانون الثاني المقبل لمنحه فرصة المشاركة بانتظام، وسط اهتمام من أياكس الهولندي وأندية أوروبية أخرى.",
+"link": "https://www.aljazeera.net/sport/2026/12/11/%d8%a3%d9%8a%d8%a7%d9%83%d8%b3-%d9%8a%d8%b3%d8%b9%d9%89-%d9%84%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%b1%d8%a9-%d8%ad%d9%85%d8%b2%d8%a9-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%85%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/getty_6aa17cf44f-1788968180.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-11T17:10:00Z"
 },
 {
 "id": "87bc2b9188ed",
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797012872.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-11T15:37:25Z"
-},
-{
-"id": "90bf0e0f9886",
-"sec": "world",
-"title": "مسؤول عسكري إسرائيلي لبي بي سي: تسليم خرائط أنفاق غزة ضمن مطالب إسرائيل لنزع سلاح الفصائل",
-"summary": "تتناول القصة تعقيدات ترتيبات نزع السلاح في غزة، في ظل المطالب الإسرائيلية بتسليم خرائط الأنفاق، وتوسع السيطرة العسكرية على القطاع، ومستقبل الاتفاق ومواقف الأطراف المعنية.",
-"link": "https://www.bbc.com/arabic/articles/cj752yd3e9z4o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7d69/live/6aa71cf0-f494-11f1-8195-9b194497d3ab.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-11T15:37:21Z"
 },
 {
 "id": "cf4882e443e0",
