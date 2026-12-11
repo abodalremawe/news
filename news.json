@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T10:35:39Z",
+"generated_at": "2026-12-11T10:40:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 86
+"n": 85
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b47cca841b42",
+"sec": "world",
+"title": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل",
+"summary": "منح الكنيست الإسرائيلي ثقته للحكومة التي شكّلها رئيس الأركان السابق غادي آيزنكوت، وهي الحكومة الثامنة والثلاثون في تاريخ إسرائيل.",
+"link": "https://www.bbc.com/arabic/articles/c38x021ykrp7o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6252/live/7d2084c0-f4e4-11f1-b049-71404b6b1b11.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-11T10:36:41Z"
+},
 {
 "id": "aed8764d413b",
 "sec": "world",
@@ -207,16 +217,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/11/1910572/640/360/1-1910572.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T08:37:40Z"
-},
-{
-"id": "b47cca841b42",
-"sec": "world",
-"title": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل",
-"summary": "منح الكنيست الإسرائيلي ثقته للحكومة التي شكّلها رئيس الأركان السابق غادي آيزنكوت، وهي الحكومة الثامنة والثلاثون في تاريخ إسرائيل.",
-"link": "https://www.bbc.com/arabic/articles/c38x021ykrp7o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6252/live/7d2084c0-f4e4-11f1-b049-71404b6b1b11.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-11T08:35:35Z"
 },
 {
 "id": "0c10a44d9f84",
@@ -7026,5 +7026,5 @@
 "k": "2026-12-18T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-11T10:20:46Z"
+"matches_at": "2026-12-11T10:40:47Z"
 }
