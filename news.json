@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T02:20:45Z",
+"generated_at": "2026-12-11T02:30:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "1565dda0bb56",
+"sec": "tech",
+"title": "شينجي ميكامي يكشف عن مشروعه الجديد بعنوان Project Sanguis",
+"summary": "",
+"link": "https://arabhardware.net/news/project-sanguis-reveal",
+"image": "https://arabhardware.net/storage/media/2026/12/project-sanguis-world-premiere-trailer-from-the-game-awards-2026-1-6-screenshot-blpuHFI1.png",
+"source": "عرب هاردوير",
+"time": "2026-12-11T02:13:49Z"
+},
+{
 "id": "6576e4549568",
 "sec": "world",
 "title": "تقرير: هجمات القراصنة بالذكاء الاصطناعي تفوق الأرقام المعلنة",
@@ -49,6 +59,56 @@
 "time": "2026-12-11T02:13:47Z"
 },
 {
+"id": "876271f59f6a",
+"sec": "tech",
+"title": "The Duskbloods تحصل على عرض جديد وتحدد موعد إطلاقها في مارس 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/the-duskbloods-thsl-aal-aard-gdyd-othdd-moaad-atlakha-fy-mars-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/dd-efEAL1G6.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-11T02:10:36Z"
+},
+{
+"id": "32e0684920c2",
+"sec": "tech",
+"title": "عرض سينمائي جديد لـ Metro 2039 بعنوان The Storm في حفل جوائز الألعاب",
+"summary": "",
+"link": "https://arabhardware.net/news/aard-synmayy-gdyd-l-metro-2039-baanoan-the-storm-fy-hfl-goayz-alalaaab",
+"image": "https://arabhardware.net/storage/media/2026/12/bafkreicjwqg7zlbfj7b2uslsw4pdy5panqahv6kznyd425ypjk4sanlmwm-u0J4Dpw3.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-11T02:05:59Z"
+},
+{
+"id": "9413bca3e408",
+"sec": "tech",
+"title": "عرض جديد لـ Kingdom Hearts 4 يكشف منطقة Haunted Mansion وموعد الإصدار",
+"summary": "",
+"link": "https://arabhardware.net/news/aard-gdyd-l-kingdom-hearts-4-ykshf-mntk-haunted-mansion-omoaad-alasdar",
+"image": "https://arabhardware.net/storage/media/2026/12/images-qmFeDJLU.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-11T02:01:27Z"
+},
+{
+"id": "3bc8bc9eed9b",
+"sec": "tech",
+"title": "Phantom Blade Zero تفوز بـ أفضل لعبة أكشن في حفل جوائز الألعاب 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/phantom-blade-zero-tfoz-b-afdl-laab-akshn-fy-hfl-goayz-alalaaab-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/page-bg-raw-C5xl3nmg.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-11T01:49:00Z"
+},
+{
+"id": "40eae7186e77",
+"sec": "tech",
+"title": "لعبة The Witcher 4 تحصل على عرض جديد، وموعد إطلاق في 2028",
+"summary": "",
+"link": "https://arabhardware.net/news/witcher-4-game-awards-trailer",
+"image": "https://arabhardware.net/storage/media/2026/12/the-game-awards-2026-official-4k60-livestream-today-7-30p-et-4-30p-pt-12-30a-gmt-1-27-5-screenshot-u8q3JDUB.png",
+"source": "عرب هاردوير",
+"time": "2026-12-11T01:46:03Z"
+},
+{
 "id": "e43138008ca7",
 "sec": "world",
 "title": "في غزة ولبنان.. أول غارات إسرائيلية في عهد آيزنكوت",
@@ -57,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/11/1910480/640/360/1-1910480.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T01:39:38Z"
+},
+{
+"id": "22bcaeb0a87c",
+"sec": "tech",
+"title": "الكشف عن BioShock 4 وموعد إطلاق BioShock Remake",
+"summary": "",
+"link": "https://arabhardware.net/news/alkshf-aan-bioshock-4-omoaad-atlak-bioshock-remake",
+"image": "https://arabhardware.net/storage/media/2026/12/the-game-awards-2026-official-4k60-livestream-today-7-30p-et-4-30p-pt-12-30a-gmt-youtube-google-chrome-11-12-2026-01-15-03-1280x720-XnuogD7R.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-11T01:35:15Z"
 },
 {
 "id": "80e0daa4eef5",
@@ -1179,16 +1249,6 @@
 "time": "2026-12-06T11:41:08Z"
 },
 {
-"id": "f76c431df1e0",
-"sec": "tech",
-"title": "الكشف عن لعبة Marvel’s Iron Man | أحدث ألعاب شخصية أيرون مان",
-"summary": "",
-"link": "https://arabhardware.net/news/Marvel%E2%80%99s%20Iron%20Man%20reveal",
-"image": "https://arabhardware.net/storage/media/2026/12/m1-mHvIMt2F.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-06T11:05:47Z"
-},
-{
 "id": "5d5f90bb4054",
 "sec": "ai",
 "title": "رئيسة الاستخبارات البريطانية تدعو لاختبار نماذج الذكاء الاصطناعي قبل طرحها",
@@ -1217,16 +1277,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/youtube-ai-music-official-421ca78c.png",
 "source": "البوابة التقنية",
 "time": "2026-12-06T01:36:46Z"
-},
-{
-"id": "69c39aae962e",
-"sec": "tech",
-"title": "وزارة الطاقة الأمريكية تلغي التصريح الأمني لجنسن هوانغ ولا خطط لإعادته",
-"summary": "أفادت سي بي إس نيوز بأن وزارة الطاقة الأمريكية ألغت التصريح الأمني لجنسن هوانغ بعد استقالته من إنفيديا ولم تُعِده مع عودته رئيسًا تنفيذيًا. وقال وزير الطاقة إنه لا خطط لإعادته. نُشر المقال وزارة الطاقة الأمريكية تلغي الت",
-"link": "https://aitnews.com/2026/12/06/%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d8%a3%d9%85%d9%86%d9%8a-%d9%84%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/security-clearance-illustration-00fae665.png",
-"source": "البوابة التقنية",
-"time": "2026-12-06T01:31:07Z"
 },
 {
 "id": "021d0e2a56dd",
@@ -1259,16 +1309,6 @@
 "time": "2026-12-05T16:50:56Z"
 },
 {
-"id": "beabffeca2a8",
-"sec": "tech",
-"title": "لجنتان في مجلس النواب الأمريكي تنشران نص استجواب جنسن هوانغ قبل جلسة سرية",
-"summary": "نشرت لجنتان في مجلس النواب الأمريكي نص استجواب جنسن هوانغ المغلق في 253 صفحة، وفيه 260 إجابة بعدم المعرفة أو التذكر، قبل مثوله أمام لجنة الاستخبارات في جلسة سرية يوم 10 ديسمبر. نُشر المقال لجنتان في مجلس النواب الأمريكي ",
-"link": "https://aitnews.com/2026/12/05/%d9%86%d8%b5-%d8%a7%d8%b3%d8%aa%d8%ac%d9%88%d8%a7%d8%a8-%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/istijwab-jensen-huang-illustrative-133a3d3d.png",
-"source": "البوابة التقنية",
-"time": "2026-12-05T13:31:45Z"
-},
-{
 "id": "fed41a8af688",
 "sec": "sports",
 "title": "الدوري السعودي: رونالدو يقترب من تحقيق 1000 هدف في مسيرته",
@@ -1289,36 +1329,6 @@
 "time": "2026-12-05T10:19:30Z"
 },
 {
-"id": "f3f4fd631ae4",
-"sec": "tech",
-"title": "كومودور تطلق خدمة اتصالات وتبدأ شحن هاتفها الصدفي «Callback 8020»",
-"summary": "أعلنت كومودور بدء شحن هاتفها الصدفي «Callback 8020» في أسواق محددة وإطلاق خدمة اتصالات لمالكيه في الولايات المتحدة والمملكة المتحدة. نُشر المقال كومودور تطلق خدمة اتصالات وتبدأ شحن هاتفها الصدفي «Callback 8020» أولًا على",
-"link": "https://aitnews.com/2026/12/04/%d9%83%d9%88%d9%85%d9%88%d8%af%d9%88%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%84%d9%87%d8%a7%d8%aa%d9%81%d9%87%d8%a7/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/Commodore-Callback-8020-Hero-Image.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-04T19:44:06Z"
-},
-{
-"id": "52754347c0b1",
-"sec": "tech",
-"title": "تحقيق يكشف صلات موزّع لرقاقات إنفيديا بجهات صينية خاضعة لقيود التصدير",
-"summary": "كشف تحقيق لشبكة سي بي إس نيوز عن صلات تجارية بين موزّع لرقاقات إنفيديا وجهات صينية خاضعة لقيود التصدير الأمريكية، دون إثبات وقوع مخالفة. نُشر المقال تحقيق يكشف صلات موزّع لرقاقات إنفيديا بجهات صينية خاضعة لقيود التصدير أ",
-"link": "https://aitnews.com/2026/12/04/%d9%85%d9%88%d8%b2%d8%b9-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%a7%d9%84%d8%aa%d8%b5%d8%af%d9%8a%d8%b1/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/ai-chip-distribution-export-controls-62db675be7cf.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-04T19:39:25Z"
-},
-{
-"id": "eca3a9d6b716",
-"sec": "tech",
-"title": "يوتيوب يبدأ الوصول إلى أندرويد أوتو للمشاهدة أثناء التوقف",
-"summary": "رصد اختبار عملي بدء إتاحة يوتيوب في أندرويد أوتو لبعض الأجهزة، مع اقتصار المشاهدة على توقف السيارة وعدم تأكيد تعميم الميزة أو تشغيل الصوت أثناء القيادة. نُشر المقال يوتيوب يبدأ الوصول إلى أندرويد أوتو للمشاهدة أثناء التو",
-"link": "https://aitnews.com/2026/12/04/%d9%8a%d9%88%d8%aa%d9%8a%d9%88%d8%a8-%d8%a3%d9%86%d8%af%d8%b1%d9%88%d9%8a%d8%af-%d8%a3%d9%88%d8%aa%d9%88-%d8%a7%d9%84%d8%aa%d9%88%d9%82%d9%81/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/youtube-android-auto-parked-video-03a395ae44ad.png",
-"source": "البوابة التقنية",
-"time": "2026-12-04T17:49:10Z"
-},
-{
 "id": "f14e85e4b430",
 "sec": "ai",
 "title": "بيل غيتس يدعو الكونغرس إلى خطة من سبع خطوات للذكاء الاصطناعي في أول 100 يوم",
@@ -1327,16 +1337,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/gates-congress-ai-illustration-820d69b9.png",
 "source": "البوابة التقنية",
 "time": "2026-12-04T12:18:32Z"
-},
-{
-"id": "7e169f2d6752",
-"sec": "tech",
-"title": "رويترز: مجموعة حنظلة المرتبطة بإيران تخترق مزوّد تقنيات لسجون أمريكية",
-"summary": "أفادت رويترز بأن مجموعة حنظلة المرتبطة بإيران سرقت بيانات نزلاء في سجون محلية أمريكية وعرضت تهديدات بالقنابل على أجهزتهم اللوحية، بعد اختراق مزوّد تقنيات السجون «بروديجي سوليوشنز». نُشر المقال رويترز: مجموعة حنظلة المرتب",
-"link": "https://aitnews.com/2026/12/04/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ad%d9%86%d8%b8%d9%84%d8%a9-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d8%ac%d9%88%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/handala-jail-supply-chain-bb8b8180.png",
-"source": "البوابة التقنية",
-"time": "2026-12-04T12:16:03Z"
 },
 {
 "id": "be2d74fc657c",
@@ -7026,5 +7026,5 @@
 "k": "2026-12-18T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-11T02:10:43Z"
+"matches_at": "2026-12-11T02:30:49Z"
 }
