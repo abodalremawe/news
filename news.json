@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T20:20:44Z",
+"generated_at": "2026-12-11T20:25:40Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "b37708c17e61",
+"sec": "world",
+"title": "مقتل 10 فلسطينيين في هجمات إسرائيلية على مناطق متفرقة بغزة",
+"summary": "قُتل 10 فلسطينيين وأصيب آخرون جراء غارات إسرائيلية استهدفت مناطق متفرقة في قطاع غزة منذ فجر الجمعة.",
+"link": "https://www.skynewsarabia.com/middle-east/1910676-%D9%85%D9%82%D8%AA%D9%84-10-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910675/640/360/1-1910675.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-11T20:20:23Z"
+},
+{
 "id": "2fdba08fb5c7",
 "sec": "world",
 "title": "3 مسائل رياضية عجز الذكاء الاصطناعي عن حلها حتى الآن",
@@ -47,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/05/11/1868713/95/53/1-1868713.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-11T20:06:35Z"
+},
+{
+"id": "fbe8526f61e6",
+"sec": "tech",
+"title": "إليك جميع العروض والجوائز خلال حفل The Game Awards 2026",
+"summary": "",
+"link": "https://arabhardware.net/articles/the-game-awards-2026-details",
+"image": "https://arabhardware.net/storage/media/2026/12/g2-ttgreAJw.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-11T19:49:43Z"
 },
 {
 "id": "97a71e26e620",
@@ -457,16 +477,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7d69/live/6aa71cf0-f494-11f1-8195-9b194497d3ab.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-11T15:37:21Z"
-},
-{
-"id": "0ff36e41b348",
-"sec": "world",
-"title": "قصف روسي يطال كييف ومدنا أوكرانية وزيلينسكي يطلب مزيدا من صواريخ الاعتراض",
-"summary": "تجدّد القصف الروسي على كييف ودنيبرو وزابوريجيا وسومي، وأعلن رئيس بلدية العاصمة الأوكرانية إصابة جسر رئيسي. ومع استمرار استهداف منشآت الكهرباء والمياه في الشتاء، جدّد الرئيس الأوكراني فولوديمير زيلينسكي دعوته إلى حلفاء بل",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261211-%D9%82%D8%B5%D9%81-%D8%B1%D9%88%D8%B3%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84-%D9%83%D9%8A%D9%8A%D9%81-%D9%88%D9%85%D8%AF%D9%86%D8%A7-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D8%B2%D9%8A%D8%AF%D8%A7-%D9%85%D9%86-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6",
-"image": "https://s.france24.com/media/display/e2ab8978-f577-11f1-be77-79671445f994/w:1024/p:16x9/AR-20261211-161127-161310-CS-01.jpg",
-"source": "فرانس 24",
-"time": "2026-12-11T15:35:31Z"
 },
 {
 "id": "cf4882e443e0",
@@ -1057,16 +1067,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/89057-JdQkRvqe.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-09T10:47:11Z"
-},
-{
-"id": "b649048b90b0",
-"sec": "tech",
-"title": "GITEX 2026: نظارات Rokid تنطلق في الشرق الأوسط بدعم اللغة العربية",
-"summary": "",
-"link": "https://arabhardware.net/news/rokid-arabic-glasses-gitex-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/89035-B1QJdrjw.png",
-"source": "عرب هاردوير",
-"time": "2026-12-09T10:17:00Z"
 },
 {
 "id": "e3aa906f987d",
