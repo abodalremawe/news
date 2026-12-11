@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T03:05:45Z",
+"generated_at": "2026-12-11T03:10:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 92
+"n": 91
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "7dd6b309d5ea",
+"sec": "world",
+"title": "هل يمكن أن تكون صغيراً جداً على رفع الأثقال؟",
+"summary": "ما هي الأسباب التي تدفع الصالات الرياضية لفرض قيود على من هم دون سن السادسة عشرة؟ وهل هذه القواعد مبررة؟",
+"link": "https://www.bbc.com/arabic/articles/cm0qjygpe1yeo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/b15d/live/dd1938a0-f498-11f1-a11e-7d1d67700488.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-11T03:05:11Z"
+},
 {
 "id": "df64b51b24af",
 "sec": "world",
@@ -257,16 +267,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/10/1910304/640/360/1-1910304.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-10T23:51:00Z"
-},
-{
-"id": "645a6ebfc9cd",
-"sec": "world",
-"title": "إدارة ترمب تلتزم بأمن إسرائيل وتتوقع \"عملا رائعا\" من آيزنكوت",
-"summary": "أعلنت إدارة البيت الأبيض التزامها \"الراسخ\" بأمن إسرائيل، فيما توقع الرئيس دونالد ترمب \"عملا\" رائعا من رئيس الوزراء الإسرائيلي الجديد غادي آيزينكوت.",
-"link": "https://www.aljazeera.net/news/2026/12/11/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d8%aa%d9%84%d8%aa%d8%b2%d9%85-%d8%a8%d8%a3%d9%85%d9%86-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%88%d8%aa%d8%aa%d9%88%d9%82%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1b0fcc8fb05-1796935628.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-10T23:50:00Z"
 },
 {
 "id": "95c211259cb0",
