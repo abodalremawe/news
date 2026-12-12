@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T05:00:53Z",
+"generated_at": "2026-12-12T05:05:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -77,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910691/640/360/1-1910691.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-12T02:16:16Z"
+},
+{
+"id": "b2af36f74192",
+"sec": "world",
+"title": "مودي في كندا.. زيارة لتعزيز الاقتصاد تثير استياء السيخ",
+"summary": "تتصدر الأجندة الاقتصادية زيارة رئيس وزراء الهند ناريندرا مودي لكندا بحثا عن أسواق تؤمن لبلاده الطاقة والمعادن، بينما يسعى نظيره الكندي لتوثيق علاقات بلاده الخارجية بعد أزمة الرسوم الجمركية مع واشنطن.",
+"link": "https://www.aljazeera.net/news/2026/12/12/%d9%85%d9%88%d8%af%d9%8a-%d9%81%d9%8a-%d9%83%d9%86%d8%af%d8%a7-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1cc01e-1797046302.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-12T01:39:21Z"
 },
 {
 "id": "f3b8ecf9cf6e",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b165a693231-1796627049.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-11T20:00:00Z"
-},
-{
-"id": "9d9c951d3ff0",
-"sec": "world",
-"title": "حزمة عقوبات أوروبية جديدة ضد روسيا",
-"summary": "يتجه الاتحاد الأوروبي إلى فرض حزمة جديدة من العقوبات على روسيا بسبب الحرب على أوكرانيا، وتشمل الحزمة بالخصوص قطاعات الرياضة والثقافة والبنوك.",
-"link": "https://www.aljazeera.net/news/2026/12/12/%d8%ad%d8%b2%d9%85%d8%a9-%d8%b9%d9%82%d9%88%d8%a8%d8%a7%d8%aa-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b6%d8%af-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b1c71b73516-1797026231.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-11T19:56:06Z"
 },
 {
 "id": "fbe8526f61e6",
