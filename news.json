@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T23:55:35Z",
+"generated_at": "2026-12-12T00:05:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 76
+"n": 75
 },
 {
 "source": "فرانس 24 رياضة",
@@ -151,10 +151,10 @@
 {
 "id": "c7fbb9c48bdf",
 "sec": "world",
-"title": "مقتل شخصين خلال إطلاق نار عند مركز إسلامي في مدينة ميلووكي الأمريكية",
+"title": "قتيلان خلال \"هجوم يستهدف المجتمع المسلم\" عند مركز إسلامي في مدينة ميلووكي الأمريكية",
 "summary": "هجوم عند مركز إسلامي في مدينة ميلووكي الأمريكية، نفذه شاب بحوزته شعار الصليب المعقوف قبل أن يرديه أحد المارة المسلحين قتيلاً",
 "link": "https://www.bbc.com/arabic/articles/cm8x0np8lw5po?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f72e/live/0c6b0190-f5ae-11f1-a91f-914b36730f79.jpg",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0517/live/9272bb60-f5be-11f1-9021-e9241bcf4d31.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-11T21:08:32Z"
 },
@@ -7386,5 +7386,5 @@
 "k": "2026-12-19T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-11T23:50:43Z"
+"matches_at": "2026-12-12T00:05:44Z"
 }
