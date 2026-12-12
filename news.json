@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T04:25:42Z",
+"generated_at": "2026-12-12T04:31:02Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -67,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910691/640/360/1-1910691.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-12T02:16:16Z"
+},
+{
+"id": "44004b5433bd",
+"sec": "world",
+"title": "مَن يطلق الصرخة الأولى؟.. هذه هي اللعبة الخطرة التي تجري في لبنان الآن",
+"summary": "يحلل المقال المواجهة بين حزب الله والسلطة اللبنانية ودوافع لجوء الحزب إلى الشارع، مستشرفا ثلاثة سيناريوهات لمآلات الصراع، تتراوح بين كسب الوقت والانفجار الداخلي والوساطة الخارجية.",
+"link": "https://www.aljazeera.net/opinions/2026/12/12/%d9%85%d9%86-%d9%8a%d8%b7%d9%84%d9%82-%d8%a7%d9%84%d8%b5%d8%b1%d8%ae%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89-%d9%87%d8%b0%d9%87-%d9%87%d9%8a-%d8%a7%d9%84%d9%84%d8%b9%d8%a8%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1aac98-1796910232.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-12T01:16:16Z"
 },
 {
 "id": "6e72d38c35a6",
@@ -402,7 +412,7 @@
 "id": "d4b697bce837",
 "sec": "world",
 "title": "تحول إلى نجم إعلانات.. نمر هارب يفلت مجددا بعد إصابته بسهم مخدر",
-"summary": "الصور الساخرة عن نمر هارب تجتاح مواقع التواصل الاجتماعي في الهند، وتمزج بين الخوف والفكاهة حول حادثة أرهقت السلطات محليًا.",
+"summary": "الصور الساخرة المنشورة عن نمر هارب تجتاح مواقع التواصل الاجتماعي في الهند، وتمزج بين الخوف والفكاهة حول حادثة أرهقت السلطات محليًا.",
 "link": "https://www.aljazeera.net/misc/2026/12/12/%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d9%86%d8%ac%d9%85-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d9%86%d9%85%d8%b1-%d9%87%d8%a7%d8%b1%d8%a8-%d9%8a%d9%81%d9%84%d8%aa?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/tigar-1797027831.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b1c5c7e84-1797020798.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-11T19:30:00Z"
-},
-{
-"id": "97a71e26e620",
-"sec": "world",
-"title": "القرد \"بانش\" يفارق الحياة في حديقة حيوان يابانية",
-"summary": "القرد بانش: لفظته أمه، فاهتم به العالم لعام كامل حتى نَفَق بعد عام من ميلاده.",
-"link": "https://www.bbc.com/arabic/articles/c68x0nly00jlo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/55db/live/bead8c60-f58b-11f1-9a25-eb54c6bfc352.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-11T19:25:56Z"
 },
 {
 "id": "1f6b5772f0ca",
