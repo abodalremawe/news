@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T12:40:49Z",
+"generated_at": "2026-12-12T12:45:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 63
+"n": 64
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "5507f1a68a23",
+"sec": "world",
+"title": "سماع دوي انفجار في صنعاء، واعتراض صاروخين باتجاه الرياض",
+"summary": "أعلنت السعودية اعتراض صاروخين ومسيّرتين حوثيتين، فيما أفادت جماعة أنصار الله بمقتل العشرات في غارات سعودية على اليمن.",
+"link": "https://www.bbc.com/arabic/articles/cmlyw5gjq1glo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0b26/live/d2d3c9c0-f5ef-11f1-8981-cf290249d81b.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-12T12:43:29Z"
+},
+{
+"id": "abff45ceb6b2",
+"sec": "world",
+"title": "فيديو أغضب ترامب.. القضاء يمنع البنتاغون من معاقبة سيناتور",
+"summary": "أيدت محكمة استئناف أميركية، الجمعة، قرارا قضائيا يمنع وزارة الدفاع الأميركية (البنتاغون) من معاقبة السيناتور الديمقراطي مارك كيلي، على خلفية مشاركته في مقطع فيديو دعا فيه العسكريين الأميركيين إلى رفض الأوامر غير القانوني",
+"link": "https://www.skynewsarabia.com/world/1910742-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A3%D8%BA%D8%B6%D8%A8-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%A8%D9%86%D8%AA%D8%A7%D8%BA%D9%88%D9%86-%D9%85%D8%B9%D8%A7%D9%82%D8%A8%D8%A9-%D8%B3%D9%8A%D9%86%D8%A7%D8%AA%D9%88%D8%B1",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910741/640/360/1-1910741.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-12T12:40:37Z"
+},
 {
 "id": "b9fe83408f85",
 "sec": "tech",
@@ -157,16 +177,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/19a7/live/c2fd1750-f602-11f1-8a8f-7fada8826abd.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-12T11:03:56Z"
-},
-{
-"id": "5507f1a68a23",
-"sec": "world",
-"title": "سماع دوي انفجار في صنعاء، واعتراض صاروخين باتجاه الرياض",
-"summary": "أعلنت السعودية اعتراض صاروخين ومسيّرتين حوثيتين، فيما أفادت جماعة أنصار الله بمقتل العشرات في غارات سعودية على اليمن.",
-"link": "https://www.bbc.com/arabic/articles/cmlyw5gjq1glo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0b26/live/d2d3c9c0-f5ef-11f1-8981-cf290249d81b.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-12T11:02:36Z"
 },
 {
 "id": "a7c12d68f30c",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797076703.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-12T08:58:31Z"
-},
-{
-"id": "319a34a1e8f8",
-"sec": "world",
-"title": "اسم نسائي جديد وراء إطلالات لامين جمال المختلفة",
-"summary": "يظهر لامين جمال نجم برشلونة بإطلالات مميزة في الآونة الأخيرة، معتمدا على اسم نسائي يخطط لهذه التفاصيل كي يبدو اللاعب الإسباني أكثر ارتباطا بجيله.",
-"link": "https://www.aljazeera.net/sport/2026/12/12/%d8%a7%d8%b3%d9%85-%d9%86%d8%b3%d8%a7%d8%a6%d9%8a-%d8%ac%d8%af%d9%8a%d8%af-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a5%d8%b7%d9%84%d8%a7%d9%84%d8%a7%d8%aa-%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d8%ac%d9%85%d8%a7%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b1d34af4b1d-1797076143.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-12T08:49:43Z"
 },
 {
 "id": "cd1d6a0ed51f",
