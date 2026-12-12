@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T04:35:38Z",
+"generated_at": "2026-12-12T04:40:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2026-12-12T04:25:09Z"
 },
 {
+"id": "cd1d6a0ed51f",
+"sec": "tech",
+"title": "مراجعة يد التحكم الاحترافية Razer Wolverine V4 Pro",
+"summary": "",
+"link": "https://arabhardware.net/reviews/razer-wolverine-v4-pro-review",
+"image": "https://arabhardware.net/storage/media/2026/12/dsc0804-reIyPmQL.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-12T03:17:42Z"
+},
+{
 "id": "5a62e8b49b19",
 "sec": "world",
 "title": "مجلس الشيوخ الأميركي يقر تمويلا مؤقتا لتجنب الإغلاق الحكومي",
@@ -67,16 +77,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910691/640/360/1-1910691.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-12T02:16:16Z"
-},
-{
-"id": "f3b8ecf9cf6e",
-"sec": "world",
-"title": "براءة في مرمى النيران.. أطفال السودان وقود حرب لم يختاروها",
-"summary": "تضع العقوبات الأمريكية على السودان ملف تجنيد الأطفال تحت المجهر، وسط اتهامات متبادلة بين الجيش والدعم السريع، وتقارير حقوقية توثق اتساع الظاهرة وأسبابها وتداعياتها الإنسانية.",
-"link": "https://www.aljazeera.net/politics/2026/12/12/%d8%a8%d8%b1%d8%a7%d8%a1%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%a7%d9%84%d9%86%d9%8a%d8%b1%d8%a7%d9%86-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/sdf12sdf12-1796638282.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-12T01:26:33Z"
 },
 {
 "id": "44004b5433bd",
@@ -457,6 +457,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/g2-ttgreAJw.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-11T19:49:43Z"
+},
+{
+"id": "451bf4135408",
+"sec": "world",
+"title": "الجزائر والمغرب في مجموعتين صعبتين.. قرعة مونديال السيدات عام 2027 تسفر عن مواجهات قوية",
+"summary": "ينتظر جمهور الكرة بطولة كأس العالم للسيدات المقبلة في البرازيل، وبعد التعرف على جميع المنتخبات المشاركة، جرت اليوم قرعة البطولة في أجواء من الترقب والتشويق.",
+"link": "https://www.aljazeera.net/sport/2026/12/12/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%84%d9%84%d8%b3%d9%8a%d8%af%d8%a7%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b1c5c7e84-1797020798.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-11T19:30:00Z"
 },
 {
 "id": "1f6b5772f0ca",
@@ -1037,16 +1047,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/09/1910130/640/360/1-1910130.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-09T12:52:30Z"
-},
-{
-"id": "74c3b2494097",
-"sec": "tech",
-"title": "جوجل تطلق Nano Banana 3 لتعديل عناصر الصور وفصلها إلى طبقات مستقلة",
-"summary": "",
-"link": "https://arabhardware.net/news/nano-banana-3-image-editing",
-"image": "https://arabhardware.net/storage/media/2026/12/89108-hHdVGFyp.png",
-"source": "عرب هاردوير",
-"time": "2026-12-09T12:15:09Z"
 },
 {
 "id": "919e227889e8",
@@ -7386,5 +7386,5 @@
 "k": "2026-12-19T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-12T04:25:42Z"
+"matches_at": "2026-12-12T04:40:54Z"
 }
