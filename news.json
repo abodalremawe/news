@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T03:35:40Z",
+"generated_at": "2026-12-12T03:40:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 71
+"n": 70
 },
 {
 "source": "فرانس 24 رياضة",
@@ -87,16 +87,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d2d7/live/12abd6d0-f5c5-11f1-aa50-59df8b6db193.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-12T00:38:57Z"
-},
-{
-"id": "3ba0bd2f860b",
-"sec": "world",
-"title": "غزة وخطة ترمب في أول اتصال بين عبد العاطي ولابيد",
-"summary": "أجرى وزيرا خارجية مصر وإسرائيل أول اتصال هاتفي بينهما بعد استلام رئيس الحكومة الإسرائيلي الجديد غادي آيزنكوت منصبه رسميا.",
-"link": "https://www.aljazeera.net/news/2026/12/12/%d8%ba%d8%b2%d8%a9-%d9%88%d8%ae%d8%b7%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%81%d9%8a-%d8%a3%d9%88%d9%84-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%a8%d9%8a%d9%86-%d8%b9%d8%a8%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b1cab7ece9f-1797041022.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-12T00:17:54Z"
 },
 {
 "id": "c6cc38873901",
@@ -457,6 +447,16 @@
 "image": "https://s.france24.com/media/display/7bb5f7b8-f594-11f1-a587-f7e012e49acf/w:1024/p:16x9/AR-20261211-191257-191700-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-11T19:01:19Z"
+},
+{
+"id": "278cfc60d999",
+"sec": "world",
+"title": "النفط يقود خسائر الأسبوع وسوقا الأسهم والذهب يتراجعان",
+"summary": "خسر النفط أكثر من 7% في الأسبوع مع تنامي آمال التهدئة مع إيران، وتراجعت الأسهم الأمريكية والأوروبية وعقود الذهب، فيما ارتفع مؤشر الدولار 0.6% برفع الفائدة الأمريكية وتوقُّع زيادتين أخريين لها في 2027.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/12/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d9%82%d9%88%d8%af-%d8%ae%d8%b3%d8%a7%d8%a6%d8%b1-%d8%a7%d9%84%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-%d9%88%d8%a7%d9%84%d8%a3%d8%b3%d9%87%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b1669d24eb6-1796630994.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-11T18:52:34Z"
 },
 {
 "id": "1f6b5772f0ca",
