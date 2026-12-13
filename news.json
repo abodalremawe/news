@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T03:15:46Z",
+"generated_at": "2026-12-13T03:20:38Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 67
+"n": 68
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "4bf95cae12c3",
+"sec": "world",
+"title": "ترامب: لا نفكر في عمل عسكري ضد كوبا \"في الوقت الراهن\"",
+"summary": "قال الرئيس الأميركي دونالد ترامب، السبت، إن واشنطن لا تفكر في تنفيذ عمل عسكري ضد كوبا في الوقت الراهن.",
+"link": "https://www.skynewsarabia.com/world/1910863-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%86%D9%81%D9%83%D8%B1-%D8%B9%D9%85%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D9%87%D9%86",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/13/1910862/640/360/1-1910862.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-13T03:17:31Z"
+},
+{
+"id": "347d6d1c4625",
+"sec": "tech",
+"title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+"summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا. نُشر المقال كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول ينا",
+"link": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/editorial-media.png",
+"source": "البوابة التقنية",
+"time": "2026-12-13T03:16:02Z"
+},
 {
 "id": "a163d94b6cc6",
 "sec": "world",
@@ -447,16 +467,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910817/640/360/1-1910817.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-12T19:15:07Z"
-},
-{
-"id": "8615f57e46c5",
-"sec": "world",
-"title": "اتصال متوتر بين ترامب وزيلينسكي.. ماذا دار بين الرئيسين؟",
-"summary": "كشف مصدر مطلع لموقع \"أكسيوس\" أن الاتصال الهاتفي بين الرئيس الأميركي دونالد ترامب والأوكراني فولوديمير زيلينسكي، الجمعة، \"لم يكن سهلا\"، وأن الرئيس الأميركي رفع صوته في بعض اللحظات خلال المكالمة.",
-"link": "https://www.skynewsarabia.com/world/1910804-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%85%D8%AA%D9%88%D8%AA%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D9%86",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910803/640/360/1-1910803.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-12T19:05:41Z"
 },
 {
 "id": "eb6b7432b5ac",
@@ -917,16 +927,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/89366-jQKVekJY.png",
 "source": "عرب هاردوير",
 "time": "2026-12-10T11:03:00Z"
-},
-{
-"id": "be2a007529d5",
-"sec": "tech",
-"title": "مايكروسوفت تصلح 1329 ثغرة في تحديثات ديسمبر | ما الذي يجب تثبيته؟",
-"summary": "",
-"link": "https://arabhardware.net/news/windows-december-2026-patch-tuesday",
-"image": "https://arabhardware.net/storage/media/2026/12/windows-baseline-protection-in-windows-settings-qfPiaBHd.png",
-"source": "عرب هاردوير",
-"time": "2026-12-10T11:00:00Z"
 },
 {
 "id": "7ebef9c7e968",
@@ -7431,5 +7431,5 @@
 "k": "2026-12-20T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-13T03:05:37Z"
+"matches_at": "2026-12-13T03:20:38Z"
 }
