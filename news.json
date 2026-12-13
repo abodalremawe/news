@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T12:35:59Z",
+"generated_at": "2026-12-13T12:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "03b19e62d79a",
+"sec": "tech",
+"title": "شركة GIGABYTE تستعرض أحدث منتجاتها خلال معرض GITEX 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/gigabyte-gitex-2026-products",
+"image": "https://arabhardware.net/storage/media/2026/12/gi3-tXJ3b0RK.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-13T12:29:25Z"
+},
 {
 "id": "86ae5b47d2df",
 "sec": "world",
@@ -97,6 +107,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d525/live/14b6daa0-f6d9-11f1-a177-cdd300155b36.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-13T11:06:09Z"
+},
+{
+"id": "fbcb9a242451",
+"sec": "ai",
+"title": "OpenAI تطلق GPT-6.3 Astra بقدرات جديدة لتحليل الفيديو والصوت",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-gpt-6-3-astra-video-audio-analysis",
+"image": "https://arabhardware.net/storage/media/2026/12/hzsqucta8aa8gse-zWYP0Qao.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-13T11:01:24Z"
 },
 {
 "id": "583180e8d407",
@@ -939,16 +959,6 @@
 "time": "2026-12-10T11:20:49Z"
 },
 {
-"id": "c10a7c56b4b6",
-"sec": "tech",
-"title": "أفضل هواتف الفئة الرائدة في 2026 ودليلك للاختيار حسب احتياجك",
-"summary": "",
-"link": "https://arabhardware.net/articles/best-flagship-smartphones-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/89366-jQKVekJY.png",
-"source": "عرب هاردوير",
-"time": "2026-12-10T11:03:00Z"
-},
-{
 "id": "7ebef9c7e968",
 "sec": "ai",
 "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
@@ -1495,16 +1505,6 @@
 "summary": "",
 "link": "https://arabhardware.net/post-55295",
 "image": "https://arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T10:45:42Z"
-},
-{
-"id": "47c6f9c19f16",
-"sec": "ai",
-"title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
-"summary": "",
-"link": "https://final.arabhardware.net/post-55295",
-"image": "https://final.arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-03T10:45:42Z"
 },
