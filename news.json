@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T06:55:39Z",
+"generated_at": "2026-12-13T07:05:37Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 69
+"n": 68
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "dca977b68ae9",
+"sec": "world",
+"title": "تصعيد بين السعودية والحوثيين: هجمات تستهدف الرياض وجدة وعشرات القتلى في اليمن",
+"summary": "تصاعد المواجهات بين السعودية والحوثيين مع إعلان الجماعة استهداف منشآت حيوية في المملكة، ومقتل عشرات الأشخاص في غارات جوية على اليمن، وفق السلطات التابعة للحوثيين.",
+"link": "https://www.bbc.com/arabic/articles/cqzjrlr3py7yo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2de8/live/b5a996a0-f6c0-11f1-a177-cdd300155b36.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-13T07:01:55Z"
+},
 {
 "id": "e6486d552d5a",
 "sec": "world",
@@ -427,16 +437,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2023/08/GettyImages-1575086411-1692089268.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-12T22:22:33Z"
-},
-{
-"id": "5507f1a68a23",
-"sec": "world",
-"title": "جماعة أنصار الله تعلن استهداف المركز المالي في الرياض وميناء جدة وخط أنابيب نفط",
-"summary": "جماعة أنصار الله في اليمن تعلن شنّ سلسلة هجمات طالت مواقع في السعودية وخط أنابيب شرق–غرب، دون صدور تعليق رسمي سعودي",
-"link": "https://www.bbc.com/arabic/articles/cmlyw5gjq1glo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9e57/live/813c69f0-f676-11f1-8195-9b194497d3ab.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-12T21:59:16Z"
 },
 {
 "id": "8a649437ae4d",
@@ -7431,5 +7431,5 @@
 "k": "2026-12-20T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-13T06:45:40Z"
+"matches_at": "2026-12-13T07:05:37Z"
 }
