@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T11:05:41Z",
+"generated_at": "2026-12-13T11:11:20Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "9c2134af6188",
+"sec": "world",
+"title": "إيران تقطع الغاز عن أكبر مركز تجاري في البلاد وسط تفاقم أزمة الطاقة",
+"summary": "قطعت السلطات الإيرانية إمدادات الغاز عن أكبر مركز تجاري في البلاد بسبب الإفراط في الاستهلاك، وسط أزمة طاقة فاقمتها الحرب مع الولايات المتحدة وإسرائيل، ودفعت الحكومة إلى إغلاق مؤسسات عامة ومدارس وجامعات.",
+"link": "https://www.bbc.com/arabic/articles/cmgqx5qdywg3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d525/live/14b6daa0-f6d9-11f1-a177-cdd300155b36.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-13T11:06:09Z"
+},
 {
 "id": "583180e8d407",
 "sec": "world",
@@ -447,16 +457,6 @@
 "image": "https://s.france24.com/media/display/630aef0e-ea2f-11f1-99a9-77d069279b82/w:1024/p:16x9/2026-11-26T162433Z-1015617438-RC2TQOANQQ5V-RTRMADP-3-UKRAINE-CRISIS-TRUMP.jpg",
 "source": "فرانس 24",
 "time": "2026-12-13T06:19:51Z"
-},
-{
-"id": "fa42f9e1c2ba",
-"sec": "world",
-"title": "الصين.. الذكاء الاصطناعي يطيح بزعيم الحزب الشيوعي بشنغهاي ويثير قلق الرقابة",
-"summary": "خضع مسؤول الحزب الشيوعي في شنغهاي تشن جين ينغ للتحقيق بتهم فساد، وسط أنباء عن تحفظ القيادة الصينية على مسار إدارة الذكاء الاصطناعي في المدينة.",
-"link": "https://www.aljazeera.net/news/2026/12/13/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%87%d9%84-%d8%a3%d8%b7%d8%a7%d8%ad-%d9%82%d9%84%d9%82-%d8%b4%d9%8a-%d9%85%d9%86-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1e2b44-1797139268.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-13T06:16:29Z"
 },
 {
 "id": "347d6d1c4625",
