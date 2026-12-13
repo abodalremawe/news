@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T18:35:56Z",
+"generated_at": "2026-12-13T18:40:57Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "6c8f9634cb0c",
+"sec": "world",
+"title": "لبنان.. عناصر من حزب الله تطلق مفرقعات باتجاه السراي الحكومي",
+"summary": "أطلقت عناصر من حزب الله مفرقعات نارية باتجاه السراي الحكومي في بيروت، الأحد، في تصعيد جديد للاحتجاجات التي ينظمها أنصار الحزب ضد قرارات الحكومة اللبنانية. وفق وسائل إعلامية لبنانية.",
+"link": "https://www.skynewsarabia.com/middle-east/1910987-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%81%D8%B1%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/13/1910986/640/360/1-1910986.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-13T18:39:13Z"
+},
 {
 "id": "f0797af459af",
 "sec": "world",
@@ -109,6 +119,16 @@
 "time": "2026-12-13T17:38:57Z"
 },
 {
+"id": "c9a759efdc69",
+"sec": "tech",
+"title": "تسريب يكشف سماعات Motorola بكاميرات مدمجة وتصميم مفتوح للأذن",
+"summary": "",
+"link": "https://arabhardware.net/news/motorola-earbuds-built-in-cameras",
+"image": "https://arabhardware.net/storage/media/2026/12/90288-rBx2Ujeb.png",
+"source": "عرب هاردوير",
+"time": "2026-12-13T17:35:32Z"
+},
+{
 "id": "9a35e92e1c57",
 "sec": "world",
 "title": "الخطوط الجوية الصومالية تستأنف نشاطها من مطار مقديشو بعد 35 عاما من التوقف",
@@ -137,6 +157,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/13/1910954/640/360/1-1910954.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-13T17:18:44Z"
+},
+{
+"id": "de386be627ac",
+"sec": "tech",
+"title": "جوجل تتيح إنشاء مهارات Gemini في Chrome بالمحادثة وتفعيلها تلقائيًا",
+"summary": "",
+"link": "https://arabhardware.net/news/gemini-chrome-skills-automatic-update",
+"image": "https://arabhardware.net/storage/media/2026/12/90274-wFLlVCWt.png",
+"source": "عرب هاردوير",
+"time": "2026-12-13T16:43:42Z"
 },
 {
 "id": "deb05148c263",
@@ -217,6 +247,46 @@
 "image": "https://s.france24.com/media/display/34a5b8bc-f6f3-11f1-b8a4-efe0e62d6892/w:1024/p:16x9/AP26347424372530.jpg",
 "source": "فرانس 24",
 "time": "2026-12-13T15:27:41Z"
+},
+{
+"id": "05188a9fb731",
+"sec": "world",
+"title": "ودّعه راقصاً.. رئيس وزراء جبل طارق يغادر منصبه على طريقة هيو غرانت",
+"summary": "يودّع رئيس وزراء جبل طارق المنتهية ولايته فابيان بيكاردو منصبه بعد 15 عاما بفيديو كوميدي عبر \"إكس\"، قلد فيه رقصة هيو غرانت الشهيرة في فيلم \"الحب الحقيقي\"، وسط تفاعل أشاد بمغادرته السلطة راقصا.",
+"link": "https://www.aljazeera.net/news/2026/12/13/%d9%88%d8%af%d8%b9%d9%87-%d8%b1%d8%a7%d9%82%d8%b5%d8%a7-%d8%b1%d8%a6%d9%8a%d8%b3-%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%ac%d8%a8%d9%84-%d8%b7%d8%a7%d8%b1%d9%82-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/sdf54sd-1797158690.png?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-13T15:17:47Z"
+},
+{
+"id": "14c76822b289",
+"sec": "world",
+"title": "العراق يحول نحو 553 مليون دولار إلى إقليم كردستان لصرف رواتب نوفمبر",
+"summary": "حولت الحكومة العراقية 552.6 مليون دولار إلى إقليم كردستان لصرف رواتب موظفيه ومتقاعديه عن نوفمبر/تشرين الثاني، بعد اقتطاع79.5 مليون دولار تمثل حصة الخزانة الاتحادية من الإيرادات غير النفطية.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/13/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d8%ad%d9%88%d9%84-%d9%86%d8%ad%d9%88-553-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%a5%d9%84%d9%89-%d8%a5%d9%82%d9%84%d9%8a%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2023/03/123.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-13T15:09:10Z"
+},
+{
+"id": "109fcc753bae",
+"sec": "world",
+"title": "من روما إلى سيول وهوليوود .. أفلام كوميدية تستحق المشاهدة في 2026",
+"summary": "تجمع أفلام الكوميديا في 2026 بين الخلافات العائلية والمفارقات الاجتماعية والمغامرات الرومانسية ومطاردات الكنوز، في أعمال متنوعة من هوليوود إلى السينما الأوروبية والآسيوية.",
+"link": "https://www.aljazeera.net/arts/2026/12/13/%d9%85%d9%86-%d8%b1%d9%88%d9%85%d8%a7-%d8%a5%d9%84%d9%89-%d8%b3%d9%8a%d9%88%d9%84-%d9%88%d9%87%d9%88%d9%84%d9%8a%d9%88%d9%88%d8%af-%d8%a3%d9%81%d9%84%d8%a7%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/05/7468462-1778046495.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-13T15:07:17Z"
+},
+{
+"id": "3e5bcd02f54f",
+"sec": "world",
+"title": "اللواء عباس إبراهيم يطرح عبر الجزيرة مبادرة لإنقاذ لبنان",
+"summary": "طرح المدير العام الأسبق للأمن العام اللبناني اللواء عباس إبراهيم مبادرة من 4 بنود للخروج من الأزمة السياسية التي يعيشها لبنان.",
+"link": "https://www.aljazeera.net/video/the-interview/2026/12/13/%d8%a7%d9%84%d9%84%d9%88%d8%a7%d8%a1-%d8%b9%d8%a8%d8%a7%d8%b3-%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d9%8a%d8%b7%d8%b1%d8%ad-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797181676.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-13T15:06:45Z"
 },
 {
 "id": "e353326c1eb4",
@@ -362,7 +432,7 @@
 "id": "9cb2fc86262d",
 "sec": "world",
 "title": "الصين تعتزم توظيف السندات المحلية لسداد مستحقات الشركات وتحفيز الاقتصاد في 2027",
-"summary": "تعتزم الصين استخدام حصيلة سندات الحكومات المحلية لسداد مستحقات الشركات المتأخرة، ضمن سياسة مالية أكثر استباقية في 2027 تستهدف تحفيز الاستهلاك ودعم النمو واحتواء مخاطر الديون.",
+"summary": "تعتزم الصين استخدام حصيلة سندات الحكومات المحلية لسداد المستحقات المتأخرة للشركات، ضمن سياسة مالية أكثر استباقية في 2027 تستهدف تحفيز الاستهلاك ودعم النمو واحتواء مخاطر الديون.",
 "link": "https://www.aljazeera.net/ebusiness/2026/12/13/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%a7%d9%84%d8%b3%d9%86%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a%d8%a9?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/08/yuan-30-08-1788109544.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -427,56 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b1eb46f2e9fe-1797174383.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-13T13:59:07Z"
-},
-{
-"id": "584de13ac01b",
-"sec": "world",
-"title": "لماذا قرر الحوثيون الهجوم على تعز الآن؟",
-"summary": "أثارت الهجمات العنيفة التي تشنها جماعة أنصار الله (الحوثيين) على محاور القتال على تخوم مدينة تعز تساؤلات عن دوافعها في التوقيت الحالي، حيث تأتي بعد جمود في المعارك البرية خلال الأسابيع الماضية.",
-"link": "https://www.aljazeera.net/news/2026/12/13/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%82%d8%b1%d8%b1-%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d8%b4%d9%86-%d9%87%d8%ac%d9%88%d9%85%d9%87%d9%85-%d8%a7%d9%84%d8%a2%d9%86-%d8%b9%d9%84%d9%89?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/doc-d3ym6nr-1794573168.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-13T13:58:12Z"
-},
-{
-"id": "b621d1f698ec",
-"sec": "world",
-"title": "زوجة سفير سوداني تثير عاصفة من الجدل.. وهول انفجارات صربيا يصدم المنصات",
-"summary": "تصدرت ملفات متباينة نقاشات المنصات الرقمية، جمعت بين المفارقة السياسية والجدل الدبلوماسي والكوارث الصناعية والتحولات الاقتصادية، وفق ما تناوله برنامج \"شبكات\" في حلقة 13 ديسمبر/كانون الأول 2026.",
-"link": "https://www.aljazeera.net/video/networks/2026/12/13/%d8%b2%d9%88%d8%ac%d8%a9-%d8%b3%d9%81%d9%8a%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d8%aa%d8%ab%d9%8a%d8%b1-%d8%b9%d8%a7%d8%b5%d9%81%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797180384.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-13T13:48:13Z"
-},
-{
-"id": "18e522895ab9",
-"sec": "world",
-"title": "الأغذية العالمي يستبعد مليون سوداني من المساعدات بسبب نقص التمويل",
-"summary": "نقص التمويل يجبر برنامج الأغذية العالمي على استبعاد نحو مليون شخص من مساعداته الغذائية التي يقدمها منذ أغسطس/آب الماضي، في وقت تتفاقم فيه الأزمة الإنسانية في البلاد.",
-"link": "https://www.aljazeera.net/news/2026/12/13/%d8%a7%d9%84%d8%a3%d8%ba%d8%b0%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%8a%d8%b3%d8%aa%d8%a8%d8%b9%d8%af-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/06/56-1781977950.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-13T13:44:25Z"
-},
-{
-"id": "bc14818101c2",
-"sec": "world",
-"title": "الشرطة البريطانية تحقق في صلات الأمير السابق أندرو بمعمر القذافي",
-"summary": "تفحص الشرطة البريطانية، وفق \"صنداي تايمز\"، رسائل توحي بأن الأمير السابق أندرو سعى لترتيب لقاء بين جيفري إبستين ومعمر القذافي لبحث شؤون الزعيم الليبي المالية. وتشير رسائل أخرى إلى أن اللقاء لم يُعقد.",
-"link": "https://www.aljazeera.net/news/2026/12/13/%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%ad%d9%82%d9%82-%d9%81%d9%8a-%d8%b5%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ib-1797167278.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-13T13:43:25Z"
-},
-{
-"id": "a7cf9afc3654",
-"sec": "world",
-"title": "جريمة غامضة في فجر الكون.. من أطفأ مجرة \"روبيز\" وهي غارقة في وقودها؟",
-"summary": "كشفت أرصاد فلكية حديثة عن مفاجأة داخل مجرة توقفت عن إنجاب النجوم في مرحلة مبكرة من عمر الكون، مما أعاد فتح التحقيق في أسباب موتها، وأثار تساؤلات بشأن إمكانية إحيائها.",
-"link": "https://www.aljazeera.net/science/2026/12/13/%d9%85%d8%ac%d8%b1%d8%a9-%d9%85%d8%a7%d8%aa%d8%aa-%d9%81%d9%8a-%d8%b1%d9%8a%d8%b9%d8%a7%d9%86-%d8%b4%d8%a8%d8%a7%d8%a8%d9%87%d8%a7-%d8%b1%d8%ba%d9%85-%d8%a7%d9%85%d8%aa%d9%84%d8%a7%d9%83%d9%87%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/mjrt-mytt-1-1797099369.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-13T13:41:44Z"
 },
 {
 "id": "03b19e62d79a",
@@ -937,26 +957,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/st2-7WWjXIf4.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-10T14:12:17Z"
-},
-{
-"id": "e30b08956a2b",
-"sec": "tech",
-"title": "آبل تكشف أكثر تطبيقات وألعاب App Store تحميلًا بأمريكا في 2026",
-"summary": "",
-"link": "https://arabhardware.net/news/app-store-downloads-us-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/89371-tU7P5Js3.png",
-"source": "عرب هاردوير",
-"time": "2026-12-10T13:39:04Z"
-},
-{
-"id": "5b611d9d1842",
-"sec": "tech",
-"title": "هل تستحق فارق السعر؟ مراجعة Razer Raiju V3 Pro Signature Edition",
-"summary": "",
-"link": "https://arabhardware.net/reviews/hl-tsthk-fark-alsaar-mragaa-razer-raiju-v3-pro-signature-edition",
-"image": "https://arabhardware.net/storage/media/2026/12/dsc0815-BXEHZarp.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-10T13:05:17Z"
 },
 {
 "id": "ac7839ba169c",
