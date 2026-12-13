@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T01:35:39Z",
+"generated_at": "2026-12-13T01:40:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/13/1910847/640/360/1-1910847.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-12T22:44:06Z"
+},
+{
+"id": "2be6d0fa2638",
+"sec": "world",
+"title": "فظائع التشرد في بريطانيا تتجاوز بكثير النوم في الشوارع",
+"summary": "حذرت أليسيا ووكر من مؤسسة \"شيلتر\" الخيرية من أن أزمة التشرد في بريطانيا أوسع بكثير من ظاهرة النوم في الشوارع، التي لا تمثل سوى 1% من إجمالي حالات التشرد المسجلة في إنجلترا.",
+"link": "https://www.aljazeera.net/politics/2026/12/13/%d9%81%d8%b8%d8%a7%d8%a6%d8%b9-%d8%a7%d9%84%d8%aa%d8%b4%d8%b1%d8%af-%d9%81%d9%8a-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d8%a8%d9%83%d8%ab%d9%8a%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2023/08/GettyImages-1575086411-1692089268.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-12T22:22:33Z"
 },
 {
 "id": "5507f1a68a23",
@@ -457,16 +467,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/12/1910824/640/360/1-1910824.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-12T18:23:50Z"
-},
-{
-"id": "b9ff8fafaa5f",
-"sec": "world",
-"title": "ضبط أجهزة تجسس إسرائيلية جرفتها السيول بغزة",
-"summary": "السيول جرفت أدوات تجسس مموهة كانت ملقاة بالقرب من مخيمات النازحين، وجرى رصد عدد منها في محيط مجمع ناصر الطبي بمدينة خان يونس جنوبي قطاع غزة، بحسب مصدر أمني.",
-"link": "https://www.aljazeera.net/news/2026/12/13/%d8%ba%d8%b2%d8%a9-%d8%a3%d9%85%d9%86-%d9%85%d9%82%d8%a7%d9%88%d9%85%d8%a9-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%aa%d8%ac%d8%b3%d8%b3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2025/01/Gh5KbOVX0AANTpp-1737551570.jpeg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-12T18:17:41Z"
 },
 {
 "id": "adff357889b3",
