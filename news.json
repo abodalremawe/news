@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T16:30:43Z",
+"generated_at": "2026-12-13T16:35:39Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -187,6 +187,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/13/1910940/640/360/1-1910940.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-13T13:31:01Z"
+},
+{
+"id": "71ac343c26f5",
+"sec": "world",
+"title": "هل حاول طعنهم؟ حكم يلوّح بالقلم بعد حصاره من اللاعبين (فيديو)",
+"summary": "أثار حكم أوغندي الجدل بعدما لوّح بقلم في وجه لاعبين حاصروه عقب مباراة، في واقعة أثارت تساؤلات بشأن ما إذا كان يحاول الدفاع عن نفسه أم طعن أحدهم.",
+"link": "https://www.aljazeera.net/sport/2026/12/13/%d8%ad%d9%83%d9%85-%d8%b7%d8%b9%d9%86-%d9%84%d8%a7%d8%b9%d8%a8%d9%8a%d9%86-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%83%d8%b1%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afcir-2-1797169550.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-13T13:30:00Z"
 },
 {
 "id": "2e3a0cc21035",
@@ -457,16 +467,6 @@
 "image": "https://s.france24.com/media/display/a5369910-f6db-11f1-b1e7-2733bb4eb9ba/w:1024/p:16x9/AFP-20261213-E2D96XE-v1-HighRes-France2027PoliticsElection.jpg",
 "source": "فرانس 24",
 "time": "2026-12-13T11:29:40Z"
-},
-{
-"id": "79aeba0dda39",
-"sec": "world",
-"title": "فاجأتها والدتها فابتلعت الهاتف.. مكالمة سرية تنتهي في غرفة العمليات",
-"summary": "لم تكن تريد أن تفقد هاتفها الذي تخفيه عن أسرتها، لكن محاولة الاحتفاظ به في لحظة ارتباك انتهت بمشهد لم يتوقعه الأطباء.",
-"link": "https://www.aljazeera.net/misc/2026/12/13/%d9%81%d8%a7%d8%ac%d8%a3%d8%aa%d9%87%d8%a7-%d9%88%d8%a7%d9%84%d8%af%d8%aa%d9%87%d8%a7-%d9%81%d8%a7%d8%a8%d8%aa%d9%84%d8%b9%d8%aa-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/78908-1797161394.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-13T11:26:47Z"
 },
 {
 "id": "fbcb9a242451",
