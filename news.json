@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T14:25:52Z",
+"generated_at": "2026-12-14T14:41:20Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,36 @@
 ],
 "items": [
 {
+"id": "08bf35959d4f",
+"sec": "world",
+"title": "مناصرو حزب الله يقطعون طرقات حيوية في بيروت بعد الاعتصام أمام المصرف المركزي صباحاً",
+"summary": "قطع مناصرون لحزب الله، صباح الاثنين، عدداً من الطرق المؤدية إلى منطقة الحمراء في العاصمة اللبنانية بيروت، في إطار احتجاجات مستمرة منذ نحو أسبوعين على قرار الحكومة إحالة قضية شحنة متفجرات تعود للحزب إلى المجلس العدلي.",
+"link": "https://www.bbc.com/arabic/articles/cw074lmyd21mo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6cd6/live/58586890-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-14T14:36:16Z"
+},
+{
+"id": "8c56d48e1a4c",
+"sec": "world",
+"title": "عقوبات أوروبية على إيران على خلفية هجمات سيبرانية استهدفت أنظمة التبريد الفرنسية",
+"summary": "فرض الاتحاد الأوروبي الإثنين، عقوبات شملت تجميد الأصول وحظر التأشيرات على ثلاثة ضباط في الحرس الثوري الإيراني ووحدة \"شهيد كاوه\" التابعة له، على خلفية هجمات سيبرانية تخريبية استهدفت أنظمة التحكم الصناعي، وعطّلت أنظمة التب",
+"link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261214-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%A8%D8%B1%D9%8A%D8%AF-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A3%D9%85%D9%86",
+"image": "https://s.france24.com/media/display/0636c77c-dc5a-11f1-8ea2-695cb59fade5/w:1024/p:16x9/2026-11-02T120847Z-783564320-RC2NFOAQZL7Z-RTRMADP-3-EUROPE-CYBERATTACK.jpg",
+"source": "فرانس 24",
+"time": "2026-12-14T14:34:53Z"
+},
+{
+"id": "c1a5730f1959",
+"sec": "tech",
+"title": "عشرون عامًا على iPhone: آبل تستعد لإطلاق أجهزة جديدة في 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/apple-2027-iphones-smart-glasses",
+"image": "https://arabhardware.net/storage/media/2026/12/90500-YNARXo2i.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-14T14:25:15Z"
+},
+{
 "id": "52538f27a1df",
 "sec": "world",
 "title": "\"نتائجها محددة سلفا\"..نتنياهو يهاجم لجنة التحقيق في 7 أكتوبر",
@@ -57,6 +87,16 @@
 "image": "https://s.france24.com/media/display/508e1fa4-f7c7-11f1-8d78-efe0e62d6892/w:1024/p:16x9/capture-d1f32cbd.jpg",
 "source": "فرانس 24",
 "time": "2026-12-14T14:06:18Z"
+},
+{
+"id": "e90634a4ae16",
+"sec": "tech",
+"title": "هاتف Armor 35 Pro ينطلق عالميًا بمقياس ليزر وبطارية ضخمة",
+"summary": "",
+"link": "https://arabhardware.net/news/ulefone-armor-35-pro-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/90488-gBqxyyh7.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-14T14:05:00Z"
 },
 {
 "id": "f915f2564057",
@@ -109,6 +149,16 @@
 "time": "2026-12-14T13:48:30Z"
 },
 {
+"id": "221f51ac72f0",
+"sec": "tech",
+"title": "ثغرة Hotd0g غير مصححة تهدد كل أجهزة آيفون العاملة بـiOS!",
+"summary": "",
+"link": "https://arabhardware.net/news/ios-hotd0g-zero-day-unpatched",
+"image": "https://arabhardware.net/storage/media/2026/12/90485-QkhiDjh6.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-14T13:47:00Z"
+},
+{
 "id": "161b85482a07",
 "sec": "sports",
 "title": "بعد التألق مع المنتخب المغربي... هل يعيد الركراكي الكرة مع رين الفرنسي ويرسخ اسمه أوروبيا؟",
@@ -117,6 +167,16 @@
 "image": "https://s.france24.com/media/display/30addf0c-7e3c-11ed-a51e-005056bfb2b6/w:1024/p:16x9/eca890eb2292d894a0d8c30543dcb2ae0a2e236f.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-14T13:44:51Z"
+},
+{
+"id": "3f3db917386d",
+"sec": "ai",
+"title": "ميتا تحظر مساعدات الذكاء الاصطناعي العامة عن واتساب بدءًا من اليوم",
+"summary": "",
+"link": "https://arabhardware.net/news/meta-whatsapp-ai-assistant-ban-instinct",
+"image": "https://arabhardware.net/storage/media/2026/12/256577725-612381820192785-1516860531882870200-n-WHLZGC5V.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-14T13:39:14Z"
 },
 {
 "id": "10742dde595d",
@@ -147,6 +207,16 @@
 "image": "https://s.france24.com/media/display/afb5c884-f7c1-11f1-9175-79671445f994/w:1024/p:16x9/AR-20261214-120744-120922-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-14T13:31:31Z"
+},
+{
+"id": "d7ec5d5ec3de",
+"sec": "tech",
+"title": "عطل عالمي يضرب واتساب وإنستجرام وفيسبوك | ميتا تعتذر دون كشف السبب",
+"summary": "",
+"link": "https://arabhardware.net/news/meta-outage-whatsapp-instagram-facebook",
+"image": "https://arabhardware.net/storage/media/2026/12/photo-1592096626141-3c7ef0472fdf-CDE3iCES.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-14T13:29:00Z"
 },
 {
 "id": "c1fd763860ee",
@@ -207,16 +277,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-14T13:05:50Z"
-},
-{
-"id": "08bf35959d4f",
-"sec": "world",
-"title": "مناصرو حزب الله يقطعون طرقات حيوية في بيروت بعد الاعتصام أمام المصرف المركزي صباحاً",
-"summary": "قطع مناصرون لحزب الله، صباح الاثنين، عدداً من الطرق المؤدية إلى منطقة الحمراء في العاصمة اللبنانية بيروت، في إطار احتجاجات مستمرة منذ نحو أسبوعين على قرار الحكومة إحالة قضية شحنة متفجرات تعود للحزب إلى المجلس العدلي.",
-"link": "https://www.bbc.com/arabic/articles/cw074lmyd21mo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6cd6/live/58586890-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-14T12:56:28Z"
 },
 {
 "id": "d8fa87bdf13e",
@@ -319,6 +379,26 @@
 "time": "2026-12-14T11:25:03Z"
 },
 {
+"id": "79ff89e5289e",
+"sec": "world",
+"title": "انفجار صربيا.. كارثة صناعية أم حرب خفية؟",
+"summary": "يكشف انفجار مصنع الأسلحة في صربيا عن تقاطع كارثة صناعية محتملة، تغذيها سوابق الإهمال وضعف الرقابة، مع شبهات تخريب خارجي في ظل التوترات الجيوسياسية، خصوصا بين موسكو وبلغراد.",
+"link": "https://www.aljazeera.net/politics/2026/12/14/%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%b5%d8%b1%d8%a8%d9%8a%d8%a7-%d9%83%d8%a7%d8%b1%d8%ab%d8%a9-%d8%b5%d9%86%d8%a7%d8%b9%d9%8a%d8%a9-%d8%a3%d9%85-%d8%ad%d8%b1%d8%a8-%d8%ae%d9%81%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1serbia-explotion-1797239753.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-14T11:21:53Z"
+},
+{
+"id": "3702a6c3baea",
+"sec": "world",
+"title": "من تركيا إلى مكة سيرا على الأقدام.. الرحالة عمر على خطى قوافل العثمانيين",
+"summary": "انطلق الرحالة التركي عمر أوزر سيرا على قدميه نحو مكة المكرمة برفقة كلبته \"يولداش\"، في رحلة تستغرق أشهرا، يسعى فيها إلى إحياء طريق قوافل الصرة العثمانية واستعادة تجربة أجداده في السفر إلى الحجاز.",
+"link": "https://www.aljazeera.net/misc/2026/12/14/%d9%85%d9%86-%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%a5%d9%84%d9%89-%d9%85%d9%83%d8%a9-%d8%b3%d9%8a%d8%b1%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d8%af%d8%a7%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/65867-1797254734.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-14T11:21:36Z"
+},
+{
 "id": "92138a68737c",
 "sec": "world",
 "title": "لم يكتفِ ترامب وبوتين وشي بتدمير الأرض، فصوّبوا أنظارهم نحو الفضاء\" - مقال في الغارديان",
@@ -339,6 +419,26 @@
 "time": "2026-12-14T11:21:15Z"
 },
 {
+"id": "3a32159b0a48",
+"sec": "world",
+"title": "الصين وكوريا الشمالية.. تحالف قديم لا يخلو من توترات وتنافس مع روسيا",
+"summary": "تلعب كوريا الشمالية على أكثر من حبل في علاقاتها بحلفائها، فتتقرب من موسكو أو بكين بحسب ما تقتضيه الظروف، حفاظا على مصالحها وضمانا لبقاء نظامها السياسي.",
+"link": "https://www.aljazeera.net/politics/2026/12/14/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%88%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d9%82%d8%af%d9%8a%d9%85-%d9%84%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/54-1796920437.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-14T11:20:29Z"
+},
+{
+"id": "6d7809097cef",
+"sec": "world",
+"title": "سوريا.. إحباط تهريب 103 كيلوغرامات حشيش من لبنان",
+"summary": "إدارة مكافحة المخدرات السورية تعلن إحباط تهريب 103 كيلوغرامات من الحشيش و60 ألف حبة كبتاغون من لبنان.",
+"link": "https://www.aljazeera.net/news/2026/12/14/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a5%d8%ad%d8%a8%d8%a7%d8%b7-%d8%aa%d9%87%d8%b1%d9%8a%d8%a8-103-%d9%83%d9%8a%d9%84%d9%88-%d8%ba%d8%b1%d8%a7%d9%85-%d8%ad%d8%b4%d9%8a%d8%b4-%d9%85%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/mkhdrat-1797250651.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-14T11:19:23Z"
+},
+{
 "id": "044d7f3f5377",
 "sec": "world",
 "title": "قمة العشرين في ميامي: بوتين يشارك عن بعد وزيلينسكي غائب",
@@ -347,6 +447,26 @@
 "image": "https://s.france24.com/media/display/c92e6a62-f7a5-11f1-8de2-af8654021c81/w:1024/p:16x9/AR-20261214-100119-100304-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-14T11:18:22Z"
+},
+{
+"id": "bc7c97f47dcf",
+"sec": "world",
+"title": "\"صفر نفايات\" في المغرب.. رهان على الأحياء لتحويل المخلفات إلى موارد",
+"summary": "لم تعد مواجهة النفايات في المغرب تقتصر على جمعها ونقلها إلى المطارح، بل باتت ترتبط بتقليص إنتاجها وفرزها وإعادة استعمالها وتثمينها، في تحول يضع الاقتصاد الدائري ومشاركة المواطنين في صلب السياسات.",
+"link": "https://www.aljazeera.net/science/2026/12/14/%d8%b5%d9%81%d8%b1-%d9%86%d9%81%d8%a7%d9%8a%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%b1%d9%87%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d8%ad%d9%8a%d8%a7%d8%a1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2020/07/RTR2KJOE.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-14T11:12:18Z"
+},
+{
+"id": "9bd0cfa69a4e",
+"sec": "world",
+"title": "مانشستر سيتي يبدأ استئنافا مصيريا ضد 114 مخالفة مالية تهدده بالاستبعاد من الدوري الإنجليزي",
+"summary": "بدأ مانشستر سيتي إجراءات الطعن في حكم يدينه بـ114 مخالفة مالية للدوري الإنجليزي، وسط تلويح بعقوبات قاسية قد تصل إلى خصم النقاط أو الاستبعاد.",
+"link": "https://www.aljazeera.net/sport/2026/12/14/%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d8%b3%d9%8a%d8%aa%d9%8a-%d9%8a%d8%b3%d8%aa%d8%a3%d9%86%d9%81-114-%d8%aa%d9%87%d9%85%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d9%85%d9%8a%d8%b1%d9%84%d9%8a%d8%ba?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1ff70a-1797256970.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-14T11:11:57Z"
 },
 {
 "id": "119103e1472c",
@@ -379,46 +499,6 @@
 "time": "2026-12-14T11:04:28Z"
 },
 {
-"id": "418f58783423",
-"sec": "world",
-"title": "من العراق إلى بلجيكا.. الذكاء الاصطناعي يرسم ملامح مرحلة جديدة",
-"summary": "نسلط الضوء في مجلة \"المراسل\" علو موضوع الذكاء الإصطناعي و مدى تأثيره على عدت مجالات، في صفحات هذا العدد: العراق.. تُظهر خيارات الطلبة تفضيلاً واضحاً للكليات التي تضم اختصاصات حديثة ولا سيّما الرقمية منها كالذكاء الاصطناع",
-"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%84/20261214-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%84%D9%89-%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-"image": "https://s.france24.com/media/display/36ccd05e-f7ab-11f1-aac4-79671445f994/w:1024/p:16x9/capture-29f658ae.jpg",
-"source": "فرانس 24",
-"time": "2026-12-14T10:58:15Z"
-},
-{
-"id": "77670ed7e64e",
-"sec": "world",
-"title": "خريطة المواجهة في لحج.. كيف تتوزع السيطرة بين القوات الحكومية والحوثيين؟",
-"summary": "أعاد التصعيد العسكري في محافظة لحج اليمنية رسم خريطة السيطرة بين الحوثيين والقوات الحكومية، وفرض تحديات في محافظة يرتبط موقعها بأمن عدن والاتصال بتعز والمناطق القريبة من مضيق باب المندب.",
-"link": "https://www.aljazeera.net/news/2026/12/14/%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d9%81%d9%8a-%d9%84%d8%ad%d8%ac-%d9%83%d9%8a%d9%81-%d8%aa%d8%aa%d9%88%d8%b2%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/769086-1790157508.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-14T10:48:12Z"
-},
-{
-"id": "759edd4ed7f1",
-"sec": "world",
-"title": "شبح الحرب مع إيران يعود.. هل تنجح الدبلوماسية في منع مواجهة جديدة؟",
-"summary": "حث وزير الدفاع السعودي الأمير خالد بن سلمان الرئيس الأمريكي دونالد ترمب على تهدئة التوترات مع إيران، في حين يلوح ترمب باستئناف القتال بعد مطلع العام الجديد وسط خلافات بالكونغرس حول تمويل الحرب.",
-"link": "https://www.aljazeera.net/politics/2026/12/14/%d8%b4%d8%a8%d8%ad-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%85%d8%b9-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%8a%d8%b9%d9%88%d8%af-%d9%87%d9%84-%d8%aa%d9%86%d8%ac%d8%ad?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1e995b-1797167451.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-14T10:44:07Z"
-},
-{
-"id": "4fb392d6d65f",
-"sec": "world",
-"title": "تركيا: وقف التجارة مع إسرائيل متواصل بشكل كامل",
-"summary": "قال وزير التجارة التركي عمر بولاط إن بلاده أوقفت جميع أشكال التجارة مع إسرائيل منذ مايو/أيار 2024 إلى حين إعلان إسرائيل وقفا دائما لإطلاق النار في غزة والسماح بتدفق المساعدات الإنسانية.",
-"link": "https://www.aljazeera.net/news/2026/12/14/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d9%85%d8%b9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%85%d8%aa%d9%88%d8%a7%d8%b5%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/trkya-1797254696.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-14T10:40:02Z"
-},
-{
 "id": "8f63f7b5b481",
 "sec": "ai",
 "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
@@ -429,16 +509,6 @@
 "time": "2026-12-14T10:39:15Z"
 },
 {
-"id": "ba7db62235be",
-"sec": "world",
-"title": "عطل في خدمات مايكروسوفت يربك مئات من رحلات إنديغو الهندية",
-"summary": "ألغت شركة إنديغو -أكبر شركة طيران في الهند- ⁠287 رحلة ⁠جوية اليوم الاثنين، مما أثر على أكثر من 51 ألف مسافر، في واقعة أرجعتها الشركة إلى انقطاع عالمي ⁠في خدمات مايكروسوفت.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/14/%d8%b9%d8%b7%d9%84-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%8a%d9%83%d8%b1%d9%88%d8%b3%d9%88%d9%81%d8%aa-%d8%a5%d9%86%d8%af%d9%8a%d8%ba%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b1fef9bde62-1797255067.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-14T10:39:14Z"
-},
-{
 "id": "6da0bc889e9b",
 "sec": "sports",
 "title": "الركراكي يبدأ فصلا جديدا مع رين الفرنسي",
@@ -447,26 +517,6 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/02/25/1855200/95/53/1-1855200.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-14T10:35:05Z"
-},
-{
-"id": "71b7bc1a838a",
-"sec": "world",
-"title": "أسترا 6.3 يجمع الصوت والصورة والحركة في عقل واحد",
-"summary": "يجمع أسترا 6.3 بين تحليل الصوت والصورة وتتبع الحركة لفهم تسلسل الأحداث، فاتحا آفاقا جديدة للتعليم والإعلام والرياضة، وسط تحديات الدقة والخصوصية.",
-"link": "https://www.aljazeera.net/tech/2026/12/14/%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7-6-3-%d9%8a%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d8%b5%d9%88%d8%aa-%d9%88%d8%a7%d9%84%d8%b5%d9%88%d8%b1%d8%a9-%d9%88%d8%a7%d9%84%d8%ad%d8%b1%d9%83%d8%a9-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/980-1797253738.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-14T10:34:13Z"
-},
-{
-"id": "908ab306b5eb",
-"sec": "world",
-"title": "\"صمود\": وقف حرب السودان لا يعني حكم العسكر والإسلاميين",
-"summary": "حذر التحالف المدني الديمقراطي لقوى الثورة \"صمود\" من تحركات إقليمية ودولية قال إنها تسعى إلى شرعنة الحكم العسكري في السودان وإعادة تأهيل نظام الرئيس السابق عمر البشير، مؤكدا أن إنهاء الحرب لا يمكن أن يتحول إلى صفقة تكافئ ",
-"link": "https://www.skynewsarabia.com/middle-east/1911139-%D8%B5%D9%85%D9%88%D8%AF-%D9%88%D9%82%D9%81-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B9%D9%86%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D9%8A%D9%86",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/14/1911137/640/360/1-1911137.jpeg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-14T10:23:03Z"
 },
 {
 "id": "8b207f4df52b",
@@ -979,26 +1029,6 @@
 "time": "2026-12-11T01:49:00Z"
 },
 {
-"id": "40eae7186e77",
-"sec": "tech",
-"title": "لعبة The Witcher 4 تحصل على عرض جديد، وموعد إطلاق في 2028",
-"summary": "",
-"link": "https://arabhardware.net/news/witcher-4-game-awards-trailer",
-"image": "https://arabhardware.net/storage/media/2026/12/the-game-awards-2026-official-4k60-livestream-today-7-30p-et-4-30p-pt-12-30a-gmt-1-27-5-screenshot-u8q3JDUB.png",
-"source": "عرب هاردوير",
-"time": "2026-12-11T01:46:03Z"
-},
-{
-"id": "22bcaeb0a87c",
-"sec": "tech",
-"title": "الكشف عن BioShock 4 وموعد إطلاق BioShock Remake",
-"summary": "",
-"link": "https://arabhardware.net/news/alkshf-aan-bioshock-4-omoaad-atlak-bioshock-remake",
-"image": "https://arabhardware.net/storage/media/2026/12/the-game-awards-2026-official-4k60-livestream-today-7-30p-et-4-30p-pt-12-30a-gmt-youtube-google-chrome-11-12-2026-01-15-03-1280x720-XnuogD7R.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-11T01:35:15Z"
-},
-{
 "id": "7ce9fa2c5805",
 "sec": "ai",
 "title": "أبرز ما جاء في معرض GITEX 2026 من الروبوتات إلى الخدمات الذكية",
@@ -1007,26 +1037,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/89422-9kwczsPG.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-10T19:28:59Z"
-},
-{
-"id": "90e8e5849254",
-"sec": "tech",
-"title": "Anker SOLIX تستعرض حلول الطاقة المنزلية والمحمولة في GITEX 2026",
-"summary": "",
-"link": "https://arabhardware.net/news/anker-solix-gitex-energy-solutions",
-"image": "https://arabhardware.net/storage/media/2026/12/89444-9kERHgWu.png",
-"source": "عرب هاردوير",
-"time": "2026-12-10T16:27:56Z"
-},
-{
-"id": "a18ada5437ee",
-"sec": "tech",
-"title": "مفاجأة| تسريب عرض دعائي للعبة Knights of the Old Republic",
-"summary": "",
-"link": "https://arabhardware.net/news/knights-of-the-old-republic-trailer-leak",
-"image": "https://arabhardware.net/storage/media/2026/12/st2-7WWjXIf4.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-10T14:12:17Z"
 },
 {
 "id": "ac7839ba169c",
@@ -1527,16 +1537,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_highly_detailed_cinematic_sci_fi_cybersecurity-67d29ab1e658.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-03T11:27:01Z"
-},
-{
-"id": "c7200689f0c9",
-"sec": "ai",
-"title": "نموذج GPT-6.2 Astra يخترق شبكة محاكاة محصنة في اختبار أمني",
-"summary": "",
-"link": "https://arabhardware.net/news/gpt-6-2-astra-zero-energy-cyber-test",
-"image": "https://arabhardware.net/storage/uploads/2026-12/6b112ab8a41d9.c21e9da5-e165-47bc-9bc1-540b99b80992.pngmain6b112ab8b3655.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-03T10:45:42Z"
 },
 {
 "id": "16842185f88a",
@@ -7431,5 +7431,5 @@
 "k": "2026-12-21T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-14T14:25:52Z"
+"matches_at": "2026-12-14T14:41:20Z"
 }
