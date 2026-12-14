@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T22:00:54Z",
+"generated_at": "2026-12-14T22:05:40Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0ca54348bd1d",
+"sec": "world",
+"title": "قصف إسرائيلي على البقاع شرقي لبنان",
+"summary": "أعلن الجيش ⁠الإسرائيلي ليل الاثنين، أنه استهدف \"بنية تحتية ​تحت الأرض\"، قال ‌إن حزب الله اللبناني يستخدمها، ‌في منطقة البقاع شرقي لبنان.",
+"link": "https://www.skynewsarabia.com/middle-east/1911237-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9-%D8%B4%D8%B1%D9%82%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911236/640/360/1-1911236.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-14T22:02:16Z"
+},
 {
 "id": "caf381c4a5a5",
 "sec": "world",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b20322b698f2-1797272107.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-14T17:44:49Z"
-},
-{
-"id": "b683afb0de81",
-"sec": "world",
-"title": "100 عام من الحفظ والنهب والصمود.. إعادة فتح المتحف العراقي للجمهور",
-"summary": "إعادة افتتاح المتحف العراقي في بغداد بعد عامين من التأهيل تزامنا مع مئويته، مستعرضا قاعاته الجديدة ودلالاته الوطنية وتاريخه منذ عام 1926.",
-"link": "https://www.aljazeera.net/culture/2026/12/14/%d9%85%d8%a6%d8%a9-%d8%b9%d8%a7%d9%85-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d9%81%d8%b8-%d9%88%d8%a7%d9%84%d9%86%d9%87%d8%a8-%d9%88%d8%a7%d9%84%d8%b5%d9%85%d9%88%d8%af-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/146sh8s4yshsy-1797240609.jpeg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-14T17:44:00Z"
 },
 {
 "id": "e1858565c4ee",
