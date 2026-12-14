@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T04:25:44Z",
+"generated_at": "2026-12-14T04:46:05Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b309d257af8b",
+"sec": "world",
+"title": "بيرنهام يتعهد بمواجهة بوتين إذا شارك في قمة مجموعة العشرين عبر الفيديو",
+"summary": "رئيس الوزراء البريطاني يرفض فكرة مقاطعة المحادثات، معتبراً أنها لن تكون سوى \"لفتة رمزية\"، وقال إن البقاء في القاعة هو \"الموقف الأقوى\"",
+"link": "https://www.bbc.com/arabic/articles/cr3wgjdevl2do?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/65d9/live/8d090920-f750-11f1-8ec1-fbfd4d9a5edf.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-14T04:38:55Z"
+},
 {
 "id": "2c5a1eacbf7c",
 "sec": "world",
@@ -487,16 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/4-1797167833.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-13T19:18:16Z"
-},
-{
-"id": "35150266b14d",
-"sec": "world",
-"title": "خلايا من أشخاص آخرين تعيش داخل جسمك وتؤثر في صحتك، فكيف يحدث ذلك؟",
-"summary": "تشير أبحاث علمية إلى أن أجسام معظم البشر قد تحتوي على خلايا تحمل مادة وراثية لأشخاص آخرين، انتقلت إليهم من أمهاتهم أو أشقائهم أو حتى أسلافهم.",
-"link": "https://www.bbc.com/arabic/articles/cm0rkegevepqo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c212/live/3caaf510-f705-11f1-a177-cdd300155b36.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-13T19:14:47Z"
 },
 {
 "id": "e75cd2118941",
@@ -7056,5 +7056,5 @@
 "k": "2026-12-21T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-14T04:15:52Z"
+"matches_at": "2026-12-14T04:46:05Z"
 }
