@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T12:40:46Z",
+"generated_at": "2026-12-15T12:45:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "88c0739cb376",
+"sec": "world",
+"title": "غوتيريش يستعد للرحيل، فهل تدخل الأمم المتحدة عام 2027 دون أمين عام؟",
+"summary": "سبعة مرشحين وعشر جولات تصويت دون اتفاق، وفرصة تاريخية لوصول امرأة إلى قيادة الأمم المتحدة لأول مرة.",
+"link": "https://www.bbc.com/arabic/articles/ckvg278wnyewo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/88ef/live/97cade80-f86b-11f1-9530-a1ac7bb3bb16.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-15T12:42:14Z"
+},
 {
 "id": "422e4da0727a",
 "sec": "sports",
@@ -497,16 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/drcabf-sybrany-1797282573.png?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-15T08:28:16Z"
-},
-{
-"id": "30d28e1e5379",
-"sec": "world",
-"title": "مقتل طفل ومحتجز وإصابة 8 بانفجار أمام مركز للشرطة جنوبي باكستان",
-"summary": "قُتل شخصان على الأقل، أحدهما طفل، وأصيب 8 آخرون بانفجار أمام مركز للشرطة في إقليم السند جنوبي باكستان، ورجّحت الشرطة استنادا إلى المعاينة الأولية أن يكون الانفجار ناجما عن عمل عدائي.",
-"link": "https://www.aljazeera.net/news/2026/12/15/%d9%85%d9%82%d8%aa%d9%84-%d8%b7%d9%81%d9%84-%d9%88%d9%85%d8%ad%d8%aa%d8%ac%d8%b2-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-8-%d8%a8%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%a3%d9%85%d8%a7%d9%85?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/4sh6s8y4shyyys68y-1797330413.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-15T08:21:32Z"
 },
 {
 "id": "17fd73c97e30",
