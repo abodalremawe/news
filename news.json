@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T08:40:43Z",
+"generated_at": "2026-12-15T08:45:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "2baf62914494",
+"sec": "tech",
+"title": "Joby تنفذ أول رحلة تجريبية للتاكسي الجوي بين مطار دبي ودبي مارينا",
+"summary": "",
+"link": "https://arabhardware.net/news/joby-dubai-air-taxi-vertiport-flights",
+"image": "https://arabhardware.net/storage/media/2026/12/6b1f9b5cca3961280c009339-20261211-dubai-burj20khalifa-120low20res-ckthitO0.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T08:39:17Z"
+},
 {
 "id": "a5ae1c06302f",
 "sec": "world",
@@ -289,6 +299,16 @@
 "time": "2026-12-15T05:29:19Z"
 },
 {
+"id": "19a0e2ea8d41",
+"sec": "world",
+"title": "بالفيديو.. ميسي ورونالدو بـ\"قرون ضخمة\" في مزرعة نيمار",
+"summary": "نيمار يوثق لحظة طريفة من مزرعته، في مشهد جمع بين كرة القدم والرياضات الإلكترونية، وأعاد إلى الواجهة أسماء اثنين من أبرز نجوم اللعبة.",
+"link": "https://www.aljazeera.net/sport/2026/12/15/%d9%86%d9%8a%d9%85%d8%a7%d8%b1-%d9%85%d9%8a%d8%b3%d9%8a-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d8%a7%d9%84%d9%85%d8%a7%d8%b9%d8%b2-%d9%81%d9%8a%d8%af%d9%8a%d9%88?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b20f620de-1797322272.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-15T05:22:23Z"
+},
+{
 "id": "6cb98af04047",
 "sec": "world",
 "title": "هل سخر ترامب من \"هجوم ميرتس\" على لافروف بقمة العشرين؟",
@@ -299,6 +319,26 @@
 "time": "2026-12-15T05:19:12Z"
 },
 {
+"id": "3fe166d13249",
+"sec": "world",
+"title": "3 دولارات لزجاجة المياه.. الصحفيون يدفعون ثمن تغطيتهم قمة العشرين بمنتجع ترمب",
+"summary": "اشتكى أكثر من ألف صحفي، يغطون فعاليات قمة مجموعة العشرين في منتجع ترمب بولاية فلوريدا من غياب مياه الشرب المجانية، واضطرارهم إلى دفع 3 دولارات مقابل الزجاجة الواحدة، وسط انتقادات لرسوم الطعام والشراب.",
+"link": "https://www.aljazeera.net/news/2026/12/15/3-%d8%af%d9%88%d9%84%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84%d8%b2%d8%ac%d8%a7%d8%ac%d8%a9-%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%87-%d8%b5%d8%ad%d9%81%d9%8a%d9%88-%d9%82%d9%85%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/HZgx4yAXcAAlIsh-1797316257.jpeg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-15T05:16:16Z"
+},
+{
+"id": "f89f11032fc2",
+"sec": "world",
+"title": "\"وضع مقلق\".. خطر المجاعة يقترب من تعز",
+"summary": "قال تقرير أممي إن الوضع الإنساني في مدينة تعز مقلق للغاية، محذرا من خطر المجاعة إذا طال الحصار، واستمر تشديد قيود الإمداد ووصول السلع.",
+"link": "https://www.aljazeera.net/news/2026/12/15/%d9%88%d8%b6%d8%b9-%d9%85%d9%82%d9%84%d9%82-%d8%ae%d8%b7%d8%b1-%d8%a7%d9%84%d9%85%d8%ac%d8%a7%d8%b9%d8%a9-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%aa%d8%b9%d8%b2?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/43076940-1796118244.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-15T05:15:29Z"
+},
+{
 "id": "e62a7d2edc14",
 "sec": "world",
 "title": "قمة العشرين: بوتين يدافع عن حرب أوكرانيا وترامب يتمسك بالرسوم الجمركية",
@@ -307,6 +347,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/45bf/live/be5e8fc0-f801-11f1-9ee6-333c0326f958.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-15T05:08:58Z"
+},
+{
+"id": "3818015205b4",
+"sec": "world",
+"title": "عاجل| مصدر رفيع بالجيش السوداني: قصفنا مقرا عسكريا للدعم السريع بنيالا أدى لمقتل أكثر من 150 عنصرا",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/15/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b5%d8%af%d8%b1-%d8%b1%d9%81%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%82%d8%b5%d9%81%d9%86%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/Pic-885-1789843593.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-15T05:08:27Z"
 },
 {
 "id": "0eba21ade992",
@@ -427,46 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b20e626-1797318182.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-15T04:15:38Z"
-},
-{
-"id": "d794a18c5777",
-"sec": "world",
-"title": "الحريات أم الامتيازات المادية؟.. سباق مبكر على مقعد نقيب الصحفيين في مصر",
-"summary": "تتفق آراء الجسم الصحفي المصري على ضرورة إصلاح المهنة وتحسين أحوال العاملين بها، لكنها تختلف في تشخيص جذور الأزمة ومدى ارتباطها بالمناخ السياسي والتشريعي، في وقت بدأ فيه السباق على مقعد النقيب.",
-"link": "https://www.aljazeera.net/media/2026/12/15/%d8%a7%d9%84%d8%ad%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a3%d9%85-%d8%a7%d9%84%d8%a7%d9%85%d8%aa%d9%8a%d8%a7%d8%b2%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%a7%d8%af%d9%8a%d8%a9-%d8%b3%d8%a8%d8%a7%d9%82?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797189289.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-15T04:14:23Z"
-},
-{
-"id": "7d9f515ea701",
-"sec": "world",
-"title": "كولومبيا تقطع العلاقات الدبلوماسية مع كوبا ونيكاراغوا",
-"summary": "أعلن الرئيس الكولومبي اليميني أبيلاردو دي لا إسبرييا، الاثنين، قطع العلاقات الدبلوماسية مع كوبا ونيكاراغوا، وأمهل الطواقم الدبلوماسية للبلدين 24 ساعة للمغادرة.",
-"link": "https://www.skynewsarabia.com/world/1911260-%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A%D8%A7-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D9%86%D9%8A%D9%83%D8%A7%D8%B1%D8%A7%D8%BA%D9%88%D8%A7",
-"image": "https://images.skynewsarabia.com/images/v1/2026/08/25/1887999/640/360/1-1887999.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-15T04:10:19Z"
-},
-{
-"id": "fb2d419c3828",
-"sec": "world",
-"title": "ساعات \"تنصت\" لهمسات المقاهي والغرف المغلقة.. آبل تُجبَر على تأجيل التحديثات",
-"summary": "أعلنت آبل تأجيل مزايا جديدة كان يُفترض أن تصل هذا العام إلى ساعاتها الذكية بسبب مخاوف بشأن خصوصية المستخدمين والمارين بجوارهم، بعد تواصل وزارة العدل الأمريكية معها، فما القصة؟",
-"link": "https://www.aljazeera.net/tech/2026/12/15/%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d8%aa%d9%86%d8%b5%d8%aa-%d9%84%d9%87%d9%85%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%87%d9%8a-%d9%88%d8%a7%d9%84%d8%ba%d8%b1%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b20781d50-1797290013.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-15T04:07:36Z"
-},
-{
-"id": "461962c85a91",
-"sec": "world",
-"title": "بعد نشر طوكيو صواريخ انزلاقية.. بيونغ يانغ تضع الأراضي اليابانية ضمن أهدافها",
-"summary": "أعلن المسؤول في حزب العمال الحاكم بكوريا الشمالية كيم جونغ سيك أن بلاده ستطرح تدابير نووية جديدة في اجتماع الحزب نهاية العام، بعد نشر اليابان صواريخ انزلاقية في هوكايدو.",
-"link": "https://www.aljazeera.net/news/2026/12/15/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%b4%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d9%85%d8%b1%d8%a7%d8%ac%d8%b9%d8%a9-%d8%ae%d8%b7%d8%b7-%d9%82%d9%88%d8%aa%d9%87%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/epa_6ab21757cc41-1790056279-e1790056445872.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-15T04:04:09Z"
 },
 {
 "id": "08c0c0c78a49",
@@ -1057,16 +1067,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/bafkreicjwqg7zlbfj7b2uslsw4pdy5panqahv6kznyd425ypjk4sanlmwm-u0J4Dpw3.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-11T02:05:59Z"
-},
-{
-"id": "9413bca3e408",
-"sec": "tech",
-"title": "عرض جديد لـ Kingdom Hearts 4 يكشف منطقة Haunted Mansion وموعد الإصدار",
-"summary": "",
-"link": "https://arabhardware.net/news/aard-gdyd-l-kingdom-hearts-4-ykshf-mntk-haunted-mansion-omoaad-alasdar",
-"image": "https://arabhardware.net/storage/media/2026/12/images-qmFeDJLU.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T02:01:27Z"
 },
 {
 "id": "7ce9fa2c5805",
