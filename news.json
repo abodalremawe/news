@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T22:40:50Z",
+"generated_at": "2026-12-15T22:45:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -79,6 +79,36 @@
 "time": "2026-12-15T21:56:57Z"
 },
 {
+"id": "bffcb7dcc721",
+"sec": "tech",
+"title": "سوريا تمنح SpaceX ترخيص ستارلينك | الشركات أولًا والأفراد بعد عام",
+"summary": "",
+"link": "https://arabhardware.net/news/syria-starlink-license",
+"image": "https://arabhardware.net/storage/uploads/2024-07/66a124ffea9fe.44444.jpgmain66a125000305c.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:55:38Z"
+},
+{
+"id": "8080f83992bf",
+"sec": "tech",
+"title": "سامسونج وجوجل تبدآن بيع نظاراتهما الذكية بسعر يبدأ من 395 دولارًا",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-google-intelligent-eyewear-sale",
+"image": "https://arabhardware.net/storage/media/2026/12/samsung-mobile-intelligent-eyewear-launch-gentle-monster-warby-parker-dl3-1536x864-Sk0jilQd.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:48:06Z"
+},
+{
+"id": "0237ac28f65e",
+"sec": "tech",
+"title": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
+"summary": "",
+"link": "https://arabhardware.net/news/sapphire-radeon-gpu-price-hike-warning",
+"image": "https://arabhardware.net/storage/uploads/2022-09/sapphire-rx-6750-xt-nitromain63271b1ef2d72.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:45:00Z"
+},
+{
 "id": "edc118e3f3f7",
 "sec": "sports",
 "title": "عقب خضوعه لجراحة في ألمانيا.. الأهلي يكشف تفاصيل حالة الخطيب",
@@ -87,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2025/09/14/1820171/95/53/1-1820171.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T21:41:29Z"
+},
+{
+"id": "244a53cc2908",
+"sec": "tech",
+"title": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
+"summary": "",
+"link": "https://arabhardware.net/news/msi-rtx-5070-doctor-doom-edition",
+"image": "https://arabhardware.net/storage/media/2026/12/img-f7e1219aebe6-hhza2PAU.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:34:23Z"
 },
 {
 "id": "f1ce5257c8e2",
@@ -99,6 +139,16 @@
 "time": "2026-12-15T21:25:46Z"
 },
 {
+"id": "41bed553e196",
+"sec": "tech",
+"title": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
+"summary": "",
+"link": "https://arabhardware.net/news/eve-online-data-breach",
+"image": "https://arabhardware.net/storage/media/2026/12/exploitnotification-DyGmqgS9.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:23:47Z"
+},
+{
 "id": "e42a04e7e674",
 "sec": "world",
 "title": "مناصرو حزب الله يطلقون مفرقعات اتجاه السراي الحكومي في بيروت",
@@ -107,6 +157,36 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911473/640/360/1-1911473.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T21:18:08Z"
+},
+{
+"id": "945b10c7ebfa",
+"sec": "tech",
+"title": "لعبة Silver Palace تنطلق رسميًا على PC وPS5 بعد 35 مليون تسجيل مسبق",
+"summary": "",
+"link": "https://arabhardware.net/news/silver-palace-global-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/6fae7887ce80e3f953580af4b50520c5-J0pIfKjE.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:13:10Z"
+},
+{
+"id": "2f3b375da508",
+"sec": "tech",
+"title": "11 bit studios تطلق The Surge آخر إضافات لعبة Frostpunk 2 رسميًا",
+"summary": "",
+"link": "https://arabhardware.net/news/frostpunk-2-the-surge-expansion",
+"image": "https://arabhardware.net/storage/media/2026/12/ss-1a71aed127c142791bcc453c94c27f438d7f2e6d1920x1080-2C0aChfs.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T21:02:33Z"
+},
+{
+"id": "70f0b36ff17b",
+"sec": "tech",
+"title": "8 ألعاب مجانية جديدة على متجر Steam قبل انطلاق تخفيضات الشتاء",
+"summary": "",
+"link": "https://arabhardware.net/news/steam-free-games-december-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/ss-4b256227e545e76fe5fd0145d178334745f822461920x1080-dtNHNvAO.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T20:51:56Z"
 },
 {
 "id": "808cfe9d4df1",
@@ -1059,16 +1139,6 @@
 "time": "2026-12-11T23:40:49Z"
 },
 {
-"id": "fbe8526f61e6",
-"sec": "tech",
-"title": "إليك جميع العروض والجوائز خلال حفل The Game Awards 2026",
-"summary": "",
-"link": "https://arabhardware.net/articles/the-game-awards-2026-details",
-"image": "https://arabhardware.net/storage/media/2026/12/g2-ttgreAJw.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T19:49:43Z"
-},
-{
 "id": "1f6b5772f0ca",
 "sec": "sports",
 "title": "قرعة مونديال السيدات 2027: المغرب يصطدم بإنكلترا والجزائر تواجه اليابان والمكسيك وهولندا",
@@ -1079,36 +1149,6 @@
 "time": "2026-12-11T18:33:05Z"
 },
 {
-"id": "a2bd3c31ea87",
-"sec": "tech",
-"title": "عروض NVIDIA لموسم الأعياد تشمل GeForce RTX 50 و RTX Spark",
-"summary": "",
-"link": "https://arabhardware.net/news/nvidia-geforce-rtx-holiday-deals-2",
-"image": "https://arabhardware.net/storage/media/2026/12/89871-OL6LxAIH.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T16:27:59Z"
-},
-{
-"id": "cf4882e443e0",
-"sec": "tech",
-"title": "هاتف DOOGEE B20 Air يظهر ببطارية 7000 مللي أمبير وشاشة خلفية مضيئة",
-"summary": "",
-"link": "https://arabhardware.net/news/doogee-b20-air-slim-smartphone",
-"image": "https://arabhardware.net/storage/media/2026/12/89743-w5MRez1T.png",
-"source": "عرب هاردوير",
-"time": "2026-12-11T11:29:24Z"
-},
-{
-"id": "601f2a78442c",
-"sec": "tech",
-"title": "هواوي تطلق هاتف HUAWEI Pura X Max في إسطنبول إلى جانب منتجات جديدة",
-"summary": "",
-"link": "https://arabhardware.net/news/huawei-pura-x-max-launch",
-"image": "https://arabhardware.net/storage/media/2026/12/89729-bMpIEuAU.png",
-"source": "عرب هاردوير",
-"time": "2026-12-11T11:10:45Z"
-},
-{
 "id": "3fceea5db626",
 "sec": "sports",
 "title": "صحف: الركراكي سيخوض تجربته الأولى في تدريب أندية أوروبية بتوليه الإدارة الفنية لرين الفرنسي",
@@ -1117,46 +1157,6 @@
 "image": "https://s.france24.com/media/display/30addf0c-7e3c-11ed-a51e-005056bfb2b6/w:1024/p:16x9/eca890eb2292d894a0d8c30543dcb2ae0a2e236f.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-11T10:03:36Z"
-},
-{
-"id": "03e123341f58",
-"sec": "tech",
-"title": "Turtle Rock Studios تكشف عن Back 4 Blood 2 وإطلاقها في 27 مايو 2027",
-"summary": "",
-"link": "https://arabhardware.net/news/back-4-blood-2-announced",
-"image": "https://arabhardware.net/storage/media/2026/12/89826-xE1yDRDr.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-11T09:20:00Z"
-},
-{
-"id": "fe46752ae35a",
-"sec": "tech",
-"title": "إطلاق هاتف Xiaomi 18 رسميًا ببطارية ضخمة وكاميرتين بدقة 200 ميجابكسل",
-"summary": "",
-"link": "https://arabhardware.net/news/xiaomi-18-launch-battery-cameras",
-"image": "https://arabhardware.net/storage/media/2026/12/89642-RpjeIz1Y.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T08:52:43Z"
-},
-{
-"id": "67b24e2cac17",
-"sec": "tech",
-"title": "ثلاث خدمات جديدة لوزارة العمل تصل إلى منصة مصر الرقمية",
-"summary": "",
-"link": "https://arabhardware.net/news/digital-egypt-labor-ministry-services",
-"image": "https://arabhardware.net/storage/media/2026/12/89547-fKDPvr1Y.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-11T08:28:03Z"
-},
-{
-"id": "8b87405d3073",
-"sec": "tech",
-"title": "مصر تطلق أول استراتيجية وطنية لتكنولوجيا الكم حتى 2030",
-"summary": "",
-"link": "https://arabhardware.net/news/egypt-quantum-technology-strategy-2030",
-"image": "https://arabhardware.net/storage/media/2026/12/89542-xJTajRYP.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-11T08:01:46Z"
 },
 {
 "id": "7ce9fa2c5805",
