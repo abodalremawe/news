@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T22:20:46Z",
+"generated_at": "2026-12-15T22:25:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "788d186ec0fd",
+"sec": "world",
+"title": "رئيس الوزراء البريطاني يحذر من احتمال وقوع حادث خطير في قطاع الذكاء الاصطناعي خلال أسابيع",
+"summary": "المتحدثة باسم رئاسة الحكومة البريطانية قالت إن برنهام كان يتحدث بشكل عام وليس عن خطر محدّد",
+"link": "https://www.bbc.com/arabic/articles/cx8dvz7q4873o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d548/live/e7393fc0-f8d4-11f1-b1df-b36f4258840e.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-15T22:23:37Z"
+},
 {
 "id": "4477180b1b10",
 "sec": "world",
@@ -607,16 +617,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911463/640/360/1-1911463.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T16:46:16Z"
-},
-{
-"id": "6f605b23cb5c",
-"sec": "world",
-"title": "ترقب أمريكي إسرائيلي لقمة ترمب وآيزنكوت وسط ضغوط لحسم الملف الإيراني",
-"summary": "تتمحور المباحثات المرتقبة بين ترمب وآيزنكوت حول إيران والتنسيق العسكري، إلى جانب ضمان التفوق الجوي الإسرائيلي واستمرار الدعم الأمني الأمريكي.",
-"link": "https://www.aljazeera.net/news/2026/12/15/%d8%aa%d8%b1%d9%82%d8%a8-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%84%d9%82%d9%85%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/4a75sd45a8s4d-1796106822.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-15T16:43:02Z"
 },
 {
 "id": "16cf60ade7df",
