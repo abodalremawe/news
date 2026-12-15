@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T20:41:02Z",
+"generated_at": "2026-12-15T20:45:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,26 @@
 ],
 "items": [
 {
+"id": "808cfe9d4df1",
+"sec": "tech",
+"title": "لعبة Palworld تصل إلى متجر Epic Games مع عناصر مجانية في Fortnite",
+"summary": "",
+"link": "https://arabhardware.net/news/palworld-epic-games-store-fortnite",
+"image": "https://arabhardware.net/storage/media/2026/12/egs-palworld-1-iL0DrnxV.png",
+"source": "عرب هاردوير",
+"time": "2026-12-15T20:41:19Z"
+},
+{
+"id": "5f8446fff8fc",
+"sec": "tech",
+"title": "مصر تخسر أول مباراتين لها في Counter-Strike 2 ببطولة WEC 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/egypt-cs2-wec-2026-day-one",
+"image": "https://arabhardware.net/storage/media/2026/12/game-cs2-1600-Lie0SswP.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-15T20:30:43Z"
+},
+{
 "id": "8f78a6d9aa77",
 "sec": "world",
 "title": "لافروف: واشنطن تبدي تفهما أكبر لموقفنا من أوكرانيا",
@@ -47,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911471/640/360/1-1911471.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T20:30:00Z"
+},
+{
+"id": "010a4044bc02",
+"sec": "tech",
+"title": "لعبة Astro Bot متاحة الآن لمشتركي PlayStation Plus Extra وPremium",
+"summary": "",
+"link": "https://arabhardware.net/news/astro-bot-playstation-plus-game-catalog",
+"image": "https://arabhardware.net/storage/media/2026/12/82b24cfd6340a9422e43373988bdbf3ef77618cc-dRzn8uaR.png",
+"source": "عرب هاردوير",
+"time": "2026-12-15T20:20:06Z"
 },
 {
 "id": "e29c92a9f55b",
@@ -59,6 +89,36 @@
 "time": "2026-12-15T20:16:58Z"
 },
 {
+"id": "34c7613f3a86",
+"sec": "tech",
+"title": "لعبة Turok: Origins تتيح لعب الحملة كاملة مع أصدقائك مجانًا",
+"summary": "",
+"link": "https://arabhardware.net/news/turok-origins-friends-pass-tribute-levels",
+"image": "https://arabhardware.net/storage/media/2026/12/ss-f031ae604a33e3502905623a694c7e2dedb6c3ca1920x1080-c92a0Dgw.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T20:09:39Z"
+},
+{
+"id": "df9c8768a661",
+"sec": "tech",
+"title": "Path of Exile 2 تترك الوصول المبكر وتُصبح مجانية بالكامل مع تحديث 1.0",
+"summary": "",
+"link": "https://arabhardware.net/news/path-of-exile-2-now-free",
+"image": "https://arabhardware.net/storage/media/2026/12/ss-29a8f70e50291aa9fab22a51ec8334f3eedeb2671920x1080-ulWQrFxN.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T19:59:03Z"
+},
+{
+"id": "11bd7fd8d54f",
+"sec": "tech",
+"title": "Kling 4.5 Preview متاح للمشتركين | 45 ثانية للفيديو ودعم العربية!",
+"summary": "",
+"link": "https://arabhardware.net/news/kling-4-5-preview-arabic-support",
+"image": "https://arabhardware.net/storage/media/2026/12/kling-blog2ffile2fc9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850-fTbEHZRJ.png",
+"source": "عرب هاردوير",
+"time": "2026-12-15T19:48:26Z"
+},
+{
 "id": "7dce2cea8d50",
 "sec": "world",
 "title": "قمة العشرين: جهود أمريكية لإنهاء الحرب في أوكرانيا، وترامب يقول إنّ \"الأمر يستغرق عشر دقائق فقط\"",
@@ -67,6 +127,26 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/592a/live/192b1960-f8b5-11f1-8195-9b194497d3ab.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-15T19:34:18Z"
+},
+{
+"id": "6fbc3a9a2e0d",
+"sec": "tech",
+"title": "Xbox تحظر حسابات لاعبي GTA 6 بسبب اسم إنجاز ثم تتراجع!",
+"summary": "",
+"link": "https://arabhardware.net/news/xbox-gta-6-achievement-suspensions",
+"image": "https://arabhardware.net/storage/media/2026/12/poster-full0az-iud2g3y4j-irjeRAR7.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T19:30:39Z"
+},
+{
+"id": "996b4d89673b",
+"sec": "tech",
+"title": "مشروع VRAMShare يتيح لكروت NVIDIA وAMD مشاركة ذاكرة VRAM في جهاز واحد!",
+"summary": "",
+"link": "https://arabhardware.net/news/vramshare-nvidia-amd-vram-sharing",
+"image": "https://arabhardware.net/storage/media/2026/12/hzljhkvxwaabh-j-NTtl0pdY.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T19:20:02Z"
 },
 {
 "id": "01346d2cbe07",
@@ -79,6 +159,16 @@
 "time": "2026-12-15T19:16:43Z"
 },
 {
+"id": "bb2f995de6b8",
+"sec": "ai",
+"title": "OpenAI تطلق Skydive | ChatGPT يتحكم في أجهزة ماك بالصوت والنص",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-skydive-mac-control",
+"image": "https://arabhardware.net/storage/media/2026/12/meet-skydive-open-graph-LIjRD8yO.png",
+"source": "عرب هاردوير",
+"time": "2026-12-15T19:09:25Z"
+},
+{
 "id": "36eff5d22c03",
 "sec": "world",
 "title": "الذكاء الاصطناعي يشعل خلافا بين ترامب وقادة العشرين",
@@ -87,6 +177,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911467/640/360/1-1911467.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T19:02:54Z"
+},
+{
+"id": "c3b187fc9d3a",
+"sec": "ai",
+"title": "Cloudflare تزوّد شركة ذكاء اصطناعي بالمعالجات في صفقة 8.6 مليار دولار",
+"summary": "",
+"link": "https://arabhardware.net/news/cloudflare-ai-compute-deal",
+"image": "https://arabhardware.net/storage/media/2026/12/01m9v4f893fw2ep45dba4446kr01m9v4f8pj5ffy0r15n64534kz-dvgMHawd.png",
+"source": "عرب هاردوير",
+"time": "2026-12-15T18:58:46Z"
+},
+{
+"id": "70934a963126",
+"sec": "tech",
+"title": "شركة Palit تكشف عن أول Mini PC لها بشريحة NVIDIA RTX Spark N1X",
+"summary": "",
+"link": "https://arabhardware.net/news/palit-first-mini-pc-rtx-spark",
+"image": "https://arabhardware.net/storage/media/2026/12/kv-Lp6D26cw.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-15T18:48:09Z"
 },
 {
 "id": "18b519330a9f",
@@ -382,7 +492,7 @@
 "id": "c311bf60892a",
 "sec": "world",
 "title": "الدولار قرب ذروة عام مدفوعا بأسعار الفائدة الأمريكية",
-"summary": "ارتفع الدولار إلى أعلى مستوياته منذ أكثر من ⁠21 شهرا مقابل ⁠اليورو والين والجنيه الإسترليني، في حين أدت التوقعات برفع الفائدة على هذه العملات إلى الحد من خسائرها.",
+"summary": "ارتفع الدولار إلى أعلى مستوياته منذ أكثر من ⁠21 شهرا مقابل ⁠اليورو والين والجنيه الإسترليني، فيما أدت التوقعات برفع الفائدة على هذه العملات إلى الحد من خسائرها.",
 "link": "https://www.aljazeera.net/ebusiness/2026/12/15/%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%82%d8%b1%d8%a8-%d8%b0%d8%b1%d9%88%d8%a9-%d8%b9%d8%a7%d9%85-%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7-%d8%a8%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2184d048f7a-1797358800.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -1049,96 +1159,6 @@
 "time": "2026-12-11T08:01:46Z"
 },
 {
-"id": "f8a26c49ba83",
-"sec": "tech",
-"title": "الكشف عن لعبة Injustice 3 | عودة الصراع بين سوبرمان وباتمان",
-"summary": "",
-"link": "https://arabhardware.net/news/injustice-3-reveal",
-"image": "https://arabhardware.net/storage/media/2026/12/in-1-wTubvtRC.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T04:35:21Z"
-},
-{
-"id": "161d38722089",
-"sec": "tech",
-"title": "GTA 6 تكتسح المنافسين في حفل جوائز الألعاب 2026",
-"summary": "",
-"link": "https://arabhardware.net/news/gta-6-tktsh-almnafsyn-fy-hfl-goayz-alalaaab-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/images-2-XCCzLgn3.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T04:33:00Z"
-},
-{
-"id": "7d3b9c33f857",
-"sec": "tech",
-"title": "Star Wars: Knights of the Old Republic Remake تعود بعرض جديد",
-"summary": "",
-"link": "https://arabhardware.net/news/star-wars-knights-of-the-old-republic-remake-taaod-baard-gdyd",
-"image": "https://arabhardware.net/storage/media/2026/12/star-wars-knights-of-the-old-republic-remake-announceme-8a09ce07-x2nuyW3u.jpeg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T04:27:07Z"
-},
-{
-"id": "2c97e0b5e46d",
-"sec": "tech",
-"title": "الكشف عن موعد إطلاق ريميك Resident Evil Veronica في حفل جوائز الألعاب",
-"summary": "",
-"link": "https://arabhardware.net/news/alkshf-aan-moaad-atlak-rymyk-resident-evil-veronica-fy-hfl-goayz-alalaaab",
-"image": "https://arabhardware.net/storage/media/2026/12/capsule-616x353-7TM48MsN.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T04:03:40Z"
-},
-{
-"id": "a2fb6ee7ad5f",
-"sec": "tech",
-"title": "لعبة Judas تحصل على عرض جديد| تأتينا من صناع بايوشوك",
-"summary": "",
-"link": "https://arabhardware.net/news/judas-release-date-trailer",
-"image": "https://arabhardware.net/storage/media/2026/12/judas-pwmFhZ18.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T04:02:02Z"
-},
-{
-"id": "66cfeb9a9933",
-"sec": "tech",
-"title": "الكشف عن لعبة Armored Core: Prisoner’s Vigil قادمة خلال 2027",
-"summary": "",
-"link": "https://arabhardware.net/news/armored-core-prisoners-vigil-reveal",
-"image": "https://arabhardware.net/storage/media/2026/12/ar-mFYZfEr4.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T03:44:47Z"
-},
-{
-"id": "eedaa394a86f",
-"sec": "tech",
-"title": "عرض جديد لـ Tomb Raider: Legacy of Atlantis وتصدر في 12 فبراير",
-"summary": "",
-"link": "https://arabhardware.net/news/tomb-raider-legacy-of-atlantis-game-awards-trailer",
-"image": "https://arabhardware.net/storage/media/2026/12/t1-3SEamkz0.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T03:11:40Z"
-},
-{
-"id": "9e6f19f7eeca",
-"sec": "tech",
-"title": "الإعلان عن لعبة It Takes Another Two في حفل جوائز الألعاب",
-"summary": "",
-"link": "https://arabhardware.net/news/alaaalan-aan-laab-it-takes-another-two-fy-hfl-goayz-alalaaab",
-"image": "https://arabhardware.net/storage/media/2026/12/images-1-skyqiohE.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T03:06:29Z"
-},
-{
-"id": "42a50722defb",
-"sec": "tech",
-"title": "الإعلان عن موعد إصدار Lords of the Fallen II في حفل جوائز الألعاب 2026",
-"summary": "",
-"link": "https://arabhardware.net/news/alaaalan-aan-moaad-asdar-lords-of-the-fallen-ii-fy-hfl-goayz-alalaaab-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/tgyembptywpiw5j7rgy7rq-GaFJayue.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-11T02:55:37Z"
-},
-{
 "id": "7ce9fa2c5805",
 "sec": "ai",
 "title": "أبرز ما جاء في معرض GITEX 2026 من الروبوتات إلى الخدمات الذكية",
@@ -1549,16 +1569,6 @@
 "time": "2026-12-04T09:07:01Z"
 },
 {
-"id": "4b10a26d1992",
-"sec": "ai",
-"title": "أخطر السيناريوهات الواقعية لخروج الذكاء الاصطناعي عن السيطرة وتهديده للبشرية",
-"summary": "يرصد التقرير ستة مسارات قد تحول قدرات الذكاء الاصطناعي إلى كوارث بشرية، من تعطيل الخدمات الحيوية والمخاطر البيولوجية إلى التصعيد العسكري وفقدان الرقابة، ويفصل بين الحوادث الموثقة ونتائج التجارب والفرضيات التي لم تثبت بعد",
-"link": "https://aitnews.com/2026/12/04/%d9%85%d8%ae%d8%a7%d8%b7%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%83%d8%a7%d8%b1%d8%ab%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/ai-control-critical-infrastructure-6a50206bd6b1.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-04T03:33:05Z"
-},
-{
 "id": "2c9cdc462506",
 "sec": "sports",
 "title": "دوري أبطال أفريقيا: قمة بين مولودية الجزائر والزمالك واختبارات صعبة للترجي ونهضة بركان",
@@ -1567,16 +1577,6 @@
 "image": "https://s.france24.com/media/display/129cdf64-f668-11ed-8eb2-005056a90284/w:1024/p:16x9/caf_ldc_1-1.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-04T02:52:50Z"
-},
-{
-"id": "09639097c243",
-"sec": "ai",
-"title": "فايننشال تايمز: واشنطن طلبت تقييد أبحاث التشفير لدى OpenAI وأنثروبيك",
-"summary": "أفادت فايننشال تايمز بأن وكالة الأمن القومي الأمريكية طلبت تعليق أبحاث التشفير لدى OpenAI وأنثروبيك وقصرها على فرق محدودة، دون أن تثبت الاكتشافات كسر RSA-2048. نُشر المقال فايننشال تايمز: واشنطن طلبت تقييد أبحاث التشفير ",
-"link": "https://aitnews.com/2026/12/04/%d8%aa%d9%82%d9%8a%d9%8a%d8%af-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/a_highly_detailed_cinematic_photorealistic_cgi_s-17126f2bd526.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-04T01:18:20Z"
 },
 {
 "id": "16842185f88a",
