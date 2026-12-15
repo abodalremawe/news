@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T16:10:45Z",
+"generated_at": "2026-12-15T16:15:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "92b4741e8e89",
+"sec": "world",
+"title": "الملياردير وارن بافيت يوصي بملايين الدولارات لبعض موظفيه ومقربين منه",
+"summary": "وارن بافيت لم ينس رفاق مشوار نجاحه الطويل وأرسل لهم ملايين الدولارات بعد وفاته.",
+"link": "https://www.bbc.com/arabic/articles/cr868z1qye1wo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/dc4f/live/ad6a3a10-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-15T16:14:00Z"
+},
 {
 "id": "b604dbd3e9d1",
 "sec": "world",
@@ -457,16 +467,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911415/640/360/1-1911415.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T11:52:36Z"
-},
-{
-"id": "b12ccd8cafc7",
-"sec": "world",
-"title": "قمة العشرين تدخل يومها الثاني بملفي الطاقة والابتكار",
-"summary": "يستعد قادة مجموعة العشرين، يوم الثلاثاء، لاستئناف محادثاتهم في مدينة ميامي بولاية فلوريدا الأميركية، بجلستين مخصصتين للطاقة والابتكار، بعد يوم أول هيمنت عليه التوترات مع روسيا بشأن الحرب في أوكرانيا.",
-"link": "https://www.skynewsarabia.com/world/1911414-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86-%D8%AA%D8%AF%D8%AE%D9%84-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A8%D9%85%D9%84%D9%81%D9%8A-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911413/640/360/1-1911413.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-15T11:50:33Z"
 },
 {
 "id": "49fdad36f55d",
