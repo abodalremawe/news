@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T05:02:21Z",
+"generated_at": "2026-12-15T05:11:20Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 77
+"n": 76
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e62a7d2edc14",
+"sec": "world",
+"title": "قمة العشرين: بوتين يدافع عن حرب أوكرانيا وترامب يتمسك بالرسوم الجمركية",
+"summary": "قمة مجموعة العشرين تنطلق في ميامي بمشاركة افتراضية لبوتين الذي دافع عن حرب أوكرانيا وسط مطالبات غربية بإنهائها، بينما شهدت القمة تبايناً بين الرئيسين الأمريكي والصيني بشأن الرسوم الجمركية",
+"link": "https://www.bbc.com/arabic/articles/cm62pkkn6ywyo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/45bf/live/be5e8fc0-f801-11f1-9ee6-333c0326f958.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-15T05:08:58Z"
+},
 {
 "id": "c02d0237339d",
 "sec": "world",
@@ -137,16 +147,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7f54/live/9e5a1e50-f834-11f1-8da4-ff7f7dcc36e1.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-15T03:10:05Z"
-},
-{
-"id": "e62a7d2edc14",
-"sec": "world",
-"title": "قمة العشرين: بوتين يدافع عن حرب أوكرانيا وترامب يتمسك بالرسوم الجمركية",
-"summary": "قمة مجموعة العشرين تنطلق في ميامي بمشاركة افتراضية لبوتين الذي دافع عن حرب أوكرانيا وسط مطالبات غربية بإنهائها، بينما شهدت القمة تبايناً بين الرئيسين الأمريكي والصيني بشأن الرسوم الجمركية",
-"link": "https://www.bbc.com/arabic/articles/cm62pkkn6ywyo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/45bf/live/be5e8fc0-f801-11f1-9ee6-333c0326f958.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-15T03:05:30Z"
 },
 {
 "id": "897ece00f5be",
