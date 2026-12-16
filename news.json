@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T22:40:54Z",
+"generated_at": "2026-12-16T22:46:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -47,6 +47,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5951/live/d02136f0-f99f-11f1-8b80-f3cfe103793d.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-16T22:33:14Z"
+},
+{
+"id": "50b63db16afb",
+"sec": "tech",
+"title": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
+"summary": "",
+"link": "https://arabhardware.net/news/apple-micron-memory-deal",
+"image": "https://arabhardware.net/storage/media/2026/12/vnqdtrupvqwhaik43zwcth-1920-80-lQBYondT.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-16T22:08:58Z"
 },
 {
 "id": "89dc1ae7d66e",
@@ -127,6 +137,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/17/1911806/640/360/1-1911806.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T21:15:39Z"
+},
+{
+"id": "cdf8e5fcef12",
+"sec": "tech",
+"title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
+"summary": "",
+"link": "https://arabhardware.net/news/apple-home-collection-on-sale",
+"image": "https://arabhardware.net/storage/media/2026/12/apple-home-collection-lg-accessories-bigjpglarge-2x-hoCUeXYm.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-16T21:08:51Z"
 },
 {
 "id": "9706c4310e90",
@@ -979,16 +999,6 @@
 "time": "2026-12-15T18:30:32Z"
 },
 {
-"id": "ada86d8ff090",
-"sec": "tech",
-"title": "آبل تؤجل ميزتي Siri Recap وLive Rewind في Apple Watch بعد جدل الخصوصية",
-"summary": "",
-"link": "https://arabhardware.net/news/apple-siri-recap-live-rewind-delay",
-"image": "https://arabhardware.net/storage/media/2026/12/apple-iphone-18-pro-apple-watch-series-12-siri-recap-260909-inlinejpglarge-2x-mkee3z0k.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T18:20:04Z"
-},
-{
 "id": "c4f9ff60708e",
 "sec": "ai",
 "title": "DeepSeek تطلق V4.1-Flash-1214 بترخيص MIT واستدعاء متوازٍ للأدوات",
@@ -997,16 +1007,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/deepseek-social-card-0Zj4ZO5H.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-15T18:09:28Z"
-},
-{
-"id": "a33f75bdfce3",
-"sec": "tech",
-"title": "فريق Twisted Minds السعودي يحصد لقب بطولة PGC 2026 للعبة PUBG",
-"summary": "",
-"link": "https://arabhardware.net/news/twisted-minds-pgc-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/b9dhas9w-qUhEPPGO.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T17:59:04Z"
 },
 {
 "id": "c772cff51845",
@@ -2355,7 +2355,7 @@
 "al": "206",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "",
 "ch": null,
 "k": "2026-12-16T18:00:00Z"
@@ -6006,5 +6006,5 @@
 "k": "2026-12-24T18:00:00Z"
 }
 ],
-"matches_at": "2026-12-16T22:30:46Z"
+"matches_at": "2026-12-16T22:46:07Z"
 }
