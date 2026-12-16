@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T20:41:19Z",
+"generated_at": "2026-12-16T20:45:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 91
+"n": 92
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "4f701fecfda5",
+"sec": "world",
+"title": "ماكرون يكشف موعد اختبار صاروخ اعتراضي مخصص لأوكرانيا",
+"summary": "قال الرئيس الفرنسي إيمانويل ماكرون، الأربعاء، إن الاختبار الأول لصاروخ اعتراضي طُوّر بشكل مشترك بين أوكرانيا وأوروبا ويهدف إلى حماية المدن الأوكرانية من الصواريخ البالستية الروسية سيجري في مطلع العام 2027.",
+"link": "https://www.skynewsarabia.com/world/1911760-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A-%D9%85%D8%AE%D8%B5%D8%B5-%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911757/640/360/1-1911757.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-16T20:43:17Z"
+},
 {
 "id": "0c0c617b5354",
 "sec": "world",
@@ -67,6 +77,16 @@
 "image": "https://s.france24.com/media/display/2622f788-f97c-11f1-8352-c96e65c7c051/w:1024/p:16x9/e021c27905d9938f4b0eae7ff958f7f6372b4607.jpg",
 "source": "فرانس 24",
 "time": "2026-12-16T20:20:44Z"
+},
+{
+"id": "21730d15f968",
+"sec": "tech",
+"title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
+"summary": "",
+"link": "https://arabhardware.net/news/pif-savvy-entertainment-ea",
+"image": "https://arabhardware.net/storage/media/2026/12/savvy-games-group-sharing-card-min-QDEfDTlP.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-16T20:09:13Z"
 },
 {
 "id": "0922f8b86352",
@@ -177,6 +197,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f0a6/live/2ccec3b0-d874-11f1-93e1-3b657b665bcf.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-16T19:03:07Z"
+},
+{
+"id": "20eeb1c4df2c",
+"sec": "tech",
+"title": "Xbox تعيد بناء تطبيقها على الحاسوب بلغة Rust وتتيحه للمختبرين",
+"summary": "",
+"link": "https://arabhardware.net/news/xbox-pc-app-rust-rewrite",
+"image": "https://arabhardware.net/storage/media/2026/12/img-128843d4e56f-oxQRcWEj.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T19:02:21Z"
 },
 {
 "id": "e3802e43a1fd",
@@ -307,6 +337,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911784/640/360/1-1911784.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T17:55:46Z"
+},
+{
+"id": "e8ea51bdfd51",
+"sec": "world",
+"title": "عاجل | مصدر دبلوماسي للجزيرة: استمرار الجمود بمجلس الأمن بشأن اختيار أمين عام للأمم المتحدة بعد الجولة 11 من الاقتراع",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/16/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b5%d8%af%d8%b1-%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d8%b3%d8%aa%d9%85%d8%b1%d8%a7%d8%b1?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-16T17:28:58Z"
 },
 {
 "id": "64993578f325",
@@ -477,26 +517,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911773/640/360/1-1911773.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T16:50:47Z"
-},
-{
-"id": "3a9f8cb5478f",
-"sec": "world",
-"title": "بحثوا عن ثقوب سوداء متبخرة.. فأسهموا في تحرير العالم من الأسلاك",
-"summary": "لم ينجح علماء الفلك في التقاط إشارات الثقوب السوداء المتبخرة، لكن خبراتهم في معالجة الموجات الراديوية أسهمت في تطوير تقنية الواي فاي التي تستخدمها اليوم مليارات الأجهزة.",
-"link": "https://www.aljazeera.net/science/2026/12/16/%d8%a8%d8%ad%d8%ab%d9%88%d8%a7-%d8%b9%d9%86-%d8%ab%d9%82%d9%88%d8%a8-%d8%b3%d9%88%d8%af%d8%a7%d8%a1-%d9%85%d8%aa%d8%a8%d8%ae%d8%b1%d8%a9-%d9%81%d8%a3%d8%b3%d9%87%d9%85%d9%88%d8%a7-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/alatsal-11-1796573646.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-16T16:48:58Z"
-},
-{
-"id": "0e4b3f52e60e",
-"sec": "world",
-"title": "يشخص السيارات ويخمن كلمات المرور.. نموذج أوبن إيه آي الجديد يفاجئ المستخدمين",
-"summary": "انتشرت على منصات التواصل الاجتماعي مجموعة من المقاطع التي تعرض نموذج أوبن إيه آي الجديد وهو يشخص أعطال السيارات من أصواتها ويخمن كلمات المرور، ولكن كيف استطاع النموذج القيام بكل هذا؟",
-"link": "https://www.aljazeera.net/tech/2026/12/16/%d9%8a%d8%b4%d8%ae%d8%b5-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88%d9%8a%d8%ae%d9%85%d9%86-%d9%83%d9%84%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d9%88%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/60-1786357021.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-16T16:48:20Z"
 },
 {
 "id": "32e67997545f",
@@ -989,16 +1009,6 @@
 "time": "2026-12-15T17:59:04Z"
 },
 {
-"id": "ff36e90ee17f",
-"sec": "tech",
-"title": "آبل تطلق تحديث iOS 27.3 رسميًا | Siri AI يتولى مهامك داخل التطبيقات",
-"summary": "",
-"link": "https://arabhardware.net/news/apple-ios-27-3-siri-ai",
-"image": "https://arabhardware.net/storage/media/2026/12/apple-siri-ai-hero-bigjpglarge-2x-zU31OtmD.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T17:48:29Z"
-},
-{
 "id": "c772cff51845",
 "sec": "sports",
 "title": "روني يطالب برحيل 4 لاعبين عن مانشستر يونايتد",
@@ -1007,16 +1017,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/15/1911463/640/360/1-1911463.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T16:46:16Z"
-},
-{
-"id": "16cf60ade7df",
-"sec": "tech",
-"title": "مراجعة كاميرا Reolink OMVI 3i PoE: ثلاث عدسات في كاميرا واحدة",
-"summary": "",
-"link": "https://arabhardware.net/reviews/reolink-omvi-3i-poe-review",
-"image": "https://arabhardware.net/storage/media/2026/12/90710-d39FD9cB.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T14:03:14Z"
 },
 {
 "id": "f9735195255d",
