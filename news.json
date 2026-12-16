@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T08:40:44Z",
+"generated_at": "2026-12-16T08:45:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "24d2b5ef743e",
+"sec": "world",
+"title": "تحذيرات من التحريض ضد قرارات الحكومة العراقية بعد إعلان الزيدي إلغاء قيادة عمليات الجزيرة التابعة للحشد الشعبي",
+"summary": "نص القرار على أن تتولى هيئة الحشد الشعبي تحديد معسكرات لالتحاق مقاتلي التشكيلات الملغاة وتأشير التحاقهم خلال مدة لا تتجاوز 72 ساعة.",
+"link": "https://www.bbc.com/arabic/articles/cwj05lv0dvm8o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0bfd/live/251004d0-9d74-11f1-bdcc-8926c4a74c43.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-16T08:42:18Z"
+},
+{
 "id": "9ec8750c4447",
 "sec": "world",
 "title": "إدراج فيلم \"ذي أوديسي\" بالقوائم المختصرة لجوائز الأوسكار عن سبع فئات",
@@ -59,6 +69,16 @@
 "time": "2026-12-16T08:04:09Z"
 },
 {
+"id": "292af56c86ee",
+"sec": "tech",
+"title": "برمجية خبيثة في تحديث Mailbird Next الرسمي.. كيف تفحص جهازك؟",
+"summary": "",
+"link": "https://arabhardware.net/news/brmgy-khbyth-fy-thdyth-mailbird-next-alrsmy-kyf-tfhs-ghazk",
+"image": "https://arabhardware.net/storage/media/2026/12/90952-wtPRePcE.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T07:57:52Z"
+},
+{
 "id": "60e0f0f35938",
 "sec": "world",
 "title": "\"ممر ترامب\".. هل يعيد رسم خريطة التجارة بين آسيا وأوروبا؟",
@@ -77,16 +97,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911583/640/360/1-1911583.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T07:39:38Z"
-},
-{
-"id": "24d2b5ef743e",
-"sec": "world",
-"title": "تحذيرات من التحريض ضد قرارات الحكومة العراقية بعد إعلان الزيدي إلغاء قيادة عمليات الجزيرة ودمجها ضمن تشكيلات الحشد الشعبي",
-"summary": "نص القرار على أن تتولى هيئة الحشد الشعبي تحديد معسكرات لالتحاق مقاتلي التشكيلات الملغاة وتأشير التحاقهم خلال مدة لا تتجاوز 72 ساعة.",
-"link": "https://www.bbc.com/arabic/articles/cwj05lv0dvm8o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0bfd/live/251004d0-9d74-11f1-bdcc-8926c4a74c43.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-16T07:39:10Z"
 },
 {
 "id": "950712043440",
@@ -137,6 +147,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911562/640/360/1-1911562.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T07:20:19Z"
+},
+{
+"id": "fab5d508d758",
+"sec": "tech",
+"title": "جوجل تطلق Lyria 4 لتعديل جزء من الأغنية دون إعادة توليدها",
+"summary": "",
+"link": "https://arabhardware.net/news/google-lyria-4-music-editing",
+"image": "https://arabhardware.net/storage/media/2026/12/90945-NVlur5QL.png",
+"source": "عرب هاردوير",
+"time": "2026-12-16T07:20:07Z"
 },
 {
 "id": "71da61ec7ac0",
@@ -237,6 +257,26 @@
 "image": "https://s.france24.com/media/display/74c990ce-e71e-11f1-9339-6b451f569414/w:1024/p:16x9/AP26313410733233.jpg",
 "source": "فرانس 24",
 "time": "2026-12-16T05:50:57Z"
+},
+{
+"id": "6a0487eff931",
+"sec": "world",
+"title": "تبرعات بافيت والمليارديرات.. عمل خيري أم امتيازات ضريبية؟",
+"summary": "أعادت وفاة وارن بافيت الجدل حول المزايا الضريبية ونفوذ المؤسسات الخيرية الخاصة في إدارة ثروات المليارديرات، وسط تساؤلات عن أثر الإعفاءات على الخزانة العامة وحدود بقاء القرار بيد العائلات.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/16/%d8%aa%d8%a8%d8%b1%d8%b9%d8%a7%d8%aa-%d8%a8%d8%a7%d9%81%d9%8a%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%af%d9%8a%d8%b1%d8%a7%d8%aa-%d8%b9%d9%85%d9%84-%d8%ae%d9%8a%d8%b1%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/32sd32-1797257002.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-16T05:19:35Z"
+},
+{
+"id": "a0c059f479b4",
+"sec": "world",
+"title": "مخاوف متزايدة من اتساع تداعيات الحرب في السودان",
+"summary": "نفذ الجيش السوداني ضربة عسكرية استهدفت موقعا لقوات الدعم السريع في نيالا، عاصمة ولاية جنوب دارفور، أسفرت عن مقتل أكثر من 150 عنصرا من قوات الدعم السريع.",
+"link": "https://www.aljazeera.net/video/2026/12/16/%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d8%aa%d8%b2%d8%a7%d9%8a%d8%af%d8%a9-%d9%85%d9%86-%d8%a7%d8%aa%d8%b3%d8%a7%d8%b9-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797408782.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-16T05:13:15Z"
 },
 {
 "id": "e631340fc87b",
@@ -427,26 +467,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911508/640/360/1-1911508.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T04:08:54Z"
-},
-{
-"id": "f54178e7f691",
-"sec": "world",
-"title": "لاعب يحرج مدربه على الهواء ويخسر شارة القيادة (فيديو)",
-"summary": "أثار تصرف غير معتاد من لاعب فينورد جدلا واسعا داخل النادي الهولندي، بعدما تحول مشهد خلال إحدى المباريات إلى أزمة امتدت تداعياتها إلى غرفة الملابس.",
-"link": "https://www.aljazeera.net/sport/2026/12/16/%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%84%d8%a7%d8%b9%d8%a8-%d9%81%d9%8a%d9%86%d9%88%d8%b1%d8%af-%d9%85%d8%b9-%d9%85%d8%af%d8%b1%d8%a8%d9%87?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/76887-1797346636.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-16T04:08:46Z"
-},
-{
-"id": "7465bfec4ed3",
-"sec": "world",
-"title": "أعجوبة الخلق.. الغربان تتخذ قراراتها الذكية في أقل من ربع ثانية",
-"summary": "تكشف دراسة جديدة أن الغربان تتخذ قراراتها بسرعة تعادل ضعف سرعة البشر والقرود، عندما تواجه خيارات بصرية، مضيفة مما يضيف دليلا جديدا إلى التقدير المتزايد لذكاء هذه الطيور الماكرة.",
-"link": "https://www.aljazeera.net/science/2026/12/16/%d8%a3%d8%b9%d8%ac%d9%88%d8%a8%d8%a9-%d8%a7%d9%84%d8%ae%d9%84%d9%82-%d8%a7%d9%84%d8%ba%d8%b1%d8%a8%d8%a7%d9%86-%d8%aa%d8%aa%d8%ae%d8%b0-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7%d8%aa%d9%87%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/54%D9%81%D8%BA%D9%84%D9%8A%D8%A8-1774444945.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-16T04:08:17Z"
 },
 {
 "id": "2d962643a321",
@@ -1119,16 +1139,6 @@
 "time": "2026-12-13T03:16:02Z"
 },
 {
-"id": "eb6b7432b5ac",
-"sec": "tech",
-"title": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
-"summary": "",
-"link": "https://arabhardware.net/articles/gigabyte-gitex-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/gigabyte-ai-top-100-b850-kv-ifE4nTTG.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-12T18:55:00Z"
-},
-{
 "id": "5a479c9d4fb2",
 "sec": "sports",
 "title": "رئيس الأهلي المصري محمود الخطيب سيخضع لعملية جراحية عاجلة في ألمانيا لاستئصال ورم بالبنكرياس",
@@ -1137,16 +1147,6 @@
 "image": "https://s.france24.com/media/display/f9493fba-f633-11f1-940b-af8654021c81/w:1024/p:16x9/mahmaoud-elkhatib.png",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-12T14:04:42Z"
-},
-{
-"id": "60d506bde593",
-"sec": "tech",
-"title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
-"summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا للشرك",
-"link": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/ezviz-y3000fvp-plus-smart-lock-32be5c01ebe0.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-11T23:40:49Z"
 },
 {
 "id": "1f6b5772f0ca",
