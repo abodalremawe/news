@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T16:31:10Z",
+"generated_at": "2026-12-16T16:45:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -47,6 +47,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911765/640/360/1-1911765.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T16:27:27Z"
+},
+{
+"id": "32e67997545f",
+"sec": "tech",
+"title": "موعد تخفيضات الشتاء 2026 على Steam بتوقيت مصر والخليج",
+"summary": "",
+"link": "https://arabhardware.net/news/steam-winter-sale-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/ai-illustration-a91e6abdb360-LXxea5Fs.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T16:26:08Z"
 },
 {
 "id": "65c686cb4a2e",
@@ -189,6 +199,16 @@
 "time": "2026-12-16T15:33:58Z"
 },
 {
+"id": "d8e0149d28bf",
+"sec": "ai",
+"title": "OpenAI تزعم إثبات تخمين بيل الرياضي | والتحقق الكامل لم يكتمل بعد",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-beal-conjecture-proof-claim",
+"image": "https://arabhardware.net/storage/media/2026/12/ai-illustration-1b2963a477fe-X5d5rNrm.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T15:27:29Z"
+},
+{
 "id": "ec64c9ac2091",
 "sec": "world",
 "title": "لبنان: وزير العدل يوضح أسباب إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي",
@@ -199,6 +219,16 @@
 "time": "2026-12-16T15:26:16Z"
 },
 {
+"id": "6c5709c294b3",
+"sec": "tech",
+"title": "دليل إنشاء مخطط انحداري واضح في Excel خطوة بخطوة",
+"summary": "",
+"link": "https://arabhardware.net/how/create-customize-excel-waterfall-chart",
+"image": "https://arabhardware.net/storage/media/2026/12/91046-ANpwWeQv.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-16T15:25:05Z"
+},
+{
 "id": "baa4271eb0e9",
 "sec": "sports",
 "title": "\"الفيفا\" يرفض مطالب بإجراء تحقيق مستقل في مشروع استثماري في كأس العالم تم التخلي عنه",
@@ -207,6 +237,16 @@
 "image": "https://s.france24.com/media/display/a93b98c0-e75f-11f1-8f75-13439ca2fe89/w:1024/p:16x9/ff0da1fe924708cf20b895c2c06058c27c79c0f8.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-16T15:20:56Z"
+},
+{
+"id": "00f6dcb288fa",
+"sec": "tech",
+"title": "AMD توسّع Hyperloom ليشمل كروت Radeon الاحترافية ومعالج Ryzen AI Max+ 395",
+"summary": "",
+"link": "https://arabhardware.net/news/amd-hyperloom-radeon-ryzen-ai-max",
+"image": "https://arabhardware.net/storage/media/2026/12/img-2d6580880211-W4X8SscZ.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T15:16:51Z"
 },
 {
 "id": "ab9da2cef991",
@@ -227,6 +267,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911754/640/360/1-1911754.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T15:08:23Z"
+},
+{
+"id": "2c26c39af85c",
+"sec": "tech",
+"title": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
+"summary": "",
+"link": "https://arabhardware.net/news/tsmc-brazos-county-texas",
+"image": "https://arabhardware.net/storage/uploads/2026-02/69a047c6da2d6.1x-1main69a047c701ee0.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T15:06:14Z"
 },
 {
 "id": "f17faf361833",
@@ -939,16 +989,6 @@
 "time": "2026-12-15T09:41:31Z"
 },
 {
-"id": "02dddae9a59b",
-"sec": "tech",
-"title": "شهادات اعتماد تؤكد هاتف HONOR Magic9 Lite إلى جانب نسخة Lite+",
-"summary": "",
-"link": "https://arabhardware.net/news/honor-magic9-lite-certifications-charging",
-"image": "https://arabhardware.net/storage/media/2026/12/90620-QUaim0sK.png",
-"source": "عرب هاردوير",
-"time": "2026-12-15T09:24:01Z"
-},
-{
 "id": "4f7e65dcd55e",
 "sec": "ai",
 "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
@@ -959,16 +999,6 @@
 "time": "2026-12-15T08:57:53Z"
 },
 {
-"id": "3544f32cd878",
-"sec": "tech",
-"title": "تحالف يضم Bootstrap Europe يستحوذ على فريق Fnatic ويخرجه من الإفلاس!",
-"summary": "",
-"link": "https://arabhardware.net/news/fnatic-bootstrap-europe-acquisition",
-"image": "https://arabhardware.net/storage/media/2026/12/hzfyz70weaatiw4-lvdHCieZ.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T08:51:00Z"
-},
-{
 "id": "78b3f72c2eb6",
 "sec": "ai",
 "title": "باحث إستوني يقول إنه فك شفرة محطة UVB-76 الروسية بالذكاء الاصطناعي",
@@ -977,16 +1007,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/photo-1731402921355-2041d55bbcf8-25DiyXxF.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-15T08:45:00Z"
-},
-{
-"id": "2baf62914494",
-"sec": "tech",
-"title": "Joby تنفذ أول رحلة تجريبية للتاكسي الجوي بين مطار دبي ودبي مارينا",
-"summary": "",
-"link": "https://arabhardware.net/news/joby-dubai-air-taxi-vertiport-flights",
-"image": "https://arabhardware.net/storage/media/2026/12/6b1f9b5cca3961280c009339-20261211-dubai-burj20khalifa-120low20res-ckthitO0.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T08:39:00Z"
 },
 {
 "id": "17fd73c97e30",
@@ -1017,16 +1037,6 @@
 "image": "https://images.skynewsarabia.com/images/v2/2024/05/11/1713075/95/53/1-1713075.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T06:09:34Z"
-},
-{
-"id": "08c0c0c78a49",
-"sec": "tech",
-"title": "مراجعة كيبورد Razer Huntsman V3 Pro Mini 8KHz",
-"summary": "",
-"link": "https://arabhardware.net/reviews/mragaa-kybord-razer-huntsman-v3-pro-mini-8khz",
-"image": "https://arabhardware.net/storage/media/2026/12/dsc0794-RkcVJvLS.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T03:37:20Z"
 },
 {
 "id": "4b406f9ad22c",
@@ -1527,16 +1537,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/anthropic-joint-statement-cryptography-18b3c70b.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-06T01:40:05Z"
-},
-{
-"id": "174fe2d50a96",
-"sec": "ai",
-"title": "يوتيوب تستبعد الأغاني المولّدة كليًا بالذكاء الاصطناعي من عائدات الاشتراكات",
-"summary": "بدأت يوتيوب استبعاد المقاطع الموسيقية المولّدة كليًا بالذكاء الاصطناعي من عائدات الاشتراكات، وإتاحة أداة للفنانين ترصد تقليد أصواتهم الغنائية وتترك لهم قرار طلب الإزالة. نُشر المقال يوتيوب تستبعد الأغاني المولّدة كليًا ب",
-"link": "https://aitnews.com/2026/12/06/%d8%a3%d8%ba%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d9%8a%d9%88%d8%aa%d9%8a%d9%88%d8%a8/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/youtube-ai-music-official-421ca78c.png",
-"source": "البوابة التقنية",
-"time": "2026-12-06T01:36:46Z"
 },
 {
 "id": "da475ffad74e",
