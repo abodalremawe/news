@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T02:41:00Z",
+"generated_at": "2026-12-16T02:45:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -97,6 +97,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911487/640/360/1-1911487.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-15T23:43:51Z"
+},
+{
+"id": "993607d1b67c",
+"sec": "world",
+"title": "ترمب يلوّح مجددا بضرب جبل الفأس وطهران تتأهب لكسر الحصار",
+"summary": "توعد الرئيس الأمريكي دونالد ترمب بالرد على أي محاولة من قبل طهران لاستئناف النشاط النووي، فيما أعلن أمين مجلس الأمن القومي الإيراني محسن رضائي تلقي القوات المسلحة الأوامر اللازمة لكسر الحصار الأمريكي.",
+"link": "https://www.aljazeera.net/news/2026/12/16/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d9%84%d9%88%d8%ad-%d9%85%d8%ac%d8%af%d8%af%d8%a7-%d8%a8%d8%b6%d8%b1%d8%a8-%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d9%81%d8%a3%d8%b3-%d9%88%d8%b7%d9%87%d8%b1%d8%a7%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/07/reuters_6a63f5b6-1784935862.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-15T23:33:24Z"
 },
 {
 "id": "cd3d821e588f",
@@ -697,16 +707,6 @@
 "image": "https://s.france24.com/media/display/763765ce-f805-11f1-b703-81092073cb3d/w:1024/p:16x9/1f19fa230f5462473ea80425bc81fa6ce101d619.jpg",
 "source": "فرانس 24",
 "time": "2026-12-15T18:07:48Z"
-},
-{
-"id": "109f47dcabd1",
-"sec": "world",
-"title": "بثلاثية كينيونيس.. القادسية يكتسح الحزم ويزاحم الهلال والنصر على صدارة الدوري السعودي",
-"summary": "أشعل القادسية المنافسة على صدارة الدوري السعودي بفوزه على الحزم 6-1، فيما واصل الأهلي مطاردة ثلاثي الصدارة بتغلبه على الاتفاق.",
-"link": "https://www.aljazeera.net/sport/2026/12/16/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d8%a9-%d9%83%d9%8a%d9%86%d9%8a%d9%88%d9%86%d9%8a%d8%b3-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d8%b3%d9%8a%d8%a9-%d9%8a%d9%83%d8%aa%d8%b3%d8%ad?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b219bfbd0-1797364731.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-15T18:05:00Z"
 },
 {
 "id": "a33f75bdfce3",
