@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T10:26:24Z",
+"generated_at": "2026-12-16T10:31:09Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 70
+"n": 71
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,36 @@
 }
 ],
 "items": [
+{
+"id": "24d2b5ef743e",
+"sec": "world",
+"title": "تحذيرات من التحريض ضد قرارات الحكومة العراقية بعد إعلان الزيدي إلغاء قيادة عمليات الجزيرة التابعة للحشد الشعبي",
+"summary": "نص القرار على أن تتولى هيئة الحشد الشعبي تحديد معسكرات لالتحاق مقاتلي التشكيلات الملغاة وتأشير التحاقهم خلال مدة لا تتجاوز 72 ساعة.",
+"link": "https://www.bbc.com/arabic/articles/cwj05lv0dvm8o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0bfd/live/251004d0-9d74-11f1-bdcc-8926c4a74c43.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-16T10:29:10Z"
+},
+{
+"id": "644eb0509345",
+"sec": "world",
+"title": "الموافقة على استخدام نظام تسلا للقيادة الذاتية في جميع أنحاء الاتحاد الأوروبي",
+"summary": "أثار ناشطون في مجال السلامة العامة مخاوف من استخدام نظام القيادة الذاتي",
+"link": "https://www.bbc.com/arabic/articles/cm205revn742o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-16T10:26:44Z"
+},
+{
+"id": "c3cfebf87156",
+"sec": "world",
+"title": "حريق بناقلة إثر اصطدامها بلغم شرقي مضيق هرمز",
+"summary": "نقلت وكالة تسنيم الإيرانية شبه الرسمية للأنباء عن البحرية الإيرانية، الأربعاء، قولها إن حريقا اندلع في ناقلة إثر اصطدامها بلغم بحري شرقي مضيق هرمز.",
+"link": "https://www.skynewsarabia.com/world/1911663-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D9%84%D8%BA%D9%85-%D8%B4%D8%B1%D9%82%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/03/1908755/640/360/1-1908755.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-16T10:25:09Z"
+},
 {
 "id": "78f30249ecb9",
 "sec": "world",
@@ -187,16 +217,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911624/640/360/1-1911624.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T08:51:49Z"
-},
-{
-"id": "24d2b5ef743e",
-"sec": "world",
-"title": "تحذيرات من التحريض ضد قرارات الحكومة العراقية بعد إعلان الزيدي إلغاء قيادة عمليات الجزيرة التابعة للحشد الشعبي",
-"summary": "نص القرار على أن تتولى هيئة الحشد الشعبي تحديد معسكرات لالتحاق مقاتلي التشكيلات الملغاة وتأشير التحاقهم خلال مدة لا تتجاوز 72 ساعة.",
-"link": "https://www.bbc.com/arabic/articles/cwj05lv0dvm8o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0bfd/live/251004d0-9d74-11f1-bdcc-8926c4a74c43.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-16T08:42:18Z"
 },
 {
 "id": "9ec8750c4447",
@@ -467,26 +487,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/skydive-macos-dock-hover.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-16T06:07:36Z"
-},
-{
-"id": "1f70f3d162cc",
-"sec": "world",
-"title": "بريطاني يعلق سيارته في الهواء احتجاجا على لاند روفر",
-"summary": "استأجر مالك سيارة لاند روفر رافعة عملاقة وعلّق سيارته أمام إحدى وكالات الشركة في بريطانيا احتجاجا على خلاف بشأن الضمان. فما القصة، وما حقوق أصحاب السيارات في مثل هذه الحالات؟",
-"link": "https://www.aljazeera.net/motors/2026/12/16/%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d9%8a%d8%b9%d9%84%d9%82-%d8%b3%d9%8a%d8%a7%d8%b1%d8%aa%d9%87-%d9%81%d9%8a-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%a1-%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/a4sd38a-1796988079.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-16T06:06:00Z"
-},
-{
-"id": "c423d536bb84",
-"sec": "world",
-"title": "والد معاذ الكساسبة يناشد عبر الجزيرة نت أهالي الرقة الكشف عن مكان رفات ابنه",
-"summary": "طالب صافي الكساسبة عمّان بمحاكمة القيادي في تنظيم الدولة سليمان العكال، المرتبط اسمه بقضية إحراق نجله معاذ، داعيا إلى الكشف عن مكان رفاته واستعادته.",
-"link": "https://www.aljazeera.net/politics/2026/12/16/%d9%88%d8%a7%d9%84%d8%af-%d9%85%d8%b9%d8%a7%d8%b0-%d8%a7%d9%84%d9%83%d8%b3%d8%a7%d8%b3%d8%a8%d8%a9-%d9%8a%d9%86%d8%a7%d8%b4%d8%af-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797403694.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-16T06:02:57Z"
 },
 {
 "id": "2d962643a321",
