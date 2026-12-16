@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T09:40:56Z",
+"generated_at": "2026-12-16T09:45:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 72
+"n": 73
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "3601233fe198",
+"sec": "world",
+"title": "الحشد الشعبي في العراق: ما هو؟ كيف تشكّل؟ وما هي مهامّه؟",
+"summary": "يتصدر \"الحشد الشعبي\" المشهد الأمني والسياسي في العراق منذ تأسيسه عام 2014 لمحاربة تنظيم الدولة الإسلامية، قبل أن يتحول إلى قوة رسمية ضمن القوات المسلحة العراقية.",
+"link": "https://www.bbc.com/arabic/articles/c5yvp3y5d95o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/ed6b/live/91a53380-f932-11f1-a6e4-e9bb739c70df.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-16T09:40:15Z"
+},
 {
 "id": "a4b5be4f1f43",
 "sec": "world",
@@ -477,16 +487,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/09/reuters_6aa1846b-1788970091.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-16T04:39:55Z"
-},
-{
-"id": "0aa513e39548",
-"sec": "world",
-"title": "البنتاغون يستعد لإرسال قوات عسكرية إلى غوانتانامو وسط ضغوط على كوبا",
-"summary": "يصعّد الرئيس الأمريكي دونالد ترمب الضغوط على القادة الكوبيين للتخلي عن السلطة، ويدرس اتخاذ إجراءات محتملة ضد كوبا.",
-"link": "https://www.aljazeera.net/news/2026/12/16/%d8%aa%d8%af%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d9%81%d9%8a-%d8%ba%d9%88%d8%a7%d9%86%d8%aa%d8%a7%d9%86%d8%a7%d9%85%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b221d1ee3-1797397790.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-16T04:35:02Z"
 },
 {
 "id": "2d962643a321",
