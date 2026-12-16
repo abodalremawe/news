@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T10:40:48Z",
+"generated_at": "2026-12-16T10:45:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -139,6 +139,16 @@
 "time": "2026-12-16T10:09:38Z"
 },
 {
+"id": "2fb2f921e1c7",
+"sec": "tech",
+"title": "Anker تحتفي بالابتكار والثقافة من خلال تجارب حية استثنائية",
+"summary": "",
+"link": "https://arabhardware.net/news/anker-tomorrowland-sole-dxb-partnerships",
+"image": "https://arabhardware.net/storage/media/2026/12/90987-Ywd68qYK.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T09:51:00Z"
+},
+{
 "id": "38606601d275",
 "sec": "world",
 "title": "فيديو.. أردوغان يغادر \"قمة العشرين\" بهدية غير متوقعة",
@@ -199,6 +209,16 @@
 "time": "2026-12-16T09:34:17Z"
 },
 {
+"id": "4102a3635e63",
+"sec": "tech",
+"title": "هاتف iPhone Duo يتاح للاستلام الفوري في مدن عدة",
+"summary": "",
+"link": "https://arabhardware.net/news/iphone-duo-immediate-store-pickup",
+"image": "https://arabhardware.net/storage/media/2026/12/90970-6AHpDpv1.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-16T09:31:32Z"
+},
+{
 "id": "cca2ff0d39fa",
 "sec": "world",
 "title": "الذكاء الاصطناعي.. استطلاع أوروبي يكشف أولوية تتجاوز التطور",
@@ -207,6 +227,36 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911612/640/360/1-1911612.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-16T09:22:36Z"
+},
+{
+"id": "181e54026585",
+"sec": "ai",
+"title": "Anthropic تكشف: وكلاؤها من الذكاء الاصطناعي يفوقون موظفيها بثمانية أضعاف",
+"summary": "",
+"link": "https://arabhardware.net/news/anthropic-43000-ai-agents-report",
+"image": "https://arabhardware.net/storage/media/2026/12/ai-illustration-5cc8dfb524a6-3xR4na1X.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T09:17:21Z"
+},
+{
+"id": "aca2d13c41f5",
+"sec": "tech",
+"title": "هجوم AI-Hulud يستهدف وكلاء البرمجة لسرقة بيانات الدخول",
+"summary": "",
+"link": "https://arabhardware.net/news/ai-hulud-coding-agents-attack",
+"image": "https://arabhardware.net/storage/media/2026/12/90965-HkyVVvik.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T09:08:10Z"
+},
+{
+"id": "34672295d89e",
+"sec": "tech",
+"title": "السعودية تؤكد مشاركتها في بطولة غرب آسيا للرياضات الإلكترونية 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/saudi-west-asia-esports-championship-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/img-81d12b23bd38-0EfbSBO0.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-16T08:59:44Z"
 },
 {
 "id": "2b58fbf6eeb6",
@@ -339,6 +389,16 @@
 "time": "2026-12-16T07:20:07Z"
 },
 {
+"id": "fe00d5f58cdb",
+"sec": "world",
+"title": "عاجل | وزير العدل اللبناني: المسار القضائي لا يستهدف أي مكون من المكونات اللبنانية",
+"summary": "وزير العدل اللبناني: المسار القضائي لا يستهدف أي مكون من المكونات اللبنانية التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/16/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%af%d9%84-%d8%a7%d9%84%d9%84%d8%a8%d9%86%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%b1?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-16T07:14:52Z"
+},
+{
 "id": "0412ea1b7886",
 "sec": "world",
 "title": "\"يسقطون مع كل احتكاك\".. نجم برشلونة السابق يهاجم لاعبي ريال مدريد",
@@ -457,16 +517,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/HZnfJaqaMAApAY8-1797406232.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-16T06:49:51Z"
-},
-{
-"id": "4b6cbd25ef4e",
-"sec": "world",
-"title": "\"لم نلتقِ منذ زمن\".. كتبها بفمه وصار \"أكثر الكلاب ثقافة\"",
-"summary": "بدأت الحكاية من ولع بسيط بحمل الأشياء، ثم تحولت إلى تدريب يومي على الورق والحبر. ومع كل محاولة، كان صاحبها يكتشف أن عادة صغيرة قد تفتح بابا لشهرة لم يتوقعها.",
-"link": "https://www.aljazeera.net/misc/2026/12/16/%d9%85%d9%86-%d9%87%d9%88-%d8%a3%d9%83%d8%ab%d8%b1-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d8%a8-%d8%ab%d9%82%d8%a7%d9%81%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa%d8%9f?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/4sh68sy4sh6sy-1797411227.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-16T06:45:17Z"
 },
 {
 "id": "58ec25d7630c",
@@ -1009,16 +1059,6 @@
 "time": "2026-12-14T13:39:00Z"
 },
 {
-"id": "d7ec5d5ec3de",
-"sec": "tech",
-"title": "عطل عالمي يضرب واتساب وإنستجرام وفيسبوك | ميتا تعتذر دون كشف السبب",
-"summary": "",
-"link": "https://arabhardware.net/news/meta-outage-whatsapp-instagram-facebook",
-"image": "https://arabhardware.net/storage/media/2026/12/photo-1592096626141-3c7ef0472fdf-CDE3iCES.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-14T13:29:00Z"
-},
-{
 "id": "8f63f7b5b481",
 "sec": "ai",
 "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
@@ -1069,26 +1109,6 @@
 "time": "2026-12-13T20:10:45Z"
 },
 {
-"id": "c9a759efdc69",
-"sec": "tech",
-"title": "تسريب يكشف سماعات Motorola بكاميرات مدمجة وتصميم مفتوح للأذن",
-"summary": "",
-"link": "https://arabhardware.net/news/motorola-earbuds-built-in-cameras",
-"image": "https://arabhardware.net/storage/media/2026/12/90288-rBx2Ujeb.png",
-"source": "عرب هاردوير",
-"time": "2026-12-13T17:35:32Z"
-},
-{
-"id": "de386be627ac",
-"sec": "tech",
-"title": "جوجل تتيح إنشاء مهارات Gemini في Chrome بالمحادثة وتفعيلها تلقائيًا",
-"summary": "",
-"link": "https://arabhardware.net/news/gemini-chrome-skills-automatic-update",
-"image": "https://arabhardware.net/storage/media/2026/12/90274-wFLlVCWt.png",
-"source": "عرب هاردوير",
-"time": "2026-12-13T16:43:42Z"
-},
-{
 "id": "e28a01542cf9",
 "sec": "sports",
 "title": "لافتات معادية للسامية وأحداث الشغب تخيم على قمة الدوري الإيطالي بين لاتسيو وروما",
@@ -1097,16 +1117,6 @@
 "image": "https://s.france24.com/media/display/ac055778-f18f-11f1-bfea-7347ce762d59/w:1024/p:16x9/d86ae9a5cd1e68165014ae06cab991509dc48783.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-13T15:44:07Z"
-},
-{
-"id": "55fcc9cd4558",
-"sec": "tech",
-"title": "خلل في مدير مهام ويندوز يعرض سرعة المعالج خطأً دون خفض الأداء",
-"summary": "",
-"link": "https://arabhardware.net/news/windows-task-manager-cpu-speed-bug",
-"image": "https://arabhardware.net/storage/media/2026/12/90235-wBBJCsXx.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-13T15:01:56Z"
 },
 {
 "id": "fbcb9a242451",
@@ -1517,16 +1527,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/youtube-ai-music-official-421ca78c.png",
 "source": "البوابة التقنية",
 "time": "2026-12-06T01:36:46Z"
-},
-{
-"id": "021d0e2a56dd",
-"sec": "ai",
-"title": "استطلاع: 6٪ فقط من المؤسسات لديها ضوابط متكاملة لوكلاء الذكاء الاصطناعي",
-"summary": "استطلاع EY يرصد فجوة بين صلاحيات وكلاء الذكاء الاصطناعي وضوابط مراقبتهم، ويربط الضوابط المتكاملة بوفورات أكبر دون إثبات علاقة سببية. نُشر المقال استطلاع: 6٪ فقط من المؤسسات لديها ضوابط متكاملة لوكلاء الذكاء الاصطناعي أول",
-"link": "https://aitnews.com/2026/12/06/%d8%b6%d9%88%d8%a7%d8%a8%d8%b7-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/ey-ai-agents-oversight-1e5560a7a817.png",
-"source": "البوابة التقنية",
-"time": "2026-12-05T22:11:45Z"
 },
 {
 "id": "da475ffad74e",
@@ -5751,5 +5751,5 @@
 "k": "2026-12-23T16:00:00Z"
 }
 ],
-"matches_at": "2026-12-16T10:26:24Z"
+"matches_at": "2026-12-16T10:45:45Z"
 }
