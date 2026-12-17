@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T14:45:47Z",
+"generated_at": "2026-12-17T14:50:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "61cd65b5a5e2",
+"sec": "world",
+"title": "الجيش العراقي: محاسبة الرافضين لإجراءات جرف الصخر \"عسكريا\"",
+"summary": "كشف الناطق باسم القائد العام للقوات المسلحة العراقية، صباح النعمان، في حديث خاص لموقع \"سكاي نيوز عربية\"، عن تفاصيل الإجراءات الأمنية الجارية في منطقة جرف الصخر بمحافظة بابل، بعد قرار رئيس الوزراء علي الزيدي تفكيك 3 ألوية",
+"link": "https://www.skynewsarabia.com/middle-east/1912003-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%B6%D9%8A%D9%86-%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/11/23/1906421/640/360/1-1906421.png",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-17T14:48:41Z"
+},
 {
 "id": "ebd2dca124b5",
 "sec": "world",
@@ -59,6 +69,16 @@
 "time": "2026-12-17T14:41:57Z"
 },
 {
+"id": "32040fe9f684",
+"sec": "tech",
+"title": "OnePlus تطلق هاتفي Turbo 7 و Turbo 7 Pro | تبريد بمروحة وبطارية ضخمة!",
+"summary": "",
+"link": "https://arabhardware.net/news/oneplus-turbo-7-series-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/img-69d31a6441ee-YLnetkab.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-17T14:25:36Z"
+},
+{
 "id": "4f4a81198812",
 "sec": "world",
 "title": "البنك المركزي الأوروبي يرفع الفائدة وتوقعات التضخم",
@@ -77,6 +97,16 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_futuristic_tech_scene_a_close_up_sci_fi_illustr-b056c745385c.png",
 "source": "البوابة التقنية",
 "time": "2026-12-17T14:06:33Z"
+},
+{
+"id": "715f7df2bf09",
+"sec": "tech",
+"title": "Remedy تطلق نسخة تجريبية مجانية من لعبة CONTROL Resonant",
+"summary": "",
+"link": "https://arabhardware.net/news/control-resonant-demo-where-winds-meet",
+"image": "https://arabhardware.net/storage/uploads/2026-09/6aabd11eab300.ctrl-r-key-art-final-4k.jpgmain6aabd11ee9aa2.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-17T14:00:00Z"
 },
 {
 "id": "d7a65e0214c9",
@@ -399,26 +429,6 @@
 "time": "2026-12-17T11:37:32Z"
 },
 {
-"id": "4d9d42737695",
-"sec": "world",
-"title": "من يصنع قراراتنا؟ هل نختار بحرية أو ننساق وراء المجتمع؟",
-"summary": "تتأثر اختيارات الإنسان وقناعاته بعوامل نفسية واجتماعية وثقافية متعددة، تبدأ من الأسرة والمدرسة والأصدقاء، ولا تنتهي عند وسائل الإعلام والإعلانات والموضة السائدة.",
-"link": "https://www.aljazeera.net/video/sight/2026/12/17/%d9%85%d9%86-%d9%8a%d8%b5%d9%86%d8%b9-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7%d8%aa%d9%86%d8%a7-%d9%87%d9%84-%d9%86%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a8%d8%ad%d8%b1%d9%8a%d8%a9-%d8%a3%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797518220.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-17T11:37:29Z"
-},
-{
-"id": "d42c691800d8",
-"sec": "world",
-"title": "بولندا تلزم البنوك بتخصيص 10% من أرباحها لمواجهة الهجمات السيبرانية",
-"summary": "طلبت هيئة الرقابة المالية في بولندا من البنوك تخصيص ما لا يقل عن 10% من أرباحها لتعزيز الحماية من المخاطر السيبرانية، وربطت موافقتها على توزيع الأرباح على المساهمين بهذا الاحتياطي.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/17/%d8%a8%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%aa%d9%84%d8%b2%d9%85-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d9%83-%d8%a8%d8%aa%d8%ae%d8%b5%d9%8a%d8%b5-10-%d9%85%d9%86-%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad%d9%87%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/reuters_6a8cc18e-1787609486.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-17T11:30:55Z"
-},
-{
 "id": "0922f8b86352",
 "sec": "world",
 "title": "مقتل 4 من قوات حفظ السلام بقذيفة إسرائيلية جنوب سوريا، والشيباني يقول: أكثر من 5 آلاف انتهاك خلال عامين",
@@ -452,7 +462,7 @@
 "id": "1b80b60e2c89",
 "sec": "world",
 "title": "لماذا قررت آبل الآن أن تصنع حواسيبها في الولايات المتحدة؟",
-"summary": "أعلنت آبل البدء في شحن حواسيب \"ماك ميني\" و\"ماك أستوديو\" المصنوعة داخل الولايات المتحدة، فلماذا قررت الشركة الآن نقل تصنيع حواسيبها إلى الأراضي الأمريكية؟",
+"summary": "أعلنت آبل عن البدء في شحن حواسيب ماك ميني وماك استوديو المصنوعة داخل الولايات المتحدة، فلماذا قررت الشركة الآن نقل تصنيع حواسيبها إلى الأراضي الأمريكية؟",
 "link": "https://www.aljazeera.net/tech/2026/12/17/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%82%d8%b1%d8%b1%d8%aa-%d8%a2%d8%a8%d9%84-%d8%a7%d9%84%d8%a2%d9%86-%d8%a3%d9%86-%d8%aa%d8%b5%d9%86%d8%b9-%d8%ad%d9%88%d8%a7%d8%b3%d9%8a%d8%a8%d9%87%d8%a7-%d9%81%d9%8a?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/70-1797505950.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
@@ -507,6 +517,16 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/2026-12-17-HONOR-c4712ed402be.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-17T11:01:50Z"
+},
+{
+"id": "caee7a8ba113",
+"sec": "world",
+"title": "الشيوخ الأميركي يقر حظر السيارات الصينية حتى عام 2042",
+"summary": "أقر مجلس الشيوخ الأميركي، الغرفة العليا من الكونغرس، مشروع قانون لمنع استيراد السيارات الصينية، وكذلك بيعها أو تصنيعها في الولايات المتحدة حتى عام 2042 على الأقل.",
+"link": "https://www.skynewsarabia.com/business/1911953-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%82%D8%B1-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D8%AA%D9%89-%D8%B9%D8%A7%D9%85-2042",
+"image": "https://images.skynewsarabia.com/images/v1/2019/12/13/1304894/640/360/1-1304894.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-17T11:01:01Z"
 },
 {
 "id": "678bbc9ec691",
@@ -1047,26 +1067,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/ss-4b256227e545e76fe5fd0145d178334745f822461920x1080-dtNHNvAO.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-15T20:51:56Z"
-},
-{
-"id": "808cfe9d4df1",
-"sec": "tech",
-"title": "لعبة Palworld تصل إلى متجر Epic Games مع عناصر مجانية في Fortnite",
-"summary": "",
-"link": "https://arabhardware.net/news/palworld-epic-games-store-fortnite",
-"image": "https://arabhardware.net/storage/media/2026/12/egs-palworld-1-iL0DrnxV.png",
-"source": "عرب هاردوير",
-"time": "2026-12-15T20:41:19Z"
-},
-{
-"id": "5f8446fff8fc",
-"sec": "tech",
-"title": "مصر تخسر أول مباراتين لها في Counter-Strike 2 ببطولة WEC 2026",
-"summary": "",
-"link": "https://arabhardware.net/news/egypt-cs2-wec-2026-day-one",
-"image": "https://arabhardware.net/storage/media/2026/12/game-cs2-1600-Lie0SswP.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-15T20:30:43Z"
 },
 {
 "id": "bb2f995de6b8",
