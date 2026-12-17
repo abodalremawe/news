@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T09:56:25Z",
+"generated_at": "2026-12-17T10:03:05Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 96
+"n": 95
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e5f82ae783e2",
+"sec": "ai",
+"title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
+"summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%. نُشر المقال تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية أولًا على البوابة ال",
+"link": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/a_high_detail_digital_illustration_3d_cgi_tech_c-b8ce17556551.png",
+"source": "البوابة التقنية",
+"time": "2026-12-17T10:01:24Z"
+},
 {
 "id": "a4e21254bf2a",
 "sec": "world",
@@ -389,6 +399,16 @@
 "time": "2026-12-17T06:53:26Z"
 },
 {
+"id": "ace9e8e000c9",
+"sec": "world",
+"title": "تنازلات منصور عباس.. من الاعتراف بيهودية الدولة إلى تجريم حماس",
+"summary": "تصريحات عباس لا يمكن تفسيرها بالحسابات الائتلافية الآنية وحدها، وإنما ينبغي قراءتها في سياق التحولات المتراكمة في نهج القائمة الموحدة، ولا سيما في تعاملها مع القضايا الوطنية الفلسطينية.",
+"link": "https://www.aljazeera.net/politics/2026/12/17/%d8%aa%d9%86%d8%a7%d8%b2%d9%84%d8%a7%d8%aa-%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%b9%d8%a8%d8%a7%d8%b3-%d9%85%d9%86-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b23a2fb5bf7-1797497595.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-17T06:52:22Z"
+},
+{
 "id": "3468d371c84f",
 "sec": "world",
 "title": "بين البقاء والانسحاب.. كيف يتعامل آيزنكوت مع ملف جنوب سوريا؟",
@@ -447,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b239b5ed10c-1797495646.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-17T06:37:49Z"
-},
-{
-"id": "617e46e5bd17",
-"sec": "world",
-"title": "شرطة لندن تعتزم استخدام تقنية مسح الوجوه بمنطقة سياحية بحثا عن مطلوبين",
-"summary": "تعتزم الشرطة البريطانية توسيع استخدام تقنية التعرف على الوجوه في منطقة ويست إند بلندن، لمسح وجوه السياح والعاملين ومقارنتها بقوائم المطلوبين، وسط مخاوف من انتهاك الخصوصية والتحيز.",
-"link": "https://www.aljazeera.net/news/2026/12/17/%d8%b4%d8%b1%d8%b7%d8%a9-%d9%84%d9%86%d8%af%d9%86-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%aa%d9%82%d9%86%d9%8a%d8%a9-%d9%85%d8%b3%d8%ad?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/567867-1797492275.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-17T06:32:46Z"
 },
 {
 "id": "8cd5095b3d02",
@@ -1527,16 +1537,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/88359-Os2ydPkd.png",
 "source": "عرب هاردوير",
 "time": "2026-12-06T16:03:34Z"
-},
-{
-"id": "0de0becc7956",
-"sec": "ai",
-"title": "OpenAI تتيح وكيل Dots لمشتركي ChatGPT Plus عالميًا",
-"summary": "",
-"link": "https://arabhardware.net/news/chatgpt-plus-dots-global",
-"image": "https://arabhardware.net/storage/media/2026/12/88303-QGH8NHp4.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-06T13:35:56Z"
 },
 {
 "id": "a8336eb9057b",
