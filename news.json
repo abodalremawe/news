@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-17T10:31:53Z",
+"generated_at": "2026-12-17T10:35:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -139,6 +139,26 @@
 "time": "2026-12-17T09:45:27Z"
 },
 {
+"id": "7166f335792b",
+"sec": "tech",
+"title": "سامسونج ترفع استثمارها في تكساس بما يصل إلى 133 مليار دولار للرقائق!",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-texas-133-billion",
+"image": "https://arabhardware.net/storage/media/2026/12/img-997958d32a27-O6Mipmt4.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-17T09:42:10Z"
+},
+{
+"id": "00de7b1c01ee",
+"sec": "tech",
+"title": "ميتا تطلق Muse Video 2 وMuse Image 2 بمقاطع 30 ثانية وصوت متزامن",
+"summary": "",
+"link": "https://arabhardware.net/news/meta-muse-video-2-image-2",
+"image": "https://arabhardware.net/storage/media/2026/12/img-796999c68f97-pAegfTP2.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-17T09:39:57Z"
+},
+{
 "id": "6d3234362991",
 "sec": "world",
 "title": "فيروس شديد العدوى.. معقم اليدين قد لا يحميك منه",
@@ -157,6 +177,16 @@
 "image": "https://s.france24.com/media/display/53fd0cc8-f9ec-11f1-a4f4-216aed18483f/w:1024/p:16x9/AP26343791192343.jpg",
 "source": "فرانس 24",
 "time": "2026-12-17T09:34:48Z"
+},
+{
+"id": "7f17b81d850e",
+"sec": "tech",
+"title": "جوجل تطلق Gemini Titanium | نموذج مخصص بالكامل للأمن السيبراني",
+"summary": "",
+"link": "https://arabhardware.net/news/gemini-titanium-cyber-defense",
+"image": "https://arabhardware.net/storage/media/2026/12/img-a7fd2c58ef71-yS08CgSY.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-17T09:34:39Z"
 },
 {
 "id": "3f6117e8eb06",
@@ -379,6 +409,16 @@
 "time": "2026-12-17T07:28:03Z"
 },
 {
+"id": "c485c7007ec0",
+"sec": "world",
+"title": "عاجل | الأمين العام للاتحاد التونسي للشغل: السلطة صمت آذانها أمام المجتمع المدني والنقابيين",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/17/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a-4?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-17T07:16:44Z"
+},
+{
 "id": "5bb47b587d64",
 "sec": "world",
 "title": "قبل انتخابات الإليزيه.. موعد قضائي حاسم لمارين لوبان",
@@ -399,6 +439,16 @@
 "time": "2026-12-17T07:05:17Z"
 },
 {
+"id": "6d42e3ddac6b",
+"sec": "world",
+"title": "بعد 7 سنوات.. رونالدو يكرر \"القفزة المستحيلة\" أمام نفس المدافع (فيديو)",
+"summary": "سجل النجم البرتغالي هدفا رأسيا مذهلا أمام الفيحاء، أعاد إلى الأذهان قفزته الشهيرة بقميص يوفنتوس عام 2019، في مفارقة طريفة بطلها مدافع غامبي واجه المشهد مرتين بقميص فريقين مختلفين.",
+"link": "https://www.aljazeera.net/sport/2026/12/17/%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d8%b9%d9%85%d8%b1-%d9%83%d9%88%d9%84%d9%8a-%d8%b1%d8%a3%d8%b3%d9%8a%d8%a9-%d9%87%d8%af%d9%81?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2398e1-1797495009.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-17T07:04:42Z"
+},
+{
 "id": "187b8b44d873",
 "sec": "world",
 "title": "هاريس تفتح باب الترشح للرئاسة.. وعقبة داخل معسكرها",
@@ -417,6 +467,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/17/1911825/640/360/1-1911825.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-17T07:01:59Z"
+},
+{
+"id": "1ae9133255d9",
+"sec": "world",
+"title": "مذيعة أمريكية توثّق أشهرها الأخيرة وتفتح باب النقاش حول المساعدة الطبية على الموت",
+"summary": "بعد تشخيص إصابتها بسرطان في مراحله النهائية، قررت المذيعة الأمريكية ديان ريم، البالغة 90 عاما، توثيق أشهرها الأخيرة، وفتح نقاش حول المساعدة الطبية على الموت، وما تثيره من تساؤلات قانونية وأخلاقية.",
+"link": "https://www.aljazeera.net/news/2026/12/17/%d9%85%d8%b0%d9%8a%d8%b9%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d9%88%d8%ab%d9%82-%d8%a3%d8%b4%d9%87%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/879098-1797489706.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-17T07:01:54Z"
 },
 {
 "id": "f9654fa6e474",
@@ -449,36 +509,6 @@
 "time": "2026-12-17T06:58:38Z"
 },
 {
-"id": "99d4866551dc",
-"sec": "world",
-"title": "الحكومة اليمنية تحذّر من \"التهديد الحوثي\" للملاحة الدولية والتحالف السعودي يعلن اعتراض صاروخين باليستيَين",
-"summary": "حذّرت وزيرة الخارجية اليمنية من تداعيات هجمات الحوثيين على الملاحة في البحر الأحمر وباب المندب، في حين أعلن التحالف بقيادة السعودية اعتراض صاروخين باليستيين أُطلقا باتجاه شرق المملكة.",
-"link": "https://www.bbc.com/arabic/articles/c804wwp7dg62o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9534/live/0d2312c0-f9e7-11f1-857b-116d6e26972c.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-17T06:57:47Z"
-},
-{
-"id": "535fb190e5a6",
-"sec": "world",
-"title": "لبنان.. ما وراء دعوة مفتي الجمهورية إلى الصبر؟",
-"summary": "أكد عضو المجلس الشرعي الإسلامي الأعلى فايز سيف أن دعوة مفتي الجمهورية اللبنانية إلى الصبر لا تعني التنازل عن قرارات الحكومة، بل التمسك بها وبالمؤسسات الدستورية، معتبرا أن الرد على التحركات الميدانية يكون بالشرعية الوطنية",
-"link": "https://www.skynewsarabia.com/middle-east/1911855-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%B1%D8%A7%D8%A1-%D8%AF%D8%B9%D9%88%D8%A9-%D9%85%D9%81%D8%AA%D9%8A-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%A8%D8%B1",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/17/1911854/640/360/1-1911854.jpeg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-17T06:53:26Z"
-},
-{
-"id": "ace9e8e000c9",
-"sec": "world",
-"title": "تنازلات منصور عباس.. من الاعتراف بيهودية الدولة إلى تجريم حماس",
-"summary": "تصريحات عباس لا يمكن تفسيرها بالحسابات الائتلافية الآنية وحدها، وإنما ينبغي قراءتها في سياق التحولات المتراكمة في نهج القائمة الموحدة، ولا سيما في تعاملها مع القضايا الوطنية الفلسطينية.",
-"link": "https://www.aljazeera.net/politics/2026/12/17/%d8%aa%d9%86%d8%a7%d8%b2%d9%84%d8%a7%d8%aa-%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%b9%d8%a8%d8%a7%d8%b3-%d9%85%d9%86-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b23a2fb5bf7-1797497595.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-17T06:52:22Z"
-},
-{
 "id": "8cd5095b3d02",
 "sec": "sports",
 "title": "مدرب النصر يكشف \"سر\" رونالدو.. وما يفعله يوميا",
@@ -501,12 +531,12 @@
 {
 "id": "50b63db16afb",
 "sec": "tech",
-"title": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
+"title": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
 "summary": "",
 "link": "https://arabhardware.net/news/apple-micron-memory-deal",
 "image": "https://arabhardware.net/storage/media/2026/12/vnqdtrupvqwhaik43zwcth-1920-80-lQBYondT.jpg",
 "source": "عرب هاردوير",
-"time": "2026-12-16T22:08:58Z"
+"time": "2026-12-16T22:08:00Z"
 },
 {
 "id": "cdf8e5fcef12",
@@ -621,12 +651,12 @@
 {
 "id": "6c5709c294b3",
 "sec": "tech",
-"title": "دليل إنشاء مخطط انحداري واضح في Excel خطوة بخطوة",
+"title": "كيف تحول أرقامك إلى رسم بياني يوضح تغير الأرقام في إكسل؟",
 "summary": "",
 "link": "https://arabhardware.net/how/create-customize-excel-waterfall-chart",
 "image": "https://arabhardware.net/storage/media/2026/12/91046-ANpwWeQv.jpg",
 "source": "عرب هاردوير",
-"time": "2026-12-16T15:25:05Z"
+"time": "2026-12-16T15:25:00Z"
 },
 {
 "id": "baa4271eb0e9",
@@ -1029,16 +1059,6 @@
 "time": "2026-12-15T18:58:46Z"
 },
 {
-"id": "70934a963126",
-"sec": "tech",
-"title": "شركة Palit تكشف عن أول Mini PC لها بشريحة NVIDIA RTX Spark N1X",
-"summary": "",
-"link": "https://arabhardware.net/news/palit-first-mini-pc-rtx-spark",
-"image": "https://arabhardware.net/storage/media/2026/12/kv-Lp6D26cw.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T18:48:09Z"
-},
-{
 "id": "c4f9ff60708e",
 "sec": "ai",
 "title": "DeepSeek تطلق V4.1-Flash-1214 بترخيص MIT واستدعاء متوازٍ للأدوات",
@@ -1209,16 +1229,6 @@
 "time": "2026-12-13T06:30:50Z"
 },
 {
-"id": "347d6d1c4625",
-"sec": "tech",
-"title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-"summary": "باشرت كلاودفلير استبدال أكثر من 100 مليون شهادة أمان، في خطوة مرحلية تسبق اعتماد شهادات مقاومة للحوسبة الكمية، مع متطلبات خاصة للشهادات المرفوعة يدويًا. نُشر المقال كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول ينا",
-"link": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/editorial-media.png",
-"source": "البوابة التقنية",
-"time": "2026-12-13T03:16:02Z"
-},
-{
 "id": "5a479c9d4fb2",
 "sec": "sports",
 "title": "رئيس الأهلي المصري محمود الخطيب سيخضع لعملية جراحية عاجلة في ألمانيا لاستئصال ورم بالبنكرياس",
@@ -1227,16 +1237,6 @@
 "image": "https://s.france24.com/media/display/f9493fba-f633-11f1-940b-af8654021c81/w:1024/p:16x9/mahmaoud-elkhatib.png",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-12T14:04:42Z"
-},
-{
-"id": "60d506bde593",
-"sec": "tech",
-"title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
-"summary": "يجمع القفل الذكي EZVIZ Y3000FVP Plus التعرّف الثلاثي الأبعاد على الوجه وأوردة راحة اليد مع كاميرا بدقة 1080p وشاشة داخلية، ويتيح إدارة دخول الزوار عبر رموز مؤقتة والفتح عن بُعد، مع معالجة محلية للتعرّف الحيوي وفقًا للشرك",
-"link": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/ezviz-y3000fvp-plus-smart-lock-32be5c01ebe0.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-11T23:40:49Z"
 },
 {
 "id": "1f6b5772f0ca",
