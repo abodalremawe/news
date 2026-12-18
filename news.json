@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T10:20:54Z",
+"generated_at": "2026-12-18T10:30:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2026-12-18T10:19:52Z"
 },
 {
+"id": "fbae1847acf5",
+"sec": "tech",
+"title": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
+"summary": "",
+"link": "https://arabhardware.net/news/windows-11-update-reinstall-fix",
+"image": "https://arabhardware.net/storage/media/2026/12/91914-44m2HYvj.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-18T10:19:29Z"
+},
+{
 "id": "38830c0f5991",
 "sec": "world",
 "title": "حزب الله يتوعّد بتصعيد احتجاجاته في لبنان، وفرنسا تتحرك بشأن مستقبل \"اليونيفيل\"",
@@ -67,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/03/27/1860859/95/53/1-1860859.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-18T10:00:47Z"
+},
+{
+"id": "b91eca26d022",
+"sec": "tech",
+"title": "فتح الحجز المسبق لهاتف HONOR X90 Pro Max في الصين بمزايا رائدة",
+"summary": "",
+"link": "https://arabhardware.net/news/honor-x90-pro-max-preorders",
+"image": "https://arabhardware.net/storage/media/2026/12/91910-9xXINUJr.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-18T10:00:00Z"
 },
 {
 "id": "8eca6e781082",
@@ -1067,26 +1087,6 @@
 "image": "https://arabhardware.net/storage/uploads/2022-09/sapphire-rx-6750-xt-nitromain63271b1ef2d72.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-15T21:45:00Z"
-},
-{
-"id": "244a53cc2908",
-"sec": "tech",
-"title": "MSI تكشف عن كارت RTX 5070 بتصميم Doctor Doom من عالم Marvel!",
-"summary": "",
-"link": "https://arabhardware.net/news/msi-rtx-5070-doctor-doom-edition",
-"image": "https://arabhardware.net/storage/media/2026/12/img-f7e1219aebe6-hhza2PAU.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-15T21:34:23Z"
-},
-{
-"id": "41bed553e196",
-"sec": "tech",
-"title": "تسريب بيانات EVE Online يربط بعض اللاعبين بهوياتهم الحقيقية",
-"summary": "",
-"link": "https://arabhardware.net/news/eve-online-data-breach",
-"image": "https://arabhardware.net/storage/media/2026/12/exploitnotification-DyGmqgS9.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T21:23:47Z"
 },
 {
 "id": "bb2f995de6b8",
