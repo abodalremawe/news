@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T01:47:46Z",
+"generated_at": "2026-12-18T01:55:38Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "87271978d39b",
+"sec": "world",
+"title": "كيف تجنّد روسيا قاصرات لتسميم جنود في أوكرانيا؟",
+"summary": "تقول الشرطة الوطنية الأوكرانية، إن حملة التسميم الروسية انطلقت هذا العام فقط، مشيرة إلى أن بعض الضحايا ذهبوا في مواعيد غرامية ولم يعودوا أبداً، وأن آخرين تلقوا هدايا مسمومة – سواءً بعقاقير ملوثة أو مواد كحولية.",
+"link": "https://www.bbc.com/arabic/articles/c6r7gg0jj094o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4c4d/live/a64a2210-fa2b-11f1-89f2-4ff09550d950.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-18T01:49:50Z"
+},
 {
 "id": "40cb4285bdb3",
 "sec": "world",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797543995.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-17T19:09:33Z"
-},
-{
-"id": "f0fd31228b00",
-"sec": "world",
-"title": "زابيري مطلوب في البريميرليغ.. 3 أندية تطارد الهداف المغربي والركراكي يترقب",
-"summary": "تألق المهاجم المغربي ياسر زابيري في الليغا جذب اهتمام ثلاثة أندية إنجليزية، بالتزامن مع تعيين وليد الركراكي مدربا لرين، وسط ترقب لمستقبله الاحترافي.",
-"link": "https://www.aljazeera.net/sport/2026/12/18/%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d9%85%d8%b7%d9%84%d9%88%d8%a8-%d9%81%d9%8a-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d9%85%d9%8a%d8%b1%d9%84%d9%8a%d8%ba-3-%d8%a3%d9%86%d8%af%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/getty_6b0c2a016b-1795959297.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-17T19:06:00Z"
 },
 {
 "id": "35d5e25ebbec",
