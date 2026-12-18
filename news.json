@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T11:30:54Z",
+"generated_at": "2026-12-18T11:35:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -369,16 +369,6 @@
 "time": "2026-12-18T08:49:55Z"
 },
 {
-"id": "b5c7173d4f2f",
-"sec": "world",
-"title": "أربعة سيناريوهات تحكم مواجهة إيران للحصار البحري الأمريكي",
-"summary": "أعلن أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي، في 14 ديسمبر/كانون الأول إصدار أول الأوامر للقوات المسلحة لكسر الحصار البحري الأمريكي.",
-"link": "https://www.aljazeera.net/video/2026/12/18/%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%aa%d8%ad%d9%83%d9%85-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797590493.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-18T08:29:46Z"
-},
-{
 "id": "5699b2f4f63e",
 "sec": "world",
 "title": "وحدت الحزبين ضد ترمب.. قضية إبستين تدخل مواجهة جديدة في ساحات القضاء",
@@ -467,6 +457,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2500787e-1797587064.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-18T08:03:17Z"
+},
+{
+"id": "bac7410c0b7d",
+"sec": "world",
+"title": "تركيا تتعهد بحماية مصالحها التجارية في مواجهة قواعد \"صنع في أوروبا\"",
+"summary": "وزارة التجارة التركية تقول إنها ⁠ستتخذ جميع ⁠التدابير اللازمة لحماية مصالحها وحقوقها في قطاع الصناعة في إطار اتفاقاتها مع الاتحاد الأوروبي.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d9%85%d8%b5%d8%a7%d9%84%d8%ad%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2505f8-1797588472.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-18T07:59:17Z"
 },
 {
 "id": "4d488d85ac8d",
