@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T04:50:49Z",
+"generated_at": "2026-12-18T04:55:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0a0989ae164d",
+"sec": "world",
+"title": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
+"summary": "اتفاق بين مصر ومجلس السلام لتدريب نحو 3 آلاف شرطي فلسطيني في غزة.",
+"link": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-18T04:55:01Z"
+},
 {
 "id": "78e9eeb27a91",
 "sec": "world",
@@ -267,16 +277,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/07/afp_6a4e74b0dd1e-1783526576.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-17T23:42:01Z"
-},
-{
-"id": "0a0989ae164d",
-"sec": "world",
-"title": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
-"summary": "اتفاق بين مصر ومجلس السلام لتدريب نحو 3 آلاف شرطي فلسطيني في غزة.",
-"link": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-17T23:40:42Z"
 },
 {
 "id": "5550322649e3",
