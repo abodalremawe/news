@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T12:25:45Z",
+"generated_at": "2026-12-18T12:30:59Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "02886000065d",
+"sec": "tech",
+"title": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
+"summary": "",
+"link": "https://arabhardware.net/news/huawei-pura-x-max-durability",
+"image": "https://arabhardware.net/storage/media/2026/12/89731-qNHprAsV.png",
+"source": "عرب هاردوير",
+"time": "2026-12-18T12:27:30Z"
+},
 {
 "id": "55c421731db5",
 "sec": "world",
@@ -81,8 +91,8 @@
 {
 "id": "8e6e157ab671",
 "sec": "world",
-"title": "غولدن غلوب: سيلفستر ستالون ينال جائزة \"سيسيل بي. دي ميل\" تكريما لمسيرته الفنية الطويلة",
-"summary": "يستعد الممثل الأمريكي سيلفستر ستالون لتسلم جائزة \"سيسيل بي. دي ميل\" من غولدن غلوب، تكريما لمسيرته الفنية التي امتدت لعقود، وارتبط اسمه خلالها بشخصيتي روكي ورامبو. ويأتي التكريم بعد مسيرة حافلة بالنجاحات والترشيحات والجوا",
+"title": "\"غولدن غلوب\" يمنح جائزة مرموقة للممثل الأمريكي سيلفستر ستالون تكريما لمسيرته الفنية الطويلة",
+"summary": "يستعد الممثل الأمريكي سيلفستر ستالون لتسلم جائزة \"سيسيل بي. دي ميل\" من \"غولدن غلوب\"، تكريما لمسيرته الفنية التي امتدت لعقود، وارتبط اسمه خلالها بشخصيتي روكي ورامبو. ويأتي التكريم بعد مسيرة حافلة بالنجاحات والترشيحات والج",
 "link": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261218-%D8%B3%D9%8A%D9%84%D9%81%D8%B3%D8%AA%D8%B1-%D8%B3%D8%AA%D8%A7%D9%84%D9%88%D9%86-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%B3%D9%8A%D8%B3%D9%8A%D9%84-%D8%A8%D9%8A-%D8%AF%D9%8A-%D9%85%D9%8A%D9%84-%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%81%D9%86-%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%B3%D9%8A%D9%86%D9%85%D8%A7",
 "image": "https://s.france24.com/media/display/e2b24c9a-fad1-11f1-b8ac-c96e65c7c051/w:1024/p:16x9/Silvester-Stallone.jpg",
 "source": "فرانس 24",
@@ -1077,16 +1087,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/samsung-mobile-intelligent-eyewear-launch-gentle-monster-warby-parker-dl3-1536x864-Sk0jilQd.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-15T21:48:06Z"
-},
-{
-"id": "0237ac28f65e",
-"sec": "tech",
-"title": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
-"summary": "",
-"link": "https://arabhardware.net/news/sapphire-radeon-gpu-price-hike-warning",
-"image": "https://arabhardware.net/storage/uploads/2022-09/sapphire-rx-6750-xt-nitromain63271b1ef2d72.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T21:45:00Z"
 },
 {
 "id": "bb2f995de6b8",
