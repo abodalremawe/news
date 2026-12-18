@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T00:25:51Z",
+"generated_at": "2026-12-18T00:30:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -67,6 +67,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-17T23:40:42Z"
+},
+{
+"id": "5550322649e3",
+"sec": "tech",
+"title": "مراجعة لوحة المفاتيح Steel series APEX Pro TKL Gen 3",
+"summary": "",
+"link": "https://arabhardware.net/reviews/apex-pro-gen-3-in-cyber-color-review",
+"image": "https://arabhardware.net/storage/media/2026/12/mragaa-loh-almfatyh-steel-series-apex-pro-tkl-gen-3-keyboardsteel-9-W13vxLXc.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-17T22:59:00Z"
 },
 {
 "id": "d29fb123b3da",
@@ -1067,16 +1077,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/6fae7887ce80e3f953580af4b50520c5-J0pIfKjE.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-15T21:13:10Z"
-},
-{
-"id": "2f3b375da508",
-"sec": "tech",
-"title": "11 bit studios تطلق The Surge آخر إضافات لعبة Frostpunk 2 رسميًا",
-"summary": "",
-"link": "https://arabhardware.net/news/frostpunk-2-the-surge-expansion",
-"image": "https://arabhardware.net/storage/media/2026/12/ss-1a71aed127c142791bcc453c94c27f438d7f2e6d1920x1080-2C0aChfs.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T21:02:33Z"
 },
 {
 "id": "bb2f995de6b8",
