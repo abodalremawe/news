@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T21:40:47Z",
+"generated_at": "2026-12-18T21:45:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "1d8356c2314d",
+"sec": "world",
+"title": "كتائب حزب الله العراقية تحذر الحكومة بعد مداهمة مقار لها، والزيدي في جرف النصر",
+"summary": "الحكومة العراقية تصعد تحركاتها ضد كتائب حزب الله، بمداهمة وإغلاق تسعة مقار لها، بالتزامن مع زيارة رئيس الوزراء جرف النصر",
+"link": "https://www.bbc.com/arabic/articles/cmj4rry9ww7zo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/ada2/live/51a947d0-fb2b-11f1-8cff-032d5705a4e0.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-18T21:40:26Z"
+},
 {
 "id": "eeaacd76ae69",
 "sec": "world",
@@ -477,16 +487,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797620792.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-18T16:38:01Z"
-},
-{
-"id": "b688698edf02",
-"sec": "world",
-"title": "أوكرانيا: المقاومة بالرقص",
-"summary": "على وقع الحرب وصفارات الإنذار، تنبض حلبات الرقص في أوكرانيا بإيقاعات موسيقى التكنو. وبين أهوال الحرب والرغبة في التمسك بالحياة، يجد شبان أوكرانيون في الموسيقى والرقص متنفسًا ووسيلة للمقاومة. تحقيق يأخذنا إلى قلب هذا المش",
-"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D9%88%D9%86/20261218-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D8%B1%D9%82%D8%B5",
-"image": "https://s.france24.com/media/display/fa250b6e-faf5-11f1-be22-216aed18483f/w:1024/p:16x9/rerplus-ar.png",
-"source": "فرانس 24",
-"time": "2026-12-18T16:34:08Z"
 },
 {
 "id": "70f65343939a",
