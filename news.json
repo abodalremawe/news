@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T13:35:43Z",
+"generated_at": "2026-12-18T13:40:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "2925d8aaab2b",
+"sec": "world",
+"title": "وثائق جديدة تتضمن مكالمة هاتفية تعود إلى عام 1999 تكشف حرص بلير على بناء علاقة مع بوتين",
+"summary": "تكشف وثائق حكومية بريطانية أُفرج عنها حديثاً عن حرص توني بلير على توطيد علاقته بفلاديمير بوتين، وتسلط الضوء على محادثاته مع جورج دبليو بوش، وتعامل حكومته مع العنف في أيرلندا الشمالية.",
+"link": "https://www.bbc.com/arabic/articles/c67822005gl9o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-18T13:33:21Z"
+},
 {
 "id": "b409685b6ec2",
 "sec": "world",
@@ -117,16 +127,6 @@
 "image": "https://s.france24.com/media/display/f1bbc76c-fad0-11f1-9019-93f4f5b28d02/w:1024/p:16x9/AR-20261218-101249-101449-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-18T13:04:20Z"
-},
-{
-"id": "1d8356c2314d",
-"sec": "world",
-"title": "السلطات العراقية تتسلم \"مسؤولية الملف الأمني\" في جرف النصر بعد انسحاب عناصر كتائب حزب الله",
-"summary": "أعلن جهاز مكافحة الإرهاب العراقي، الخميس، ضبط 181 طائرة مسيّرة وصواريخ ومعدات عسكرية خلال عملية أمنية في أطراف العاصمة بغداد.",
-"link": "https://www.bbc.com/arabic/articles/cmj4rry9ww7zo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a792/live/4515ef50-fa27-11f1-83aa-1be806eb3ef7.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-18T12:56:48Z"
 },
 {
 "id": "2ba6a44b73da",
