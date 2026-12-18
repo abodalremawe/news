@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T16:35:51Z",
+"generated_at": "2026-12-18T16:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0a0989ae164d",
+"sec": "world",
+"title": "مجلس السلام الذي أسسه ترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
+"summary": "اتفاق بين مصر ومجلس السلام لتدريب نحو ثلاثة آلاف شرطي فلسطيني في غزة.",
+"link": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/80f4/live/a003b7d0-fa72-11f1-80d1-aff1091ed7ff.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-18T16:37:30Z"
+},
 {
 "id": "e74cb79dcdca",
 "sec": "world",
@@ -427,16 +437,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912204/640/360/1-1912204.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-18T13:11:09Z"
-},
-{
-"id": "da03bd435f2b",
-"sec": "world",
-"title": "أيمن نور يقر بأخطاء المعارضة المصرية ويكشف مصادر تمويل قناة الشرق",
-"summary": "دافع السياسي المصري المعارض أيمن نور عن تجربة المعارضة المصرية في الخارج، رافضا تحميلها مسؤولية عدم تحريك الشارع أو التأثير المباشر في الداخل.",
-"link": "https://www.aljazeera.net/video/%d9%85%d8%b1%d8%a7%d9%81%d8%b9%d8%a9/2026/12/18/%d8%a3%d9%8a%d9%85%d9%86-%d9%86%d9%88%d8%b1-%d9%8a%d9%82%d8%b1-%d8%a8%d8%a3%d8%ae%d8%b7%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%b6%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797577592.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-18T13:08:25Z"
 },
 {
 "id": "70f65343939a",
