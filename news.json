@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T09:22:15Z",
+"generated_at": "2026-12-18T09:25:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e1b0ac8abc80",
+"sec": "world",
+"title": "في المجلات : \" هل يقع مستقبل أوروبا في قبضة اليمين المتطرف؟ \"",
+"summary": "في جولتنا في الدوريات نسلط الضوء نبدأ جولتنا بمخاوف من صعود اليمين المتطرف في أوروبا ..وthe guardian weekly التي تتناول هذا الموضوع في صدارة عددها الأخير. و مجلات عادت إلى تميز الجنرال شارل ديغول في تحويل الأزمة فرصة لإع",
+"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%D8%A7%D8%AA/20261218-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%A7%D8%AA-%D9%87%D9%84-%D9%8A%D9%82%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D9%82%D8%A8%D8%B6%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81",
+"image": "https://s.france24.com/media/display/1ef013e0-fac3-11f1-b0ab-c96e65c7c051/w:1024/p:16x9/capture-7b4e1d5b.jpg",
+"source": "فرانس 24",
+"time": "2026-12-18T09:21:01Z"
+},
 {
 "id": "f59031d22fe7",
 "sec": "world",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/9999-1797536927.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-18T04:19:42Z"
-},
-{
-"id": "45a1f9c5cf6b",
-"sec": "world",
-"title": "هل تخفي شركات الأدوية علاجا للسرطان؟",
-"summary": "هل تخفي شركات الأدوية علاجا للسرطان؟ وما دور الوراثة والتلوث في الإصابة به؟ خبير بالجمعية القطرية للسرطان يفند معتقدات شائعة ويستعرض مستقبل الوقاية والعلاج.",
-"link": "https://www.aljazeera.net/health/2026/12/18/%d9%87%d9%84-%d8%aa%d8%ae%d9%81%d9%8a-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d8%b9%d9%84%d8%a7%d8%ac%d8%a7-%d9%84%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/PIc-9988744-1797348059.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-18T04:17:00Z"
 },
 {
 "id": "fc4cd009b9b4",
