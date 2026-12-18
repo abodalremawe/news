@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T00:10:43Z",
+"generated_at": "2026-12-18T00:25:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "bd19a675a6c2",
+"sec": "world",
+"title": "الكونغرس الأمريكي يتجاوز فيتو ترامب بشأن قضية إبستين إثر تصويت مجلس الشيوخ",
+"summary": "قد يصبح مشروع القانون، الذي يلزم بالكشف عن المزيد من الوثائق، قانوناً نافذاً إذا صوّت الكونغرس لصالح تجاوز حق النقض (الفيتو).",
+"link": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-18T00:24:23Z"
+},
+{
 "id": "f380cacdc4f1",
 "sec": "world",
 "title": "كوبا تعزز استعداداتها العسكرية تحسبا لهجمات أميركية محتملة",
@@ -77,16 +87,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912062/640/360/1-1912062.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-17T22:03:19Z"
-},
-{
-"id": "bd19a675a6c2",
-"sec": "world",
-"title": "ترامب يصف تجاوز الكونغرس لفيتو بشأن ملفات إبستين بأنه \"غير مفاجئ\"",
-"summary": "قد يصبح مشروع القانون، الذي يلزم بالكشف عن المزيد من الوثائق، قانوناً نافذاً إذا صوّت الكونغرس لصالح تجاوز حق النقض (الفيتو).",
-"link": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6a36/live/823c8810-f9e8-11f1-83aa-1be806eb3ef7.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-17T21:36:19Z"
 },
 {
 "id": "0d2b33252eec",
@@ -6141,5 +6141,5 @@
 "k": "2026-12-25T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-18T00:01:25Z"
+"matches_at": "2026-12-18T00:25:51Z"
 }
