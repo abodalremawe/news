@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T00:25:45Z",
+"generated_at": "2026-12-19T00:31:04Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 88
+"n": 89
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "7e2ddfadfe6e",
+"sec": "world",
+"title": "ترامب يلمح مجددا إلى تحرك في كوبا",
+"summary": "قال الرئيس الأميركي دونالد ترامب، الجمعة، إن \"شيئا مفاجئا وإيجابيا للغاية\" سيحدث في كوبا خلال العامين المقبلين، في ظل تزايد التكهنات حول احتمال شن الولايات المتحدة عملا عسكريا في الجزيرة.",
+"link": "https://www.skynewsarabia.com/world/1912294-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%84%D9%85%D8%AD-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D8%AA%D8%AD%D8%B1%D9%83-%D9%83%D9%88%D8%A8%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912293/640/360/1-1912293.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-19T00:27:34Z"
+},
+{
 "id": "6718fd57f8a3",
 "sec": "world",
 "title": "إدانة جندي أميركي راهن على سقوط مادورو ثم شارك في القبض عليه",
@@ -47,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912291/640/360/1-1912291.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-19T00:19:05Z"
+},
+{
+"id": "310063c0895d",
+"sec": "tech",
+"title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
+"summary": "",
+"link": "https://arabhardware.net/news/gemini-helium-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/img-f267d90051f4-zr5RBl7T.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-18T23:59:40Z"
 },
 {
 "id": "bad16c7c0ebb",
@@ -149,6 +169,16 @@
 "time": "2026-12-18T21:32:37Z"
 },
 {
+"id": "dd7f14ecf1d7",
+"sec": "world",
+"title": "التحامات على طريقة الرغبي.. كيف أسهم قانون التبديلات الخمسة في تغيير تكتيكات كرة القدم؟",
+"summary": "شهد الدوري الإنجليزي الممتاز في موسم 2026-2027 تحولا تكتيكيا حادا أعاد تشكيل ملامح المباريات من الداخل.",
+"link": "https://www.aljazeera.net/sport/2026/12/19/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b1%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%a7%d9%85%d9%84%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b25caf6ac-1797638902.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-18T21:14:04Z"
+},
+{
 "id": "f8f5b4d4bbfb",
 "sec": "world",
 "title": "اليونيفيل: الانسحاب من لبنان يبدأ خلال أيام",
@@ -167,6 +197,16 @@
 "image": "https://s.france24.com/media/display/e22bef66-fa30-11f1-bc9f-216aed18483f/w:1024/p:16x9/FOTO-PORTADA-ISRAEL-CUESTIONADO-EISENKOT.jpg",
 "source": "فرانس 24",
 "time": "2026-12-18T21:01:49Z"
+},
+{
+"id": "b894a03042bd",
+"sec": "world",
+"title": "\"أترك الماضي خلفي\".. الركراكي يتحدث عن خسارة نهائي أفريقيا وبدايته مع رين",
+"summary": "في أول مؤتمر صحفي له على رأس نادي رين الفرنسي، عبّر المدرب المغربي وليد الركراكي عن مستقبله وما ينتظره معرجا على ما حدث في نهائي كأس أفريقيا الأخيرة.",
+"link": "https://www.aljazeera.net/sport/2026/12/19/%d8%a3%d8%aa%d8%b1%d9%83-%d8%a7%d9%84%d9%85%d8%a7%d8%b6%d9%8a-%d8%ae%d9%84%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%83%d8%b1%d8%a7%d9%83%d9%8a-%d9%8a%d8%aa%d8%ad%d8%af%d8%ab-%d8%b9%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b213ea45a77-1797340836.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-18T21:00:00Z"
 },
 {
 "id": "cd4d3e081ce8",
@@ -429,12 +469,12 @@
 "time": "2026-12-18T18:11:54Z"
 },
 {
-"id": "26d3a15b52ab",
+"id": "431d7acf5545",
 "sec": "world",
-"title": "اليمن مباشر.. استهداف محطة كهرباء بجازان ومطالبات دولية بإنهاء حصار تعز",
-"summary": "أعلن التحالف استهداف الحوثيين محطة كهرباء في جازان بالسعودية، بالتزامن مع إدانة أوروبية للهجمات ومطالبات يمنية ودولية بإنهاء حصار تعز.",
-"link": "https://www.aljazeera.net/news/liveblog/2026/12/19/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b25997d2543b-1797626237.jpg?resize=640%2C480",
+"title": "هدف في 8 ثوان و109 تمريرات جزائرية وارتقاء عراقي.. كرة القدم في 2026 بالأرقام",
+"summary": "نستعرض 26 رقما ترصد أبرز الإنجازات والأرقام القياسية والتحولات التكتيكية والاقتصادية في كرة القدم عام 2026، من أسرع الأهداف إلى أغلى الصفقات وأرقام كأس العالم.",
+"link": "https://www.aljazeera.net/sport/2026/12/19/%d9%87%d8%af%d9%81-%d9%81%d9%8a-8-%d8%ab%d9%88%d8%a7%d9%86-%d9%88109-%d8%aa%d9%85%d8%b1%d9%8a%d8%b1%d8%a7%d8%aa-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%88%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b181ea620-1796742822.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-18T18:01:00Z"
 },
@@ -449,16 +489,6 @@
 "time": "2026-12-18T18:01:00Z"
 },
 {
-"id": "431d7acf5545",
-"sec": "world",
-"title": "هدف في 8 ثوان و109 تمريرات جزائرية وارتقاء عراقي.. كرة القدم في 2026 بالأرقام",
-"summary": "نستعرض 26 رقما ترصد أبرز الإنجازات والأرقام القياسية والتحولات التكتيكية والاقتصادية في كرة القدم عام 2026، من أسرع الأهداف إلى أغلى الصفقات وأرقام كأس العالم.",
-"link": "https://www.aljazeera.net/sport/2026/12/19/%d9%87%d8%af%d9%81-%d9%81%d9%8a-8-%d8%ab%d9%88%d8%a7%d9%86-%d9%88109-%d8%aa%d9%85%d8%b1%d9%8a%d8%b1%d8%a7%d8%aa-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%88%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b181ea620-1796742822.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-18T18:01:00Z"
-},
-{
 "id": "4f2d24d23381",
 "sec": "tech",
 "title": "مراجعة كاميرا Reolink Argus MagiCam: مراقبة ذكية دون تعقيدات",
@@ -467,26 +497,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/91997-tiH9UZJh.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-18T18:01:00Z"
-},
-{
-"id": "3ca1cf2c439d",
-"sec": "world",
-"title": "هوكايدو تهتز واليابان تحذر من \"زلزال هائل\" خلال أسبوع",
-"summary": "اهتزت جزيرة هوكايدو شمالي اليابان إثر زلزال بحري قوي بلغت قوته المبدئية 7.2 درجات على مقياس ريختر للزلازل، في حادث أعاد إلى الأذهان ذكريات الكوارث الطبيعية التي تعصف بهذا البلد الواقع على حزام النار.",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d8%b2%d9%84%d8%b2%d8%a7%d9%84-%d8%a8%d9%82%d9%88%d8%a9-7-2-%d8%af%d8%b1%d8%ac%d8%a7%d8%aa-%d9%8a%d9%87%d8%b2-%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%87%d9%88%d9%83%d8%a7%d9%8a%d8%af%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2018/09/4e21a0ad-db44-4bb7-a81a-95ad537ce29f.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-18T18:00:33Z"
-},
-{
-"id": "c75d3e8297ab",
-"sec": "world",
-"title": "\"نقاش الساعة\" يبحث انعكاسات سحب اليونيفيل من لبنان ونزع السلاح بالعراق",
-"summary": "ناقشت حلقة 18 ديسمبر/كانون الأول من \"نقاش الساعة\" انعكاسات قرار مجلس الأمن الدولي بسحب قوات اليونيفيل من لبنان تدريجيا مع انتهاء فترة عملها في 31 من الشهر الجاري.",
-"link": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/18/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d9%8a%d8%a8%d8%ad%d8%ab-%d8%a7%d9%86%d8%b9%d9%83%d8%a7%d8%b3%d8%a7%d8%aa-%d8%b3%d8%ad%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797627082.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-18T17:51:30Z"
 },
 {
 "id": "54e355bc43ee",
@@ -1067,16 +1077,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/90952-wtPRePcE.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-16T07:57:52Z"
-},
-{
-"id": "fab5d508d758",
-"sec": "tech",
-"title": "جوجل تطلق Lyria 4 لتعديل جزء من الأغنية دون إعادة توليدها",
-"summary": "",
-"link": "https://arabhardware.net/news/google-lyria-4-music-editing",
-"image": "https://arabhardware.net/storage/media/2026/12/90945-NVlur5QL.png",
-"source": "عرب هاردوير",
-"time": "2026-12-16T07:20:07Z"
 },
 {
 "id": "58ec25d7630c",
@@ -6276,5 +6276,5 @@
 "k": "2026-12-26T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-19T00:10:46Z"
+"matches_at": "2026-12-19T00:31:04Z"
 }
