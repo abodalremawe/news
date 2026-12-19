@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T02:55:47Z",
+"generated_at": "2026-12-19T03:01:03Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -127,6 +127,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-f267d90051f4-zr5RBl7T.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-18T23:59:40Z"
+},
+{
+"id": "0f45a34d1d3a",
+"sec": "world",
+"title": "مجلس الأمن يُخفق في اختيار خليفة لغوتيريش ويوافق على أمين عام مؤقت",
+"summary": "وافق مجلس الأمن التابع للأمم المتحدة على منح منصب الأمين العام للأمم المتحدة بالإنابة للغويانية كاثرين بولارد لمدة شهرين.",
+"link": "https://www.aljazeera.net/news/2026/12/19/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d9%8a%d8%ae%d9%81%d9%82-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1-%d8%ae%d9%84%d9%8a%d9%81%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b25dbb7427c-1797643191.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-18T23:43:31Z"
 },
 {
 "id": "934e2ebff201",
@@ -477,16 +487,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/18/1912271/640/360/1-1912271.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-18T19:39:13Z"
-},
-{
-"id": "6a19107d2139",
-"sec": "world",
-"title": "الجالية المغربية في بلجيكا.. من المناجم ومصانع الصلب إلى عضوية البرلمان والحكومة",
-"summary": "أصبح عدد من البلجيكيين ذوي الأصول المغربية نوابا في البرلمان أو مسؤولين في البلديات والحكومة، وذلك بعد 7 عقود من بدء هجرة المغاربة إلى بلجيكا للعمل في المناجم ومصانع الصلب.",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d8%a7%d9%84%d8%ac%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a8%d9%84%d8%ac%d9%8a%d9%83%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%ac%d9%85?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/65465-1797634571.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-18T19:35:05Z"
 },
 {
 "id": "7a57fc97a3a6",
