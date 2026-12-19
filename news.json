@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T02:25:43Z",
+"generated_at": "2026-12-19T02:30:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2026-12-19T02:19:55Z"
 },
 {
+"id": "a6ab91359fbb",
+"sec": "tech",
+"title": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
+"summary": "",
+"link": "https://arabhardware.net/news/powercolor-red-devil-relics-edition",
+"image": "https://arabhardware.net/storage/media/2026/12/img-184eeed242d0-YkLCquD8.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-19T02:00:11Z"
+},
+{
 "id": "3b8a63073597",
 "sec": "world",
 "title": "ترامب: نريد استكمال ما بدأناه في إيران",
@@ -57,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912295/640/360/1-1912295.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-19T01:21:08Z"
+},
+{
+"id": "6ae5a4ec0e07",
+"sec": "tech",
+"title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
+"image": "https://arabhardware.net/storage/media/2026/12/img-8cd0cf08b06d-GePVHvVC.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-19T00:59:48Z"
 },
 {
 "id": "880d08edd6af",
@@ -1057,26 +1077,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/90965-HkyVVvik.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-16T09:08:10Z"
-},
-{
-"id": "34672295d89e",
-"sec": "tech",
-"title": "السعودية تؤكد مشاركتها في بطولة غرب آسيا للرياضات الإلكترونية 2026",
-"summary": "",
-"link": "https://arabhardware.net/news/saudi-west-asia-esports-championship-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/img-81d12b23bd38-0EfbSBO0.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T08:59:44Z"
-},
-{
-"id": "292af56c86ee",
-"sec": "tech",
-"title": "برمجية خبيثة في تحديث Mailbird Next الرسمي.. كيف تفحص جهازك؟",
-"summary": "",
-"link": "https://arabhardware.net/news/brmgy-khbyth-fy-thdyth-mailbird-next-alrsmy-kyf-tfhs-ghazk",
-"image": "https://arabhardware.net/storage/media/2026/12/90952-wtPRePcE.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T07:57:52Z"
 },
 {
 "id": "58ec25d7630c",
