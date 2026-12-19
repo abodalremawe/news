@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T10:10:46Z",
+"generated_at": "2026-12-19T10:15:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "9e7234ba7c96",
+"sec": "world",
+"title": "هجمات حوثية على مرافق نفط وطاقة في السعودية، وتحذير أممي من \"كارثة إنسانية\" في تعز",
+"summary": "أعلن التحالف بقيادة السعودية اعتراض مسيّرتين وصاروخين باليستيين أطلقهما الحوثيون باتجاه المملكة، وسط تحذيرات أممية من كارثة إنسانية في تعز المحاصرة.",
+"link": "https://www.bbc.com/arabic/articles/crjwjjx5w7y3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5260/live/4df86810-fb1b-11f1-ba4c-1bc97b323afe.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-19T10:10:11Z"
+},
 {
 "id": "fd947858fbcf",
 "sec": "world",
@@ -427,16 +437,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797667630.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-19T05:07:57Z"
-},
-{
-"id": "05a52b49ceaf",
-"sec": "world",
-"title": "ما وراء هرمز.. هجمات إيران تهدد تعافي صادرات النفط",
-"summary": "كشفت \"سي إن إن\" الأمريكية أن إيران وسعت نطاق هجماتها خارج مضيق هرمز مما يهدد تعافي صادرات النفط الخليجية، وسط تراجع تدفقات الخام إلى 60% من مستويات ما قبل الحرب وارتفاع تكاليف الشحن.",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d9%87%d8%b1%d9%85%d8%b2-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%87%d8%af%d8%af-%d8%aa%d8%b9%d8%a7%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1fe7df-1797253087.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-19T05:04:27Z"
 },
 {
 "id": "a6ab91359fbb",
