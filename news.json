@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T09:30:54Z",
+"generated_at": "2026-12-19T09:35:57Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -187,6 +187,16 @@
 "image": "https://s.france24.com/media/display/5e6cedee-fb73-11f1-b680-93f4f5b28d02/w:1024/p:16x9/2026-12-18T223835Z-303287703-RC2LAPA9ONJ6-RTRMADP-3-USA-TRUMP-NORTHKOREA.jpg",
 "source": "فرانس 24",
 "time": "2026-12-19T06:28:02Z"
+},
+{
+"id": "05d4cc4b409c",
+"sec": "world",
+"title": "مراهق يهزّ الإليزيه.. لماذا أغضب حمزة اليمين الفرنسي؟",
+"summary": "أثار احتمال حصول المراهق الفرنسي حمزة المعروف بلقب «لا دوان» على تدريب بمطابخ الإليزيه، بعد لقائه الرئيس إيمانويل ماكرون، موجة انتقادات من اليمين واليمين المتطرف، بسبب شهرته السابقة بمقاطع مثيرة.",
+"link": "https://www.aljazeera.net/politics/2026/12/19/%d9%85%d8%b1%d8%a7%d9%87%d9%82-%d9%8a%d9%87%d8%b2-%d8%a7%d9%84%d8%a5%d9%84%d9%8a%d8%b2%d9%8a%d9%87-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a3%d8%ba%d8%b6%d8%a8-%d8%ad%d9%85%d8%b2%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1-Emmanuel-Macron-1797666025.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-19T06:15:37Z"
 },
 {
 "id": "8c3baf13d890",
@@ -427,16 +437,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Donald-Trump-1797658285.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-19T04:38:33Z"
-},
-{
-"id": "7b62af4d89f0",
-"sec": "world",
-"title": "\"قاتل المسيّرات\".. سلاح غامض يظهر مع الزيدي في جرف الصخر فما قصته؟",
-"summary": "أثار جهاز غريب ظهر مع أحد أفراد حماية رئيس الوزراء العراقي علي الزيدي خلال زيارته جرف الصخر تساؤلات واسعة، وسط ترجيحات بأنه بندقية تشويش إلكترونية محمولة لمواجهة الطائرات المسيّرة.",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d9%82%d8%a7%d8%aa%d9%84-%d8%a7%d9%84%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%b3%d9%84%d8%a7%d8%ad-%d8%ba%d8%a7%d9%85%d8%b6-%d9%8a%d8%b8%d9%87%d8%b1-%d9%85%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/13shsy51sh-1797662807.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-19T04:38:01Z"
 },
 {
 "id": "a6ab91359fbb",
