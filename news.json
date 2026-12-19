@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T00:31:04Z",
+"generated_at": "2026-12-19T00:41:06Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 89
+"n": 88
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "880d08edd6af",
+"sec": "world",
+"title": "توجه في مجلس الأمن الدولي نحو تعيين أمين عام مؤقت للأمم المتحدة",
+"summary": "بعد فشل التوافق على خليفة أنطونيو غوتيريش، يتوجه مجلس الأمن نحو تعيين المسؤولة الأممية كاثرين بولارد أمينة عامة مؤقتة لمدة شهرين، في انتظار القرار النهائي للجمعية العامة",
+"link": "https://www.bbc.com/arabic/articles/c68j4je0zdgdo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/08a4/live/acbfd630-fb43-11f1-8634-8d483b29cc3a.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-19T00:36:50Z"
+},
 {
 "id": "7e2ddfadfe6e",
 "sec": "world",
@@ -475,16 +485,6 @@
 "summary": "نستعرض 26 رقما ترصد أبرز الإنجازات والأرقام القياسية والتحولات التكتيكية والاقتصادية في كرة القدم عام 2026، من أسرع الأهداف إلى أغلى الصفقات وأرقام كأس العالم.",
 "link": "https://www.aljazeera.net/sport/2026/12/19/%d9%87%d8%af%d9%81-%d9%81%d9%8a-8-%d8%ab%d9%88%d8%a7%d9%86-%d9%88109-%d8%aa%d9%85%d8%b1%d9%8a%d8%b1%d8%a7%d8%aa-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%88%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b181ea620-1796742822.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-18T18:01:00Z"
-},
-{
-"id": "23f2150f901c",
-"sec": "world",
-"title": "إيران.. طهران تعلن اشتعال ناقلة نفط شرق هرمز ومشاورات إقليمية لخفض التصعيد",
-"summary": "أعلنت إيران احتراق ناقلة نفط بلغم بحري شرقي مضيق هرمز، بالتزامن مع تنديد أوروبي باستهداف 8 سفن تجارية.",
-"link": "https://www.aljazeera.net/news/liveblog/2026/12/19/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%b4%d8%aa%d8%b9%d8%a7%d9%84-%d9%86%d8%a7%d9%82%d9%84%d8%a9-%d9%86%d9%81%d8%b7-%d8%b4%d8%b1%d9%82?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2370ce90fc-1797484750.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-18T18:01:00Z"
 },
