@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T04:05:42Z",
+"generated_at": "2026-12-19T04:20:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -127,16 +127,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-8cd0cf08b06d-GePVHvVC.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-19T00:59:48Z"
-},
-{
-"id": "70abb79de616",
-"sec": "world",
-"title": "قرار أمريكي يمهّد لترحيل آلاف اللاجئين الصوماليين",
-"summary": "قالت وزارة الخارجية الأمريكية إن الوزير ماركو روبيو خلص إلى أن اللاجئين الصوماليين الذين لا يحملون البطاقة الخضراء \"ينطوي بقاؤهم على عواقب سلبية خطيرة على السياسة الخارجية للولايات المتحدة\".",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d8%b1%d9%88%d8%a8%d9%8a%d9%88-%d9%8a%d8%aa%d8%ae%d8%b0-%d9%82%d8%b1%d8%a7%d8%b1%d8%a7-%d9%8a%d9%85%d9%87%d8%af-%d9%84%d8%aa%d8%b1%d8%ad%d9%8a%d9%84-%d8%a2%d9%84%d8%a7%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b25f168-1797648744.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-19T00:55:55Z"
 },
 {
 "id": "880d08edd6af",
@@ -477,6 +467,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797633298.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-18T19:58:38Z"
+},
+{
+"id": "ac1a1bda5df1",
+"sec": "world",
+"title": "مسيّرات تستهدف الكويت وتخاطب واشنطن.. ما الذي تختبره طهران؟",
+"summary": "يحلل المقال دلالات استهداف الكويت وناقلات الغاز القطرية، وأبعاد التصعيد الإيراني في اختبار الالتزامات الأمريكية، والتأثير في أمن الخليج ومصالحه الاقتصادية ومكانته في أسواق الطاقة العالمية.",
+"link": "https://www.aljazeera.net/opinions/2026/12/19/%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b6%d8%b1%d8%a8-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d9%88%d8%aa%d8%ae%d8%a7%d8%b7%d8%a8-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1e995b-1797167451.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-18T19:53:33Z"
 },
 {
 "id": "f22e71c2a975",
@@ -6276,5 +6276,5 @@
 "k": "2026-12-26T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-19T04:05:42Z"
+"matches_at": "2026-12-19T04:20:51Z"
 }
