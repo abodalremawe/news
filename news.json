@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T17:50:56Z",
+"generated_at": "2026-12-20T18:05:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 59
+"n": 58
 },
 {
 "source": "فرانس 24 رياضة",
@@ -57,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912491/640/360/1-1912491.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T17:29:46Z"
+},
+{
+"id": "bf0478e0bd9e",
+"sec": "tech",
+"title": "ليتوانيا تتوج بلقب بطل العالم في Counter-Strike 2 ببطولة WEC26!",
+"summary": "",
+"link": "https://arabhardware.net/news/lithuania-cs2-wec26-world-champion",
+"image": "https://arabhardware.net/storage/media/2026/12/game-cs2-1600-Lie0SswP.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-20T17:13:24Z"
 },
 {
 "id": "2194d8f594d8",
@@ -641,7 +651,7 @@
 {
 "id": "6ae5a4ec0e07",
 "sec": "tech",
-"title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
+"title": "GTA 6 تحصد تسع كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
 "summary": "",
 "link": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
 "image": "https://arabhardware.net/storage/media/2026/12/img-8cd0cf08b06d-GePVHvVC.webp",
@@ -1067,16 +1077,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-509188faf210-neM8PHkS.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-16T17:02:26Z"
-},
-{
-"id": "32e67997545f",
-"sec": "tech",
-"title": "موعد تخفيضات الشتاء 2026 على Steam بتوقيت مصر والخليج",
-"summary": "",
-"link": "https://arabhardware.net/news/steam-winter-sale-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/ai-illustration-a91e6abdb360-LXxea5Fs.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T16:26:08Z"
 },
 {
 "id": "d8e0149d28bf",
