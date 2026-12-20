@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T20:50:46Z",
+"generated_at": "2026-12-20T21:01:00Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 57
+"n": 56
 },
 {
 "source": "فرانس 24 رياضة",
@@ -137,16 +137,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1ecf/live/f5f8b8b0-fc99-11f1-83aa-1be806eb3ef7.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-20T17:40:39Z"
-},
-{
-"id": "e89541e51d13",
-"sec": "world",
-"title": "الصقيع يجمد باب طائرة في تركيا ويحبس الركاب داخلها",
-"summary": "تحولت نهاية رحلة جوية عادية إلى انتظار غير متوقع داخل الطائرة بعد أن تجمد أحد أبوابها بسبب البرد الشديد، وهو ما استدعى تدخل الفرق الفنية في المطار لفتح الباب وإخراج الركاب.",
-"link": "https://www.aljazeera.net/misc/2026/12/20/%d8%a7%d9%84%d8%b5%d9%82%d9%8a%d8%b9-%d9%8a%d8%ac%d9%85%d8%af-%d8%a8%d8%a7%d8%a8-%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d9%81%d9%8a-%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d9%88%d9%8a%d8%ad%d8%a8%d8%b3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Pegasus-Airlines-A32neo-1797798461.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-20T17:32:04Z"
 },
 {
 "id": "2bd6bb31ba6c",
@@ -487,6 +477,16 @@
 "image": "https://s.france24.com/media/display/447418b2-fc87-11f1-a2fc-b345180e84f4/w:1024/p:16x9/AR-20261220-160233-160343-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-20T15:32:02Z"
+},
+{
+"id": "bd4170efe80a",
+"sec": "world",
+"title": "محمد جبعيتي لـ\"الجزيرة نت\": أكتب لأمنح الشهداء أسماء لا أرقاما",
+"summary": "في حوار خاص مع الجزيرة نت، يكشف الروائي محمد جبعيتي كواليس \"لا بريد إلى غزة\" بعد فوزها بميدالية نجيب محفوظ ودخولها القائمة الطويلة للبوكر لعام 2027.",
+"link": "https://www.aljazeera.net/culture/2026/12/20/%d9%84%d8%a7-%d8%a8%d8%b1%d9%8a%d8%af-%d8%a5%d9%84%d9%89-%d8%ba%d8%b2%d8%a9-%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9-%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d8%a8%d8%b9%d9%8a%d8%aa%d9%8a-%d8%ad%d9%88%d9%84?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/42-1797694110.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T15:30:00Z"
 },
 {
 "id": "f7a33ecd11c8",
