@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T10:10:54Z",
+"generated_at": "2026-12-20T10:15:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "fd353e28525c",
+"sec": "world",
+"title": "إصابات واعتقالات في مظاهرات تل أبيب، وآيزنكوت يقول \"لن نستسلم للعنف\"",
+"summary": "خرج الآلاف إلى شوارع تل أبيب استجابةً لدعوات رئيس الوزراء السابق بنيامين نتنياهو.",
+"link": "https://www.bbc.com/arabic/articles/c6rmmww144kpo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-20T10:14:35Z"
+},
 {
 "id": "a6b760ca0175",
 "sec": "world",
@@ -177,16 +187,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912438/640/360/1-1912438.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T08:18:14Z"
-},
-{
-"id": "fd353e28525c",
-"sec": "world",
-"title": "إصابات واعتقالات في مظاهرات تل أبيب، وآيزنكوت يقول \"لن نستسلم للعنف\"",
-"summary": "خرج الآلاف إلى شوارع تل أبيب استجابةً لدعوات رئيس الوزراء السابق بنيامين نتنياهو.",
-"link": "https://www.bbc.com/arabic/articles/c6rmmww144kpo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-20T08:13:19Z"
 },
 {
 "id": "bcbc2a68b84e",
