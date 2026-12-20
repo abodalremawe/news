@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T15:20:46Z",
+"generated_at": "2026-12-20T15:25:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "4f4368dfda70",
+"sec": "world",
+"title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ \"رد حازم\"",
+"summary": "استهداف محطة للغاز في مدينة جدة السعودية، بعد ساعات من تحذيرات أطلقتها جماعة الحوثي، والتحالف العسكري الذي تقوده المملكة يتوعد بالرد بحزم على \"الهجمات الممنهجة ضد المدنيين والمنشآت المدنية\".",
+"link": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-20T15:23:50Z"
+},
 {
 "id": "81d5a4c43749",
 "sec": "world",
@@ -177,16 +187,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912461/640/360/1-1912461.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T13:31:29Z"
-},
-{
-"id": "4f4368dfda70",
-"sec": "world",
-"title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ\"الرد الحازم\"",
-"summary": "استهداف محطة للغاز في مدينة جدة السعودية، بعد ساعات من تحذيرات أطلقتها جماعة الحوثي، والتحالف العسكري الذي تقوده المملكة يتوعد بالرد بحزم على \"الهجمات الممنهجة ضد المدنيين والمنشآت المدنية\".",
-"link": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-20T13:29:14Z"
 },
 {
 "id": "92723bd8306c",
