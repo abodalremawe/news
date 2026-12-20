@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T08:11:14Z",
+"generated_at": "2026-12-20T08:15:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -28,8 +28,8 @@
 },
 {
 "source": "البوابة التقنية",
-"ok": false,
-"err": "ParseError"
+"ok": true,
+"n": 10
 },
 {
 "source": "عرب هاردوير",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "fd353e28525c",
+"sec": "world",
+"title": "إصابات واعتقالات في مظاهرات تل أبيب المناهضة للحكومة الإسرائيلية، وآيزنكوت يقول \"لن نستسلم للعنف\"",
+"summary": "خرج الآلاف إلى شوارع تل أبيب استجابةً لدعوات رئيس الوزراء السابق بنيامين نتنياهو.",
+"link": "https://www.bbc.com/arabic/articles/c6rmmww144kpo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-20T08:13:19Z"
+},
+{
 "id": "bcbc2a68b84e",
 "sec": "world",
 "title": "أوروبا تعيد التسلح.. طفرة في الإنفاق وأزمة في الإنتاج",
@@ -47,16 +57,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912437/640/360/1-1912437.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T08:08:29Z"
-},
-{
-"id": "fd353e28525c",
-"sec": "world",
-"title": "إصابات واعتقالات في الاحتجاجات المناهضة للحكومة الإسرائيلية، وآيزنكوت يقول \"لن نستسلم للعنف\"",
-"summary": "خرج الآلاف إلى شوارع تل أبيب استجابةً لدعوات رئيس الوزراء السابق بنيامين نتنياهو.",
-"link": "https://www.bbc.com/arabic/articles/c6rmmww144kpo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-20T07:55:09Z"
 },
 {
 "id": "b7c46368a90a",
