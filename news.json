@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T14:00:58Z",
+"generated_at": "2026-12-20T14:05:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "c521fe0a6159",
+"sec": "tech",
+"title": "هاتف Google Pixel 11a يظهر بمتجر أسترالي قبل إطلاقه المتوقع",
+"summary": "",
+"link": "https://arabhardware.net/news/google-pixel-11a-australian-leak",
+"image": "https://arabhardware.net/storage/media/2026/12/92990-wx66urdV.png",
+"source": "عرب هاردوير",
+"time": "2026-12-20T13:51:20Z"
+},
 {
 "id": "48d62b978368",
 "sec": "world",
@@ -1077,16 +1087,6 @@
 "image": "https://arabhardware.net/storage/uploads/2026-02/69a047c6da2d6.1x-1main69a047c701ee0.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-16T15:06:14Z"
-},
-{
-"id": "f223e430b57b",
-"sec": "tech",
-"title": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
-"summary": "",
-"link": "https://arabhardware.net/news/icloud-private-relay-ip-leak",
-"image": "https://arabhardware.net/storage/uploads/2025-08/688fd4f8472f0.apple-icloud.pngmain688fd4f851780.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T14:06:27Z"
 },
 {
 "id": "181e54026585",
