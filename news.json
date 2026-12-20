@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T16:00:59Z",
+"generated_at": "2026-12-20T16:05:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -119,6 +119,16 @@
 "time": "2026-12-20T14:54:56Z"
 },
 {
+"id": "f7a33ecd11c8",
+"sec": "tech",
+"title": "جوجل تتيح Gemini Helium مجانًا في التطبيق لكن بشرط!",
+"summary": "",
+"link": "https://arabhardware.net/news/gemini-helium-free-access",
+"image": "https://arabhardware.net/storage/media/2026/12/93017-uMgBi5sK.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-20T14:48:43Z"
+},
+{
 "id": "ac0e9efab287",
 "sec": "world",
 "title": "الجيش اللبناني يوقف مطلق النار في منطقة الكولا ببيروت",
@@ -127,6 +137,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912474/640/360/1-1912474.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T14:36:26Z"
+},
+{
+"id": "623222a0f21f",
+"sec": "tech",
+"title": "دعوى ضد xAI وإيلون ماسك تتهم Grok بتشجيع المراهنات وتجاهل مؤشرات الخطر",
+"summary": "",
+"link": "https://arabhardware.net/news/grok-webb-lawsuit",
+"image": "https://arabhardware.net/storage/media/2026/12/93011-zYD23NJC.png",
+"source": "عرب هاردوير",
+"time": "2026-12-20T14:34:30Z"
 },
 {
 "id": "5a898c413aad",
@@ -167,6 +187,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/12/03/1908755/95/53/1-1908755.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T14:22:32Z"
+},
+{
+"id": "587aa61fbf6f",
+"sec": "tech",
+"title": "جهاز HONOR X10 Note يجمع بين الهاتف والتابلت ببطارية ضخمة",
+"summary": "",
+"link": "https://arabhardware.net/news/honor-x10-note-tablet-details",
+"image": "https://arabhardware.net/storage/media/2026/12/93005-g6vzbJek.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-20T14:17:55Z"
 },
 {
 "id": "87186abf33f5",
@@ -279,6 +309,16 @@
 "time": "2026-12-20T12:56:56Z"
 },
 {
+"id": "642c0c2fd10a",
+"sec": "world",
+"title": "تلاوة القرآن على ظهور الخيل وسط الثلوج.. ما سر \"1001 ختمة\"؟",
+"summary": "خلف موكب مهيب يعبر طرقا تكسوها الثلوج على ظهور الخيل، تختبئ حكاية مدينة عاشت قرونا تطلب الأمان من الزلازل عبر رقم واحد.. فما سر \"ألف ختمة وواحدة\"؟",
+"link": "https://www.aljazeera.net/misc/2026/12/20/%d8%aa%d9%84%d8%a7%d9%88%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%b9%d9%84%d9%89-%d8%b8%d9%87%d9%88%d8%b1-%d8%a7%d9%84%d8%ae%d9%8a%d9%84-1001-%d8%ae%d8%aa%d9%85%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/turk-2-1797780850.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T12:39:52Z"
+},
+{
 "id": "3c2d41c656d3",
 "sec": "world",
 "title": "السودان: مقتل 13 شخصاً في قصف بمسيرة في دارفور، وفرض حظر للتجوال في القضارف",
@@ -287,6 +327,46 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/74c1/live/8b875a10-fc51-11f1-861d-a3620960c0b0.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-20T12:37:35Z"
+},
+{
+"id": "986a94f8cad1",
+"sec": "world",
+"title": "شركة سرت الليبية تعلن نتائج واعدة لبئر نفطية جديدة",
+"summary": "أعلنت شركة سرت الليبية أن اختبارات بئر جديدة في حقل الخير أظهرت إنتاج 2466 برميلا من النفط و1.97 مليون قدم مكعبة من الغاز يوميا، دون تسجيل مياه مصاحبة.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d8%b4%d8%b1%d9%83%d8%a9-%d8%b3%d8%b1%d8%aa-%d8%a7%d9%84%d9%84%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d9%88%d8%a7%d8%b9%d8%af%d8%a9-%d9%84%d8%a8%d8%a6%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/79-1797759491.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T12:36:14Z"
+},
+{
+"id": "a50d4c32e919",
+"sec": "world",
+"title": "خمسة عقود من اليونيفيل: ما الذي يتغير في جنوب لبنان بعد رحيلها؟",
+"summary": "غادرت القوات المتعددة الجنسيات بيروت عام 1984، وتتهيأ اليونيفيل اليوم لمغادرة الجنوب، فيما تراهن واشنطن على ترتيبات جديدة لإنجاز ما أخفقت فيه التجربتان.",
+"link": "https://www.aljazeera.net/politics/2026/12/20/%d8%ae%d9%85%d8%b3%d8%a9-%d8%b9%d9%82%d9%88%d8%af-%d9%85%d9%86-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d9%8a%d9%81%d9%8a%d9%84-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%aa%d8%ba%d9%8a%d8%b1-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/07/afp_6a68cfb12252-1785253809.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T12:33:35Z"
+},
+{
+"id": "00a2613c5037",
+"sec": "world",
+"title": "ماذا قال ماتيراتزي لزيدان؟ الذكاء الاصطناعي يعيد فتح ملف النطحة الشهيرة",
+"summary": "كشف الذكاء الاصطناعي تفاصيل الحوار الذي دار بين زين الدين زيدان وماركو ماتيرازي قبل النطحة الشهيرة في نهائي كأس العالم عام 2006، التي انتهت بطرد النجم الفرنسي.",
+"link": "https://www.aljazeera.net/sport/2026/12/20/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%b2%d9%8a%d8%af%d8%a7%d9%86-%d9%85%d8%a7%d8%aa%d9%8a%d8%b1%d8%a7%d8%aa%d8%b2%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/06/afp_6a23224b3aa7-1780687435.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T12:32:20Z"
+},
+{
+"id": "e4409877f31e",
+"sec": "world",
+"title": "مخاض تحت تهديد السلاح.. فلسطينية تنتظر 5 ساعات للوصول إلى المستشفى",
+"summary": "خمس ساعات من آلام المخاض تحت تهديد السلاح.. هكذا حاصرت بوابة حديدية إسرائيلية الفلسطينية مرام نصار في نابلس قبل السماح بنقلها إلى المستشفى، في مشهد يتكرر على حواجز الضفة.",
+"link": "https://www.aljazeera.net/news/2026/12/20/%d9%85%d8%ae%d8%a7%d8%b6-%d8%aa%d8%ad%d8%aa-%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1-5?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/nablus-1-1793021461.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T12:30:34Z"
 },
 {
 "id": "241f879c6936",
@@ -407,56 +487,6 @@
 "image": "https://s.france24.com/media/display/8876f738-ba91-11f1-b11e-11fa9f8a3b4f/w:1024/p:16x9/740d715221f26b91e2ec25b1a4d4e998e881c159.jpg",
 "source": "فرانس 24",
 "time": "2026-12-20T11:38:09Z"
-},
-{
-"id": "3b566b80310d",
-"sec": "world",
-"title": "صيحات استهجان تقاطع فانس.. والرد تحد علني",
-"summary": "قاطعت صيحات استهجان كلمة لنائب الرئيس الأميركي جاي دي فانس، السبت، خلال مؤتمر للمحافظين، استعرض فيه رؤيته السياسية لمستقبل الحزب الجمهوري، الساعي إلى تجاوز هزيمته في انتخابات التجديد النصفي الشهر الماضي.",
-"link": "https://www.skynewsarabia.com/world/1912460-%D8%B5%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AC%D8%A7%D9%86-%D8%AA%D9%82%D8%A7%D8%B7%D8%B9-%D9%81%D8%A7%D9%86%D8%B3-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%AA%D8%AD%D8%AF-%D8%B9%D9%84%D9%86%D9%8A",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912459/640/360/1-1912459.JPG",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-20T11:27:50Z"
-},
-{
-"id": "86c1be662df0",
-"sec": "world",
-"title": "وزير ألماني يتوقع استمرار نمو سوق السيارات الكهربائية في عام 2027",
-"summary": "توقع وزير البيئة الألماني استمرار نمو سوق السيارات الكهربائية في عام 2027، مدفوعا بتقلبات أسعار النفط وتوسع خيارات الطُرُز الأقل سعرا، إلى جانب برنامج الدعم الحكومي.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/20/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%b3%d8%aa%d9%85%d8%b1%d8%a7%d8%b1-%d9%86%d9%85%d9%88-%d8%b3%d9%88%d9%82?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b278fe5cb-1797754853.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T11:26:22Z"
-},
-{
-"id": "c05f98c447ac",
-"sec": "world",
-"title": "لماذا أخفقت المليشيات المدعومة إسرائيليا في استقطاب الغزيين؟",
-"summary": "رغم الإغراءات المالية والحماية الإسرائيلية، عجزت المليشيات المسلحة في غزة عن استقطاب آلاف الغزيين، فما الذي أفشل محاولات تجنيدها؟ وكيف واجهتها الحسابات السياسية والذاكرة الوطنية والرفض الاجتماعي؟",
-"link": "https://www.aljazeera.net/politics/2026/12/20/%d8%ba%d8%b2%d8%a9-%d9%85%d9%8a%d9%84%d8%b4%d9%8a%d8%a7%d8%aa-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d9%85%d8%aa%d8%b9%d8%a7%d9%88%d9%86%d8%a9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/02/s1fdf4-1770729081.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T11:23:42Z"
-},
-{
-"id": "286fedb8064f",
-"sec": "world",
-"title": "بعد سقوط قتيل.. الجيش اللبناني يعلن توقيف مُطلق النار بمنطقة الكولا ببيروت",
-"summary": "اعتقل الجيش اللبناني مطلق النار على متظاهرين من أنصار حزب الله في بيروت، في حادثة أسفرت عن قتيل وعدد من الجرحى وسط توتر سياسي واحتجاجات متواصلة.",
-"link": "https://www.aljazeera.net/news/2026/12/20/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a5%d8%b5%d8%a7%d8%a8%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a5%d8%b7%d9%84%d8%a7%d9%82?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797780542.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-20T11:23:37Z"
-},
-{
-"id": "021c53172797",
-"sec": "world",
-"title": "فرنسا تفرض ضريبة على مسافري مطار شارل ديغول",
-"summary": "أعلنت السلطات الفرنسية، الأحد، فرض ضريبة جديدة على المسافرين عبر مطار شارل ديغول الدولي في باريس، للمساهمة في تمويل مشروع قطار سريع يختصر زمن الرحلة بين المطار ووسط العاصمة إلى النصف.",
-"link": "https://www.skynewsarabia.com/world/1912458-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D9%81%D8%B1%D8%B6-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D9%85%D8%B3%D8%A7%D9%81%D8%B1%D9%8A-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B4%D8%A7%D8%B1%D9%84-%D8%AF%D9%8A%D8%BA%D9%88%D9%84",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912457/640/360/1-1912457.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-20T11:17:03Z"
 },
 {
 "id": "4f33d9fee8fd",
@@ -1059,16 +1089,6 @@
 "time": "2026-12-16T15:27:29Z"
 },
 {
-"id": "6c5709c294b3",
-"sec": "tech",
-"title": "كيف تحول أرقامك إلى رسم بياني يوضح تغير الأرقام في إكسل؟",
-"summary": "",
-"link": "https://arabhardware.net/how/create-customize-excel-waterfall-chart",
-"image": "https://arabhardware.net/storage/media/2026/12/91046-ANpwWeQv.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-16T15:25:00Z"
-},
-{
 "id": "baa4271eb0e9",
 "sec": "sports",
 "title": "\"الفيفا\" يرفض مطالب بإجراء تحقيق مستقل في مشروع استثماري في كأس العالم تم التخلي عنه",
@@ -1077,26 +1097,6 @@
 "image": "https://s.france24.com/media/display/a93b98c0-e75f-11f1-8f75-13439ca2fe89/w:1024/p:16x9/ff0da1fe924708cf20b895c2c06058c27c79c0f8.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-16T15:20:56Z"
-},
-{
-"id": "00f6dcb288fa",
-"sec": "tech",
-"title": "AMD توسّع Hyperloom ليشمل كروت Radeon الاحترافية ومعالج Ryzen AI Max+ 395",
-"summary": "",
-"link": "https://arabhardware.net/news/amd-hyperloom-radeon-ryzen-ai-max",
-"image": "https://arabhardware.net/storage/media/2026/12/img-2d6580880211-W4X8SscZ.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T15:16:51Z"
-},
-{
-"id": "2c26c39af85c",
-"sec": "tech",
-"title": "TSMC تختار تكساس لبناء مجمع رقائق جديد بـ 22.6 مليار دولار",
-"summary": "",
-"link": "https://arabhardware.net/news/tsmc-brazos-county-texas",
-"image": "https://arabhardware.net/storage/uploads/2026-02/69a047c6da2d6.1x-1main69a047c701ee0.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T15:06:14Z"
 },
 {
 "id": "181e54026585",
