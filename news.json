@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T18:20:48Z",
+"generated_at": "2026-12-20T18:25:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "51db0134faa6",
+"sec": "world",
+"title": "\"حلم يتحقق للبنان\": إعادة تشغيل مطار رينيه معوض بعد عقود من التوقف",
+"summary": "شهد مطار رينيه معوض في شمالي لبنان انطلاق أولى رحلاته الدولية التجريبية إلى قبرص، بعد عقود من توقف نشاطه المدني، تمهيداً لبدء الرحلات التجارية إلى القاهرة الأربعاء المقبل، وسط آمال بتنشيط اقتصاد الشمال وخفض تكاليف السفر ",
+"link": "https://www.bbc.com/arabic/articles/cvlyy840gkpgo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/55c1/live/b60f0b20-fc92-11f1-8610-e764a7a3660d.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-20T18:20:41Z"
+},
 {
 "id": "b65060b94221",
 "sec": "world",
@@ -487,16 +497,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/92990-wx66urdV.png",
 "source": "عرب هاردوير",
 "time": "2026-12-20T13:51:20Z"
-},
-{
-"id": "6f7ce6002406",
-"sec": "world",
-"title": "المغربي وليد الركراكي يستهل حقبته مع رين بفوز كاسح في كأس فرنسا",
-"summary": "بداية قوية للمدرب المغربي وليد الركراكي في القيادة الفنية لفريق ⁠ستاد رين الذي قاده إلى فوز كاسح في كأس فرنسا لكرة القدم.",
-"link": "https://www.aljazeera.net/sport/2026/12/20/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%88%d9%84%d9%8a%d8%af-%d8%a7%d9%84%d8%b1%d9%83%d8%b1%d8%a7%d9%83%d9%8a-%d8%b1%d9%8a%d9%86-%d9%83%d8%a3%d8%b3-%d9%81%d8%b1%d9%86%d8%b3%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b213ea45a77-1797340836.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T13:50:20Z"
 },
 {
 "id": "4f33d9fee8fd",
