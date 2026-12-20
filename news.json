@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T22:01:02Z",
+"generated_at": "2026-12-20T22:05:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -109,6 +109,16 @@
 "time": "2026-12-20T21:01:36Z"
 },
 {
+"id": "8724153a5f2b",
+"sec": "tech",
+"title": "تعريف AMD Adrenalin 26.12.1 يسبب تقطيع الفيديو على كروت RX 7000!",
+"summary": "",
+"link": "https://arabhardware.net/news/amd-adrenalin-26-12-1-bug",
+"image": "https://arabhardware.net/storage/uploads/2026-03/69ab50f5b8eaf.amd-adrenalin-2024-graphics-settings-photoroom.pngmain69ab50f5c1bf7.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-20T20:45:00Z"
+},
+{
 "id": "8f20742a5614",
 "sec": "world",
 "title": "تقرير استخباراتي عن تزوير الانتخابات على مكتب ترامب",
@@ -117,6 +127,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912376/640/360/1-1912376.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T20:24:28Z"
+},
+{
+"id": "bef8b6d03e51",
+"sec": "ai",
+"title": "OpenAI تزعم إثبات جزء الرتبة من تخمين BSD الرياضي | الصيغة الكاملة لم تُحسم",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-bsd-conjecture-proof-claim",
+"image": "https://arabhardware.net/storage/media/2026/12/img-5849e5ab35d7-CWuVhh6r.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-20T20:10:19Z"
 },
 {
 "id": "ca1e97759c0b",
@@ -157,6 +177,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912494/640/360/1-1912494.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T18:48:00Z"
+},
+{
+"id": "5eb2a31f9b3c",
+"sec": "world",
+"title": "هجوم في إيران يودي بحياة 4 باكستانيين وإسلام آباد تدعو لتحقيق شامل",
+"summary": "وصفت وزارة الخارجية الباكستانية -في بيان الأحد- الهجوم الذي أسفر عن مقتل 4 من رعاياها وإصابة اثنين آخرين في إيران بـ\"الجبان\". ودعت الوزارة طهران إلى تقديم الجناة للعدالة.",
+"link": "https://www.aljazeera.net/news/2026/12/21/%d9%87%d8%ac%d9%88%d9%85-%d9%81%d9%8a-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%8a%d9%88%d8%af%d9%8a-%d8%a8%d8%ad%d9%8a%d8%a7%d8%a9-4-%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a%d9%8a%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2024/01/RC29K5A3T3CL-1705648075.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T18:36:19Z"
+},
+{
+"id": "badc321ae98a",
+"sec": "world",
+"title": "أكثر هدوءا أم حنكة؟ هذا ما تغيّر في \"غاتوزو لاتسيو\"",
+"summary": "الأرقام والمفارقات والتصريحات والوضعية الحالية لفريق لاتسيو تؤكد أن هناك شيئا ما تغير في جينارو غاتوزو أوصل فريق العاصمة إلى صدارة الكالشيو.",
+"link": "https://www.aljazeera.net/sport/2026/12/21/%d8%a3%d9%83%d8%ab%d8%b1-%d9%87%d8%af%d9%88%d8%a1%d8%a7-%d8%a3%d9%85-%d8%ad%d9%86%d9%83%d8%a9-%d9%87%d8%b0%d8%a7-%d9%85%d8%a7-%d8%aa%d8%ba%d9%8a%d8%b1-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2849f36cae-1797802483.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T18:35:39Z"
 },
 {
 "id": "4f4368dfda70",
@@ -467,26 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/thousands-of-wild-and-1797766583.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-20T16:35:01Z"
-},
-{
-"id": "4cb26fdfb9f6",
-"sec": "world",
-"title": "صمت المغربي إسماعيل صيباري خلال احتفال بايرن ميونخ بأعياد الميلاد (فيديو)",
-"summary": "يواجه اللاعبون المسلمون المحترفون في البطولات الأوروبية مواقف محرجة تستدعي منهم اتخاذ مواقف حاسمة، تنم عن تشبثهم بتقاليدهم وأعرافهم ومبادئهم.",
-"link": "https://www.aljazeera.net/sport/2026/12/20/%d8%a8%d8%a7%d9%8a%d8%b1%d9%86-%d9%85%d9%8a%d9%88%d9%86%d9%8a%d8%ae-%d8%b5%d9%8a%d8%a8%d8%a7%d8%b1%d9%8a-%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/45t6yt-1797786207.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-20T16:30:00Z"
-},
-{
-"id": "d0ce9e7c43f5",
-"sec": "world",
-"title": "حشود على حدود السودان وإثيوبيا.. هل تُفتح جبهة جديدة بين الجيش والدعم السريع؟",
-"summary": "على وقع تعزيزات الخرطوم العسكرية شرقي السودان ونفي إثيوبيا مساندة الدعم السريع، يتصاعد القلق الأممي والإقليمي من اتساع رقعة الحرب وتفاقم النزوح، وسط سجال حاد حول أبعاد التوتر الحدودي وحساباته.",
-"link": "https://www.aljazeera.net/politics/2026/12/20/%d8%ad%d8%b4%d9%88%d8%af-%d8%b9%d9%84%d9%89-%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%88%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d9%87%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/116-1796214197.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-20T16:23:47Z"
 },
 {
 "id": "1d1a633c2b3d",
@@ -1049,16 +1069,6 @@
 "time": "2026-12-16T21:08:51Z"
 },
 {
-"id": "21730d15f968",
-"sec": "tech",
-"title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
-"summary": "",
-"link": "https://arabhardware.net/news/pif-savvy-entertainment-ea",
-"image": "https://arabhardware.net/storage/media/2026/12/savvy-games-group-sharing-card-min-QDEfDTlP.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-16T20:09:13Z"
-},
-{
 "id": "e04336281a58",
 "sec": "sports",
 "title": "كأس القارات للأندية: باريس سان جرمان يحتفظ باللقب بفوزه على ماميلودي صنداونز 2-0",
@@ -1537,16 +1547,6 @@
 "image": "https://s.france24.com/media/display/1cfc6836-f2ee-11f1-aa54-dbc46eed09f8/w:1024/p:16x9/Berraf.png",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-08T10:01:44Z"
-},
-{
-"id": "fb3c4470c7bb",
-"sec": "ai",
-"title": "Sber تطلق GigaChat 4 وتكشف عن جيل جديد من نماذج الذكاء الاصطناعي",
-"summary": "",
-"link": "https://arabhardware.net/articles/sber-launches-gigachat-4-open-source",
-"image": "https://arabhardware.net/storage/media/2026/12/image2-jHxajhtN.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-08T09:40:40Z"
 },
 {
 "id": "15d2d8138a6b",
