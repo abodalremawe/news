@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T03:25:42Z",
+"generated_at": "2026-12-20T03:40:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "860f5c8247a1",
+"sec": "world",
+"title": "الأردن يُعدم تسعة مدانين في قضايا \"إرهابية\" بينها هجوما الكنيسة والقلعة في الكرك، بحضور ذوي ضحايا",
+"summary": "بعد سنوات من هجمات أوقعت قتلى في الأردن، تنفذ السلطات أحكام الإعدام بحق تسعة مدانين بـ\"قضايا إرهابية\"",
+"link": "https://www.bbc.com/arabic/articles/c62050yqwnq8o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4c87/live/d304d940-fbec-11f1-8df5-59da3d46e817.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-20T03:36:51Z"
+},
 {
 "id": "f6a2a546376b",
 "sec": "world",
@@ -257,16 +267,6 @@
 "image": "https://s.france24.com/media/display/286613f8-fbee-11f1-9b37-93f4f5b28d02/w:1024/p:16x9/AR-20261219-211722-212159-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-19T21:11:02Z"
-},
-{
-"id": "860f5c8247a1",
-"sec": "world",
-"title": "\"انتصر حقّك يا أبي\": الأردن يعتزم تنفيذ أحكام إعدام بحق 9 مدانين بقضايا \"إرهابية\" الليلة",
-"summary": "بعد سنوات من هجمات أوقعت قتلى في الأردن، تنفذ السلطات أحكام الإعدام بحق تسعة مدانين بـ\"قضايا إرهابية\"",
-"link": "https://www.bbc.com/arabic/articles/c62050yqwnq8o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4c87/live/d304d940-fbec-11f1-8df5-59da3d46e817.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-19T21:08:29Z"
 },
 {
 "id": "992e398e76bd",
@@ -6111,5 +6111,5 @@
 "k": "2026-12-27T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-20T03:25:42Z"
+"matches_at": "2026-12-20T03:40:53Z"
 }
