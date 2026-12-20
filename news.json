@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T20:35:43Z",
+"generated_at": "2026-12-20T20:40:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -139,16 +139,6 @@
 "time": "2026-12-20T17:40:39Z"
 },
 {
-"id": "e89541e51d13",
-"sec": "world",
-"title": "الصقيع يجمد باب طائرة في تركيا ويحبس الركاب داخلها",
-"summary": "تحولت نهاية رحلة جوية عادية إلى انتظار غير متوقع داخل الطائرة بعد أن تجمد أحد أبوابها بسبب البرد الشديد، وهو ما استدعى تدخل الفرق الفنية في المطار لفتح الباب وإخراج الركاب.",
-"link": "https://www.aljazeera.net/misc/2026/12/20/%d8%a7%d9%84%d8%b5%d9%82%d9%8a%d8%b9-%d9%8a%d8%ac%d9%85%d8%af-%d8%a8%d8%a7%d8%a8-%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d9%81%d9%8a-%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d9%88%d9%8a%d8%ad%d8%a8%d8%b3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Pegasus-Airlines-A32neo-1797798461.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-20T17:32:04Z"
-},
-{
 "id": "2bd6bb31ba6c",
 "sec": "world",
 "title": "تحت جليد غرينلاند.. تحذير مناخي عمره 416 ألف عام",
@@ -157,16 +147,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912491/640/360/1-1912491.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-20T17:29:46Z"
-},
-{
-"id": "9322c15c79d2",
-"sec": "world",
-"title": "ديسمبر لبنان.. خريطة احتجاجات تتجاوز الساحات التقليدية",
-"summary": "في خطابه، الأحد، اتخذ نعيم قاسم نبرة متحدية، مندداً بدبلوماسية الحكومة مع الولايات المتحدة، ومفاوضاتها مع إسرائيل، وقال مخاطبا الحكومة: \"أنصحكم بألا تراهنوا على أمريكا\".",
-"link": "https://www.aljazeera.net/news/2026/12/20/%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2805ca-1797785034.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T17:28:08Z"
 },
 {
 "id": "bf0478e0bd9e",
@@ -487,6 +467,26 @@
 "image": "https://s.france24.com/media/display/447418b2-fc87-11f1-a2fc-b345180e84f4/w:1024/p:16x9/AR-20261220-160233-160343-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-20T15:32:02Z"
+},
+{
+"id": "bd4170efe80a",
+"sec": "world",
+"title": "محمد جبعيتي لـ\"الجزيرة نت\": أكتب لأمنح الشهداء أسماء لا أرقاما",
+"summary": "في حوار خاص مع الجزيرة نت، يكشف الروائي محمد جبعيتي كواليس \"لا بريد إلى غزة\" بعد فوزها بميدالية نجيب محفوظ ودخولها القائمة الطويلة للبوكر لعام 2027.",
+"link": "https://www.aljazeera.net/culture/2026/12/20/%d9%84%d8%a7-%d8%a8%d8%b1%d9%8a%d8%af-%d8%a5%d9%84%d9%89-%d8%ba%d8%b2%d8%a9-%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9-%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d8%a8%d8%b9%d9%8a%d8%aa%d9%8a-%d8%ad%d9%88%d9%84?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/42-1797694110.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T15:30:00Z"
+},
+{
+"id": "79b5600ae647",
+"sec": "world",
+"title": "مباشر مباراة اتحاد العاصمة ضد الصفاقسي في الكونفدرالية الأفريقية 2026-2027.. لحظة بلحظة",
+"summary": "تغطية حية لأحداث القمة الأفريقية بين اتحاد العاصمة الجزائري وضيفه الصفاقسي التونسي، في كأس الكونفدرالية الأفريقية لكرة القدم.",
+"link": "https://www.aljazeera.net/sport/liveblog/2026/12/20/%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%a7%d9%84%d8%b5%d9%81%d8%a7%d9%82%d8%b3%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/87079-1797789009.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-20T15:29:56Z"
 },
 {
 "id": "f7a33ecd11c8",
