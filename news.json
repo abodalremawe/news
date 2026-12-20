@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T10:45:50Z",
+"generated_at": "2026-12-20T10:50:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "6564a5c639fd",
+"sec": "world",
+"title": "حزب الله يحشد مناصريه في وسط بيروت، وعون يؤكد أن الدولة لن تتراجع عن قراراتها",
+"summary": "حزب الله يحشد مناصريه في وسط بيروت في أكبر تحرّك احتجاجي منذ مطلع الشهر الجاري، والرئيس اللبناني جوزاف عون يؤكد أن الدولة لن تتراجع عن قراراتها تحت ضغط الشارع.",
+"link": "https://www.bbc.com/arabic/articles/cmx22en7093lo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2289/live/a5d74530-fc5e-11f1-857b-116d6e26972c.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-20T10:48:56Z"
+},
 {
 "id": "6a03628a9401",
 "sec": "world",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797717617.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-20T05:56:16Z"
-},
-{
-"id": "41461595c787",
-"sec": "world",
-"title": "\"رابين 2″ و\"الموت للعرب\".. إسرائيل تحت وطأة التحريض والعنف",
-"summary": "يتصاعد التحريض والتخوين ضد حكومة آيزنكوت في إسرائيل، مترافقا مع تهديدات بالاغتيال السياسي واعتداءات عنيفة على العرب، ما يعيد ذكريات رابين ويختبر قدرة الشرطة والدولة.",
-"link": "https://www.aljazeera.net/politics/2026/12/20/%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%b9%d9%84%d9%89-%d8%ad%d8%a7%d9%81%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%aa%d8%ae%d9%88%d9%8a%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b22edda-1797451226.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T05:52:27Z"
 },
 {
 "id": "67411d33d25e",
