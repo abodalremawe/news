@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T13:45:38Z",
+"generated_at": "2026-12-20T13:50:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -61,7 +61,7 @@
 {
 "id": "4f4368dfda70",
 "sec": "world",
-"title": "استهداف محطة غاز في جدة، بعد ساعات من تحذيرات حوثية بضرورة إخلاء الموانئ السعودية على البحر الأحمر",
+"title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ\"الرد الحازم\"",
 "summary": "استهداف محطة للغاز في مدينة جدة السعودية، بعد ساعات من تحذيرات أطلقتها جماعة الحوثي، والتحالف العسكري الذي تقوده المملكة يتوعد بالرد بحزم على \"الهجمات الممنهجة ضد المدنيين والمنشآت المدنية\".",
 "link": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss",
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
@@ -124,7 +124,7 @@
 "title": "نعيم قاسم يطالب بطرد السفير الأمريكي ويتوعّد بمواصلة احتجاجات حزب الله",
 "summary": "في أكبر تظاهرة لمناصري حزب الله منذ بدء الاحتجاجات في لبنان، نعيم قاسم يلوّح بتصعيد التحركات الاحتجاجية ويطالب بطرد السفير الأمريكي، في ظل تمسّك السلطات اللبنانية بقراراتها المتعلقة بسلاح الحزب.",
 "link": "https://www.bbc.com/arabic/articles/cmx22en7093lo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f8b0/live/c3dd12c0-fc73-11f1-857b-116d6e26972c.jpg",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/53f3/live/20109d20-fc7c-11f1-a601-dfcf3c550564.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-20T12:56:56Z"
 },
@@ -247,6 +247,36 @@
 "image": "https://s.france24.com/media/display/2cf04610-fc5b-11f1-bc8f-c96e65c7c051/w:1024/p:16x9/AR-20261220-081748-081933-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-20T10:31:18Z"
+},
+{
+"id": "20321a8ab16f",
+"sec": "world",
+"title": "سرق هاتف مراسلة برازيلية دون أن يدرك أنه يوثق وجهه في بث مباشر",
+"summary": "تعرضت مراسلة برازيلية لسرقة هاتفها أثناء بث مباشر في ريو دي جانيرو، لكن الهاتف واصل التصوير ووثق وجه السارق خلال فراره، في مشهد انتشر على منصات التواصل الاجتماعي.",
+"link": "https://www.aljazeera.net/misc/2026/12/20/%d8%b3%d8%b1%d9%82-%d9%87%d8%a7%d8%aa%d9%81-%d9%85%d8%b1%d8%a7%d8%b3%d9%84%d8%a9-%d8%a8%d8%b1%d8%a7%d8%b2%d9%8a%d9%84%d9%8a%d8%a9-%d8%af%d9%88%d9%86-%d8%a3%d9%86-%d9%8a%d8%af%d8%b1%d9%83?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/sdf98s-1797763079.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T10:30:00Z"
+},
+{
+"id": "af62c27ff329",
+"sec": "world",
+"title": "عملات رقمية وثروات بالمليارات.. من يتصدر قائمة أغنى ملاك ومستثمري أندية إيطاليا؟",
+"summary": "نشرت صحيفة \"لاغازيتا ديللو سبورت\" قائمة بأغنى ملاك أندية إيطاليا ومستثمريها وفق بيانات \"فوربس\" لعام 2026.",
+"link": "https://www.aljazeera.net/sport/2026/12/20/%d9%8a%d9%88%d9%81%d9%86%d8%aa%d9%88%d8%b3-%d8%af%d9%8a%d9%81%d8%a7%d8%b3%d9%8a%d9%86%d9%8a-%d9%87%d8%a7%d8%b1%d8%aa%d9%88%d9%86%d9%88-%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b26ec2bb5-1797712939.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-20T10:30:00Z"
+},
+{
+"id": "3cb03b68ccca",
+"sec": "world",
+"title": "عاجل | بيان حكومي عراقي: اتفاق على تشكيل غرفة عمليات مشتركة لإدارة أمن الحدود بإمرة القائد العام للقوات المسلحة",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/20/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a8%d9%8a%d8%a7%d9%86-%d8%ad%d9%83%d9%88%d9%85%d9%8a-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a-%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%b9%d9%84%d9%89-%d8%aa%d8%b4%d9%83%d9%8a%d9%84?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-20T10:27:15Z"
 },
 {
 "id": "ba4bb48d9dd3",
@@ -407,36 +437,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b25dbb7427c-1797643191.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-20T09:38:09Z"
-},
-{
-"id": "491f26c431ab",
-"sec": "world",
-"title": "10 سيارات تتحدى هيمنة \"الأوتوماتيك\" في 2027",
-"summary": "رغم هيمنة نواقل الحركة الأوتوماتيكية، تتمسك شركات سيارات كبرى بالناقل اليدوي في عدد من طرز عام 2027، استجابة لرغبات عشاق القيادة التقليدية.",
-"link": "https://www.aljazeera.net/motors/2026/12/20/10-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%aa%d8%aa%d8%ad%d8%af%d9%89-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%aa%d9%88%d9%85%d8%a7%d8%aa%d9%8a%d9%83-%d9%81%d9%8a-2027?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/naql-ydwy-1797512277.png?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T09:31:00Z"
-},
-{
-"id": "2b6bf627b2f7",
-"sec": "world",
-"title": "لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية",
-"summary": "دماء في المنزل وأبواب محطمة وأسلاك كهرباء مقطوعة.. هكذا اختفى سفير تنزانيا السابق لدى كوبا بعد انتقاده الحكومة. وقد مضى أكثر من عام دون أن تعرف أسرته إن كان حيا أم ميتا.",
-"link": "https://www.aljazeera.net/news/2026/12/20/%d9%84%d8%ba%d8%b2-%d8%a7%d8%ae%d8%aa%d9%81%d8%a7%d8%a1-%d8%b3%d9%81%d9%8a%d8%b1-%d8%aa%d9%86%d8%b2%d8%a7%d9%86%d9%8a-%d8%b3%d8%a7%d8%a8%d9%82-%d8%a3%d9%85%d9%86%d8%b3%d8%aa%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/87097-1797768653.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-20T09:29:28Z"
-},
-{
-"id": "344b99edb4d8",
-"sec": "world",
-"title": "وفاة أب وطفله في مصر.. ما الذي لا نشمه في دخان البخور؟",
-"summary": "أعادت واقعة وفاة مصري وطفله في الشيخ زايد طرح أسئلة عن عادة شائعة في البيوت العربية، فما الذي يجعل دخان البخور خطرا، ومتى لا تكفي حاسة الشم لتنبيهنا إليه؟",
-"link": "https://www.aljazeera.net/misc/2026/12/20/%d8%a7%d9%84%d8%a8%d8%ae%d9%88%d8%b1-%d9%8a%d8%aa%d8%b3%d8%a8%d8%a8-%d9%81%d9%8a-%d9%88%d9%81%d8%a7%d8%a9-%d9%85%d8%b5%d8%b1%d9%8a-%d9%88%d8%b7%d9%81%d9%84%d9%87?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/dkhan-albkhwr-alqatl-1797769541.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T09:29:01Z"
 },
 {
 "id": "4f33d9fee8fd",
