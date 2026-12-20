@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T01:36:16Z",
+"generated_at": "2026-12-20T01:50:57Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -137,6 +137,26 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-19T22:47:57Z"
+},
+{
+"id": "12ba1a4df129",
+"sec": "world",
+"title": "مقال في تلغراف: ألمانيا تعزز ترسانتها وبريطانيا تكتفي بتخزين المؤن لمواجهة الحرب",
+"summary": "انتقد كاتب بريطاني أداء حكومة بلاده رغم التحذيرات المتكررة التي أطلقها قادة الجيش والاستخبارات بشأن تصاعد الخطر الروسي وضيق الوقت المتاح للاستعداد لمواجهة محتملة، في حين أشاد باستعداد ألمانيا.",
+"link": "https://www.aljazeera.net/politics/2026/12/20/%d9%83%d8%a7%d8%aa%d8%a8-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%aa%d8%b1%d8%b3%d8%a7%d9%86%d8%aa%d9%87%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/05/getty_69f5b5dbe0-1777710555.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-19T22:31:29Z"
+},
+{
+"id": "bd9821ad9739",
+"sec": "world",
+"title": "ماذا يحدث إذا فشلت الأمم المتحدة في اختيار أمين عام جديد؟",
+"summary": "أشار تحليل بمجلة فورين بوليسي إلى أن التعثر في اختيار أمين عام للأمم المتحدة يكشف عمق الانقسامات بين القوى الكبرى، ويعكس تراجع قدرة النظام الدولي على إنتاج توافقات بشأن القضايا الأساسية.",
+"link": "https://www.aljazeera.net/politics/2026/12/20/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ad%d8%af%d8%ab-%d8%a5%d8%b0%d8%a7-%d9%81%d8%b4%d9%84%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/04/ap_69e971868f558-1776906630.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-19T22:31:25Z"
 },
 {
 "id": "016cef1d2fac",
@@ -477,26 +497,6 @@
 "image": "https://s.france24.com/media/display/1ba72fec-fbaa-11f1-bb60-dda51d11c6f2/w:1024/p:16x9/2d4b11a4fba06bb7f730270af1ac7924d26dbfc6.jpg",
 "source": "فرانس 24",
 "time": "2026-12-19T17:41:51Z"
-},
-{
-"id": "4bd7a7c1c131",
-"sec": "world",
-"title": "هزيمة فيتو إبستين.. ضربة جديدة لنفوذ ترمب داخل الكونغرس وحزبه",
-"summary": "أسقط الكونغرس الأمريكي الفيتو الذي استخدمه الرئيس دونالد ترمب ضد مشروع قانون يهدف إلى تعزيز الكشف عن الوثائق المتبقية في قضية رجل الأعمال الراحل جيفري إبستين، وهو ما عُدَّ تراجعا لنفوذ ترمب.",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d9%87%d8%b2%d9%8a%d9%85%d8%a9-%d9%81%d9%8a%d8%aa%d9%88-%d8%a5%d8%a8%d8%b3%d8%aa%d9%8a%d9%86-%d8%b6%d8%b1%d8%a8%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d9%86%d9%81%d9%88%d8%b0?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b26d626-1797707302.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-19T17:41:23Z"
-},
-{
-"id": "0a0ba43fdae7",
-"sec": "world",
-"title": "اختفاء 8 طلاب تونسيين في أثناء رحلة مدرسية إلى لندن",
-"summary": "تبحث الشرطة البريطانية عن 8 تلاميذ تونسيين، فُقد أثرهم خلال رحلة تعليمية إلى العاصمة لندن.",
-"link": "https://www.aljazeera.net/news/2026/12/19/%d8%a7%d8%ae%d8%aa%d9%81%d8%a7%d8%a1-8-%d8%b7%d9%84%d8%a7%d8%a8-%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d9%8a%d9%86-%d8%ae%d9%84%d8%a7%d9%84-%d8%b1%d8%ad%d9%84%d8%a9-%d9%85%d8%af%d8%b1%d8%b3%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/GettyImages-174726709-1793561290.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-19T17:41:03Z"
 },
 {
 "id": "9244da00b0ed",
