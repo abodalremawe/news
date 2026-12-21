@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T14:05:44Z",
+"generated_at": "2026-12-21T14:10:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": false,
-"err": "HTTPError"
+"ok": true,
+"n": 30
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "a73908a01c25",
+"sec": "world",
+"title": "عيد الميلاد: جولة حول العالم لاستعراض أطرف شخصيات بابا نويل",
+"summary": "قبل أربعة أيام من عيد الميلاد، بات \"بابا نويل\" يظهر في كل مكان بشكل متزايد. في مدينة سالونيك اليونانية، جدف عشرات المشاركين في نهر فاردار بأزياء بابا نويل، وفي بريشتينا ركض آخرون لجمع التبرعات للأطفال المرضى. وبينما جاب ",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%AC%D9%88%D9%84%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6-%D8%A3%D8%B7%D8%B1%D9%81-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D8%A8%D8%A7-%D9%86%D9%88%D9%8A%D9%84",
+"image": "https://s.france24.com/media/display/baa121d8-fd2c-11f1-bfa6-93f4f5b28d02/w:1024/p:16x9/AR-20261221-091353-091519-CS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-21T14:05:59Z"
+},
 {
 "id": "8105cf6c9c96",
 "sec": "world",
@@ -64,9 +74,19 @@
 "title": "الإمارات تُقر قرارات لتعزيز مرونة وتنافسية الشركات التجارية",
 "summary": "اعتمد الشيخ محمد بن راشد آل مكتوم، نائب رئيس دولة الإمارات رئيس مجلس الوزراء حاكم دبي، قرارات بشأن تنظيم الشركات التجاريَّة، وذلك في إطار جُهود دولة الإمارات المُستمرَّة لتطوير منظومتها التشريعية الاقتصادية، وتعزيز تنافُ",
 "link": "https://www.skynewsarabia.com/business/1912708-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%82%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%85%D8%B1%D9%88%D9%86%D8%A9-%D9%88%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2024/02/18/1694064/640/360/1-1694064.jpg",
+"image": "https://images.skynewsarabia.com/images/v2/2026/01/13/1845863/95/53/1-1845863.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T13:46:49Z"
+},
+{
+"id": "293c687a8fea",
+"sec": "tech",
+"title": "Google تختار نوران عويس لتمثيل الفن العربي في Nano Banana 3",
+"summary": "",
+"link": "https://arabhardware.net/news/google-nourane-owais-gemini-nano-banana-3",
+"image": "https://arabhardware.net/storage/media/2026/12/noran-aaoys-38yFJKyj.jpeg",
+"source": "عرب هاردوير",
+"time": "2026-12-21T13:40:34Z"
 },
 {
 "id": "1204f08937b8",
@@ -129,6 +149,16 @@
 "time": "2026-12-21T13:20:42Z"
 },
 {
+"id": "400d1bfedd51",
+"sec": "tech",
+"title": "تركيا تحسم ذهبية PUBG MOBILE في بطولة العالم بفارق 44 نقطة",
+"summary": "",
+"link": "https://arabhardware.net/news/turkey-pubg-mobile-wec26-gold",
+"image": "https://arabhardware.net/storage/media/2026/12/93175-vU7K5gS4.png",
+"source": "عرب هاردوير",
+"time": "2026-12-21T13:11:23Z"
+},
+{
 "id": "8d0cb26e12ae",
 "sec": "ai",
 "title": "الذكاء الاصطناعي في الحكومات العربية.. مَن ينجز معاملتك ومَن يملك القرار؟",
@@ -137,6 +167,16 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/arab-government-ai-digital-services-d84d78e22f47.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-21T13:00:15Z"
+},
+{
+"id": "caa6194908a9",
+"sec": "tech",
+"title": "حاسوب Palit XTR Station 395 يأتي بنسختين ورام تصل إلى 128 جيجابايت",
+"summary": "",
+"link": "https://arabhardware.net/news/palit-xtr-station-395-elite",
+"image": "https://arabhardware.net/storage/media/2026/12/93164-xDjGmjZE.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-21T12:55:38Z"
 },
 {
 "id": "36a534173b5f",
@@ -247,6 +287,16 @@
 "image": "https://s.france24.com/media/display/f3e80cb4-fd2b-11f1-a668-dda51d11c6f2/w:1024/p:16x9/AR-20261221-081740-081942-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-21T12:12:36Z"
+},
+{
+"id": "36416a0a9c87",
+"sec": "tech",
+"title": "إطلاق نسخة تجريبية مجانية من CONTROL Resonant لمالكي بطاقات RTX",
+"summary": "",
+"link": "https://arabhardware.net/news/control-resonant-free-for-rtx",
+"image": "https://arabhardware.net/storage/media/2026/12/c1-0F9aLNdS.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-21T12:07:28Z"
 },
 {
 "id": "94ee68c07d65",
@@ -457,16 +507,6 @@
 "image": "https://s.france24.com/media/display/b1ea31e8-fd26-11f1-ae9f-216aed18483f/w:1024/p:16x9/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1.png",
 "source": "فرانس 24",
 "time": "2026-12-21T10:14:25Z"
-},
-{
-"id": "0d84d71261ca",
-"sec": "world",
-"title": "رفض أن يغيّر شكله، فغيّر شكل الموسيقى... وداعاً محمد منير",
-"summary": "رجل عاش عمره على طريقته، ولم يتخلَّ عن اختلافه، حتى حين كان الطريق الأصعب هو أن يظل كما هو... وداعاً محمد منير",
-"link": "https://www.bbc.com/arabic/articles/cr9d7nqwgp87o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/338a/live/c7f8c200-fd22-11f1-adc9-23e6e114da34.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-21T10:12:54Z"
 },
 {
 "id": "06b069eb8c14",
@@ -1059,26 +1099,6 @@
 "time": "2026-12-17T10:52:05Z"
 },
 {
-"id": "25329b65aa88",
-"sec": "tech",
-"title": "كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية",
-"summary": "كيوكسيا تطوّر أقراص EG8 بواجهة PCIe 5.0 وذاكرة QLC من الجيل الثامن، مع توقع شحن الحواسيب المزودة بها في الربع الأول من 2027. نُشر المقال كيوكسيا تكشف عن أقراص EG8 بسرعات قراءة تصل إلى 10.3 جيجابايت في الثانية أولًا على ا",
-"link": "https://aitnews.com/2026/12/17/%d9%83%d9%8a%d9%88%d9%83%d8%b3%d9%8a%d8%a7-%d8%a3%d9%82%d8%b1%d8%a7%d8%b5-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d8%b1%d8%b9%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/kioxia-eg8-featured-5ab0a1064e61.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-17T10:49:38Z"
-},
-{
-"id": "7ce03b62b7e1",
-"sec": "tech",
-"title": "هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
-"summary": "استعرضت هونر قدرات التصوير السينمائي لهاتف Magic9 Pro Max المطوّر بالتعاون مع ARRI، مع إتاحة الطلب المسبق في الإمارات بسعر يبدأ من 4,499 درهمًا. نُشر المقال هونر تستعرض قدرات التصوير السينمائي لهاتف Magic9 Pro Max في دبي",
-"link": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a-%d8%af%d8%a8%d9%8a/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/Debo-Zhang-HONOR-CEO-397f21a60a93.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-17T10:41:11Z"
-},
-{
 "id": "ebc720792130",
 "sec": "ai",
 "title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
@@ -1097,26 +1117,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_high_detail_digital_illustration_3d_cgi_tech_c-b8ce17556551.png",
 "source": "البوابة التقنية",
 "time": "2026-12-17T10:01:24Z"
-},
-{
-"id": "e20668b1e1c4",
-"sec": "tech",
-"title": "روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027",
-"summary": "شراكة بين روبلوكس ومؤسسة الرياضات الإلكترونية تتيح للاعبي رايفلز التنافس على تمثيل بلدانهم في كأس المنتخبات 2027، مع تصفيات مخصصة للشرق الأوسط. نُشر المقال روبلوكس تدخل منافسات كأس المنتخبات للرياضات الإلكترونية 2027 أول",
-"link": "https://aitnews.com/2026/12/17/%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8%d8%a7%d8%aa-2027/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/Image-ROBLOX-x-ENC-086c43bcc9dc.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-17T09:46:28Z"
-},
-{
-"id": "7166f335792b",
-"sec": "tech",
-"title": "سامسونج ترفع استثمارها في تكساس بما يصل إلى 133 مليار دولار للرقائق!",
-"summary": "",
-"link": "https://arabhardware.net/news/samsung-texas-133-billion",
-"image": "https://arabhardware.net/storage/media/2026/12/img-997958d32a27-O6Mipmt4.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-17T09:42:10Z"
 },
 {
 "id": "e04336281a58",
@@ -6156,5 +6156,5 @@
 "k": "2026-12-29T13:00:00Z"
 }
 ],
-"matches_at": "2026-12-21T13:51:34Z"
+"matches_at": "2026-12-21T14:10:49Z"
 }
