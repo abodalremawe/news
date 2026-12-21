@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T23:01:02Z",
+"generated_at": "2026-12-21T23:05:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "bcf344bf511b",
+"sec": "ai",
+"title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
+"summary": "تشترط OpenAI موافقة إضافية لاستخدام GPT-6.2 Cyber حتى للمؤسسات المنضمّة إلى برنامجها الأمني. وتقول إن النموذج يستطيع اختبار الإصلاحات دون الحاجة إلى الشيفرة المصدرية. نُشر المقال OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات م",
+"link": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/openai-gpt-6-2-cyber-software-repair-a6da667d4c52.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-21T23:04:54Z"
+},
+{
+"id": "59fdf14921f6",
+"sec": "ai",
+"title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
+"summary": "وافق مجلس النواب الأمريكي بأغلبية 331 صوتًا مقابل صفر على مشروع يقيّد شحنات الرقاقات إلى الصين ويمتد إلى استخدام قدراتها عبر السحابة. وينتظر المشروع توقيع ترامب. نُشر المقال الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء ا",
+"link": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/us-congress-ai-chip-export-controls-74d73039d4fb.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-21T23:03:36Z"
+},
 {
 "id": "880d08edd6af",
 "sec": "world",
@@ -1497,26 +1517,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/89422-9kwczsPG.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-10T19:28:59Z"
-},
-{
-"id": "ac7839ba169c",
-"sec": "ai",
-"title": "Cloudflare تفتح أداة Security Audit لمراجعة الشيفرة بالذكاء الاصطناعي",
-"summary": "",
-"link": "https://arabhardware.net/news/cloudflare-security-audit-skill",
-"image": "https://arabhardware.net/storage/media/2026/12/89362-W5xQI6Qa.png",
-"source": "عرب هاردوير",
-"time": "2026-12-10T12:31:06Z"
-},
-{
-"id": "d80a45bd9593",
-"sec": "ai",
-"title": "GITEX 2026: هيئة الطرق بدبي تطلق تطبيق RTA Dubai داخل ChatGPT",
-"summary": "",
-"link": "https://arabhardware.net/news/rta-dubai-chatgpt-app",
-"image": "https://arabhardware.net/storage/media/2026/12/89355-R4FOOwVc.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-10T12:10:00Z"
 },
 {
 "id": "e27239537a1f",
