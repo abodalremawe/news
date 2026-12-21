@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T04:00:56Z",
+"generated_at": "2026-12-21T04:05:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -127,16 +127,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-21T00:53:12Z"
-},
-{
-"id": "47dead333b69",
-"sec": "world",
-"title": "قاليباف واجهة القرار لا صاحبه",
-"summary": "يستعرض المقال مسيرة محمد باقر قاليباف وعلاقته بالمرشد الإيراني الجديد، ويحلل مصادر قوته وحدود نفوذه وتنافسه مع القيادات الأمنية والعسكرية على إدارة الملف التفاوضي مع واشنطن.",
-"link": "https://www.aljazeera.net/opinions/2026/12/21/%d9%82%d8%a7%d9%84%d9%8a%d8%a8%d8%a7%d9%81-%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b1-%d9%84%d8%a7-%d8%b5%d8%a7%d8%ad%d8%a8%d9%87?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/sdf32-1794467389.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T00:52:08Z"
 },
 {
 "id": "7babc372aa4b",
@@ -497,6 +487,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b281f23-1797791523.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-20T19:42:37Z"
+},
+{
+"id": "04d263c71526",
+"sec": "world",
+"title": "كاتس يكشف كواليس إلغاء \"الحملة الثالثة\" ضد إيران",
+"summary": "قال وزير الدفاع الإسرائيلي السابق يسرائيل كاتس الأحد إنه كان هناك \"تاريخ محدد\" لشن هجوم إسرائيلي أمريكي جديد على إيران، لكن الأمريكيين ألغوه بعد تشكيل الحكومة الإسرائيلية الجديدة.",
+"link": "https://www.aljazeera.net/news/2026/12/21/%d9%83%d8%a7%d8%aa%d8%b3-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d8%a7%d9%84%d8%ad%d9%85%d9%84%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ssr-1797794313.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-20T19:22:05Z"
 },
 {
 "id": "ca1e97759c0b",
