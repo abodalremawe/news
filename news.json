@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T00:50:53Z",
+"generated_at": "2026-12-21T00:55:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "4cf00e756dca",
+"sec": "world",
+"title": "\"يمر بأزمة صحية صعبة والنبض مستمر\"، نفي رسمي لوفاة الفنان المصري محمد منير",
+"summary": "الفنان المصري محمد منير يمر بأزمة صحية صعبة منذ أسابيع استدعت بقاءه داخل غرفة الرعاية المركزة تحت متابعة طبية دقيقة ومستمرة",
+"link": "https://www.bbc.com/arabic/articles/cq622rzr00jno?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/efda/live/102b68f0-fcd5-11f1-aca6-7f63fe280827.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-21T00:53:12Z"
+},
 {
 "id": "61edd7d17096",
 "sec": "world",
@@ -497,16 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/egy-1797795936.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-20T18:22:57Z"
-},
-{
-"id": "3ba8da16aa4d",
-"sec": "world",
-"title": "الفروة العراقية.. حكاية جلد ودفء وتراث",
-"summary": "تبدأ صناعة الفروة العراقية من جلود الأغنام التي تُجمع من مناطق الوسط والجنوب، ثم تُنقل إلى الموصل ونينوى لدباغتها وخياطتها يدويا على أيدي حرفيين توارثوا هذه الحرفة عبر الأجيال.",
-"link": "https://www.aljazeera.net/turath/2026/12/21/%d8%a7%d9%84%d9%81%d8%b1%d9%88%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d8%a9-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%ac%d9%84%d8%af-%d9%88%d8%af%d9%81%d8%a1-%d9%88%d8%aa%d8%b1%d8%a7%d8%ab?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/irq-1797801151.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-20T18:22:43Z"
 },
 {
 "id": "bf0478e0bd9e",
