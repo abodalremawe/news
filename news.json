@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T12:05:46Z",
+"generated_at": "2026-12-21T12:10:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,12 +19,12 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 69
+"n": 70
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "40179e7eec33",
+"sec": "world",
+"title": "التضخم في المغرب يرتفع إلى 2.9 بالمئة في نوفمبر",
+"summary": "ارتفع معدل التضخم السنوي في المغرب إلى 2.9 بالمئة خلال نوفمبر، مقابل 1.9 بالمئة في أكتوبر، متأثرا بارتفاع أسعار المواد الغذائية والنقل، فيما تشير توقعات بنك المغرب إلى بقاء متوسط التضخم السنوي عند مستويات معتدلة خلال الع",
+"link": "https://www.skynewsarabia.com/business/1912676-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-2-9-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+"image": "https://images.skynewsarabia.com/images/v1/2023/06/20/1631028/640/360/1-1631028.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-21T12:06:24Z"
+},
 {
 "id": "eeca0c8f8c40",
 "sec": "world",
@@ -157,6 +167,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/21/1912642/640/360/1-1912642.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T10:36:49Z"
+},
+{
+"id": "082cbfc216c9",
+"sec": "tech",
+"title": "تجربة Modern Warfare 4 المجانية تنتهي اليوم | الموعد في مصر والسعودية",
+"summary": "",
+"link": "https://arabhardware.net/news/modern-warfare-4-free-trial-ends",
+"image": "https://arabhardware.net/storage/uploads/2026-10/6adcff2faf70a.mw4.jpgmain6adcff2fc9536.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-21T10:17:54Z"
 },
 {
 "id": "52bb90887f03",
@@ -317,16 +337,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/21/1912530/640/360/1-1912530.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T08:39:49Z"
-},
-{
-"id": "e6262dd44846",
-"sec": "world",
-"title": "بعد 10 أشهر من الحرب.. هل تكيف العالم فعلا مع أزمة هرمز أم يدفع كلفة خفية باهظة؟",
-"summary": "يرى خبراء أن العالم بدأ يتكيف اقتصاديا مع أزمة مضيق هرمز رغم استمرار الحصار الأمريكي على الموانئ الإيرانية، ولكن تتباين تقديراتهم حول جدوى هذا التكيف وكلفته على دول الجنوب والأسواق وحركة الملاحة.",
-"link": "https://www.aljazeera.net/politics/2026/12/21/%d8%a8%d8%b9%d8%af-10-%d8%a3%d8%b4%d9%87%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%87%d9%84-%d8%aa%d9%83%d9%8a%d9%81-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%81%d8%b9%d9%84%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797851379.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T08:35:17Z"
 },
 {
 "id": "e7bc659adcdf",
@@ -1097,16 +1107,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-997958d32a27-O6Mipmt4.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-17T09:42:10Z"
-},
-{
-"id": "00de7b1c01ee",
-"sec": "tech",
-"title": "ميتا تطلق Muse Video 2 وMuse Image 2 بمقاطع 30 ثانية وصوت متزامن",
-"summary": "",
-"link": "https://arabhardware.net/news/meta-muse-video-2-image-2",
-"image": "https://arabhardware.net/storage/media/2026/12/img-796999c68f97-pAegfTP2.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-17T09:39:57Z"
 },
 {
 "id": "e04336281a58",
