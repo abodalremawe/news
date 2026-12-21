@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T01:45:55Z",
+"generated_at": "2026-12-21T02:05:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -59,6 +59,16 @@
 "time": "2026-12-21T01:43:13Z"
 },
 {
+"id": "e560e041a1b9",
+"sec": "tech",
+"title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
+"summary": "",
+"link": "https://arabhardware.net/news/brazil-cs2-women-wec26-champions",
+"image": "https://arabhardware.net/storage/media/2026/12/game-cs2-1600-Lie0SswP.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-21T01:13:53Z"
+},
+{
 "id": "4cf00e756dca",
 "sec": "world",
 "title": "\"يمر بأزمة صحية صعبة والنبض مستمر\"، نفي رسمي لوفاة الفنان المصري محمد منير",
@@ -97,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912489/640/360/1-1912489.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T00:25:03Z"
+},
+{
+"id": "c94868a18a90",
+"sec": "ai",
+"title": "مجلس الشيوخ الأمريكي يقر قيودًا جديدة على تصدير رقائق الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/senate-chip-export-control-bills",
+"image": "https://arabhardware.net/storage/media/2026/12/img-a633b39dbf64-KE5F6Ekp.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-21T00:13:27Z"
 },
 {
 "id": "4182f85b8fd8",
@@ -1059,16 +1079,6 @@
 "time": "2026-12-17T09:34:39Z"
 },
 {
-"id": "50b63db16afb",
-"sec": "tech",
-"title": "آبل تشتري LPDDR5X من Micron بنحو 8.5 مليار دولار لمودم الجيل الخامس",
-"summary": "",
-"link": "https://arabhardware.net/news/apple-micron-memory-deal",
-"image": "https://arabhardware.net/storage/media/2026/12/vnqdtrupvqwhaik43zwcth-1920-80-lQBYondT.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-16T22:08:00Z"
-},
-{
 "id": "e04336281a58",
 "sec": "sports",
 "title": "كأس القارات للأندية: باريس سان جرمان يحتفظ باللقب بفوزه على ماميلودي صنداونز 2-0",
@@ -1517,16 +1527,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/bayan-launch-1200x675-7f16df784477.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-09T05:03:53Z"
-},
-{
-"id": "c0e02c91f2be",
-"sec": "ai",
-"title": "كاسبرسكي: 522 ألف ملف خبيث يوميًا في هجمات تنتحل أدوات الذكاء الاصطناعي",
-"summary": "رصدت كاسبرسكي متوسطًا يوميًا بلغ 522 ألف ملف خبيث، وارتفع عدد الهجمات التي تنتحل أدوات الذكاء الاصطناعي إلى ثلاثة أضعاف مستواه في إحصاءات عام 2025. نُشر المقال كاسبرسكي: 522 ألف ملف خبيث يوميًا في هجمات تنتحل أدوات الذكا",
-"link": "https://aitnews.com/2026/12/09/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/featured-ai-threats-afba5bdd0ef6.png",
-"source": "البوابة التقنية",
-"time": "2026-12-09T04:45:20Z"
 },
 {
 "id": "9dd48e116c98",
@@ -6126,5 +6126,5 @@
 "k": "2026-12-28T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-21T01:31:05Z"
+"matches_at": "2026-12-21T02:05:46Z"
 }
