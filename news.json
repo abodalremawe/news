@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T00:41:37Z",
+"generated_at": "2026-12-21T00:45:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -207,6 +207,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/83b1/live/9923f330-fcbb-11f1-95bb-413e7878ef9a.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-20T21:25:46Z"
+},
+{
+"id": "16dab292c9d2",
+"sec": "world",
+"title": "هل تتناول هذه الأعشاب؟.. توقف فورا لأنه ستهدد كبدك",
+"summary": "يحذر المقال من مخاطر الاستخدام العشوائي للأعشاب والمكملات الغذائية، وما قد تسببه من تسمم وفشل كبدي وأورام سرطانية، داعيا إلى إخضاعها للضوابط العلمية والرقابة الطبية.",
+"link": "https://www.aljazeera.net/opinions/2026/12/21/%d8%a3%d8%b9%d8%b4%d8%a7%d8%a8-%d9%88%d9%85%d9%83%d9%85%d9%84%d8%a7%d8%aa-%d8%b9%d8%b4%d9%88%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d8%a3%d9%83%d9%84-%d8%a7%d9%84%d9%83%d8%a8%d8%af-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/Pic-9988554-1789585392.png?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-20T21:19:14Z"
 },
 {
 "id": "e0833b155949",
@@ -497,16 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/irq-1797801151.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-20T18:22:43Z"
-},
-{
-"id": "51db0134faa6",
-"sec": "world",
-"title": "\"حلم يتحقق للبنان\": إعادة تشغيل مطار رينيه معوض بعد عقود من التوقف",
-"summary": "شهد مطار رينيه معوض في شمالي لبنان انطلاق أولى رحلاته الدولية التجريبية إلى قبرص، بعد عقود من توقف نشاطه المدني، تمهيداً لبدء الرحلات التجارية إلى القاهرة الأربعاء المقبل، وسط آمال بتنشيط اقتصاد الشمال وخفض تكاليف السفر ",
-"link": "https://www.bbc.com/arabic/articles/cvlyy840gkpgo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/55c1/live/b60f0b20-fc92-11f1-8610-e764a7a3660d.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-20T18:20:41Z"
 },
 {
 "id": "bf0478e0bd9e",
