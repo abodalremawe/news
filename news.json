@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T13:40:49Z",
+"generated_at": "2026-12-21T13:45:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -369,6 +369,16 @@
 "time": "2026-12-21T10:36:49Z"
 },
 {
+"id": "b11ef6530db8",
+"sec": "world",
+"title": "ارتفاع أسعار الطاقة يفاقم معاناة الأسر اليابانية وظروف سكنها",
+"summary": "تواجه الأسر محدودة الدخل في اليابان صعوبات في تحمل تكاليف التدفئة، رغم استئناف الحكومة تقديم الدعم الشتوي لفواتير الكهرباء والغاز.",
+"link": "https://www.aljazeera.net/video/2026/12/21/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%8a%d9%81%d8%a7%d9%82%d9%85-%d9%85%d8%b9%d8%a7%d9%86%d8%a7%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797859905.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-21T10:31:54Z"
+},
+{
 "id": "082cbfc216c9",
 "sec": "tech",
 "title": "تجربة Modern Warfare 4 المجانية تنتهي اليوم | الموعد في مصر والسعودية",
@@ -397,6 +407,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/338a/live/c7f8c200-fd22-11f1-adc9-23e6e114da34.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-21T10:12:54Z"
+},
+{
+"id": "584047d06cea",
+"sec": "world",
+"title": "بسبب هويتهم العرقية.. اتهام حركة سودانية باحتجاز مدنيين وإخفاء مصيرهم",
+"summary": "بسبب هويتهم العرقية، يواجه مدنيون وعاملون في الإغاثة من إثنية الأوتورو الاحتجاز التعسفي والإخفاء القسري في جبال النوبة.. تقرير حقوقي يكشف تفاصيل الانتهاكات.",
+"link": "https://www.aljazeera.net/news/2026/12/21/%d8%a8%d8%b3%d8%a8%d8%a8-%d9%87%d9%88%d9%8a%d8%aa%d9%87%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d9%82%d9%8a%d8%a9-%d8%a7%d8%aa%d9%87%d8%a7%d9%85-%d8%ad%d8%b1%d9%83%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/13-1797857638.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-21T10:12:05Z"
 },
 {
 "id": "ffb3fb688de6",
@@ -447,26 +467,6 @@
 "image": "",
 "source": "الجزيرة نت",
 "time": "2026-12-21T09:54:18Z"
-},
-{
-"id": "1a5d877fac2e",
-"sec": "world",
-"title": "وداعاً محمد منير.. حكاية صوت غيّر وجه الأغنية المصرية",
-"summary": "توفي صباح اليوم الاثنين الفنان المصري محمد منير في مستشفى بالعاصمة القاهرة عن سن ناهز 72 سنة.",
-"link": "https://www.bbc.com/arabic/watch/c65yypl7rg4ro?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d86b/live/08dfa300-fd24-11f1-857b-116d6e26972c.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-21T09:54:02Z"
-},
-{
-"id": "53b1af33728e",
-"sec": "world",
-"title": "بين الأرقام والنفي الإسرائيلي.. ما حقيقة شبهات الاتجار بركام غزة؟",
-"summary": "أثارت الزيادة الكبيرة في واردات إيطاليا من الخردة الحديدية الإسرائيلية تساؤلات بشأن مصدرها، في ظل تقارير حقوقية توثق عمليات واسعة لإزالة الركام وفرز المعادن في قطاع غزة.",
-"link": "https://www.aljazeera.net/video/2026/12/21/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%a3%d8%b1%d9%82%d8%a7%d9%85-%d9%88%d8%a7%d9%84%d9%86%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%85%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797857534.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T09:52:57Z"
 },
 {
 "id": "06b069eb8c14",
