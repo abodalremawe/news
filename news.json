@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T10:10:52Z",
+"generated_at": "2026-12-21T10:15:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0d84d71261ca",
+"sec": "world",
+"title": "رفض أن يغيّر شكله، فغيّر شكل الموسيقى... وداعاً محمد منير",
+"summary": "رجل عاش عمره على طريقته، ولم يتخلَّ عن اختلافه، حتى حين كان الطريق الأصعب هو أن يظل كما هو... وداعاً محمد منير",
+"link": "https://www.bbc.com/arabic/articles/cr9d7nqwgp87o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/338a/live/c7f8c200-fd22-11f1-adc9-23e6e114da34.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-21T10:12:54Z"
+},
 {
 "id": "ffb3fb688de6",
 "sec": "world",
@@ -87,16 +97,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/21/1912632/640/360/1-1912632.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T09:40:01Z"
-},
-{
-"id": "0d84d71261ca",
-"sec": "world",
-"title": "رفض أن يغيّر شكله، فغيّر شكل الموسيقى... وداعاً محمد منير",
-"summary": "رجل عاش عمره على طريقته، ولم يتخلَّ عن اختلافه، حتى حين كان الطريق الأصعب هو أن يظل كما هو... وداعاً محمد منير",
-"link": "https://www.bbc.com/arabic/articles/cr9d7nqwgp87o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/338a/live/c7f8c200-fd22-11f1-adc9-23e6e114da34.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-21T09:36:21Z"
 },
 {
 "id": "8ece27449a51",
@@ -359,16 +359,6 @@
 "time": "2026-12-21T07:14:10Z"
 },
 {
-"id": "472ae90648c4",
-"sec": "world",
-"title": "تركيا تحذر من تداعيات استبعادها من مشروع \"صُنع في أوروبا\"",
-"summary": "حذرت رابطة صناعة السيارات التركية من تداعيات استبعاد أنقرة من مشروع \"صُنع في أوروبا\"، معتبرة الخطوة مخالفة للاتحاد الجمركي مع الاتحاد الأوروبي، ومهددة للاستثمارات والتنافسية وسلاسل التوريد.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/21/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af%d9%87%d8%a7-%d9%85%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2023/04/6-7.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T07:03:49Z"
-},
-{
 "id": "da6e54538793",
 "sec": "world",
 "title": "بغداد تعلن اتفاق الحدود وأربيل تنفي.. صراع الصلاحيات يتسع",
@@ -487,6 +477,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b28b824c1c15-1797830692.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-21T06:18:05Z"
+},
+{
+"id": "39e32e1b326e",
+"sec": "world",
+"title": "الجزيرة نت.. رهانات لبنان وقصة تلاوة القرآن على ظهور الخيل",
+"summary": "استعرض الزميل يمان زيتوني من موقع الجزيرة نت أبرز الموضوعات المنشورة ومنها مطار رينيه معوض بوصفه رهانا اقتصاديا لشمال لبنان وسط حسابات سياسية تتجاوز قطاع الطيران.",
+"link": "https://www.aljazeera.net/video/2026/12/21/%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d8%aa-%d8%b1%d9%87%d8%a7%d9%86%d8%a7%d8%aa-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d9%88%d9%82%d8%b5%d8%a9-%d8%aa%d9%84%d8%a7%d9%88%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797843893.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-21T06:05:13Z"
 },
 {
 "id": "f79ecaa32f3a",
