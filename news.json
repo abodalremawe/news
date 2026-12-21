@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T00:01:02Z",
+"generated_at": "2026-12-21T00:10:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -77,6 +77,16 @@
 "image": "https://s.france24.com/media/display/2325f95c-fcc6-11f1-bc53-216aed18483f/w:1024/p:16x9/Qurm.jpeg",
 "source": "فرانس 24",
 "time": "2026-12-20T23:15:14Z"
+},
+{
+"id": "5064f5f309ee",
+"sec": "tech",
+"title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
+"summary": "",
+"link": "https://arabhardware.net/news/honor-falcons-pubg-mobile-tournament",
+"image": "https://arabhardware.net/storage/media/2026/12/img-cfcc6741fd10-TAIdgC4T.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-20T23:13:39Z"
 },
 {
 "id": "9de9f4d98b52",
@@ -1057,16 +1067,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/vnqdtrupvqwhaik43zwcth-1920-80-lQBYondT.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-16T22:08:00Z"
-},
-{
-"id": "cdf8e5fcef12",
-"sec": "tech",
-"title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
-"summary": "",
-"link": "https://arabhardware.net/news/apple-home-collection-on-sale",
-"image": "https://arabhardware.net/storage/media/2026/12/apple-home-collection-lg-accessories-bigjpglarge-2x-hoCUeXYm.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-16T21:08:51Z"
 },
 {
 "id": "e04336281a58",
