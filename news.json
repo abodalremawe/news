@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T23:05:42Z",
+"generated_at": "2026-12-21T23:10:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "33439faf54f5",
+"sec": "tech",
+"title": "سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى",
+"summary": "التقطت سبيس إكس معزّز «سوبر هيفي» من الجيل الثالث لأول مرة، وأكملت «ستارشيب» نشر 24 قمرًا لشبكة «ستارلينك» واجتازت أول فحص في المدار. نُشر المقال سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى أولًا على ال",
+"link": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/starship-flight-16-super-heavy-catch-10d46ddc28fa.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-21T23:05:56Z"
+},
 {
 "id": "bcf344bf511b",
 "sec": "ai",
@@ -1157,16 +1167,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_futuristic_tech_scene_a_close_up_sci_fi_illustr-b056c745385c.png",
 "source": "البوابة التقنية",
 "time": "2026-12-17T14:06:33Z"
-},
-{
-"id": "715f7df2bf09",
-"sec": "tech",
-"title": "Remedy تطلق نسخة تجريبية مجانية من لعبة CONTROL Resonant",
-"summary": "",
-"link": "https://arabhardware.net/news/control-resonant-demo-where-winds-meet",
-"image": "https://arabhardware.net/storage/uploads/2026-09/6aabd11eab300.ctrl-r-key-art-final-4k.jpgmain6aabd11ee9aa2.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-17T14:00:00Z"
 },
 {
 "id": "8d9cd9d750d9",
@@ -5136,5 +5136,5 @@
 "k": "2026-12-29T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-21T22:55:52Z"
+"matches_at": "2026-12-21T23:10:52Z"
 }
