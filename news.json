@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T09:05:46Z",
+"generated_at": "2026-12-21T09:10:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 66
+"n": 65
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "06b069eb8c14",
+"sec": "ai",
+"title": "جروب-آي بي: توقعات باتساع سرقة أرصدة الذكاء الاصطناعي وتسلل موظفين وهميين إلى الشركات في 2027",
+"summary": "تتوقع شركة «جروب-آي بي» اتساع سرقة أرصدة الذكاء الاصطناعي وتسلل موظفين بهويات مزيفة إلى الشركات في 2027. كما تحذر من تصاعد الهجمات على الأنظمة المالية القديمة وتدعو إلى تعزيز التحقق من الهوية وإدارة صلاحيات وكلاء الذكاء ",
+"link": "https://aitnews.com/2026/12/21/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-2027/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/upload-2.jpg",
+"source": "البوابة التقنية",
+"time": "2026-12-21T09:09:31Z"
+},
 {
 "id": "01a918367bde",
 "sec": "world",
@@ -1517,16 +1527,6 @@
 "image": "https://s.france24.com/media/display/b6211ef2-f420-11f1-9129-f11af202405b/w:1024/p:16x9/AFP-20261209-E22A9BN-v1-HighRes-FblEurC1ArsenalRealMadrid.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-09T22:35:31Z"
-},
-{
-"id": "fa0f3570250b",
-"sec": "ai",
-"title": "GITEX 2026: روبوتات PrimeBOT تتوسع داخل السوق الإماراتية",
-"summary": "",
-"link": "https://arabhardware.net/news/primebot-robots-uae-gitex-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/89057-JdQkRvqe.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-09T10:47:11Z"
 },
 {
 "id": "9dd48e116c98",
