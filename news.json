@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T14:55:43Z",
+"generated_at": "2026-12-21T15:01:02Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "c9a3e9f7f864",
+"sec": "world",
+"title": "استهداف سفينتين في مضيق هرمز، وارتفاع أسعار النفط وسط مخاوف بشأن الإمدادات",
+"summary": "استُهدفت سفينتان بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، ما أدى إلى اندلاع حرائق على متنيهما، بينما ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات مع تصاعد الهجمات على السفن ومنشآت الطاقة في الشرق الأوسط.",
+"link": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/63ca/live/92588f90-fd04-11f1-abf0-a3ddbaa4709d.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-21T14:57:27Z"
+},
 {
 "id": "a1cf21007b46",
 "sec": "world",
@@ -419,16 +429,6 @@
 "time": "2026-12-21T12:01:44Z"
 },
 {
-"id": "a49d4783307f",
-"sec": "world",
-"title": "محمد منير.. سيرة الغناء حين يتحول إلى موقف سياسي",
-"summary": "يتناول المقال البعد السياسي والاجتماعي في تجربة محمد منير، وكيف جعل من أغنياته مساحة للتعبير عن الهوية والحرية والعدالة وقضايا الوطن والإنسان، بعيدا عن الشعارات السياسية المباشرة.",
-"link": "https://www.aljazeera.net/opinions/2026/12/21/%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%86%d9%8a%d8%b1-%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%ba%d9%86%d8%a7%d8%a1-%d8%ad%d9%8a%d9%86-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/exe-1797800070.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T11:50:51Z"
-},
-{
 "id": "eeca0c8f8c40",
 "sec": "world",
 "title": "وزير الخارجية الفرنسي يدخل غزة في أول زيارة من نوعها منذ اندلاع الحرب",
@@ -437,16 +437,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0bd1/live/e0ed71a0-fd29-11f1-92be-130b135e015a.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-21T11:50:14Z"
-},
-{
-"id": "872f26e0ba8a",
-"sec": "world",
-"title": "\"شبكات\" يتناول توترات بيروت وإخلاء سبيل معلمة الحجاب بمصر",
-"summary": "تناولت حلقة (21 ديسمبر/كانون الأول 2026) من برنامج \"شبكات\" قضايا أثارت تفاعلا واسعا عبر منصات التواصل الاجتماعي، أبرزها توترات بيروت، وإخلاء سبيل معلمة الحجاب بمصر.",
-"link": "https://www.aljazeera.net/video/networks/2026/12/21/%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%8a%d8%aa%d9%86%d8%a7%d9%88%d9%84-%d8%aa%d9%88%d8%aa%d8%b1%d8%a7%d8%aa-%d8%a8%d9%8a%d8%b1%d9%88%d8%aa-%d9%88%d8%a5%d8%ae%d9%84%d8%a7%d8%a1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797864570.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T11:49:39Z"
 },
 {
 "id": "780257b927df",
@@ -487,6 +477,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b26797908-1797683577.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-21T11:36:32Z"
+},
+{
+"id": "184835bfce6b",
+"sec": "world",
+"title": "أطلس الباز للأنواء العربية.. حين يلتقي تراث الأجداد بالفلك الحديث",
+"summary": "طور الفيزيائي العراقي عمر الباز أطلسا فلكيا تفاعليا يجمع بين الحسابات الفلكية الحديثة وموروث العرب في الأنواء ومنازل القمر وقرانات الثريا، موثقا أشعارهم وأمثالهم ومصادرها.",
+"link": "https://www.aljazeera.net/science/2026/12/21/%d8%a3%d8%b7%d9%84%d8%b3-%d8%a7%d9%84%d8%a8%d8%a7%d8%b2-%d9%84%d9%84%d8%a3%d9%86%d9%88%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%ad%d9%8a%d9%86-%d9%8a%d9%84%d8%aa%d9%82%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/qran-althrya-1797853569.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-21T11:35:42Z"
 },
 {
 "id": "2046f342d89e",
