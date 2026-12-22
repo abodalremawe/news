@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T18:50:49Z",
+"generated_at": "2026-12-22T18:55:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 92
+"n": 93
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "c1896beb6c89",
+"sec": "world",
+"title": "ضربة إيران الملغاة تشعل مواجهة بين آيزنكوت ونتنياهو",
+"summary": "دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت، الثلاثاء، إلى عقد اجتماع عاجل للجنة الاستخبارات الفرعية في الكنيست، وسط تضارب الروايات الصادرة عن القيادة السياسية بشأن ضربة إسرائيلية كان مخططا لتنفيذها ضد إيران.",
+"link": "https://www.skynewsarabia.com/world/1912969-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%BA%D8%A7%D8%A9-%D8%AA%D8%B4%D8%B9%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912968/640/360/1-1912968.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-22T18:52:40Z"
+},
+{
 "id": "11f4fe1975ca",
 "sec": "world",
 "title": "الفضاء لم يعد آمنا.. \"ناسا\" تطالب بحماية عسكرية لروادها",
@@ -57,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/12/22/1912784/95/53/1-1912784.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T18:21:35Z"
+},
+{
+"id": "c70adda4ac29",
+"sec": "tech",
+"title": "متصفح Arc يتوقف نهائيًا على ماك وويندوز مع تعطيل جميع حساباته",
+"summary": "",
+"link": "https://arabhardware.net/news/arc-browser-shutdown",
+"image": "https://arabhardware.net/storage/media/2026/12/img-e7ba53eb1d5a-Hmb26k1c.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T18:19:37Z"
 },
 {
 "id": "936f56152c7d",
@@ -116,6 +136,16 @@
 "link": "https://www.bbc.com/arabic/articles/ck8ddjeq2rd2o?at_medium=RSS&at_campaign=rss",
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/91e2/live/08bdd330-fe21-11f1-b462-6bbda1ac84cb.png",
 "source": "بي بي سي عربي",
+"time": "2026-12-22T17:19:39Z"
+},
+{
+"id": "30dec87dcc45",
+"sec": "tech",
+"title": "العرض الدعائي الرسمي لفيلم The Legend of Zelda | الموعد في مصر والخليج",
+"summary": "",
+"link": "https://arabhardware.net/news/zelda-movie-official-trailer",
+"image": "https://arabhardware.net/storage/media/2026/12/img-338c17c19868-MN53cni5.webp",
+"source": "عرب هاردوير",
 "time": "2026-12-22T17:19:39Z"
 },
 {
@@ -277,6 +307,26 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/chip-tools-export-controls.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-22T15:50:29Z"
+},
+{
+"id": "18f1f87ff378",
+"sec": "world",
+"title": "بالصور.. رياضيو غزة يخاطرون بأجسادهم لإنقاذ أحلامهم",
+"summary": "بعدما دمرت الحرب معالم غزة ومبانيها بما في ذلك صالاتها الرياضية، اتخذ رياضيون من الأنقاض ساحات للتدريب، متحدين أخطار الإصابة ونقص الإمكانات، في محاولة للحفاظ على مهاراتهم ومواصلة رحلة أحلامهم.",
+"link": "https://www.aljazeera.net/sport/2026/12/22/%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a%d9%88-%d8%ba%d8%b2%d8%a9-%d9%8a%d8%ae%d8%a7%d8%b7%d8%b1%d9%88%d9%86-%d8%a8%d8%a3%d8%ac%d8%b3%d8%a7%d8%af%d9%87%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/18gazzaa-1797940729.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-22T15:50:00Z"
+},
+{
+"id": "44e16c5b90c9",
+"sec": "world",
+"title": "مئير كوهين أول سفير لإسرائيل في المغرب",
+"summary": "سياسي إسرائيلي وعضو في حزب \"يش عتيد\"، شغل مناصب سياسية ووزارية عدة، أبرزها رئاسة بلدية ديمونا ووزارة الرفاه والأمن الاجتماعي، وأمضى نحو 13 عاما عضوا في الكنيست.",
+"link": "https://www.aljazeera.net/encyclopedia/2026/12/22/%d9%85%d8%a6%d9%8a%d8%b1-%d9%83%d9%88%d9%87%d9%8a%d9%86-%d8%a3%d9%88%d9%84-%d8%b3%d9%81%d9%8a%d8%b1-%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/14-1797858456.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-22T15:48:50Z"
 },
 {
 "id": "5b0ca1f6a743",
@@ -441,8 +491,8 @@
 {
 "id": "d09c7e293ad2",
 "sec": "world",
-"title": "عاجل | أكسيوس عن ترمب: سأحث آيزنكوت على التوصل إلى اتفاق مع الحكومة السورية",
-"summary": "التفاصيل بعد قليل..",
+"title": "ترمب: أعتقد أن آيزنكوت يرغب في اتفاق مع سوريا",
+"summary": "أكد الرئيس الأمريكي دونالد ترمب أنه سيحث رئيس الوزراء الإسرائيلي غادي آيزنكوت على التوصل إلى اتفاق مع سوريا.",
 "link": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a3%d9%83%d8%b3%d9%8a%d9%88%d8%b3-%d8%b9%d9%86-%d8%aa%d8%b1%d9%85%d8%a8-%d8%b3%d8%a3%d8%ad%d8%ab-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%b9%d9%84%d9%89?traffic_source=rss",
 "image": "",
 "source": "الجزيرة نت",
@@ -537,36 +587,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/66-1797958967.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-22T14:55:08Z"
-},
-{
-"id": "5d6571626b04",
-"sec": "world",
-"title": "نداءان عاجلان لإنقاذ القصور الأموية في القدس.. ما القصة؟",
-"summary": "وجهت مؤسسة القدس الدولية نداءين عاجلين لإنقاذ وحماية القصور الأموية جنوب المسجد الأقصى بمدينة القدس المحتلة، مع تحركات إسرائيلية متسارعة لطرح مخططات استيطانية \"خطيرة\" خلال 7 سنوات.",
-"link": "https://www.aljazeera.net/politics/2026/12/22/%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%a7%d9%84%d9%87%d9%8a%d9%83%d9%84-%d8%a7%d9%84%d9%82%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d8%a3%d9%85%d9%88%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2024/03/2024-03-05-13-21-30-1709663751.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T14:46:43Z"
-},
-{
-"id": "ea25b61f4b6c",
-"sec": "world",
-"title": "ماكرون وعون يتصدران في قصر بعبدا جلسة مباحثات موسعة للوفدين الفرنسي واللبناني",
-"summary": "يستكمل الرئيس الفرنسي إيمانويل ماكرون زيارته إلى لبنان الثلاثاء بلقاء نظيره جوزاف عون، وسط توتر سياسي بين السلطات وحزب الله على خلفية قضية شحنة المتفجرات وملفي نزع السلاح والمفاوضات مع إسرائيل. ويضم الوفد الفرنسي وزير ال",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261222-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%B9%D9%88%D9%86-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D9%82%D8%B5%D8%B1-%D8%A8%D8%B9%D8%A8%D8%AF%D8%A7-%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D9%85%D9%88%D8%B3%D8%B9%D8%A9-%D9%84%D9%84%D9%88%D9%81%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A",
-"image": "https://s.france24.com/media/display/58eddbfc-fe03-11f1-84dc-216aed18483f/w:1024/p:16x9/AR-20261222-130212-130416-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-22T14:42:09Z"
-},
-{
-"id": "fd29acba6990",
-"sec": "world",
-"title": "حرب الجبهتين في السودان.. استنزاف حدودي شرقا ورهان الحسم غربا",
-"summary": "تشهد جبهة إقليم النيل الأزرق المتاخمة للحدود الإثيوبية اشتباكات برية بين الجيش وتحالف قوات الدعم السريع والحركة الشعبية-شمال. وتشهد مناطق أخرى تأهبا عسكريا، فإلى أين تتجه الأمور في السودان؟",
-"link": "https://www.aljazeera.net/politics/2026/12/22/%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%ac%d8%a8%d9%87%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d8%b3%d8%aa%d9%86%d8%b2%d8%a7%d9%81-%d8%ad%d8%af%d9%88%d8%af%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/40-1797951001.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T14:40:05Z"
 },
 {
 "id": "28ae3bf066f9",
@@ -1157,26 +1177,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-cfcc6741fd10-TAIdgC4T.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-20T23:13:39Z"
-},
-{
-"id": "f43241fc11f0",
-"sec": "tech",
-"title": "هايسنس تعتزم الكشف عن أول تلفزيون من نوعه في العالم",
-"summary": "تضيف هايسنس اللون السماوي (Cyan) إلى الألوان الثلاثة الأساسية، وهي الأحمر والأخضر والأزرق، في تلفزيون تقول الشركة إنه الأول عالميًا بتقنية RGB MiniLED متعددة الألوان الأساسية. نُشر المقال هايسنس تعتزم الكشف عن أول تلفزيو",
-"link": "https://aitnews.com/2026/12/21/%d9%87%d8%a7%d9%8a%d8%b3%d9%86%d8%b3-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%aa%d9%84%d9%81%d8%b2%d9%8a%d9%88%d9%86-rgb-miniled-%d8%a8%d8%a3%d8%b1%d8%a8%d8%b9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/upload.png",
-"source": "البوابة التقنية",
-"time": "2026-12-20T21:55:07Z"
-},
-{
-"id": "8724153a5f2b",
-"sec": "tech",
-"title": "تعريف AMD Adrenalin 26.12.1 يسبب تقطيع الفيديو على كروت RX 7000!",
-"summary": "",
-"link": "https://arabhardware.net/news/amd-adrenalin-26-12-1-bug",
-"image": "https://arabhardware.net/storage/uploads/2026-03/69ab50f5b8eaf.amd-adrenalin-2024-graphics-settings-photoroom.pngmain69ab50f5c1bf7.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-20T20:45:00Z"
 },
 {
 "id": "bef8b6d03e51",
@@ -2820,7 +2820,7 @@
 "al": "12628",
 "hs": "",
 "as": "",
-"s": "بعد قليل",
+"s": "الشوط الاول",
 "st": "",
 "ch": null,
 "k": "2026-12-22T18:45:00Z"
@@ -2850,7 +2850,7 @@
 "al": "136",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "بعد قليل",
 "st": "جوزيبي مياتزا ( إيطاليا)",
 "ch": "MBC ACTION",
 "k": "2026-12-22T20:00:00Z"
@@ -2865,7 +2865,7 @@
 "al": "1439",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "بعد قليل",
 "st": "",
 "ch": "تطبيق شاشا",
 "k": "2026-12-22T20:45:00Z"
@@ -5166,5 +5166,5 @@
 "k": "2026-12-30T16:00:00Z"
 }
 ],
-"matches_at": "2026-12-22T18:36:01Z"
+"matches_at": "2026-12-22T18:55:48Z"
 }
