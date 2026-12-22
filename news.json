@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T00:55:44Z",
+"generated_at": "2026-12-22T01:05:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "c9a3e9f7f864",
+"sec": "world",
+"title": "استهداف سفينتين في مضيق هرمز وأسعار النفط ترتفع وسط مخاوف من اضطراب الإمدادات",
+"summary": "أعلنت هيئة عمليات التجارة البحرية البريطانية تعرّض سفينتين للاستهداف بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، مما أدى إلى اندلاع حرائق على متنيهما، في حين ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات جراء ت",
+"link": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-22T01:04:03Z"
+},
+{
 "id": "856331eef285",
 "sec": "world",
 "title": "ترامب يتهم الديمقراطيين بمساعدة إيران بعد تعثر قانون الدفاع",
@@ -77,16 +87,6 @@
 "image": "https://s.france24.com/media/display/331a9eda-fd98-11f1-abee-b345180e84f4/w:1024/p:16x9/capture-35ed6efb.jpg",
 "source": "فرانس 24",
 "time": "2026-12-21T23:43:40Z"
-},
-{
-"id": "c9a3e9f7f864",
-"sec": "world",
-"title": "استهداف سفينتين في مضيق هرمز وأسعار النفط ترتفع وسط مخاوف من اضطراب الإمدادات",
-"summary": "أعلنت هيئة عمليات التجارة البحرية البريطانية تعرّض سفينتين للاستهداف بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، مما أدى إلى اندلاع حرائق على متنيهما، في حين ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات جراء ت",
-"link": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1d61/live/a89dcda0-fd6e-11f1-83aa-1be806eb3ef7.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-21T23:33:43Z"
 },
 {
 "id": "c74f818bf138",
