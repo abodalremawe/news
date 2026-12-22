@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T08:05:54Z",
+"generated_at": "2026-12-22T08:11:16Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 91
+"n": 90
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,26 @@
 ],
 "items": [
 {
+"id": "c968d1cae475",
+"sec": "world",
+"title": "\"الدار\" تحقق 5.5 مليار درهم من مبيعات \"ذا غراوندز\" بدبي",
+"summary": "حققت مجموعة الدار مبيعات بقيمة 5.5 مليار درهم خلال إطلاق مشروع \"ذا غراوندز\" في دبي، إثر بيع 1,575 وحدة سكنية، مسجلة أعلى قيمة مبيعات عند إطلاق مشروع في تاريخها، وأعلى مبيعات يومية بقيمة 3.25 مليار درهم.",
+"link": "https://www.skynewsarabia.com/business/1912859-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%82%D9%82-5-5-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D8%B1%D9%87%D9%85-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B0%D8%A7-%D8%BA%D8%B1%D8%A7%D9%88%D9%86%D8%AF%D8%B2-%D8%A8%D8%AF%D8%A8%D9%8A",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912857/640/360/1-1912857.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-22T08:09:32Z"
+},
+{
+"id": "32a182ef9d8f",
+"sec": "tech",
+"title": "مبيعات لعبة Mortal Shell 2 تتجاوز حاجز المليون نسخة",
+"summary": "",
+"link": "https://arabhardware.net/news/mortal-shell-2-cross-1m-copies",
+"image": "https://arabhardware.net/storage/media/2026/12/m1-TymoZ9CH.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-22T08:04:33Z"
+},
+{
 "id": "f96399a5a46c",
 "sec": "world",
 "title": "آيزنكوت في أول زيارة إلى الولايات المتحدة... وإيران تتصدر مباحثاته مع ترامب",
@@ -47,6 +67,16 @@
 "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg",
 "source": "فرانس 24",
 "time": "2026-12-22T08:04:28Z"
+},
+{
+"id": "a37d3bd21886",
+"sec": "world",
+"title": "بعد ضربتين في إيران والعراق.. طهران تتوعد بـ\"انتقام موجع\"",
+"summary": "توعد أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي، الثلاثاء، أعداء بلاده بـ\"انتقام موجع\"، عقب مقتل 3 إيرانيين في ضربة بطائرة مسيّرة جنوبي العراق، وشخصين في تفجير استهدف سيارة قرب طهران.",
+"link": "https://www.skynewsarabia.com/world/1912858-%D8%B6%D8%B1%D8%A8%D8%AA%D9%8A%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D9%85%D9%88%D8%AC%D8%B9",
+"image": "https://images.skynewsarabia.com/images/v3/2026/10/11/1897694/95/53/1-1897694.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-22T08:04:23Z"
 },
 {
 "id": "a42006c34b04",
@@ -89,6 +119,16 @@
 "time": "2026-12-22T07:40:49Z"
 },
 {
+"id": "2c0e5c66178b",
+"sec": "tech",
+"title": "CES 2027: Intel تكشف موعد مؤتمرها الرئيسي والأنظار على معالجات Nova Lake",
+"summary": "",
+"link": "https://arabhardware.net/news/intel-ces-2027-nova-lake",
+"image": "https://arabhardware.net/storage/media/2026/12/img-60a4973e5125-474hqhug.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:23:38Z"
+},
+{
 "id": "bbf38546c014",
 "sec": "world",
 "title": "الهيل في القهوة.. هل تكفي رشة في الفنجان لجني فوائده؟",
@@ -99,6 +139,36 @@
 "time": "2026-12-22T07:23:12Z"
 },
 {
+"id": "b9b6cebe60c2",
+"sec": "tech",
+"title": "CES 2027: تسريب يكشف Legion Go Gen 2 بمعالج Intel Arc G3 Extreme",
+"summary": "",
+"link": "https://arabhardware.net/news/legion-go-gen-2-intel-leak",
+"image": "https://arabhardware.net/storage/media/2026/12/img-0964b3318484-Y0hO2H3S.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:22:36Z"
+},
+{
+"id": "80b6dde0c4dc",
+"sec": "tech",
+"title": "CES 2027: AMD تعد بـ \"أجهزة أكثر وألعاب أكثر\" في مؤتمرها يوم 5 يناير",
+"summary": "",
+"link": "https://arabhardware.net/news/amd-ces-2027-press-conference",
+"image": "https://arabhardware.net/storage/media/2026/12/img-adca03496f9a-iSdjtrhN.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:21:27Z"
+},
+{
+"id": "c10f4ad2afc3",
+"sec": "tech",
+"title": "CES 2027: تقرير يتوقع ظهور جنسن هوانغ ولا كلمة رئيسية لـ NVIDIA حتى الآن",
+"summary": "",
+"link": "https://arabhardware.net/news/ces-2027-nvidia-jensen-huang",
+"image": "https://arabhardware.net/storage/media/2026/12/img-bf039b93948b-143vuIwp.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:20:24Z"
+},
+{
 "id": "5f229552680d",
 "sec": "world",
 "title": "إرهاق الشاشات.. عادات بسيطة تمنح عينيك استراحة",
@@ -107,6 +177,36 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912798/640/360/1-1912798.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T07:19:18Z"
+},
+{
+"id": "054f46957ffb",
+"sec": "tech",
+"title": "CES 2027: ASUS ROG تعد بحلول مبتكرة لكروت الشاشة في حدث Explore the ROG Lab",
+"summary": "",
+"link": "https://arabhardware.net/news/asus-rog-ces-2027-livestream",
+"image": "https://arabhardware.net/storage/media/2026/12/img-1004685087e8-sB5A96SH.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:19:14Z"
+},
+{
+"id": "d0a0ec45d361",
+"sec": "tech",
+"title": "CES 2027: LG تكشف عن تلفزيون Quad Color Micro RGB بقياس 116 بوصة",
+"summary": "",
+"link": "https://arabhardware.net/news/lg-micro-rgb-mrgb99-ces-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/img-08b6c80b7090-93UGv6RW.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:17:57Z"
+},
+{
+"id": "9537effedd16",
+"sec": "tech",
+"title": "CES 2027: موعد مؤتمر سامسونج The First Look بتوقيت مصر والسعودية",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-the-first-look-ces-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/img-6d05fdc35f7e-FwVPervZ.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T07:09:55Z"
 },
 {
 "id": "658fb2867bbd",
@@ -394,7 +494,7 @@
 "title": "الكونغرس الأمريكي يقر قيودا على صادرات الرقائق الإلكترونية والصين تتوعد بالرد",
 "summary": "وسط احتدام المنافسة على تقنيات الذكاء الاصطناعي، أقر الكونغرس الأمريكي، الإثنين، ثلاثة مشاريع قوانين لتشديد القيود على صادرات الرقائق الإلكترونية، ما دفع الصين إلى التوعد باتخاذ \"تدابير حازمة\". وأثارت الإجراءات انتقادات ",
 "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261222-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%82%D9%8A%D9%88%D8%AF-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-"image": "https://s.france24.com/media/display/24917e90-fc8c-11f1-a691-93f4f5b28d02/w:1024/p:16x9/d379c00dd2b404a994656b7792bab04e9dc32479.jpg",
+"image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-22T02:59:20Z"
 },
@@ -427,26 +527,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912790/640/360/1-1912790.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T02:39:05Z"
-},
-{
-"id": "f59173ffc4a9",
-"sec": "world",
-"title": "مقتل قيادي بكتائب حزب الله وثلاثة إيرانيين بالعراق... وإيران تتصدر لقاء ترامب وآيزنكوت",
-"summary": "وسط أحداث متصاعدة في الشرق الأوسط، أسفرت ضربة بمسيّرة جنوب العراق، الإثنين، عن مقتل قيادي في كتائب حزب الله وثلاثة إيرانيين، فيما أمرت بغداد بـ\"تحقيق فوري\". وفي إسرائيل، أعلن غادي آيزنكوت أن إيران ستتصدر محادثاته المرتقب",
-"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261222-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-"image": "https://s.france24.com/media/display/69f6c77c-fdb0-11f1-a6ab-b345180e84f4/w:1024/p:16x9/2026-12-21T211551Z-867720801-RC2LCPAFDNBY-RTRMADP-3-IRAQ-SECURITY.jpg",
-"source": "فرانس 24",
-"time": "2026-12-22T02:38:55Z"
-},
-{
-"id": "2cc7cd0660dd",
-"sec": "world",
-"title": "عودة الاغتيالات السرية.. أكسيوس يكشف تفاصيل مقتل عالم إيراني في طهران",
-"summary": "كشف موقع أكسيوس عن تفاصيل جديدة بشأن العالم الإيراني الذي اغتيل قرب طهران، وسط شكوك حول عودة الاغتيالات السرية في ظل حرب بدأتها الولايات المتحدة وإسرائيل.",
-"link": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d9%88%d8%af%d8%a9-%d8%a7%d9%84%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%a9-%d8%a3%d9%83%d8%b3%d9%8a%d9%88%d8%b3-%d9%8a%d9%83%d8%b4%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/getty_69a8fbd815-1772682200.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T02:35:05Z"
 },
 {
 "id": "c74f818bf138",
@@ -1069,16 +1149,6 @@
 "time": "2026-12-18T18:11:54Z"
 },
 {
-"id": "4f2d24d23381",
-"sec": "tech",
-"title": "مراجعة كاميرا Reolink Argus MagiCam: مراقبة ذكية دون تعقيدات",
-"summary": "",
-"link": "https://arabhardware.net/reviews/reolink-argus-magicam-camera-review",
-"image": "https://arabhardware.net/storage/media/2026/12/91997-tiH9UZJh.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-18T18:01:00Z"
-},
-{
 "id": "70f65343939a",
 "sec": "ai",
 "title": "ملخص الأسبوع | نموذج جديد من GPT وليدي غاغا شخصية في لعبة",
@@ -1087,36 +1157,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/dysmbr-2026-PZqo2dJj.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-18T12:42:59Z"
-},
-{
-"id": "02886000065d",
-"sec": "tech",
-"title": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
-"summary": "",
-"link": "https://arabhardware.net/news/huawei-pura-x-max-durability",
-"image": "https://arabhardware.net/storage/media/2026/12/89731-qNHprAsV.png",
-"source": "عرب هاردوير",
-"time": "2026-12-18T12:27:30Z"
-},
-{
-"id": "fbae1847acf5",
-"sec": "tech",
-"title": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
-"summary": "",
-"link": "https://arabhardware.net/news/windows-11-update-reinstall-fix",
-"image": "https://arabhardware.net/storage/media/2026/12/91914-44m2HYvj.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-18T10:19:29Z"
-},
-{
-"id": "b91eca26d022",
-"sec": "tech",
-"title": "فتح الحجز المسبق لهاتف HONOR X90 Pro Max في الصين بمزايا رائدة",
-"summary": "",
-"link": "https://arabhardware.net/news/honor-x90-pro-max-preorders",
-"image": "https://arabhardware.net/storage/media/2026/12/91910-9xXINUJr.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-18T10:00:00Z"
 },
 {
 "id": "4d488d85ac8d",
@@ -1129,36 +1169,6 @@
 "time": "2026-12-18T07:21:21Z"
 },
 {
-"id": "803b6849829c",
-"sec": "tech",
-"title": "الكشف عن نظام الشراسة في Lords of the Fallen II | قرابة 50 حركة إعدام!",
-"summary": "",
-"link": "https://arabhardware.net/news/lords-of-the-fallen-2-aggression-system",
-"image": "https://arabhardware.net/storage/media/2026/12/img-f875b0eb3ed0-UHZqfYvb.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-18T06:44:01Z"
-},
-{
-"id": "764dc16b87d7",
-"sec": "tech",
-"title": "مراجعة لوحة المفاتيح SteelSeries APEX Pro TKL Gen 3",
-"summary": "",
-"link": "https://arabhardware.net/reviews/steelseries-apex-pro-tkl-gen-3-review",
-"image": "https://arabhardware.net/storage/media/2026/12/mragaa-loh-almfatyh-steel-series-apex-pro-tkl-gen-3-keyboardsteel-9-W13vxLXc.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-17T22:59:00Z"
-},
-{
-"id": "5550322649e3",
-"sec": "tech",
-"title": "مراجعة لوحة المفاتيح SteelSeries APEX Pro TKL Gen 3",
-"summary": "",
-"link": "https://arabhardware.net/reviews/apex-pro-gen-3-in-cyber-color-review",
-"image": "https://arabhardware.net/storage/media/2026/12/mragaa-loh-almfatyh-steel-series-apex-pro-tkl-gen-3-keyboardsteel-9-W13vxLXc.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-17T22:59:00Z"
-},
-{
 "id": "35d5e25ebbec",
 "sec": "sports",
 "title": "محكمة التحكيم الرياضي ترفض طعن المغرب في قضية نهائي كأس أمم أفريقيا 2025",
@@ -1167,16 +1177,6 @@
 "image": "https://s.france24.com/media/display/f3865ed2-c688-11ea-856e-005056bff430/w:1024/p:16x9/7ebec5634f325b288892cd05cf0100f49b68911e.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-17T16:30:10Z"
-},
-{
-"id": "29fb0f43085a",
-"sec": "tech",
-"title": "CES 2027: شاشة LG UltraGear evo GX9 بسطوع 1700 شمعة ومساعد ذكي",
-"summary": "",
-"link": "https://arabhardware.net/news/lg-ultragear-evo-gx9-45gx950c-ces2027",
-"image": "https://arabhardware.net/storage/media/2026/12/img-037963121188-ulkM93pv.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-17T15:25:10Z"
 },
 {
 "id": "bc378190374d",
