@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T20:50:57Z",
+"generated_at": "2026-12-22T20:56:03Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -28,8 +28,8 @@
 },
 {
 "source": "البوابة التقنية",
-"ok": true,
-"n": 10
+"ok": false,
+"err": "ParseError"
 },
 {
 "source": "عرب هاردوير",
@@ -59,6 +59,16 @@
 "time": "2026-12-22T19:48:45Z"
 },
 {
+"id": "c92813c3fae5",
+"sec": "tech",
+"title": "CES 2027: ثلاجة جديدة من سامسونج بسعة 702 لتر وفرن يتعرف على المكونات",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/img-6f5fba7287f4-MOrAAAGk.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T19:46:39Z"
+},
+{
 "id": "abaec486f890",
 "sec": "world",
 "title": "آيزنكوت يلتقي \"أعظم أصدقاء إسرائيل\" دونالد ترامب اليوم",
@@ -67,6 +77,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
 "source": "بي بي سي عربي",
 "time": "2026-12-22T19:45:51Z"
+},
+{
+"id": "d12733a31b5d",
+"sec": "ai",
+"title": "مهارات مزيفة لوكلاء الذكاء الاصطناعي تسرق كلمات المرور على ويندوز!",
+"summary": "",
+"link": "https://arabhardware.net/news/skills-sh-malicious-agent-skills",
+"image": "https://arabhardware.net/storage/media/2026/12/img-af56c86363e8-VRUrH5qt.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T19:36:22Z"
 },
 {
 "id": "a7d33d4e8418",
@@ -187,16 +207,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912975/640/360/1-1912975.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T17:39:15Z"
-},
-{
-"id": "afcaf9b1a4c7",
-"sec": "world",
-"title": "وعد ترمب بـ75 مليون دولار وتجاهل الفلسطينيين.. كواليس مشروع إنفانتينو في غزة",
-"summary": "تثير تعهدات إنفانتينو بشأن مشروع استثماري في غزة تساؤلات حول تجاوز الهيئات الداخلية لفيفا والاتحاد الفلسطيني، وسط غموض يحيط بآليات التنفيذ والرقابة.",
-"link": "https://www.aljazeera.net/sport/2026/12/22/%d8%a5%d9%86%d9%81%d8%a7%d9%86%d8%aa%d9%8a%d9%86%d9%88-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85-%d8%ba%d8%b2%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%81%d9%8a%d9%81%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/reuters_6a75f45d-1786115165.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T17:30:00Z"
 },
 {
 "id": "317f821809bb",
@@ -537,6 +547,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/18gazzaa-1797940729.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-22T15:50:00Z"
+},
+{
+"id": "44e16c5b90c9",
+"sec": "world",
+"title": "مئير كوهين أول سفير لإسرائيل في المغرب",
+"summary": "سياسي إسرائيلي وعضو في حزب \"يش عتيد\"، شغل مناصب سياسية ووزارية عدة، أبرزها رئاسة بلدية ديمونة ووزارة الرفاه والأمن الاجتماعي، وأمضى نحو 13 عاما عضوا في الكنيست.",
+"link": "https://www.aljazeera.net/encyclopedia/2026/12/22/%d9%85%d8%a6%d9%8a%d8%b1-%d9%83%d9%88%d9%87%d9%8a%d9%86-%d8%a3%d9%88%d9%84-%d8%b3%d9%81%d9%8a%d8%b1-%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/14-1797858456.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-22T15:48:50Z"
 },
 {
 "id": "5b0ca1f6a743",
@@ -1169,16 +1189,6 @@
 "time": "2026-12-21T00:13:27Z"
 },
 {
-"id": "5064f5f309ee",
-"sec": "tech",
-"title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
-"summary": "",
-"link": "https://arabhardware.net/news/honor-falcons-pubg-mobile-tournament",
-"image": "https://arabhardware.net/storage/media/2026/12/img-cfcc6741fd10-TAIdgC4T.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-20T23:13:39Z"
-},
-{
 "id": "bef8b6d03e51",
 "sec": "ai",
 "title": "OpenAI تزعم إثبات جزء الرتبة من تخمين BSD الرياضي | الصيغة الكاملة لم تُحسم",
@@ -1437,16 +1447,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/01m9v4f893fw2ep45dba4446kr01m9v4f8pj5ffy0r15n64534kz-dvgMHawd.png",
 "source": "عرب هاردوير",
 "time": "2026-12-15T18:58:46Z"
-},
-{
-"id": "c4f9ff60708e",
-"sec": "ai",
-"title": "DeepSeek تطلق V4.1-Flash-1214 بترخيص MIT واستدعاء متوازٍ للأدوات",
-"summary": "",
-"link": "https://arabhardware.net/news/deepseek-v4-1-flash-1214",
-"image": "https://arabhardware.net/storage/media/2026/12/deepseek-social-card-0Zj4ZO5H.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-15T18:09:28Z"
 },
 {
 "id": "422e4da0727a",
