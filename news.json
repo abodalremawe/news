@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T12:10:48Z",
+"generated_at": "2026-12-22T12:15:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,12 +19,12 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 97
+"n": 96
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e8ae3268221b",
+"sec": "tech",
+"title": "جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية",
+"summary": "جنرال موتورز تتيح «سوبر كروز» في السعودية على أكثر من 36 ألف كيلومتر من الطرق المتوافقة، مع ضرورة انتباه السائق للطريق واستعداده للتحكم بالمركبة. نُشر المقال جنرال موتورز تتيح «سوبر كروز» لمساعدة السائق في السعودية أولًا",
+"link": "https://aitnews.com/2026/12/22/%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d9%82-%d8%af%d9%88%d9%86-%d8%a7%d9%84%d9%8a%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/gm-super-cruise-saudi-1200x675-807b07931ec8.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-22T12:11:38Z"
+},
 {
 "id": "8fd28165f697",
 "sec": "sports",
@@ -1127,16 +1137,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912400/640/360/1-1912400.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-19T23:24:16Z"
-},
-{
-"id": "be2339042a55",
-"sec": "tech",
-"title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
-"summary": "",
-"link": "https://arabhardware.net/news/jordan-efootball-wec26-world-champion",
-"image": "https://arabhardware.net/storage/media/2026/12/kv-d-1920-dpiIGulX.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-19T23:13:44Z"
 },
 {
 "id": "016cef1d2fac",
