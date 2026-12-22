@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T05:46:11Z",
+"generated_at": "2026-12-22T05:50:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 94
+"n": 93
 },
 {
 "source": "فرانس 24 رياضة",
@@ -167,6 +167,16 @@
 "image": "https://s.france24.com/media/display/69f6c77c-fdb0-11f1-a6ab-b345180e84f4/w:1024/p:16x9/2026-12-21T211551Z-867720801-RC2LCPAFDNBY-RTRMADP-3-IRAQ-SECURITY.jpg",
 "source": "فرانس 24",
 "time": "2026-12-22T02:38:55Z"
+},
+{
+"id": "2cc7cd0660dd",
+"sec": "world",
+"title": "عودة الاغتيالات السرية.. أكسيوس يكشف تفاصيل مقتل عالم إيراني في طهران",
+"summary": "كشف موقع أكسيوس عن تفاصيل جديدة بشأن العالم الإيراني الذي اغتيل قرب طهران، وسط شكوك حول عودة الاغتيالات السرية في ظل حرب بدأتها الولايات المتحدة وإسرائيل.",
+"link": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d9%88%d8%af%d8%a9-%d8%a7%d9%84%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%a9-%d8%a3%d9%83%d8%b3%d9%8a%d9%88%d8%b3-%d9%8a%d9%83%d8%b4%d9%81?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/getty_69a8fbd815-1772682200.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-22T02:35:05Z"
 },
 {
 "id": "a045a1fe2bf9",
@@ -557,16 +567,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912767/640/360/1-1912767.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T20:13:05Z"
-},
-{
-"id": "c4fa3c8d118c",
-"sec": "world",
-"title": "مواجهات وقطع طرق.. احتجاجات مناصري حزب الله تتواصل في بيروت",
-"summary": "اندلعت مواجهات، الاثنين، بين مناصرين لحزب الله والقوى الأمنية عند المدخل الخلفي للسراي الحكومي في العاصمة اللبنانية بيروت، وفق ما أفاد مراسل \"سكاي نيوز عربية\".",
-"link": "https://www.skynewsarabia.com/middle-east/1912770-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912769/640/360/1-1912769.JPG",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-21T20:05:52Z"
 },
 {
 "id": "e8a370b1761f",
