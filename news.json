@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T02:50:53Z",
+"generated_at": "2026-12-22T02:55:57Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,16 +117,6 @@
 "image": "https://s.france24.com/media/display/331a9eda-fd98-11f1-abee-b345180e84f4/w:1024/p:16x9/capture-35ed6efb.jpg",
 "source": "فرانس 24",
 "time": "2026-12-21T23:43:40Z"
-},
-{
-"id": "6e84f603866b",
-"sec": "world",
-"title": "قريبان نازيّان.. أسرار تاريخية جديدة في شجرة عائلة ترمب",
-"summary": "تكشف وثائق ألمانية تم الكشف عنها بأمريكا انضمام اثنين من أقارب الرئيس ترمب البعيدين إلى الحزب النازي الألماني، أحدهما عام 1940 والآخر عام 1929. وتم الحصول على تلك الوثائق في الحرب العالمية الثانية.",
-"link": "https://www.aljazeera.net/politics/2026/12/22/%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%86-%d9%86%d8%a7%d8%b2%d9%8a%d8%a7%d9%86-%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/afp_69a730c9f206-1772564682.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-21T23:36:59Z"
 },
 {
 "id": "c74f818bf138",
@@ -557,6 +547,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/67978-1797883126.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-21T18:48:04Z"
+},
+{
+"id": "ebffacd61087",
+"sec": "world",
+"title": "الكويت تعلن تصديها لهجمات صاروخية وطائرات مسيرة",
+"summary": "تصدت الدفاعات الجوية الكويتية فجر الثلاثاء لهجمات صاروخية ومسيرات معادية، مع إطلاق صفارات الإنذار، فيما أعلن الحرس الثوري استهداف قاعدة علي السالم الجوية.",
+"link": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%b5%d9%81%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%86%d8%b0%d8%a7%d8%b1-6?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/ap_69c406a811d79-1774454440.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-21T18:47:17Z"
 },
 {
 "id": "e8a370b1761f",
