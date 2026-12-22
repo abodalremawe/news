@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T23:48:35Z",
+"generated_at": "2026-12-22T23:55:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -157,6 +157,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1912995/640/360/1-1912995.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T20:59:57Z"
+},
+{
+"id": "b85212d8c5e1",
+"sec": "world",
+"title": "قيود تصدير الرقائق تهبط بأسهم التكنولوجيا الأمريكية عند الإغلاق",
+"summary": "تراجعت مؤشرات وول ستريت بعد إقرار مجلس النواب الأميركي تشريعا لتشديد قيود تصدير الرقائق وخفض التصنيف الائتماني لإنفيديا، لتنتهي موجة صعود استمرت 4 جلسات.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/23/%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%aa%d9%87%d8%a8%d8%b7-%d8%a8%d8%a3%d8%b3%d9%87%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/doc-d3qn9wf-1793382286.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-22T20:47:40Z"
 },
 {
 "id": "5378152e0f0d",
@@ -399,22 +409,22 @@
 "time": "2026-12-22T18:03:18Z"
 },
 {
-"id": "4d689b20e823",
-"sec": "world",
-"title": "إيران مباشر.. طهران تتهم واشنطن بتنفيذ اغتيالات وترمب يؤكد تحقيق نصر دون قتال",
-"summary": "قال الرئيس الأمريكي دونالد ترمب إن بلاده على وشك إنهاء ملف إيران، مشيرا إلى أنها حققت انتصارا في إيران من دون أن تضطر لخوض أي قتال فعلي.",
-"link": "https://www.aljazeera.net/news/liveblog/2026/12/23/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%87%d9%85-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%a8%d8%aa%d9%86%d9%81%d9%8a%d8%b0?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1e995b-1797167451.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T18:01:00Z"
-},
-{
 "id": "f955f8d242bd",
 "sec": "world",
 "title": "اليمن مباشر.. القوات الحكومية تستهدف الحوثيين في تعز وتحذير أممي من ارتفاع عدد النازحين",
 "summary": "أعلنت القوات الحكومية مواصلة قصف مواقع الحوثيين على جبهات مأرب والتصدي لمحاولات تسلل وتدمير منصات وآليات تابعة للجماعة في محافظة الجوف.",
 "link": "https://www.aljazeera.net/news/liveblog/2026/12/23/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-5?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2adabd43a02-1797970621.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-22T18:01:00Z"
+},
+{
+"id": "4d689b20e823",
+"sec": "world",
+"title": "إيران مباشر.. طهران تتهم واشنطن بتنفيذ اغتيالات وترمب يؤكد تحقيق نصر دون قتال",
+"summary": "قال الرئيس الأمريكي دونالد ترمب إن بلاده على وشك إنهاء ملف إيران، مشيرا إلى أنها حققت انتصارا في إيران من دون أن تضطر لخوض أي قتال فعلي.",
+"link": "https://www.aljazeera.net/news/liveblog/2026/12/23/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%87%d9%85-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%a8%d8%aa%d9%86%d9%81%d9%8a%d8%b0?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1e995b-1797167451.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-22T18:01:00Z"
 },
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797972006.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-22T17:46:23Z"
-},
-{
-"id": "8f8ed90ccd45",
-"sec": "world",
-"title": "مسيّرة إسرائيلية تستهدف مركبة في شارع الجلاء بغزة",
-"summary": "يتواصل التصعيد الميداني في غزة مع استمرار الغارات والقصف المدفعي الإسرائيلي على مناطق متفرقة، وهو ما يفاقم حصيلة الضحايا ويزيد من اتساع رقعة الاستهداف داخل القطاع.",
-"link": "https://www.aljazeera.net/video/2026/12/22/%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%85%d8%b1%d9%83%d8%a8%d8%a9-%d9%81%d9%8a-%d8%b4%d8%a7%d8%b1%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797967222.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-22T17:45:59Z"
 },
 {
 "id": "30dec87dcc45",
@@ -4806,5 +4806,5 @@
 "k": "2026-12-30T20:15:00Z"
 }
 ],
-"matches_at": "2026-12-22T23:36:08Z"
+"matches_at": "2026-12-22T23:55:43Z"
 }
