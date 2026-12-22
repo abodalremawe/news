@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T22:41:28Z",
+"generated_at": "2026-12-22T22:55:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 90
+"n": 91
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "7e38aefb963d",
+"sec": "world",
+"title": "\"قطعة من غزة\".. ما سر هدية آيزنكوت لترامب؟",
+"summary": "كشفت تقارير صحفية أن رئيس الوزراء الإسرائيلي غادي آيزنكوت قدم \"حجرا من غزة\" هدية للرئيس الأميركي دونالد ترامب.",
+"link": "https://www.skynewsarabia.com/middle-east/1913010-%D9%82%D8%B7%D8%B9%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%B3%D8%B1-%D9%87%D8%AF%D9%8A%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913009/640/360/1-1913009.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-22T22:51:55Z"
+},
+{
 "id": "7396dd2f7289",
 "sec": "world",
 "title": "كوريا الشمالية تهدد باستهداف اليابان",
@@ -47,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913006/640/360/1-1913006.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T22:36:27Z"
+},
+{
+"id": "8831285d9069",
+"sec": "ai",
+"title": "Claude يسجل الدخول إلى المواقع نيابة عنك بكلمات مرورك المحفوظة",
+"summary": "",
+"link": "https://arabhardware.net/news/claude-saved-logins-sign-in",
+"image": "https://arabhardware.net/storage/media/2026/12/img-8414c9da1702-3etpESda.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-22T22:27:32Z"
 },
 {
 "id": "abaec486f890",
@@ -467,16 +487,6 @@
 "image": "https://images.skynewsarabia.com/images/v3/2026/10/09/1897497/95/53/1-1897497.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T17:13:25Z"
-},
-{
-"id": "0a338dfbc29e",
-"sec": "world",
-"title": "\"لو عرفوني لأصبحنا أصدقاء\".. فينيسيوس يوجه رسالة إلى جماهير برشلونة",
-"summary": "يكشف البرازيلي فينيسيوس جونيور عن معاناته من ضغوط الشهرة والعنصرية وتراجع مستواه مع ريال مدريد، موضحا أسباب تصرفاته المثيرة للجدل داخل الملعب.",
-"link": "https://www.aljazeera.net/sport/2026/12/22/%d9%84%d9%88-%d8%b9%d8%b1%d9%81%d9%88%d9%86%d9%8a-%d9%84%d8%a3%d8%b5%d8%a8%d8%ad%d9%86%d8%a7-%d8%a3%d8%b5%d8%af%d9%82%d8%a7%d8%a1-%d9%81%d9%8a%d9%86%d9%8a%d8%b3%d9%8a%d9%88%d8%b3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2ad7feed378-1797969918.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T17:03:53Z"
 },
 {
 "id": "846e5046dc58",
@@ -1437,16 +1447,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/meet-skydive-open-graph-LIjRD8yO.png",
 "source": "عرب هاردوير",
 "time": "2026-12-15T19:09:25Z"
-},
-{
-"id": "c3b187fc9d3a",
-"sec": "ai",
-"title": "Cloudflare تزوّد شركة ذكاء اصطناعي بالمعالجات في صفقة 8.6 مليار دولار",
-"summary": "",
-"link": "https://arabhardware.net/news/cloudflare-ai-compute-deal",
-"image": "https://arabhardware.net/storage/media/2026/12/01m9v4f893fw2ep45dba4446kr01m9v4f8pj5ffy0r15n64534kz-dvgMHawd.png",
-"source": "عرب هاردوير",
-"time": "2026-12-15T18:58:46Z"
 },
 {
 "id": "422e4da0727a",
