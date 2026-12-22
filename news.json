@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T23:16:08Z",
+"generated_at": "2026-12-22T23:20:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -28,8 +28,8 @@
 },
 {
 "source": "البوابة التقنية",
-"ok": false,
-"err": "ParseError"
+"ok": true,
+"n": 10
 },
 {
 "source": "عرب هاردوير",
@@ -147,16 +147,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1912993/640/360/1-1912993.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T20:46:50Z"
-},
-{
-"id": "6f89014f0921",
-"sec": "world",
-"title": "ديربي الرجاء والوداد مهدد بمدرجات خالية.. ما القصة؟",
-"summary": "يقترب موعد المباراة الأكثر جماهيرية وشعبية في المغرب والقارة السمراء، حيث تحتضن الدار البيضاء ديربي الرجاء والوداد في ظروف مختلفة تماما عما كان يحدث سابقا.",
-"link": "https://www.aljazeera.net/sport/2026/12/23/%d8%af%d9%8a%d8%b1%d8%a8%d9%8a-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%88%d8%af%d8%a7%d8%af-%d9%85%d9%87%d8%af%d8%af-%d8%a8%d9%85%d8%af%d8%b1%d8%ac%d8%a7%d8%aa?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2025/04/wmnnn5-1744388747.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-22T19:59:00Z"
 },
 {
 "id": "0da00afc22c6",
@@ -477,6 +467,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912975/640/360/1-1912975.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T17:39:15Z"
+},
+{
+"id": "afcaf9b1a4c7",
+"sec": "world",
+"title": "وعد ترمب بـ75 مليون دولار وتجاهل الفلسطينيين.. كواليس مشروع إنفانتينو في غزة",
+"summary": "تثير تعهدات إنفانتينو بشأن مشروع استثماري في غزة تساؤلات حول تجاوز الهيئات الداخلية لفيفا والاتحاد الفلسطيني، وسط غموض يحيط بآليات التنفيذ والرقابة.",
+"link": "https://www.aljazeera.net/sport/2026/12/22/%d8%a5%d9%86%d9%81%d8%a7%d9%86%d8%aa%d9%8a%d9%86%d9%88-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85-%d8%ba%d8%b2%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%81%d9%8a%d9%81%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/reuters_6a75f45d-1786115165.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-22T17:30:00Z"
 },
 {
 "id": "30dec87dcc45",
