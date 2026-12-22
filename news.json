@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T22:11:25Z",
+"generated_at": "2026-12-22T22:25:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 90
+"n": 89
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,12 +39,22 @@
 ],
 "items": [
 {
+"id": "abaec486f890",
+"sec": "world",
+"title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
+"summary": "يرجح مراقبون أن يسعى آيزنكوت إلى تدشين علاقة قوية مع ترامب، في محاولة لطمأنة الإسرائيليين بأن رحيل نتنياهو عن السلطة لم يضرّ بعلاقة دولتهم بأهم شركائها الاستراتيجيين.",
+"link": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-22T22:20:31Z"
+},
+{
 "id": "9d367ab7da28",
 "sec": "world",
 "title": "اللقاء الأول.. ترامب يستقبل آيزنكوت في فلوريدا",
 "summary": "التقى رئيس الوزراء الإسرائيلي غادي آيزنكوت الرئيس الأمريكي دونالد ترامب في فلوريدا، الثلاثاء، في أول لقاء بينهما وجها لوجه.",
 "link": "https://www.skynewsarabia.com/world/1913003-%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913004/640/360/1-1913004.jpg",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913005/640/360/1-1913005.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T22:04:44Z"
 },
@@ -127,16 +137,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-6f5fba7287f4-MOrAAAGk.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T19:46:39Z"
-},
-{
-"id": "abaec486f890",
-"sec": "world",
-"title": "آيزنكوت يلتقي \"أعظم أصدقاء إسرائيل\" دونالد ترامب اليوم",
-"summary": "يرجح مراقبون أن يسعى آيزنكوت إلى تدشين علاقة قوية مع ترامب، في محاولة لطمأنة الإسرائيليين بأن رحيل نتنياهو عن السلطة لم يضرّ بعلاقة دولتهم بأهم شركائها الاستراتيجيين.",
-"link": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-22T19:45:51Z"
 },
 {
 "id": "d12733a31b5d",
