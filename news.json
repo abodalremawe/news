@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T03:40:46Z",
+"generated_at": "2026-12-22T03:45:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "2a2e5e7dca53",
+"sec": "tech",
+"title": "سوريا في 2026.. كيف تغيّر المشهد التقني؟",
+"summary": "يرصد التقرير ما تغيّر في سوريا خلال 2026، من مشروعات الألياف الضوئية وترخيص «ستارلينك» إلى قبول بطاقات الدفع الدولية ورقمنة الخدمات الحكومية، وما بقي قيد التنفيذ. نُشر المقال سوريا في 2026.. كيف تغيّر المشهد التقني؟ أولً",
+"link": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%85%d8%b4%d9%87%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-2026/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/Syria-Tech-2026-Cover-10603f00722d.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-22T03:44:10Z"
+},
 {
 "id": "c9a3e9f7f864",
 "sec": "world",
@@ -1167,16 +1177,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-037963121188-ulkM93pv.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-17T15:25:10Z"
-},
-{
-"id": "32040fe9f684",
-"sec": "tech",
-"title": "OnePlus تطلق هاتفي Turbo 7 و Turbo 7 Pro | تبريد بمروحة وبطارية ضخمة!",
-"summary": "",
-"link": "https://arabhardware.net/news/oneplus-turbo-7-series-launch",
-"image": "https://arabhardware.net/storage/media/2026/12/img-69d31a6441ee-YLnetkab.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-17T14:25:36Z"
 },
 {
 "id": "bc378190374d",
