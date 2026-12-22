@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T06:41:25Z",
+"generated_at": "2026-12-22T06:45:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 93
+"n": 92
 },
 {
 "source": "فرانس 24 رياضة",
@@ -167,6 +167,16 @@
 "image": "https://s.france24.com/media/display/08af5f56-fdb5-11f1-ad1d-c96e65c7c051/w:1024/p:16x9/AFP-20261221-E36J663-v1-HighRes-UkraineRussiaConflictWar.jpg",
 "source": "فرانس 24",
 "time": "2026-12-22T03:18:02Z"
+},
+{
+"id": "1eaa86c4ed09",
+"sec": "world",
+"title": "تونس.. الأطباء الشبان يدخلون في إضراب ليومين لتحسين أوضاعهم",
+"summary": "دخل الأطباء الشبان في تونس إضرابا ليومين يشمل المستشفيات وكليات الطب، احتجاجا على تأخر صرف مستحقاتهم المالية وتعثر الحوار مع وزارة الصحة بشأن التدريبات بالخارج.",
+"link": "https://www.aljazeera.net/news/2026/12/22/%d8%aa%d9%88%d9%86%d8%b3-%d8%a7%d9%84%d8%a3%d8%b7%d8%a8%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d9%86-%d9%8a%d8%af%d8%ae%d9%84%d9%88%d9%86-%d9%81%d9%8a-%d8%a5%d8%b6%d8%b1%d8%a7%d8%a8?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/dthb-1797915520.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-22T03:10:16Z"
 },
 {
 "id": "d0b9e1117533",
@@ -547,16 +557,6 @@
 "image": "https://s.france24.com/media/display/3a43aa3c-fd82-11f1-9b4f-dda51d11c6f2/w:1024/p:16x9/AP19284702457574.jpg",
 "source": "فرانس 24",
 "time": "2026-12-21T21:19:01Z"
-},
-{
-"id": "b3770c9cc33b",
-"sec": "world",
-"title": "مسؤول بالبيت الأبيض: لا علم لنا بخطة إسرائيلية لضرب إيران",
-"summary": "نقل موقع أكسيوس عن مسؤول في البيت الأبيض، الاثنين، قوله إنه ليس على علم بأي خطة إسرائيلية لشن هجوم على إيران في منتصف ديسمبر.",
-"link": "https://www.skynewsarabia.com/world/1912775-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A8%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%B9%D9%84%D9%85-%D8%A8%D8%AE%D8%B7%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-"image": "https://images.skynewsarabia.com/images/v3/2021/01/28/1411198/95/53/1-1411198.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-21T21:17:28Z"
 },
 {
 "id": "6ff98334e3a1",
