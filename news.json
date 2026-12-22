@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T09:21:02Z",
+"generated_at": "2026-12-22T09:25:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 91
+"n": 90
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "33e2cf8aacdc",
+"sec": "world",
+"title": "هجوم جديد يستهدف ناقلة نفط قبالة سواحل العراق",
+"summary": "أكد رئيس خلية الإعلام الأمني في العراق، الفريق سعد معن، الثلاثاء، تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول.",
+"link": "https://www.skynewsarabia.com/middle-east/1912875-%D9%87%D8%AC%D9%88%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+"image": "https://images.skynewsarabia.com/images/v2/2026/08/14/1886146/95/53/1-1886146.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-22T09:21:30Z"
+},
 {
 "id": "e878d25ab1b5",
 "sec": "world",
@@ -507,16 +517,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b291768ee-1797855080.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-22T04:58:16Z"
-},
-{
-"id": "7f67104e51f2",
-"sec": "world",
-"title": "أمين عدلي يروي كواليس مؤثرة من أصعب أيام حياته مع منتخب المغرب",
-"summary": "شهادة مؤثرة لنجم المغرب عن محنة شخصية عاشها قبل كأس أفريقيا 2023، ومواقف متتابعة تركت أثرا لا ينساه حتى اليوم.",
-"link": "https://www.aljazeera.net/sport/2026/12/22/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a3%d9%85%d9%8a%d9%86-%d8%b9%d8%af%d9%84%d9%8a-%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%85%d8%a4%d8%ab%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2a2414-1797923860.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T04:55:14Z"
 },
 {
 "id": "2a2e5e7dca53",
