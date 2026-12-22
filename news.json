@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T00:05:44Z",
+"generated_at": "2026-12-22T00:10:56Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -79,6 +79,16 @@
 "time": "2026-12-21T23:33:43Z"
 },
 {
+"id": "c74f818bf138",
+"sec": "ai",
+"title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-voyager-gpt-ada",
+"image": "https://arabhardware.net/storage/media/2026/12/img-e1b6d91b0289-eFcFRfKy.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-21T23:19:34Z"
+},
+{
 "id": "1cd7a83ca115",
 "sec": "sports",
 "title": "رغم النقص العددي.. أستون فيلا يهزم تشيلسي بثنائية",
@@ -117,6 +127,16 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/us-congress-ai-chip-export-controls-74d73039d4fb.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-21T23:03:36Z"
+},
+{
+"id": "9615acb85a7c",
+"sec": "ai",
+"title": "أنثروبيك تطلق Claude Opus 5.6 وSonnet 5.6 بنفس أسعار الجيل السابق",
+"summary": "",
+"link": "https://arabhardware.net/news/anthropic-claude-opus-sonnet-5-6",
+"image": "https://arabhardware.net/storage/media/2026/12/img-a46f088b0821-l2TXhTuk.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-21T22:34:40Z"
 },
 {
 "id": "880d08edd6af",
@@ -227,16 +247,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/openai-gpt-ada-voyager-1f65881ddf74.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-21T21:11:31Z"
-},
-{
-"id": "a16d16f78958",
-"sec": "world",
-"title": "برشلونة يغلق ملف الموهبة المغربية.. لماذا انهارت صفقة إلياس الحيداوي؟",
-"summary": "أغلق نادي برشلونة ملف التعاقد مع الموهبة المغربية ولاعب أكاديمية محمد السادس بعد فشل المفاوضات.",
-"link": "https://www.aljazeera.net/sport/2026/12/22/%d8%a5%d9%84%d9%8a%d8%a7%d8%b3-%d8%a7%d9%84%d8%ad%d9%8a%d8%af%d8%a7%d9%88%d9%8a-%d9%85%d9%81%d8%a7%d9%88%d8%b6%d8%a7%d8%aa-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%a3%d9%8a%d8%a7%d9%83%d8%b3?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/7777-1795986218.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-21T21:00:00Z"
 },
 {
 "id": "69e8c2899da9",
@@ -537,6 +547,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1797888328.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-21T18:26:02Z"
+},
+{
+"id": "6f31a881283e",
+"sec": "world",
+"title": "عنف \"العدمية\" ...تهديد جديد للإنتخابات الفرنسية الرئاسية؟",
+"summary": "ما الذي يشير إليه آخر استطلاع لنوايا التصويت في الانتخابات الرئاسية الفرنسية؟ وما الذي يقلق لوبن وميلانشون في صعود المرشح ليسنار؟ وما حيثيات الهجوم الذي تم احباطه وكان يستهدف حزب فرنسا الأبية؟ ولماذا العدمية العنيفة بدأت",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%B9%D8%AF%D9%85%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D8%A5%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9",
+"image": "https://s.france24.com/media/display/1c9430bc-fd5d-11f1-9281-216aed18483f/w:1024/p:16x9/AR-20261221-171058-171529-CS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-21T18:22:06Z"
 },
 {
 "id": "e8a370b1761f",
@@ -1469,16 +1489,6 @@
 "time": "2026-12-13T11:01:24Z"
 },
 {
-"id": "8b65f3d45034",
-"sec": "ai",
-"title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
-"summary": "دليل شامل إلى GPT‑6.3 Astra من OpenAI: قدرات البرمجة وفهم الصوت والفيديو، والاستدلال المستمر، وأسعار الاشتراكات وAPI، وحدود الأداء والاستخدام المهني. نُشر المقال كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيو",
-"link": "https://aitnews.com/2026/12/13/gpt-63-astra-guide/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/upload.gif",
-"source": "البوابة التقنية",
-"time": "2026-12-13T06:30:50Z"
-},
-{
 "id": "5a479c9d4fb2",
 "sec": "sports",
 "title": "رئيس الأهلي المصري محمود الخطيب سيخضع لعملية جراحية عاجلة في ألمانيا لاستئصال ورم بالبنكرياس",
@@ -1507,16 +1517,6 @@
 "image": "https://s.france24.com/media/display/30addf0c-7e3c-11ed-a51e-005056bfb2b6/w:1024/p:16x9/eca890eb2292d894a0d8c30543dcb2ae0a2e236f.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-11T10:03:36Z"
-},
-{
-"id": "7ce9fa2c5805",
-"sec": "ai",
-"title": "أبرز ما جاء في معرض GITEX 2026 من الروبوتات إلى الخدمات الذكية",
-"summary": "",
-"link": "https://arabhardware.net/articles/gitex-2026-dubai-technology-highlights",
-"image": "https://arabhardware.net/storage/media/2026/12/89422-9kwczsPG.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-10T19:28:59Z"
 },
 {
 "id": "e27239537a1f",
@@ -5136,5 +5136,5 @@
 "k": "2026-12-29T20:45:00Z"
 }
 ],
-"matches_at": "2026-12-21T23:55:51Z"
+"matches_at": "2026-12-22T00:10:56Z"
 }
