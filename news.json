@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T21:35:44Z",
+"generated_at": "2026-12-23T21:40:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e39a4f8133cf",
+"sec": "world",
+"title": "الأمم المتحدة تعين كاثرين بولارد في منصب القائم بأعمال الأمين العام خلال الشهرين المقبلين",
+"summary": "اعتمدت الجمعية العامة للأمم المتحدة بالتزكية، الأربعاء، توصية من مجلس الأمن بتعيين كاثرين بولارد قائمة عامة بأعمال الأمين العام خلال الشهرين المقبلين، بعدما عجز المجلس عن اختيار خلف للأمين العام المنتهية ولايته أنطونيو غ",
+"link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261223-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D9%85%D9%86%D8%B5%D8%A8-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85-%D8%A8%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86",
+"image": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1024/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
+"source": "فرانس 24",
+"time": "2026-12-23T21:35:55Z"
+},
 {
 "id": "334e44a23f89",
 "sec": "world",
@@ -119,6 +129,16 @@
 "time": "2026-12-23T19:42:18Z"
 },
 {
+"id": "c2cb7cfca40a",
+"sec": "tech",
+"title": "Sansec ترصد برمجية لسرقة بيانات البطاقات في عربة تسوق DigiCert",
+"summary": "",
+"link": "https://arabhardware.net/news/digicert-quickfetch-card-skimmer",
+"image": "https://arabhardware.net/storage/media/2026/12/img-9f74a7f1b4a2-qYDd4hvv.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T19:40:49Z"
+},
+{
 "id": "bf837a1f0e5f",
 "sec": "world",
 "title": "أوكرانيا: هجمات روسية كثيفة وحريق بمقر الصليب الأحمر قبل ساعات من بدء سريان الهدنة",
@@ -154,7 +174,7 @@
 "title": "شاشات TCL للألعاب تصل إلى الإمارات | 4 طرازات تبدأ من 699 درهمًا",
 "summary": "",
 "link": "https://arabhardware.net/articles/tcl-gaming-monitors-uae",
-"image": "https://arabhardware.net/storage/media/2026/12/four-sided-full-screen-C61bZAoR.jpg",
+"image": "https://arabhardware.net/storage/media/2026/12/landscapejpg-tgP6130z.jpeg",
 "source": "عرب هاردوير",
 "time": "2026-12-23T19:26:00Z"
 },
@@ -197,6 +217,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6371/live/5d773530-fee7-11f1-b9c5-a5d8fb8034de.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-23T18:10:18Z"
+},
+{
+"id": "4360595a30a0",
+"sec": "world",
+"title": "اليمن مباشر.. التحالف يعلن التصدي لـ4 مسيرات أطلقها الحوثيون باتجاه الرياض",
+"summary": "أعلن الناطق باسم التحالف أن الدفاعات الجوية اعترضت ودمرت 4 مسيرات أطلقها الحوثيون باتجاه الرياض، بينما قال الناطق باسم الحوثيين إن 156 غارة جوية وصاروخا استهدفت العاصمة صنعاء و6 محافظات خلال 24 ساعة.",
+"link": "https://www.aljazeera.net/news/liveblog/2026/12/24/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%aa%d8%b5%d8%af%d9%8a-%d9%84%d9%804?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/HZl5lHrWEAEQNlL-1797574223.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-23T18:06:35Z"
 },
 {
 "id": "8d0b6dbfb4f2",
@@ -457,26 +487,6 @@
 "image": "https://s.france24.com/media/display/63e98a94-feec-11f1-91fe-b345180e84f4/w:1024/p:16x9/AR-20261223-170742-170915-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-23T16:34:51Z"
-},
-{
-"id": "dd06d5be9beb",
-"sec": "world",
-"title": "فرنسا: الإليزيه يعلن تقديم موعد الإنتخابات الرئاسية أسبوعا واحدا",
-"summary": "أعلن قصر الإليزيه اليوم الأربعاء تقديم ​موعد الانتخابات الرئاسية الفرنسية أسبوعا واحدا، على أن تجرى الجولة الأولى في 11 ​أبريل/نيسان لعام 2027، وجولة الإعادة يوم 25 أبريل/ نيسان لعام 2027.وتعالت أصوات، خاصة من ‌اليمين، ت",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%A5%D9%84%D9%8A%D8%B2%D9%8A%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D8%A7-%D9%88%D8%A7%D8%AD%D8%AF%D8%A7",
-"image": "https://s.france24.com/media/display/73d38c44-feeb-11f1-ba4f-c96e65c7c051/w:1024/p:16x9/AR-20261223-170218-170702-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-23T16:28:22Z"
-},
-{
-"id": "013767bab849",
-"sec": "world",
-"title": "ليبيا تعيد فتح خط نفط \"الحمادة – الزاوية\" بعد خسائر تجاوزت 56 مليون دولار",
-"summary": "أعادت ليبيا تشغيل خط نفط الحمادة–الزاوية بعد إغلاقه منذ نهاية أكتوبر، والذي تسبب في فقدان نحو 634 ألف برميل بقيمة 56.8 مليون دولار حتى 14 ديسمبر، بينما تدعم إعادة فتحه استقرار الإنتاج.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/23/%d9%84%d9%8a%d8%a8%d9%8a%d8%a7-%d8%aa%d8%b9%d9%8a%d8%af-%d9%81%d8%aa%d8%ad-%d8%ae%d8%b7-%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d8%af%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/libya-oil-7-09-1788810686.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T16:22:47Z"
 },
 {
 "id": "a38274df7f12",
@@ -1087,16 +1097,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-dfd9e5542f80-2u7x8JsT.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T08:37:11Z"
-},
-{
-"id": "32a182ef9d8f",
-"sec": "tech",
-"title": "مبيعات لعبة Mortal Shell 2 تتجاوز حاجز المليون نسخة",
-"summary": "",
-"link": "https://arabhardware.net/news/mortal-shell-2-cross-1m-copies",
-"image": "https://arabhardware.net/storage/media/2026/12/m1-TymoZ9CH.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-22T08:04:33Z"
 },
 {
 "id": "c74f818bf138",
@@ -5091,5 +5091,5 @@
 "k": "2026-12-31T12:00:00Z"
 }
 ],
-"matches_at": "2026-12-23T21:20:51Z"
+"matches_at": "2026-12-23T21:40:53Z"
 }
