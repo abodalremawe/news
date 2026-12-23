@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T14:26:03Z",
+"generated_at": "2026-12-23T14:31:30Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 87
+"n": 86
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0da1442232aa",
+"sec": "world",
+"title": "تركيا والسعودية تخططان لإنتاج طائرات حربية ومعدات عسكرية",
+"summary": "تسعى تركيا والسعودية إلى إنتاج طائرات حربية ومعدات عسكرية أخرى بشكل مشترك، حسب ما أعلنت وكالة صناعة الدفاع التركية عقب زيارة وزير سعودي لمنشآت الشركة المصنعة للمقاتلة \"قآن\".",
+"link": "https://www.bbc.com/arabic/articles/c6r775g8nxmgo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/b949/live/d7ddb110-fed7-11f1-839e-310ed0f73c2d.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-23T14:27:27Z"
+},
 {
 "id": "d251bd3cde17",
 "sec": "world",
@@ -467,16 +477,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-22f2342e3139-3Zh2LKqw.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T10:36:06Z"
-},
-{
-"id": "d56ff5da2ddc",
-"sec": "world",
-"title": "مباشر مباراة النصر ضد الأهلي في نهائي كأس السوبر السعودي 2026.. لحظة بلحظة",
-"summary": "تغطية مباشرة لمباراة النصر ضد الأهلي في نهائي كأس السوبر السعودي لكرة القدم 2026.",
-"link": "https://www.aljazeera.net/sport/liveblog/2026/12/23/%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d8%a7%d9%84%d8%b3%d9%88%d8%a8%d8%b1-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/769087-1798032448.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-23T10:31:34Z"
 },
 {
 "id": "24c7437c1889",
