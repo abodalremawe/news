@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T00:41:02Z",
+"generated_at": "2026-12-23T00:55:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -127,6 +127,36 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-22T23:20:38Z"
+},
+{
+"id": "096367fe27fb",
+"sec": "tech",
+"title": "MSI تُحمس جمهورها للوحة الأم الفائقة MEG Z990 ACE",
+"summary": "",
+"link": "https://arabhardware.net/news/msi-reveals-meg-z990-ace",
+"image": "https://arabhardware.net/storage/media/2026/12/msi-mag-z990-tomahawk-wifi7-nova-lake-1-5-eERorfgJ.png",
+"source": "عرب هاردوير",
+"time": "2026-12-22T23:19:32Z"
+},
+{
+"id": "69f6b31dfed8",
+"sec": "tech",
+"title": "تعديل يسمح بتفعيل توليد الإطارات على كروت AMD بدءًا من RX 6000",
+"summary": "",
+"link": "https://arabhardware.net/news/amd-fsr4-noexcuse-6x-multi-frame-generation-radeon-gpus",
+"image": "https://arabhardware.net/storage/media/2026/12/rdn2-rdna3-rdna4-gpus-1456x819-3AX24qGp.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-22T23:02:00Z"
+},
+{
+"id": "d12566a8eca2",
+"sec": "ai",
+"title": "مُطور يُشغّل نموذج ذكاء اصطناعي على آلة حاسبة!",
+"summary": "",
+"link": "https://arabhardware.net/news/ustm-1-155k-parameter-llm-runs-on-casio-calculator",
+"image": "https://arabhardware.net/storage/media/2026/12/llm-running-on-a-calculator-dJb089dQ.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-22T22:55:58Z"
 },
 {
 "id": "7e38aefb963d",
@@ -1109,16 +1139,6 @@
 "time": "2026-12-21T11:17:19Z"
 },
 {
-"id": "082cbfc216c9",
-"sec": "tech",
-"title": "تجربة Modern Warfare 4 المجانية تنتهي اليوم | الموعد في مصر والسعودية",
-"summary": "",
-"link": "https://arabhardware.net/news/modern-warfare-4-free-trial-ends",
-"image": "https://arabhardware.net/storage/uploads/2026-10/6adcff2faf70a.mw4.jpgmain6adcff2fc9536.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-21T10:17:54Z"
-},
-{
 "id": "06b069eb8c14",
 "sec": "ai",
 "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
@@ -1177,16 +1197,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/14/1911003/640/360/1-1911003.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-21T05:51:18Z"
-},
-{
-"id": "e560e041a1b9",
-"sec": "tech",
-"title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
-"summary": "",
-"link": "https://arabhardware.net/news/brazil-cs2-women-wec26-champions",
-"image": "https://arabhardware.net/storage/media/2026/12/img-fc56c725aca5-CDhSWNog.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-21T01:13:53Z"
 },
 {
 "id": "c94868a18a90",
@@ -1437,16 +1447,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/skydive-macos-dock-hover.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-16T06:07:36Z"
-},
-{
-"id": "bb2f995de6b8",
-"sec": "ai",
-"title": "OpenAI تطلق Skydive | ChatGPT يتحكم في أجهزة ماك بالصوت والنص",
-"summary": "",
-"link": "https://arabhardware.net/news/openai-skydive-mac-control",
-"image": "https://arabhardware.net/storage/media/2026/12/meet-skydive-open-graph-LIjRD8yO.png",
-"source": "عرب هاردوير",
-"time": "2026-12-15T19:09:25Z"
 },
 {
 "id": "422e4da0727a",
@@ -4806,5 +4806,5 @@
 "k": "2026-12-30T20:15:00Z"
 }
 ],
-"matches_at": "2026-12-23T00:30:58Z"
+"matches_at": "2026-12-23T00:55:53Z"
 }
