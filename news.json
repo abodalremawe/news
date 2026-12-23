@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T15:35:49Z",
+"generated_at": "2026-12-23T15:40:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 91
+"n": 92
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "fcade1d641db",
+"sec": "world",
+"title": "لغز التشققات الأرضية بين مصر وليبيا.. ما القصة؟",
+"summary": "أثار ظهور تشققات وانهيارات أرضية في منطقة زلة الليبية، بعد أيام من رصد ظاهرة مماثلة في محافظة الوادي الجديد المصرية، تساؤلات بشأن وجود رابط جيولوجي بين الحالتين، ومخاوف من احتمال تعرض المنطقة لزلزال قوي.",
+"link": "https://www.skynewsarabia.com/world/1913206-%D9%84%D8%BA%D8%B2-%D8%A7%D9%84%D8%AA%D8%B4%D9%82%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D9%88%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%82%D8%B5%D8%A9",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913204/640/360/1-1913204.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-23T15:36:02Z"
+},
 {
 "id": "28008f708c04",
 "sec": "world",
@@ -59,6 +69,16 @@
 "time": "2026-12-23T15:15:11Z"
 },
 {
+"id": "a38274df7f12",
+"sec": "tech",
+"title": "صندوق مصر السيادي يدرس الاستثمار في أبراج المحمول مع بنية تاورز",
+"summary": "",
+"link": "https://arabhardware.net/news/egypt-sovereign-fund-benya-shared-towers",
+"image": "https://arabhardware.net/storage/media/2026/12/img-15822e41d99d-BUdtc9yR.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T15:14:23Z"
+},
+{
 "id": "d1c46c11dc09",
 "sec": "world",
 "title": "قونيا سبور التركي يستغنى عن المصري مصطفى محمد",
@@ -77,6 +97,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2023/06/28/1632971/640/360/1-1632971.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T15:07:26Z"
+},
+{
+"id": "f0baa4931ccb",
+"sec": "tech",
+"title": "تسريبات: vivo تطور هاتفًا ببطارية تصل إلى 15000 مللي أمبير",
+"summary": "",
+"link": "https://arabhardware.net/news/vivo-phone-15000mah-battery-leak",
+"image": "https://arabhardware.net/storage/media/2026/12/93625-LXlj9FPi.png",
+"source": "عرب هاردوير",
+"time": "2026-12-23T15:00:16Z"
 },
 {
 "id": "7ba744c0ac3b",
@@ -219,6 +249,16 @@
 "time": "2026-12-23T13:51:56Z"
 },
 {
+"id": "f16a1f2f3b21",
+"sec": "tech",
+"title": "ROG في GITEX 2026 | جهاز Zephyrus Duo للبث وSCAR 18 بشاشة 4K و240 هرتز",
+"summary": "",
+"link": "https://arabhardware.net/articles/asus-rog-gitex-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/202620zephyrus20duo20gx65120scenario20photo-01-e5oAaTOL.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-23T13:47:00Z"
+},
+{
 "id": "f05c7c28f002",
 "sec": "world",
 "title": "الكويت تحبط مخططا إرهابيا لاستهداف مناسبات دينية",
@@ -227,6 +267,16 @@
 "image": "https://images.skynewsarabia.com/images/v3/2022/07/24/1541735/95/53/1-1541735.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T13:46:55Z"
+},
+{
+"id": "86e22e93b545",
+"sec": "tech",
+"title": "CES 2027: LG تكشف عن شاشة webOS الرئيسية الجديدة لتلفزيونات 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/lg-webos-home-2027-tvs",
+"image": "https://arabhardware.net/storage/media/2026/12/img-1be2816b063d-GtYPMmR4.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T13:43:54Z"
 },
 {
 "id": "b22cf6befbed",
@@ -437,16 +487,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/03/12/1858293/640/360/1-1858293.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T11:56:24Z"
-},
-{
-"id": "25218381c201",
-"sec": "world",
-"title": "لبنان: حزب الله يصعّد احتجاجاته ضد الحكومة وأنصاره يقطعون طرق رئيسية في بيروت والبقاع",
-"summary": "صعّد حزب الله احتجاجاته ضد الحكومة اللبنانية الأربعاء، إذ أغلق أنصاره طرقا في بيروت بحواجز مشتعلة، فيما أفادت الوكالة الوطنية للإعلام ومصادر أمنية بإغلاق طرق أيضا في أحياء ذات غالبية مسيحية وفي سهل البقاع بشرق لبنان.",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B5%D8%B9%D9%91%D8%AF-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA%D9%87-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%B9",
-"image": "https://s.france24.com/media/display/88f71908-fec6-11f1-aeae-216aed18483f/w:1024/p:16x9/AR-20261223-100229-100604-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-23T11:55:26Z"
 },
 {
 "id": "ac43c147fb03",
@@ -1027,46 +1067,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-0964b3318484-Y0hO2H3S.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T07:22:36Z"
-},
-{
-"id": "80b6dde0c4dc",
-"sec": "tech",
-"title": "CES 2027: AMD تعد بـ \"أجهزة أكثر وألعاب أكثر\" في مؤتمرها يوم 5 يناير",
-"summary": "",
-"link": "https://arabhardware.net/news/amd-ces-2027-press-conference",
-"image": "https://arabhardware.net/storage/media/2026/12/img-adca03496f9a-iSdjtrhN.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T07:21:27Z"
-},
-{
-"id": "c10f4ad2afc3",
-"sec": "tech",
-"title": "CES 2027: تقرير يتوقع ظهور جنسن هوانغ ولا كلمة رئيسية لـ NVIDIA حتى الآن",
-"summary": "",
-"link": "https://arabhardware.net/news/ces-2027-nvidia-jensen-huang",
-"image": "https://arabhardware.net/storage/media/2026/12/img-bf039b93948b-143vuIwp.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T07:20:24Z"
-},
-{
-"id": "054f46957ffb",
-"sec": "tech",
-"title": "CES 2027: ASUS ROG تعد بحلول مبتكرة لكروت الشاشة في حدث Explore the ROG Lab",
-"summary": "",
-"link": "https://arabhardware.net/news/asus-rog-ces-2027-livestream",
-"image": "https://arabhardware.net/storage/media/2026/12/img-1004685087e8-sB5A96SH.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T07:19:14Z"
-},
-{
-"id": "d0a0ec45d361",
-"sec": "tech",
-"title": "CES 2027: LG تكشف عن تلفزيون Quad Color Micro RGB بقياس 116 بوصة",
-"summary": "",
-"link": "https://arabhardware.net/news/lg-micro-rgb-mrgb99-ces-2027",
-"image": "https://arabhardware.net/storage/media/2026/12/img-08b6c80b7090-93UGv6RW.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T07:17:57Z"
 },
 {
 "id": "c74f818bf138",
@@ -2205,7 +2205,7 @@
 "al": "699",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب القناطر الخيرية (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2220,7 +2220,7 @@
 "al": "14093",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب إنبي الكيلو 17 (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2235,7 +2235,7 @@
 "al": "14473",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "التنمية الشبابية بالباجور (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2250,7 +2250,7 @@
 "al": "13373",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب مياه القاهرة (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2265,7 +2265,7 @@
 "al": "13833",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "استاد بنها (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2280,7 +2280,7 @@
 "al": "1056",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "السليمانية (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2295,7 +2295,7 @@
 "al": "14179",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب المركز الأوليمبي بالمعادي (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2310,7 +2310,7 @@
 "al": "14502",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "العبور (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2325,7 +2325,7 @@
 "al": "2181",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب أجا (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2355,7 +2355,7 @@
 "al": "14500",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب الأستاذ عادل جلال \"المريخ\" (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2385,7 +2385,7 @@
 "al": "14157",
 "hs": "",
 "as": "",
-"s": "لم تبدأ",
+"s": "انتهت",
 "st": "ملعب الرباط والأنوار (مصر)",
 "ch": null,
 "k": "2026-12-23T12:30:00Z"
@@ -2595,7 +2595,7 @@
 "al": "869",
 "hs": "",
 "as": "",
-"s": "بعد قليل",
+"s": "الشوط الاول",
 "st": "عجمان (الإمارات)",
 "ch": null,
 "k": "2026-12-23T15:35:00Z"
@@ -5091,5 +5091,5 @@
 "k": "2026-12-31T12:00:00Z"
 }
 ],
-"matches_at": "2026-12-23T15:20:58Z"
+"matches_at": "2026-12-23T15:40:55Z"
 }
