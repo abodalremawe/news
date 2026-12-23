@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T07:10:54Z",
+"generated_at": "2026-12-23T07:15:56Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,36 @@
 }
 ],
 "items": [
+{
+"id": "f19cf6b04575",
+"sec": "world",
+"title": "لقاء ترامب وآيزنكوت.. احتواء إيران يصطدم بخلاف النصر",
+"summary": "فتح اللقاء الخاطف بين الرئيس الأميركي دونالد ترامب ورئيس الوزراء الإسرائيلي غادي آيزنكوت نقاشا بشأن أهداف المواجهة مع إيران وحدود التنسيق بين واشنطن وتل أبيب.",
+"link": "https://www.skynewsarabia.com/world/1913063-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D8%AD%D8%AA%D9%88%D8%A7%D8%A1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B5%D8%B7%D8%AF%D9%85-%D8%A8%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913062/640/360/1-1913062.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-23T07:12:06Z"
+},
+{
+"id": "65988785bd81",
+"sec": "world",
+"title": "مناصرون لحزب الله اللبناني يغلقون طرقات عدة في العاصمة بيروت",
+"summary": "عمد مناصرون لحزب الله اللبناني، منذ وقت مبكر من صباح اليوم، إلى إغلاق طرقات عدة في العاصمة اللبنانية بيروت وفي مناطق أخرى - عبر حرق الدواليب والنفايات وتعطيل الحركة.",
+"link": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f4e3/live/68bb3330-fe9f-11f1-a986-a1980be45793.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-23T07:10:59Z"
+},
+{
+"id": "2a9f3bf20c7b",
+"sec": "tech",
+"title": "سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة",
+"summary": "تضيف سامسونج ديسبلاي قياس 83 بوصة إلى لوحات QD-OLED، وتبدأ إنتاج الجيل الجديد في يناير تمهيدًا لطرح أجهزة التلفاز المزوّدة به في النصف الأول من 2027. نُشر المقال سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة",
+"link": "https://aitnews.com/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%b3%d8%b7%d9%88%d8%b9-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%84%d9%81%d8%a7%d8%b2/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/samsung-qd-oled-light-layers-0aa1f79a2766.png",
+"source": "البوابة التقنية",
+"time": "2026-12-23T07:10:09Z"
+},
 {
 "id": "4c127003a6b3",
 "sec": "world",
@@ -227,6 +257,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2025/09/27/1823348/640/360/1-1823348.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T03:54:08Z"
+},
+{
+"id": "104bf57fb053",
+"sec": "world",
+"title": "عاجل| مراسل الجزيرة: مطار رينيه معوض في القليعات شمالي لبنان يشهد بعد قليل مغادرة أول رحلة تجارية",
+"summary": "التفاصيل بعد قليل..",
+"link": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%85%d8%b7%d8%a7%d8%b1-%d8%b1%d9%8a%d9%86%d9%8a%d9%87-%d9%85%d8%b9%d9%88%d8%b6-%d9%81%d9%8a?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2026-12-23T03:53:27Z"
 },
 {
 "id": "2cd79a8d89bd",
@@ -467,36 +507,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-27d7ebf3aa17-twqvHM0A.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T01:44:32Z"
-},
-{
-"id": "28c44691f640",
-"sec": "world",
-"title": "شهران و3 آلاف دولار.. أميركا تعلن خطة طرد آلاف الصوماليين",
-"summary": "أعلنت الإدارة الأميركية أنها منحت آلاف المهاجرين الصوماليين الذين تم قبولهم في الولايات المتحدة بصفتهم لاجئين، مهلة حتى منتصف فبراير المقبل لمغادرة البلاد طوعا أو مواجهة الترحيل، ⁠في حين سعت دعوى قضائية جديدة إلى منع هذه",
-"link": "https://www.skynewsarabia.com/world/1913017-%D8%B4%D9%87%D8%B1%D8%A7%D9%86-%D9%883-%D8%A2%D9%84%D8%A7%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%AE%D8%B7%D8%A9-%D8%B7%D8%B1%D8%AF-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913018/640/360/1-1913018.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-23T01:40:55Z"
-},
-{
-"id": "bcde4158d365",
-"sec": "world",
-"title": "بالفيديو.. رئيس الأرجنتين يوقف موكبه ويقفز فرحا بلقاء أسطورة بوكا جونيورز",
-"summary": "كيف يمكن للقاء عابر في الشارع أن يدفع رئيس دولة إلى إيقاف موكبه الرئاسي والترجل من سيارته؟ مشهد جمع خافيير ميلي بأحد أبرز أساطير بوكا جونيورز.",
-"link": "https://www.aljazeera.net/sport/2026/12/23/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a3%d8%b1%d8%ac%d9%86%d8%aa%d9%8a%d9%86-%d9%85%d9%8a%d9%84%d9%8a-%d8%a8%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88-%d9%81%d9%8a%d8%af%d9%8a%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b0ccb7b1d5a-1796000635.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T01:36:21Z"
-},
-{
-"id": "8fa1b0f05ef8",
-"sec": "world",
-"title": "استهداف ناقلات النفط.. بغداد توفد لجنة إلى طهران وتحذر من التصعيد",
-"summary": "وجّه رئيس الوزراء العراقي بتشكيل لجنتين، تتولى إحداهما زيارة طهران لبحث دوافع استهداف ناقلات النفط، والأخرى تحديد الجهات المسؤولة عن الهجمات خلال 24 ساعة، وسط تحذيرات بغداد من استمرار التصعيد.",
-"link": "https://www.aljazeera.net/news/2026/12/23/%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d8%aa%d9%88%d9%81%d8%af-%d9%84%d8%ac%d9%86%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2410ca-1797525706.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T01:12:26Z"
 },
 {
 "id": "096367fe27fb",
@@ -1137,16 +1147,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/93205-a6Cg2UXW.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-21T16:29:45Z"
-},
-{
-"id": "293c687a8fea",
-"sec": "tech",
-"title": "Google تختار نوران عويس لتمثيل الفن العربي في Nano Banana 3",
-"summary": "",
-"link": "https://arabhardware.net/news/google-nourane-owais-gemini-nano-banana-3",
-"image": "https://arabhardware.net/storage/media/2026/12/noran-aaoys-38yFJKyj.jpeg",
-"source": "عرب هاردوير",
-"time": "2026-12-21T13:40:34Z"
 },
 {
 "id": "8d0cb26e12ae",
