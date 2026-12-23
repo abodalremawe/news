@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T09:01:00Z",
+"generated_at": "2026-12-23T09:06:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "65988785bd81",
+"sec": "world",
+"title": "مناصرون لحزب الله اللبناني يغلقون طرقات عدة في العاصمة بيروت",
+"summary": "عمد مناصرون لحزب الله اللبناني، منذ وقت مبكر من صباح اليوم، إلى إغلاق طرقات عدة في العاصمة اللبنانية بيروت وفي مناطق أخرى - عبر حرق الدواليب والنفايات وتعطيل الحركة.",
+"link": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0949/live/3b832b60-feaf-11f1-9254-ef00a0bb8b1e.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-23T09:02:27Z"
+},
+{
 "id": "122cb7e82e75",
 "sec": "world",
 "title": "التمرير اللانهائي.. سلاح شركات التكنولوجيا لتعظيم الأرباح",
@@ -57,16 +67,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913115/640/360/1-1913115.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T08:50:59Z"
-},
-{
-"id": "65988785bd81",
-"sec": "world",
-"title": "مناصرون لحزب الله اللبناني يغلقون طرقات عدة في العاصمة بيروت",
-"summary": "عمد مناصرون لحزب الله اللبناني، منذ وقت مبكر من صباح اليوم، إلى إغلاق طرقات عدة في العاصمة اللبنانية بيروت وفي مناطق أخرى - عبر حرق الدواليب والنفايات وتعطيل الحركة.",
-"link": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f4e3/live/68bb3330-fe9f-11f1-a986-a1980be45793.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-23T08:48:34Z"
 },
 {
 "id": "d88a810f341c",
