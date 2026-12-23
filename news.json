@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T00:55:53Z",
+"generated_at": "2026-12-23T01:05:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -197,6 +197,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913005/640/360/1-1913005.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T22:04:44Z"
+},
+{
+"id": "945d17977c96",
+"sec": "world",
+"title": "من رضا شهرابي الذي اغتيل في طهران؟",
+"summary": "رضا شهرابي باحث ومخترع إيراني اغتيل غربي طهران، وسط مزاعم أمريكية بشأن مسؤوليته عن برنامج الأسلحة الكيميائية الإيراني.",
+"link": "https://www.aljazeera.net/news/2026/12/23/%d9%85%d9%86-%d9%87%d9%88-%d8%b1%d8%b6%d8%a7-%d8%b4%d9%87%d8%b1%d8%a7%d8%a8%d9%8a-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a7%d8%ba%d8%aa%d9%8a%d9%84-%d9%81%d9%8a-%d8%b7%d9%87%d8%b1%d8%a7%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/sh46s8y46sh8s4y-1797918575.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-22T21:49:47Z"
 },
 {
 "id": "b775a76e972c",
@@ -497,16 +507,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-e7ba53eb1d5a-Hmb26k1c.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T18:19:37Z"
-},
-{
-"id": "936f56152c7d",
-"sec": "world",
-"title": "البيرو.. انزلاق أرضي يودي بحياة 23 شخصا",
-"summary": "لقي 23 شخصا على الأقل مصرعهم جراء انزلاق أرضي جديد طمر عددا من المركبات على إحدى الطرق في جبال الأنديز جنوب شرقي البيرو، وسط أمطار غزيرة مرتبطة بظاهرة \"إل نينيو\"، وفق ما أعلنت السلطات، الثلاثاء.",
-"link": "https://www.skynewsarabia.com/varieties/1912971-%D8%A7%D9%84%D8%A8%D9%8A%D8%B1%D9%88-%D8%A7%D9%86%D8%B2%D9%84%D8%A7%D9%82-%D8%A3%D8%B1%D8%B6%D9%8A-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-23-%D8%B4%D8%AE%D8%B5%D8%A7",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912970/640/360/1-1912970.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-22T18:06:25Z"
 },
 {
 "id": "30dec87dcc45",
