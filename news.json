@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T13:11:04Z",
+"generated_at": "2026-12-23T13:15:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 85
+"n": 83
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "e63a77778c61",
+"sec": "tech",
+"title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
+"summary": "قد تخضع آلات تصنيع الرقاقات لضوابط التصدير الصينية حتى لو صُنعت في بلد آخر. ويتوقف ذلك على خيار تدرسه بكين بشأن منشأ المعادن النادرة في مكوّنات هذه الآلات. نُشر المقال الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقا",
+"link": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/china-rare-earth-magnets-chipmaking-771b015fc47f.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-23T13:13:14Z"
+},
 {
 "id": "65988785bd81",
 "sec": "world",
@@ -1057,16 +1067,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-08b6c80b7090-93UGv6RW.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T07:17:57Z"
-},
-{
-"id": "9537effedd16",
-"sec": "tech",
-"title": "CES 2027: موعد مؤتمر سامسونج The First Look بتوقيت مصر والسعودية",
-"summary": "",
-"link": "https://arabhardware.net/news/samsung-the-first-look-ces-2027",
-"image": "https://arabhardware.net/storage/media/2026/12/img-6d05fdc35f7e-FwVPervZ.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T07:09:55Z"
 },
 {
 "id": "c74f818bf138",
