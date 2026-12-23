@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T12:50:51Z",
+"generated_at": "2026-12-23T12:55:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 88
+"n": 87
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "fdb3cdf32ac6",
+"sec": "world",
+"title": "لقاء ترامب وآيزنكوت: اتفاق على غزة وخلافات بشأن إيران",
+"summary": "قلل الرئيس الأمريكي دونالد ترامب الثلاثاء من احتمال شن الولايات المتحدة وإسرائيل هجوما جديدا ضد إيران، عقب لقائه الأول مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت.",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D9%88%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+"image": "https://s.france24.com/media/display/ef85fc1a-fecc-11f1-86af-b345180e84f4/w:1024/p:16x9/AR-20261223-130718-131307-CS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-23T12:43:58Z"
+},
+{
 "id": "5dca33be5f2d",
 "sec": "world",
 "title": "أكبر الرابحين والخاسرين في أسواق الأسهم خلال 2026",
@@ -57,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913170/640/360/1-1913170.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T12:40:42Z"
+},
+{
+"id": "6384bdde628a",
+"sec": "world",
+"title": "ترامب بعد لقائه آيزنكوت: لا خطة فورية بشأن إيران",
+"summary": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت إنه أبلغ الرئيس الأميركي دونالد ترامب خلال محادثات الثلاثاء إن إسرائيل توافق على إجراء ​حوار بشأن ‌سوريا، وإن كان من ‌غير الواضح ما ​إذا كان ذلك سيشمل محادثات مباشرة مع دمشق. وأكد",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%B9%D8%AF-%D9%84%D9%82%D8%A7%D8%A6%D9%87-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%A7-%D8%AE%D8%B7%D8%A9-%D9%81%D9%88%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+"image": "https://s.france24.com/media/display/b1cef420-fec8-11f1-b7b0-b345180e84f4/w:1024/p:16x9/AR-20261223-120341-120954-CS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-23T12:40:19Z"
 },
 {
 "id": "a8130b6d5133",
@@ -129,6 +149,16 @@
 "time": "2026-12-23T11:55:26Z"
 },
 {
+"id": "ac43c147fb03",
+"sec": "tech",
+"title": "تطبيق Google Antigravity يصل إلى أندرويد وآيفون في مصر والسعودية",
+"summary": "",
+"link": "https://arabhardware.net/news/google-antigravity-mobile",
+"image": "https://arabhardware.net/storage/media/2026/12/93608-0wBwNgv1.png",
+"source": "عرب هاردوير",
+"time": "2026-12-23T11:53:26Z"
+},
+{
 "id": "fabb11a21319",
 "sec": "world",
 "title": "الإمارات تتصدر العالم في اعتماد روّاد الأعمال على الـAI",
@@ -147,6 +177,16 @@
 "image": "https://s.france24.com/media/display/e78185e4-feb2-11f1-a486-c96e65c7c051/w:1024/p:16x9/AR-20261223-091212-091410-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-23T11:36:25Z"
+},
+{
+"id": "8d0a7d96e3b4",
+"sec": "ai",
+"title": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
+"summary": "",
+"link": "https://arabhardware.net/news/claude-usage-reset-deadline",
+"image": "https://arabhardware.net/storage/media/2026/12/93568-f1aoYdpX.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-23T11:29:00Z"
 },
 {
 "id": "65988785bd81",
@@ -329,6 +369,16 @@
 "time": "2026-12-23T09:54:40Z"
 },
 {
+"id": "ac4f661f81b8",
+"sec": "world",
+"title": "مباشر مباراة الكرامة ضد حمص الفداء في الدوري السوري 2026-2027.. لحظة بلحظة",
+"summary": "مباشر ديربي حمص بين الكرامة -المتصدر وحمص الفداء في الدوري السوري لكرة القدم موسم 2026-2027.",
+"link": "https://www.aljazeera.net/sport/liveblog/2026/12/23/%d8%af%d9%8a%d8%b1%d8%a8%d9%8a-%d8%ad%d9%85%d8%b5-%d8%a7%d9%84%d9%83%d8%b1%d8%a7%d9%85%d8%a9-%d8%ad%d9%85%d8%b5-%d8%a7%d9%84%d9%81%d8%af%d8%a7%d8%a1-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/6798078-1798029168.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-23T09:36:07Z"
+},
+{
 "id": "d94066a1faeb",
 "sec": "tech",
 "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
@@ -447,36 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/AL-KHARSAAH-1794404567.png?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-23T08:55:19Z"
-},
-{
-"id": "8374b95c6e82",
-"sec": "world",
-"title": "البرلمان الإسباني يعقد أولى جلساته وغموض بشأن مفاوضات تشكيل الحكومة",
-"summary": "تستمر مفاوضات تشكيل الحكومة الإسبانية الجديدة بين الحزب الشعبي اليميني وحزب \"فوكس\" اليميني المتطرف. وقد بدأت تظهر بوادر توتر بسبب وجود خلافات أبرزها تتعلّق بملف ترحيل المهاجرين غير النظاميين.",
-"link": "https://www.aljazeera.net/news/2026/12/23/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ba%d9%85%d9%88%d8%b6-%d9%8a%d9%84%d9%81-%d8%aa%d8%b4%d9%83%d9%8a%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/sh134ysh8sy41shs-1798021324.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-23T08:55:08Z"
-},
-{
-"id": "c547cd0529c7",
-"sec": "world",
-"title": "نيبال تستقبل جثامين جنودها الذين قضوا في غارة إسرائيلية بسوريا بالأعلام والزهور",
-"summary": "وصلت إلى كاتماندو، الأربعاء، جثامين 4 جنود نيباليين قُتلوا في ضربة إسرائيلية على موقع للأمم المتحدة بسوريا، وسط مراسم رسمية ومطالبات بالتحقيق والمحاسبة.",
-"link": "https://www.aljazeera.net/news/2026/12/23/%d8%a8%d8%a7%d9%84%d8%a3%d8%b9%d9%84%d8%a7%d9%85-%d9%88%d8%a7%d9%84%d8%b2%d9%87%d9%88%d8%b1-%d9%86%d9%8a%d8%a8%d8%a7%d9%84-%d8%aa%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%ac%d8%ab%d8%a7%d9%85%d9%8a%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2b904a5aa5-1798017098.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T08:54:56Z"
-},
-{
-"id": "1965b1eb31e4",
-"sec": "world",
-"title": "العراق يبدأ التحقيق في هجمات استهدفت ناقلات نفط",
-"summary": "تصل لجنة عراقية إلى محافظة البصرة، جنوبي البلاد، للتحقيق في الهجمات التي استهدفت ناقلات نفط وتحديد الجهات المسؤولة عنها.",
-"link": "https://www.aljazeera.net/news/2026/12/23/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d8%a8%d8%af%d8%a3-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%81%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d9%81%d8%aa?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/iraq-oiltankers-1-1797437981.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T08:54:28Z"
 },
 {
 "id": "610611c90282",
@@ -1049,16 +1069,6 @@
 "time": "2026-12-22T07:09:55Z"
 },
 {
-"id": "2a2e5e7dca53",
-"sec": "tech",
-"title": "سوريا في 2026.. كيف تغيّر المشهد التقني؟",
-"summary": "يرصد التقرير ما تغيّر في سوريا خلال 2026، من مشروعات الألياف الضوئية وترخيص «ستارلينك» إلى قبول بطاقات الدفع الدولية ورقمنة الخدمات الحكومية، وما بقي قيد التنفيذ. نُشر المقال سوريا في 2026.. كيف تغيّر المشهد التقني؟ أولً",
-"link": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%85%d8%b4%d9%87%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-2026/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/Syria-Tech-2026-Cover-10603f00722d.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-22T03:44:10Z"
-},
-{
 "id": "c74f818bf138",
 "sec": "ai",
 "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
@@ -1427,16 +1437,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-4fd86cb44d2e-8fWvxsz4.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-16T18:02:33Z"
-},
-{
-"id": "411772b9836c",
-"sec": "ai",
-"title": "أنثروبيك توقف عملية روسية استغلت Claude في تجنيد أجانب بوعود كاذبة",
-"summary": "",
-"link": "https://arabhardware.net/news/anthropic-skala-recruitment-russia",
-"image": "https://arabhardware.net/storage/media/2026/12/img-509188faf210-neM8PHkS.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T17:02:26Z"
 },
 {
 "id": "baa4271eb0e9",
