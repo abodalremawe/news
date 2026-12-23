@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T04:50:50Z",
+"generated_at": "2026-12-23T04:55:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,26 @@
 ],
 "items": [
 {
+"id": "50cbb5778ebe",
+"sec": "world",
+"title": "مقتل ثمانية أشخاص على الأقل بينهم أطفال في ضربات باكستانية شرق أفغانستان",
+"summary": "وسط تصاعد التوتر بين باكستان وأفغانستان، أسفرت ضربات باكستانية استهدفت منزلا تقيم فيه ثلاث عائلات بولاية باكتيكا شرقي أفغانستان عن مقتل ثمانية أشخاص على الأقل، وفق أحد السكان. وأعلنت حكومة طالبان مقتل 12 مدنيا وإصابة 20 ",
+"link": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20261223-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82-%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+"image": "https://s.france24.com/media/display/24b2147c-f2cb-11f1-85f9-dbc46eed09f8/w:1024/p:16x9/pakistan-afghanistan-1.jpg",
+"source": "فرانس 24",
+"time": "2026-12-23T04:53:42Z"
+},
+{
+"id": "637f04a110c2",
+"sec": "tech",
+"title": "CES 2027: لوحة QD-OLED من Samsung Display بذروة سطوع 5200 شمعة",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-display-qd-oled-5200-nits",
+"image": "https://arabhardware.net/storage/media/2026/12/img-b8c4ea17b6c0-2wFvxrcc.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T04:45:50Z"
+},
+{
 "id": "8c34319a050e",
 "sec": "world",
 "title": "حكومة طالبان الأفغانية: مقتل 12 شخصا في غارة جوية باكستانية",
@@ -47,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913037/640/360/1-1913037.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T04:36:25Z"
+},
+{
+"id": "fc0ca0f33548",
+"sec": "tech",
+"title": "Xbox توضح سبب عطل 22 ديسمبر: خوادم سحابية فقدت تزامنها",
+"summary": "",
+"link": "https://arabhardware.net/news/xbox-outage-cause",
+"image": "https://arabhardware.net/storage/media/2026/12/img-39a38f62149c-WW8UO0DL.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T04:35:33Z"
 },
 {
 "id": "23f6e2a8880d",
@@ -487,16 +517,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1912998/640/360/1-1912998.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T21:11:53Z"
-},
-{
-"id": "fb6578564ba6",
-"sec": "world",
-"title": "برشلونة يرفض تخفيض سعر أراوخو ويضع ليفربول أمام خيارين",
-"summary": "انتقل المدافع الأوروغواياني رونالد أراوخو من برشلونة إلى ليفربول على سبيل الإعارة نهاية الصيف الماضي، ويبحث الفريقان عن الوصول إلى صيغة نهائية لانتقال اللاعب بصفة دائمة.",
-"link": "https://www.aljazeera.net/sport/2026/12/23/%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%a3%d8%b1%d8%a7%d9%88%d8%ae%d9%88?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b25172a8748-1797592874.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-22T21:00:00Z"
 },
 {
 "id": "c92813c3fae5",
@@ -1127,26 +1147,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/arab-government-ai-digital-services-d84d78e22f47.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-21T13:00:15Z"
-},
-{
-"id": "caa6194908a9",
-"sec": "tech",
-"title": "حاسوب Palit XTR Station 395 يأتي بنسختين ورام تصل إلى 128 جيجابايت",
-"summary": "",
-"link": "https://arabhardware.net/news/palit-xtr-station-395-elite",
-"image": "https://arabhardware.net/storage/media/2026/12/93164-xDjGmjZE.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-21T12:55:38Z"
-},
-{
-"id": "36416a0a9c87",
-"sec": "tech",
-"title": "تتبع الأشعة لمالكي RTX في CONTROL Resonant وWhere Winds Meet",
-"summary": "",
-"link": "https://arabhardware.net/news/control-resonant-free-for-rtx",
-"image": "https://arabhardware.net/storage/media/2026/12/c1-0F9aLNdS.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-21T12:07:00Z"
 },
 {
 "id": "06b069eb8c14",
