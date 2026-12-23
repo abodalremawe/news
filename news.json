@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T19:35:46Z",
+"generated_at": "2026-12-23T19:40:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -14,7 +14,7 @@
 {
 "source": "فرانس 24",
 "ok": true,
-"n": 23
+"n": 24
 },
 {
 "source": "سكاي نيوز عربية",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "bf837a1f0e5f",
+"sec": "world",
+"title": "أوكرانيا: هجمات روسية كثيفة وحريق بمقر الصليب الأحمر قبل ساعات من بدء سريان الهدنة",
+"summary": "تسببت ضربة روسية باندلاع حريق في مقر اللجنة الدولية للصليب الأحمر بالعاصمة الأوكرانية مساء الأربعاء، وذلك قبل بضع ساعات من الموعد المقرر لبدء سريان هدنة عيد الميلاد. يأتي ذلك في سياق تكثيف موسكو قصفها على مناطق أوكرانية ",
+"link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261223-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D8%B1%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9",
+"image": "https://s.france24.com/media/display/c1d2ebae-ff01-11f1-9ae3-dda51d11c6f2/w:1024/p:16x9/AP26357571462871.jpg",
+"source": "فرانس 24",
+"time": "2026-12-23T19:36:12Z"
+},
+{
 "id": "4a7dce7bbd02",
 "sec": "world",
 "title": "ترامب يتحدث عن كوبا بلهجة مغايرة ويضع \"خطا أحمر\"",
@@ -47,6 +57,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913251/640/360/1-1913251.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T19:33:58Z"
+},
+{
+"id": "63fe4e78afc3",
+"sec": "world",
+"title": "على أي أساس تم تقديم موعد الانتخابات الرئاسية في فرنسا؟",
+"summary": "بعد مشاورات مع القوى السياسية، أعلن قصر الإيليزيه تقديم موعد الانتخابات الرئاسية أسبوعا قبل الموعد المحدد ليوافق تاريخ 11 أبريل/نيسان للدور الأول و18 أبريل/نيسان للدور الثاني. قرار تقديم موعد الانتخابات رأى فيه البعض قرا",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D8%B9%D9%84%D9%89-%D8%A3%D9%8A-%D8%A3%D8%B3%D8%A7%D8%B3-%D8%AA%D9%85-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
+"image": "https://s.france24.com/media/display/6a5173ea-ff02-11f1-aea6-93f4f5b28d02/w:1024/p:16x9/capture-abd20f23.jpg",
+"source": "فرانس 24",
+"time": "2026-12-23T19:31:09Z"
+},
+{
+"id": "013994d990fb",
+"sec": "tech",
+"title": "شاشات TCL للألعاب تصل إلى الإمارات | 4 طرازات تبدأ من 699 درهمًا",
+"summary": "",
+"link": "https://arabhardware.net/articles/tcl-gaming-monitors-uae",
+"image": "https://arabhardware.net/storage/media/2026/12/four-sided-full-screen-C61bZAoR.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-23T19:26:00Z"
 },
 {
 "id": "0ec36c9d585b",
@@ -67,6 +97,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6241/live/9a72dba0-fecf-11f1-b462-6bbda1ac84cb.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-23T18:30:48Z"
+},
+{
+"id": "be89725c9a99",
+"sec": "ai",
+"title": "Palo Alto Networks تعتزم شراء Terra Security لمواجهة هجمات الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/palo-alto-networks-terra-security",
+"image": "https://arabhardware.net/storage/media/2026/12/img-1cfd055d7f1b-Nz5R49rm.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T18:10:20Z"
 },
 {
 "id": "65988785bd81",
@@ -467,26 +507,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913190/640/360/1-1913190.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T14:43:33Z"
-},
-{
-"id": "fcdc67c2e131",
-"sec": "world",
-"title": "هجمات السفن العراقية.. وفد إلى إيران وتحقيق عاجل",
-"summary": "وجه رئيس الوزراء العراقي، القائد العام للقوات المسلحة، علي الزيدي، بتشكيل لجنة برئاسة هادي العامري لزيارة إيران والوقوف على أسباب ودوافع الهجمات التي استهدفت سفنا عراقية محملة بالنفط، محذرا من أن استمرار الضربات سيؤثر في",
-"link": "https://www.skynewsarabia.com/middle-east/1913144-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%81%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%88%D9%81%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B9%D8%A7%D8%AC%D9%84",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913143/640/360/1-1913143.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-23T14:34:23Z"
-},
-{
-"id": "e8c1aef9377b",
-"sec": "world",
-"title": "استثمارات إنفيديا تتجاوز 70 مليار دولار في 2026",
-"summary": "ضخت إنفيديا استثمارات بقيمة 70.1 مليار دولار على الأقل في 2026، مع تصاعد مخاوف التمويل الدائري واستدامة الطلب على رقائق الذكاء الاصطناعي، بالتزامن مع خفض تصنيفها الائتماني.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/23/%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-70-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b03cf86b492-1795411846.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T14:34:15Z"
 },
 {
 "id": "f16a1f2f3b21",
@@ -1079,16 +1099,6 @@
 "time": "2026-12-22T08:04:33Z"
 },
 {
-"id": "2c0e5c66178b",
-"sec": "tech",
-"title": "CES 2027: Intel تكشف موعد مؤتمرها الرئيسي والأنظار على معالجات Nova Lake",
-"summary": "",
-"link": "https://arabhardware.net/news/intel-ces-2027-nova-lake",
-"image": "https://arabhardware.net/storage/media/2026/12/img-60a4973e5125-474hqhug.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T07:23:38Z"
-},
-{
 "id": "c74f818bf138",
 "sec": "ai",
 "title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
@@ -1427,16 +1437,6 @@
 "image": "https://s.france24.com/media/display/5f08886c-f97a-11f1-9edc-216aed18483f/w:1024/p:16x9/AP26350644288588.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-16T18:06:17Z"
-},
-{
-"id": "70dd76dfa3d2",
-"sec": "ai",
-"title": "NVIDIA تطلق Nemotron 3.5 Decision مفتوح الأوزان لوكلاء الذكاء الاصطناعي",
-"summary": "",
-"link": "https://arabhardware.net/news/nvidia-nemotron-3-5-decision",
-"image": "https://arabhardware.net/storage/media/2026/12/img-4fd86cb44d2e-8fWvxsz4.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-16T18:02:33Z"
 },
 {
 "id": "baa4271eb0e9",
