@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T02:51:19Z",
+"generated_at": "2026-12-23T02:57:05Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 92
+"n": 93
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "8cb21599b0c0",
+"sec": "world",
+"title": "بعد تهديد ترامب.. مجلس السلام يحث حماس على نزع سلاحها",
+"summary": "حث مجلس السلام حماس على نزع سلاحها بشكل كامل وقابل للتحقق، وذلك بعد تهديد الرئيس الأميركي دونالد ترامب بـ\"ترك إسرائيل تتعامل مع الحركة بحرية\".",
+"link": "https://www.skynewsarabia.com/middle-east/1913028-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%AD%D8%AB-%D8%AD%D9%85%D8%A7%D8%B3-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD%D9%87%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913027/640/360/1-1913027.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-23T02:51:52Z"
+},
 {
 "id": "2d4c5b15aa67",
 "sec": "world",
@@ -79,6 +89,16 @@
 "time": "2026-12-23T02:04:59Z"
 },
 {
+"id": "1149ab0d0db2",
+"sec": "ai",
+"title": "OpenAI تشرح لماذا أوقفت تجارب فرق الوكلاء بأحد نماذجها نحو 6 أسابيع",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-safety-cases-research",
+"image": "https://arabhardware.net/storage/media/2026/12/img-6de7e27a93d6-yKnuR6E0.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T02:03:50Z"
+},
+{
 "id": "108f3fa7aa28",
 "sec": "world",
 "title": "إدارة ترامب تمهل آلاف اللاجئين الصوماليين حتى منتصف فبراير لمغادرة الولايات المتحدة",
@@ -97,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913019/640/360/1-1913019.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T01:53:58Z"
+},
+{
+"id": "159ee78195e2",
+"sec": "tech",
+"title": "Capcom تفتح باب الطلب المسبق لتوسعة Resident Evil Requiem القصصية!",
+"summary": "",
+"link": "https://arabhardware.net/news/resident-evil-requiem-echoes-of-spencer",
+"image": "https://arabhardware.net/storage/media/2026/12/img-27d7ebf3aa17-twqvHM0A.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T01:44:32Z"
 },
 {
 "id": "28c44691f640",
@@ -487,16 +517,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912990/640/360/1-1912990.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-22T19:32:15Z"
-},
-{
-"id": "6dd092cd5312",
-"sec": "world",
-"title": "مستشارة آيزنكوت: سننتقل إلى تنفيذ خطة ترامب لقطاع غزة",
-"summary": "أكدت مستشارة السياسة الخارجية والأمن لرئيس الوزراء الإسرائيلي، ليان بولاك، أن حكومة غادي آيزنكوت تسعى إلى الانتقال من مرحلة الالتزام بخطة الرئيس الأميركي دونالد ترامب بشأن قطاع غزة إلى مرحلة التنفيذ، مشددة على أن إسرائيل",
-"link": "https://www.skynewsarabia.com/middle-east/1912985-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B3%D9%86%D9%86%D8%AA%D9%82%D9%84-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/22/1912984/640/360/1-1912984.jpeg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-22T19:23:20Z"
 },
 {
 "id": "c70adda4ac29",
@@ -1129,16 +1149,6 @@
 "time": "2026-12-21T12:07:00Z"
 },
 {
-"id": "2046f342d89e",
-"sec": "tech",
-"title": "أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في 2027",
-"summary": "تستعد بيورلاب ولود أوتونومس لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في أبوظبي مطلع 2027، بعد تجربة خفضت زمن نقل عينات الدم بنحو 90%. نُشر المقال أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في",
-"link": "https://aitnews.com/2026/12/21/%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/Abu-Dhabi-advances-autonomous-healthcare-logistics-through-drone-delivery-of-medical-samples-cdcc639b583a.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-21T11:17:19Z"
-},
-{
 "id": "06b069eb8c14",
 "sec": "ai",
 "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
@@ -1437,16 +1447,6 @@
 "image": "https://s.france24.com/media/display/a90b3bc8-f90a-11f1-989f-c96e65c7c051/w:1024/p:16x9/24f3fa93f6ffcc49b78c679c33029e92828aacfe.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-16T06:31:47Z"
-},
-{
-"id": "899f556a1ce5",
-"sec": "ai",
-"title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
-"summary": "تتيح ميزة Skydive الجديدة من OpenAI التحكم في الحاسوب بالأوامر الصوتية والكتابية، وتنفيذ المهام لحظيًا عبر تطبيق ChatGPT لأجهزة ماك. نُشر المقال OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT أولًا على البوابة ",
-"link": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/skydive-macos-dock-hover.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-16T06:07:36Z"
 },
 {
 "id": "422e4da0727a",
@@ -4806,5 +4806,5 @@
 "k": "2026-12-30T20:15:00Z"
 }
 ],
-"matches_at": "2026-12-23T02:41:44Z"
+"matches_at": "2026-12-23T02:57:05Z"
 }
