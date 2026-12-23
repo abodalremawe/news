@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T19:30:56Z",
+"generated_at": "2026-12-23T19:35:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "4a7dce7bbd02",
+"sec": "world",
+"title": "ترامب يتحدث عن كوبا بلهجة مغايرة ويضع \"خطا أحمر\"",
+"summary": "رغم لهجة التصعيد التي اعتمدتها الولايات المتحدة مؤخرا، قال الرئيس الأميركي دونالد ترامب، الثلاثاء، إنه لا يوجد \"وضع طارئ\" يستدعي تدخلا عسكريا في كوبا.",
+"link": "https://www.skynewsarabia.com/world/1913252-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D9%83%D9%88%D8%A8%D8%A7-%D8%A8%D9%84%D9%87%D8%AC%D8%A9-%D9%85%D8%BA%D8%A7%D9%8A%D8%B1%D8%A9-%D9%88%D9%8A%D8%B6%D8%B9-%D8%AE%D8%B7%D8%A7-%D8%A3%D8%AD%D9%85%D8%B1",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913251/640/360/1-1913251.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-23T19:33:58Z"
+},
 {
 "id": "0ec36c9d585b",
 "sec": "sports",
@@ -477,16 +487,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/epa_6b03cf86b492-1795411846.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-23T14:34:15Z"
-},
-{
-"id": "0c27f8411416",
-"sec": "world",
-"title": "إيران تواجه الشتاء بمنشآت متضررة.. كيف تدير أزمة الغاز؟",
-"summary": "أزمة واسعة تواجهها الحكومة الإيرانية لتأمين إمدادات الغاز خلال الشتاء الحالي في ظل الأضرار التي لحقت بمنشآتها الحيوية جراء الهجمات الأمريكية الإسرائيلية المشتركة على قطاع الطاقة.",
-"link": "https://www.aljazeera.net/politics/2026/12/23/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%88%d8%a7%d8%ac%d9%87-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1-%d8%a8%d9%85%d9%86%d8%b4%d8%a2%d8%aa-%d9%85%d8%aa%d8%b6%d8%b1%d8%b1%d8%a9-%d9%83%d9%8a%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1bfe41-1796996673.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T14:29:23Z"
 },
 {
 "id": "f16a1f2f3b21",
