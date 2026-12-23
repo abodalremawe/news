@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T20:40:49Z",
+"generated_at": "2026-12-23T20:45:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -167,6 +167,16 @@
 "image": "https://s.france24.com/media/display/123d8ca2-fe35-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26343603155913.jpg",
 "source": "فرانس 24",
 "time": "2026-12-23T17:52:19Z"
+},
+{
+"id": "8cd494e1e3b3",
+"sec": "world",
+"title": "رغم حكم بإعدامها.. الشيخة حسينة تحدد موعد عودتها إلى بنغلاديش",
+"summary": "منذ الصيف، غذى الوعد بعودة الزعيمة السابقة التعليقات السياسية، وأثار جدلا قانونيا ساخنا، كما تسبب منذ نوفمبر/تشرين الثاني في موجة دامية من العنف السياسي.",
+"link": "https://www.aljazeera.net/news/2026/12/23/%d8%b1%d8%ba%d9%85-%d8%ad%d9%83%d9%85-%d8%a8%d8%a5%d8%b9%d8%af%d8%a7%d9%85%d9%87%d8%a7-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae%d8%a9-%d8%ad%d8%b3%d9%8a%d9%86%d8%a9-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/ap_6a8d9e0bb5fd5-1787665931.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-23T17:32:46Z"
 },
 {
 "id": "5c0fb0fa58ee",
@@ -467,16 +477,6 @@
 "image": "https://s.france24.com/media/display/c83751ec-ea61-11f1-92d7-f9cf020caef6/w:1024/p:16x9/78040efea58fc60f11394c75023c5c4b931b553b.jpg",
 "source": "فرانس 24",
 "time": "2026-12-23T15:15:11Z"
-},
-{
-"id": "8812e2f6343c",
-"sec": "world",
-"title": "من تهريب المخدرات إلى الاغتصاب.. جرائم قادت نجوم كرة القدم إلى السجن",
-"summary": "أحدهم تورط في تهريب أكثر من طن من الكوكايين، وآخر سُجن بسبب نطحة خلال مباراة رسمية، وثالث خرج من السجن ليقود فريقه إلى لقب الدوري. تعرف إلى قصص 5 من نجوم كرة القدم خلف القضبان.",
-"link": "https://www.aljazeera.net/sport/2026/12/23/%d9%85%d9%86-%d8%aa%d9%87%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%85%d8%ae%d8%af%d8%b1%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%a7%d8%ba%d8%aa%d8%b5%d8%a7%d8%a8-%d8%ac%d8%b1%d8%a7%d8%a6%d9%85?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2bff452d338-1798045509.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T15:15:00Z"
 },
 {
 "id": "a38274df7f12",
