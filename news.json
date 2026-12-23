@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T23:35:50Z",
+"generated_at": "2026-12-23T23:40:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -77,6 +77,16 @@
 "image": "https://s.france24.com/media/display/3bacbca6-f8a5-11f1-a766-216aed18483f/w:1024/p:16x9/2026-12-15T161646Z-1750875999-RC2G8PARTI52-RTRMADP-3-G20-SUMMIT.jpg",
 "source": "فرانس 24",
 "time": "2026-12-23T23:02:38Z"
+},
+{
+"id": "c70c84f320dc",
+"sec": "tech",
+"title": "SpaceX توضح سبب تقييد ستارلينك على الأجهزة سريعة الحركة في أوكرانيا",
+"summary": "",
+"link": "https://arabhardware.net/news/spacex-starlink-ukraine-speed-cap",
+"image": "https://arabhardware.net/storage/media/2026/12/img-412a5a699f7f-d04RxuAy.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-23T22:58:09Z"
 },
 {
 "id": "f6927bb0a2a1",
@@ -1087,16 +1097,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/l1-JuvWTMZD.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-22T08:48:30Z"
-},
-{
-"id": "c0fd89d8e519",
-"sec": "tech",
-"title": "سامسونج تعلن عن معالج Exynos 2700 | أداء رسومي أعلى بنسبة تصل إلى 33%",
-"summary": "",
-"link": "https://arabhardware.net/news/samsung-exynos-2700-announced",
-"image": "https://arabhardware.net/storage/media/2026/12/img-dfd9e5542f80-2u7x8JsT.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T08:37:11Z"
 },
 {
 "id": "c74f818bf138",
