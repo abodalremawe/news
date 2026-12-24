@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T13:35:57Z",
+"generated_at": "2026-12-24T13:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,9 +39,19 @@
 ],
 "items": [
 {
+"id": "d6ff9aad28c7",
+"sec": "world",
+"title": "لبنان: حزب الله يعلن تعليق الاحتجاجات خلال عيد الميلاد على أن يستأنفها \"بعد انتهاء المناسبة\"",
+"summary": "بعد أكثر من ثلاثة أسابيع من الاحتجاجات المتواصلة في لبنان، والتي جاءت رفضا لقرار السلطات إحالة قضية ضبط نصف طن من المتفجرات التابعة لحزب الله إلى المجلس العدلي، أعلن الحزب في بيان الخميس، تعليق \"التحركات الشعبية\" خلال عي",
+"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AC%D9%88%D8%B2%D8%A7%D9%81-%D8%B9%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+"image": "https://s.france24.com/media/display/d3a75032-eff1-11f1-b680-bb901a9e300d/w:1024/p:16x9/2026-12-04T115827Z-1313176949-RC2Z0PAJ74V5-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-24T13:37:10Z"
+},
+{
 "id": "13264f7b933d",
 "sec": "world",
-"title": "هدنة عيد الميلاد: الهدنة صامدة في أوكرانيا رغم بعض الانتهاكات",
+"title": "هدنة عيد الميلاد: الهدنة صامدة في أوكرانيا رغم بعض الإنتهاكات",
 "summary": "قال ​الرئيس الأوكراني فولوديمير زيلينسكي ​اليوم الخميس إن الوضع على معظم جبهات ​المعارك في ‌أوكرانيا لا يزال هادئا رغم بعض ‌الانتهاكات الروسية لوقف إطلاق النار لمدة يومين بمناسبة عيد الميلاد، مما ​أسفر عن مقتل ‌مدنيين في",
 "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%B5%D8%A7%D9%85%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%B1%D8%BA%D9%85-%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA",
 "image": "https://s.france24.com/media/display/206c61d2-ff97-11f1-a0c2-216aed18483f/w:1024/p:16x9/AR-20261224-130811-130948-CS.jpg",
@@ -57,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2023/04/26/1615981/95/53/1-1615981.PNG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-24T13:08:23Z"
+},
+{
+"id": "27277f6c3bf8",
+"sec": "tech",
+"title": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئ",
+"summary": "",
+"link": "https://arabhardware.net/news/huawei-freeclip-2-color-play",
+"image": "https://arabhardware.net/storage/media/2026/12/fc2-cp-S3K3gxre.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-24T13:05:00Z"
 },
 {
 "id": "b173d2300255",
@@ -79,6 +99,16 @@
 "time": "2026-12-24T13:01:23Z"
 },
 {
+"id": "3509beca9a9c",
+"sec": "ai",
+"title": "ADATA تكشف عن أحدث ابتكاراتها في الذكاء الاصطناعي خلال معرض CES 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/adata-new-products-ces-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/ai-living-gaming-integrates-extreme-performance-into-everyday-aesthetics-8yhNaWhh.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-24T13:01:00Z"
+},
+{
 "id": "0128db8cf16c",
 "sec": "world",
 "title": "السلام في الشرق الأوسط يتطلب أكثر بكثير من مجرد مصافحة بين ترامب وآيزنكوت - الإندبندنت",
@@ -99,6 +129,16 @@
 "time": "2026-12-24T12:55:09Z"
 },
 {
+"id": "68a8864cecb0",
+"sec": "tech",
+"title": "سامسونج تكشف في معرض CES 2027‏ عن أجهزة Bespoke AI‏ جديدة",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027-ai",
+"image": "https://arabhardware.net/storage/media/2026/12/press-release-samsung-to-unveil-new-bespoke-ai-appliances-combo-VJbE39Tv.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-24T12:37:00Z"
+},
+{
 "id": "9a8be3efeb6c",
 "sec": "world",
 "title": "بيت لحم تحتفل بالميلاد.. فرح يعود إلى ساحة المهد واقتصاد ينتظر التعافي",
@@ -107,6 +147,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3680/live/dd4c28a0-ff92-11f1-b462-6bbda1ac84cb.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-24T12:34:25Z"
+},
+{
+"id": "ffe24f021351",
+"sec": "tech",
+"title": "CES 2027: مقارنة 10 شاشات OLED للألعاب من ASUS وMSI وLG",
+"summary": "",
+"link": "https://arabhardware.net/articles/oled-gaming-monitors-ces-2027-comparison",
+"image": "https://arabhardware.net/storage/media/2026/12/img-97c28197e424-KMlKereu.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T12:26:30Z"
 },
 {
 "id": "ab6baaa68b31",
@@ -137,6 +187,16 @@
 "image": "https://s.france24.com/media/display/fe8872ac-ff7a-11f1-a537-93f4f5b28d02/w:1024/p:16x9/AR-20261224-083215-083343-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-24T12:00:16Z"
+},
+{
+"id": "4edb1a3f4e43",
+"sec": "tech",
+"title": "أسعار هواتف سامسونج في مصر والسعودية والإمارات | سلسلتا Galaxy S وA",
+"summary": "",
+"link": "https://arabhardware.net/articles/samsung-phone-prices-egypt-saudi-uae",
+"image": "https://arabhardware.net/storage/media/2026/12/img-7b9f168bab09-TgfiDaMo.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T12:00:00Z"
 },
 {
 "id": "aa5b54475f38",
@@ -477,16 +537,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d00e26a42-1798111458.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-24T09:49:18Z"
-},
-{
-"id": "8343e3be5c9d",
-"sec": "world",
-"title": "فرنسا: الإليزيه يعلن تقديم موعد جولتي الانتخابات الرئاسية أسبوعاً واحدا",
-"summary": "أعلن قصر الإليزيه تقديم موعد الدورتين الأولى والثانية للانتخابات الرئاسية الفرنسية أسبوعا، وإجرائهما في 11 و25 نيسان/أبريل، وذلك لتجنّب إقامة الثانية غداة عيد العمال. وسبق لأحزاب فرنسية أن اعترضت على الموعدين السابقين، ل",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%A5%D9%84%D9%8A%D8%B2%D9%8A%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%85%D9%88%D8%B9%D8%AF-%D8%AC%D9%88%D9%84%D8%AA%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D8%A7%D9%8B-%D9%88%D8%A7%D8%AD%D8%AF%D8%A7",
-"image": "https://s.france24.com/media/display/8bfa4f4c-ff7c-11f1-840e-c96e65c7c051/w:1024/p:16x9/AR-20261224-083413-083536-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-24T09:47:31Z"
 },
 {
 "id": "b996fc87ca9b",
@@ -1019,26 +1069,6 @@
 "time": "2026-12-22T16:23:05Z"
 },
 {
-"id": "6b75c243034b",
-"sec": "tech",
-"title": "آبل تطرح تحديث iOS 27.3.1 لإصلاح ثغرات وتسريب عنوان IP",
-"summary": "",
-"link": "https://arabhardware.net/news/ios-27-3-1-apple-security-update",
-"image": "https://arabhardware.net/storage/media/2026/12/93461-GYhhaep6.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-22T16:20:01Z"
-},
-{
-"id": "2058e65a5e2c",
-"sec": "tech",
-"title": "لعبة Dungeon Clawler متاحة مجانًا على متجر Epic Games لمدة 24 ساعة!",
-"summary": "",
-"link": "https://arabhardware.net/news/dungeon-clawler-free-epic-games",
-"image": "https://arabhardware.net/storage/media/2026/12/img-59dd82ce029e-vtTZRxnR.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T16:19:40Z"
-},
-{
 "id": "00ef80d66f0e",
 "sec": "ai",
 "title": "داخل أنثروبيك.. إلى أيّ حدّ يشارك «كلود» في بناء خليفته؟",
@@ -1047,16 +1077,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/anthropic-claude-research.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-22T15:53:52Z"
-},
-{
-"id": "0e3713543026",
-"sec": "tech",
-"title": "الصين تلوّح بالردّ وأوروبا واليابان تتحفّظان على قيود الرقاقات الأمريكية",
-"summary": "قد تمتدّ القيود الأمريكية إلى صيانة معدات تُستخدم بالفعل في مصانع الرقاقات الصينية. وبكين تلوّح بالرد فيما تتمسّك أوروبا واليابان بحقهما في تحديد ضوابط التصدير. نُشر المقال الصين تلوّح بالردّ وأوروبا واليابان تتحفّظان عل",
-"link": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%88%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/chip-tools-export-controls.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-22T15:50:29Z"
 },
 {
 "id": "5b0ca1f6a743",
@@ -1087,16 +1107,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/kimi-flash-multimodal-context.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-22T15:44:32Z"
-},
-{
-"id": "a35e4b24beb2",
-"sec": "tech",
-"title": "خدمات إكس بوكس تبدأ بالتعافي بعد عطل منع لاعبين من تسجيل الدخول",
-"summary": "انقطع اتصال بعض اللاعبين بإكس بوكس لايف، وتعذّر على آخرين تشغيل ألعابهم. وبعد نحو أربع ساعات من البلاغات الأولى، أعلنت مايكروسوفت بدء تعافي الخدمة تدريجيًا. نُشر المقال خدمات إكس بوكس تبدأ بالتعافي بعد عطل منع لاعبين من ",
-"link": "https://aitnews.com/2026/12/22/%d8%b9%d8%b7%d9%84-%d8%a5%d9%83%d8%b3-%d8%a8%d9%88%d9%83%d8%b3-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%af%d8%ae%d9%88%d9%84/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/xbox-live-sign-in-outage.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-22T15:41:42Z"
 },
 {
 "id": "6f723abf2925",
@@ -1407,16 +1417,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/92039-2QKcqaDI.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-18T18:20:00Z"
-},
-{
-"id": "70f65343939a",
-"sec": "ai",
-"title": "ملخص الأسبوع | نموذج جديد من GPT وليدي غاغا شخصية في لعبة",
-"summary": "",
-"link": "https://arabhardware.net/articles/weekly-news-third-december-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/dysmbr-2026-PZqo2dJj.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-18T12:42:59Z"
 },
 {
 "id": "4d488d85ac8d",
