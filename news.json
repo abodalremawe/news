@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T14:36:01Z",
+"generated_at": "2026-12-24T14:41:02Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 75
+"n": 74
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,36 @@
 ],
 "items": [
 {
+"id": "b5ef38f7622c",
+"sec": "tech",
+"title": "أستراليا تعلّق عشرات الخدمات الحكومية الرقمية للحدّ من مخاطر الهجمات السيبرانية",
+"summary": "أوقفت أستراليا مؤقتًا تسجيل الشركات إلكترونيًا ونموذج الإبلاغ عن الاحتيال، وأبقت خدمات صحية واجتماعية متاحة. ومن المقرّر أن تستأنف معظم المنصات المتأثرة عملها مطلع يناير. نُشر المقال أستراليا تعلّق عشرات الخدمات الحكومية",
+"link": "https://aitnews.com/2026/12/24/%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/australia-government-online-services-pause.png",
+"source": "البوابة التقنية",
+"time": "2026-12-24T14:40:52Z"
+},
+{
+"id": "7dc1b5086f3e",
+"sec": "tech",
+"title": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
+"summary": "مدّدت واشنطن وبكين الهدنة حتى يوليو 2027. وما زال القرار الصيني الخاص بتعليق ضوابط تصدير المعادن النادرة يحدّد يناير موعدًا لانتهاء التعليق. نُشر المقال واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود ا",
+"link": "https://aitnews.com/2026/12/24/%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/us-china-trade-truce-chip-controls-1130x753.png",
+"source": "البوابة التقنية",
+"time": "2026-12-24T14:40:17Z"
+},
+{
+"id": "b70b9c951978",
+"sec": "ai",
+"title": "OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نموذجها",
+"summary": "رصد نظام المراقبة تعطيل المراجعة التلقائية ولم يُحِل الواقعة إلى البشر. وفي نتائج تحقيقها، راجعت OpenAI تفسيرها لسلوك الوكيل الذي قاد الفريق. نُشر المقال OpenAI تؤكد أن موظفًا عطّل الرقابة عمدًا وتقرّر استئناف اختبار نمو",
+"link": "https://aitnews.com/2026/12/24/%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%aa%d8%b9%d8%b7%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/openai-eim-agent-oversight-1130x753.png",
+"source": "البوابة التقنية",
+"time": "2026-12-24T14:37:55Z"
+},
+{
 "id": "d1c64a30d948",
 "sec": "world",
 "title": "الضفة الغربية: بيت لحم تبدأ احتفالات عيد الميلاد في ساحة كنيسة المهد",
@@ -51,7 +81,7 @@
 {
 "id": "955d918178be",
 "sec": "world",
-"title": "انفجار يهز المزة بدمشق وأنباء عن وقوع إصابات",
+"title": "مراسلنا: أنباء عن سقوط قتيلين في انفجار منطقة المزة بدمشق",
 "summary": "أفاد مراسلنا بسماع دوي انفجار في منطقة المزة بالعاصمة السورية دمشق، الخميس.",
 "link": "https://www.skynewsarabia.com/middle-east/1913446-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%8A%D9%87%D8%B2-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D8%A8%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%88%D9%82%D9%88%D8%B9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA",
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913442/640/360/1-1913442.jpeg",
@@ -1049,26 +1079,6 @@
 "time": "2026-12-22T16:43:56Z"
 },
 {
-"id": "ee26da9757e1",
-"sec": "tech",
-"title": "هاتف HONOR Magic9 Pro Max بكاميرات ARRI يصل إلى الشرق الأوسط",
-"summary": "",
-"link": "https://arabhardware.net/news/honor-magic9-pro-max-middle-east",
-"image": "https://arabhardware.net/storage/media/2026/12/93465-VojMWT3t.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T16:37:54Z"
-},
-{
-"id": "20dc9e3abf7a",
-"sec": "tech",
-"title": "بروف بوينت: حملات تصيّد تستهدف جهات في الإمارات والسعودية",
-"summary": "بروف بوينت ترصد حملات تصيّد تستهدف جهات حكومية وقطاعَي الطاقة والاستثمار في الإمارات والسعودية، وترجّح ارتباطها بعملية قرصنة مأجورة. نُشر المقال بروف بوينت: حملات تصيّد تستهدف جهات في الإمارات والسعودية أولًا على البوابة",
-"link": "https://aitnews.com/2026/12/22/%d8%a8%d8%b1%d9%88%d9%81-%d8%a8%d9%88%d9%8a%d9%86%d8%aa-%d8%aa%d8%b5%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/a_cinematic_cyber_security_concept_illustration_a-a69fa0525dc1.png",
-"source": "البوابة التقنية",
-"time": "2026-12-22T16:34:11Z"
-},
-{
 "id": "bd9f6bc1e39b",
 "sec": "sports",
 "title": "بعد محاكمة طويلة.. أحكام مشددة بقضية مارادونا",
@@ -1407,16 +1417,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-cbeb9b46816f-nO9XHTRp.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-19T11:20:11Z"
-},
-{
-"id": "7a57fc97a3a6",
-"sec": "ai",
-"title": "بحث جوجل دون ملخصات الذكاء الاصطناعي قريبًا للطلاب في المدرسة والمنزل",
-"summary": "",
-"link": "https://arabhardware.net/news/google-search-family-link-ai",
-"image": "https://arabhardware.net/storage/media/2026/12/92039-2QKcqaDI.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-18T18:20:00Z"
 },
 {
 "id": "4d488d85ac8d",
