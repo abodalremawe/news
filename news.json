@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T08:50:48Z",
+"generated_at": "2026-12-24T08:55:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "1ce7dfb2f4ac",
+"sec": "world",
+"title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية لمدة ستة أشهر",
+"summary": "تأتي هذه الخطوة في الوقت الذي يدرس فيه ترامب فرض قيود أكثر صرامة على رقائق الرقائق الأمريكية، وهي خطوة انتقدتها بكين.",
+"link": "https://www.bbc.com/arabic/articles/cwe88d32mddeo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-24T08:52:41Z"
+},
 {
 "id": "3589d835e58d",
 "sec": "world",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2cb2961e05-1798091414.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-24T03:57:23Z"
-},
-{
-"id": "b92a15854702",
-"sec": "world",
-"title": "لويس إنريكي يكشف 3 أسباب وراء ابتعاده عن تدريب برشلونة",
-"summary": "استبعد لويس إنريكي العودة إلى تدريب برشلونة رغم ارتباطه العاطفي بالنادي الكتالوني، متحدثا عن 3 أسباب بينها وضع الفريق الحالي.",
-"link": "https://www.aljazeera.net/sport/2026/12/24/%d9%84%d9%88%d9%8a%d8%b3-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2cabeb86a6-1798089707.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T03:43:58Z"
 },
 {
 "id": "d23b7749bc77",
