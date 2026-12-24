@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T22:50:47Z",
+"generated_at": "2026-12-24T23:01:15Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 68
+"n": 67
 },
 {
 "source": "فرانس 24 رياضة",
@@ -127,6 +127,26 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0204/live/0d5588d0-ff97-11f1-857b-116d6e26972c.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-24T19:48:57Z"
+},
+{
+"id": "a934f7e197a4",
+"sec": "world",
+"title": "خسائر العراق جراء استهداف ناقلات النفط تتجاوز 700 مليون دولار",
+"summary": "قال المتحدث باسم الحكومة العراقية حيدر العبودي إن خسائر بلاده جراء استهداف الناقلات النفطية تجاوزت 700 مليون دولار، مؤكدا رفض بغداد جرّ الحرب إلى أراضيها واستهداف اقتصادها.",
+"link": "https://www.aljazeera.net/news/2026/12/25/%d8%ae%d9%84%d8%a7%d9%84-%d8%a3%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d8%ae%d8%b3%d8%a7%d8%a6%d8%b1-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/iraq-oiltankers-3-1797437989.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-24T19:46:10Z"
+},
+{
+"id": "3d87d9687058",
+"sec": "world",
+"title": "بدء مراسم احتفالات عيد الميلاد في كنيسة المهد ببيت لحم",
+"summary": "بدأت مراسم الاحتفال بعيد الميلاد وقدّاس منتصف الليل في كنيسة المهد بمدينة بيت لحم جنوبي الضفة الغربية.",
+"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a8%d8%af%d8%a1-%d9%85%d8%b1%d8%a7%d8%b3%d9%85-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d8%a7%d8%aa-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d9c6b1b60-1798151275.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-24T19:45:41Z"
 },
 {
 "id": "febaf00629f5",
@@ -497,26 +517,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/10/22/1899925/640/360/1-1899925.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-24T17:20:13Z"
-},
-{
-"id": "5d93d8186299",
-"sec": "world",
-"title": "الذكاء الاصطناعي في مواجهة القراصنة.. آبل تسد ثغرة خطيرة في آيفون",
-"summary": "طرحت شركة آبل تحديثا جديدا لمعالجة ثغرات أسهم الذكاء الاصطناعي في اكتشافها ويشتبه في استخدامها بوقت سابق، فما القصة؟",
-"link": "https://www.aljazeera.net/tech/2026/12/24/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2d3238-1798124088.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T17:19:57Z"
-},
-{
-"id": "d808d49ec163",
-"sec": "world",
-"title": "أكثر من مجرد رحيل فني.. القصة الكاملة لنهاية تجربة مصطفى محمد مع قونية سبور",
-"summary": "انتهت تجربة مصطفى محمد مع قونية سبور التركي، فاتحةً عديدا من علامات الاستفهام بشأن الأسباب التي أدت إلى هذا المصير لواحد من أهم مهاجمي مصر في السنوات الأخيرة.",
-"link": "https://www.aljazeera.net/sport/2026/12/24/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-%d9%85%d8%ac%d8%b1%d8%af-%d8%b1%d8%ad%d9%8a%d9%84-%d9%81%d9%86%d9%8a-%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2d5928d5887-1798134056.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T17:10:00Z"
 },
 {
 "id": "cbf923bfaa39",
