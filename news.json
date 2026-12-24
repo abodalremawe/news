@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T16:10:52Z",
+"generated_at": "2026-12-24T16:15:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "7daf1c877458",
+"sec": "world",
+"title": "3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
+"summary": "قالت قوى الأمن الداخلي السورية إنها باشرت التحقيق لتحديد طبيعة الانفجار وملابساته، مشيرة إلى أن الجهات المختصة طوقت الموقع.",
+"link": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0074/live/6087e170-ffb4-11f1-8339-b1ccc0a8b0b9.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-24T16:13:02Z"
+},
+{
 "id": "5bf0764717f2",
 "sec": "world",
 "title": "مخاوف التجسس تلاحق ميتا.. حظر نظاراتها الذكية في هولندا",
@@ -57,16 +67,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0c7c/live/63341d10-ffb1-11f1-8339-b1ccc0a8b0b9.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-24T15:48:12Z"
-},
-{
-"id": "7daf1c877458",
-"sec": "world",
-"title": "3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
-"summary": "قالت قوى الأمن الداخلي السورية إنها باشرت التحقيق لتحديد طبيعة الانفجار وملابساته، مشيرة إلى أن الجهات المختصة طوقت الموقع.",
-"link": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/64b4/live/b1c8bf90-ffab-11f1-942a-a1fbc94268d0.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-24T15:47:21Z"
 },
 {
 "id": "3970b7f18409",
