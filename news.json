@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T21:40:48Z",
+"generated_at": "2026-12-24T21:45:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 67
+"n": 68
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "d4f0aaf0b297",
+"sec": "world",
+"title": "إعادة فتح مطار طرابلس الدولي بعد إغلاقه لأكثر من 10 سنوات",
+"summary": "أعادت السلطات الليبية فتح مطار طرابلس الدولي أمام الرحلات التجارية، الخميس، بعد إغلاقه لأكثر من 10 سنوات، حسبما قال رئيس حكومة الوحدة الوطنية ​عبد الحميد الدبيبة.",
+"link": "https://www.skynewsarabia.com/middle-east/1913491-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%81%D8%AA%D8%AD-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A5%D8%BA%D9%84%D8%A7%D9%82%D9%87-%D9%84%D8%A3%D9%83%D8%AB%D8%B1-10-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913490/640/360/1-1913490.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-24T21:40:46Z"
+},
 {
 "id": "ccb17a303e4c",
 "sec": "world",
@@ -517,16 +527,6 @@
 "image": "https://s.france24.com/media/display/f9bcce54-ffb0-11f1-8224-93f4f5b28d02/w:1024/p:16x9/AR-20261224-163704-163846-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-24T16:13:06Z"
-},
-{
-"id": "7daf1c877458",
-"sec": "world",
-"title": "3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
-"summary": "قالت قوى الأمن الداخلي السورية إنها باشرت التحقيق لتحديد طبيعة الانفجار وملابساته، مشيرة إلى أن الجهات المختصة طوقت الموقع.",
-"link": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0074/live/6087e170-ffb4-11f1-8339-b1ccc0a8b0b9.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-24T16:13:02Z"
 },
 {
 "id": "76e9f698aa38",
