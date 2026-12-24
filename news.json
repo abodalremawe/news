@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T11:35:47Z",
+"generated_at": "2026-12-24T11:40:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "a721b353db1d",
+"sec": "world",
+"title": "بيت لحم: تراجع أعداد السياح والحجاج وتواصل الأزمة الاقتصادية عشية عيد الميلاد",
+"summary": "في بيت لحم، حيث يفترض أن تعم أجواء الفرح مع اقتراب عيد الميلاد، تبدو الصورة مختلفة هذا العام. مدينة المهد تستقبل العيد وسط شوارع أقل ازدحاما، وغياب لافت للحجاج والسياح، وأزمة اقتصادية تدفع مزيدا من الشباب إلى الرحيل. ورغ",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D8%A8%D9%8A%D8%AA-%D9%84%D8%AD%D9%85-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%AC-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%B9%D8%B4%D9%8A%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+"image": "https://s.france24.com/media/display/d00903bc-ff87-11f1-b865-b345180e84f4/w:1024/p:16x9/AR-20261224-110827-111020-CS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-24T11:38:09Z"
+},
+{
 "id": "a55c499a03a0",
 "sec": "world",
 "title": "أفريقيا 2026.. الإرهاب والمسيرات يعيدان رسم المشهد الأمني",
@@ -69,10 +79,20 @@
 "time": "2026-12-24T11:31:58Z"
 },
 {
+"id": "79a56508c0a3",
+"sec": "tech",
+"title": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
+"summary": "",
+"link": "https://arabhardware.net/news/oppo-a7-ultra-china-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/img-8bd102ba0c67-rzFNTB9L.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T11:30:38Z"
+},
+{
 "id": "e9880e86db3e",
 "sec": "world",
-"title": "الصين تتهم الولايات المتحدة بانتهاك قواعد منظمة التجارة العالمية وتدعوها للوفاء بالتزاماتها",
-"summary": "اتهمت الصين الخميس، الولايات المتحدة بانتهاكها لقواعد منظمة التجارة العالمية وذلك من خلال الفرض \"التعسفي\" للرسوم الجمركية وهو ما يمثل وفق بكين \"إساءة استخدام\" واشنطن للرسوم، داعية إياها للوفاء بالتزاماتها تجاه المنظمة وف",
+"title": "الصين تتهم الولايات المتحدة بانتهاك قواعد منظمة التجارة العالمية وتدعوها إلى الوفاء بالتزاماتها",
+"summary": "اتهمت الصين الخميس، الولايات المتحدة بانتهاكها قواعد منظمة التجارة العالمية وذلك من خلال الفرض \"التعسفي\" للرسوم الجمركية وهو ما يمثل وفق بكين \"إساءة استخدام\" واشنطن للرسوم، داعية إياها إلى الوفاء بالتزاماتها تجاه المنظمة",
 "link": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20261224-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A7%D8%AA%D9%87%D8%A7%D9%85-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%AF%D8%B9%D9%88%D8%A9-%D9%88%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D9%83%D9%8A%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9",
 "image": "https://s.france24.com/media/display/a31b17fa-a896-11e9-9048-005056a964fe/w:1024/p:16x9/989887301e5739df5b853aa139ec7575770b7d74_3.jpg",
 "source": "فرانس 24",
@@ -111,7 +131,7 @@
 {
 "id": "ded5fed42a00",
 "sec": "world",
-"title": "أمريكا الجنوبية: ظاهرة \"إل نينيو\" تضرب عدة بلدان وتوقع قتلى ومفقودين وتحاصر عمالاً",
+"title": "أمريكا الجنوبية: ظاهرة \"إل نينيو\" تضرب عدة بلدان وتوقع قتلى ومفقودين",
 "summary": "أعلن رئيس الباراغواي حالة \"الكارثة المناخية\" بسبب ظاهرة \"النينو\"؛ إذ تتسبب هذه الظاهرة المناخية في فيضانات وعواصف في جميع أنحاء أمريكا الجنوبية.أما في بوليفيا فقد تم إنقاذ عمال من داخل منجم غمرته المياه. وفي البيرو قالت ",
 "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A5%D9%84-%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%B9%D8%AF%D8%A9-%D8%A8%D9%84%D8%AF%D8%A7%D9%86-%D9%88%D8%AA%D9%88%D9%82%D8%B9-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%AD%D8%A7%D8%B5%D8%B1-%D8%B9%D9%85%D8%A7%D9%84%D8%A7%D9%8B",
 "image": "https://s.france24.com/media/display/eac5ef22-ff86-11f1-955e-216aed18483f/w:1024/p:16x9/AR-20261224-091322-091512-CS.jpg",
@@ -147,6 +167,16 @@
 "image": "https://images.skynewsarabia.com/images/v4/2026/06/17/1875672/95/53/1-1875672.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-24T10:54:04Z"
+},
+{
+"id": "61768dfd6ae9",
+"sec": "tech",
+"title": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
+"summary": "",
+"link": "https://arabhardware.net/articles/extreme-networks-formula-one-interview",
+"image": "https://arabhardware.net/storage/media/2026/12/91625-RuNAXyEL.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-24T10:51:00Z"
 },
 {
 "id": "cbe72c465aac",
@@ -227,6 +257,16 @@
 "image": "https://s.france24.com/media/display/bca90c0e-ff7d-11f1-8d35-216aed18483f/w:1024/p:16x9/AR-20261224-083925-084438-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-24T10:17:36Z"
+},
+{
+"id": "7869ef61fdd6",
+"sec": "ai",
+"title": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-chatgpt-sound-generation",
+"image": "https://arabhardware.net/storage/media/2026/12/img-2a7cc1166dbb-y4VXtbIn.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T09:59:58Z"
 },
 {
 "id": "96dafc642448",
@@ -457,16 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798102487.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-24T07:52:05Z"
-},
-{
-"id": "8c5a9b967b00",
-"sec": "world",
-"title": "من الجفاف إلى الفيضان.. كيف تبدّلت خريطة المياه في سوريا خلال 2026؟",
-"summary": "رصدت صور الأقمار الصناعية تحولا مائيا بسوريا عام 2026 عقب موسم مطير أنهى جفافا شديدا، إذ اتسع الغطاء النباتي واستعادت سدود كبرى مخزونها وعاد الجريان لنهر الخابور شمال شرقي البلاد.",
-"link": "https://www.aljazeera.net/news/2026/12/24/%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d9%81%d8%a7%d9%81-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%81%d9%8a%d8%b6%d8%a7%d9%86-%d9%83%d9%8a%d9%81-%d8%aa%d8%a8%d8%af%d9%84%d8%aa-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/22T141525.982-1-1798092918.gif?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T07:40:06Z"
 },
 {
 "id": "f20562aee0f2",
@@ -1069,26 +1099,6 @@
 "time": "2026-12-22T15:01:32Z"
 },
 {
-"id": "28ae3bf066f9",
-"sec": "tech",
-"title": "شاومي تطلق سلسلة Redmi Note 18 رسميًا ببطارية تصل إلى 10080 مللي أمبير",
-"summary": "",
-"link": "https://arabhardware.net/news/redmi-note-18-series-launch",
-"image": "https://arabhardware.net/storage/media/2026/12/img-f7350493ed29-zfwIDud9.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T14:31:39Z"
-},
-{
-"id": "35ca3d3b8db1",
-"sec": "tech",
-"title": "عطل في Xbox قد يمنع تسجيل الدخول ويوقف معظم الألعاب والتطبيقات",
-"summary": "",
-"link": "https://arabhardware.net/news/xbox-sign-in-outage",
-"image": "https://arabhardware.net/storage/media/2026/12/img-3f2876209344-F2Z5m2Jw.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T13:31:40Z"
-},
-{
 "id": "4d8d185a3ce9",
 "sec": "sports",
 "title": "محاكمة وفاة مارادونا: من هم المتهمون؟",
@@ -1427,16 +1437,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_futuristic_tech_scene_a_close_up_sci_fi_illustr-b056c745385c.png",
 "source": "البوابة التقنية",
 "time": "2026-12-17T14:06:33Z"
-},
-{
-"id": "8d9cd9d750d9",
-"sec": "ai",
-"title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-"summary": "فيوز فاينانس تحصل على موافقة المصرف المركزي الإماراتي لخدمات الدفع للتجزئة وموافقة مبدئية من سلطة دبي للخدمات المالية لتحويل الأموال. نُشر المقال فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارا",
-"link": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/a_professional_corporate_news_style_composite_imag-2020938d5053.png",
-"source": "البوابة التقنية",
-"time": "2026-12-17T11:56:51Z"
 },
 {
 "id": "e04336281a58",
@@ -5121,5 +5121,5 @@
 "k": "2026-12-31T16:00:00Z"
 }
 ],
-"matches_at": "2026-12-24T11:21:09Z"
+"matches_at": "2026-12-24T11:40:53Z"
 }
