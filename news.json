@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T21:20:51Z",
+"generated_at": "2026-12-24T21:25:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -207,6 +207,16 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/iss-cooling-line-repair.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-24T18:07:26Z"
+},
+{
+"id": "ee13b1f9c5ac",
+"sec": "world",
+"title": "إيران مباشر.. انفجارات في ناقلات نفط بهرمز وواشنطن تتهم قيادة الحرس الثوري بالكذب",
+"summary": "قال وزير الخزانة الأمريكي إن قيادة الحرس الثوري المتداعية تكذب حين تدعي أن ناقلات النفط تصطدم بألغام في مضيق هرمز، بينما أعلنت بحرية الحرس الثوري تعرض 3 ناقلات نفط لانفجارات وإسقاط مسيّرة وتدمير قارب.",
+"link": "https://www.aljazeera.net/news/liveblog/2026/12/25/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d9%86%d9%81%d8%b7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1e995b-1797167451.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-24T18:03:22Z"
 },
 {
 "id": "4adcc6e20436",
@@ -507,16 +517,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2d3f0e-1798127374.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-24T16:06:07Z"
-},
-{
-"id": "62b70453dfbd",
-"sec": "world",
-"title": "المنزل أولا أم الأطفال؟ معضلة جيل روسي بلا أملاك",
-"summary": "حال تقليص قروض الرهن العقاري التفضيلية الجماعية، وارتفاع أسعار الفائدة، وعتبات الدفعة الأولى الباهظة التي تصل إلى ملايين الدولارات، دون تمكن الشباب الروس من ذوي الدخول فوق المتوسطة من شراء منازل.",
-"link": "https://www.aljazeera.net/politics/2026/12/24/%d8%a7%d9%84%d9%85%d9%86%d8%b2%d9%84-%d8%a3%d9%88%d9%84%d8%a7-%d8%a3%d9%85-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%85%d8%b9%d8%b6%d9%84%d8%a9-%d8%ac%d9%8a%d9%84-%d8%b1%d9%88%d8%b3%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/reuters_6ab0344a-1789932618.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T16:01:50Z"
 },
 {
 "id": "76e9f698aa38",
