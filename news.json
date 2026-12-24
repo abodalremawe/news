@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T22:31:09Z",
+"generated_at": "2026-12-24T22:45:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -137,6 +137,16 @@
 "image": "https://s.france24.com/media/display/2a2cc6a4-855d-11eb-bee3-005056a964fe/w:1024/p:16x9/jordan-terrorisme-cell2_0-1.jpg",
 "source": "فرانس 24",
 "time": "2026-12-24T19:28:09Z"
+},
+{
+"id": "2cb82cc97b3a",
+"sec": "world",
+"title": "اتهامات للحكومة التونسية بتجاهل مصير 13 شابا فقدوا بالحرب الروسية الأوكرانية",
+"summary": "قال خبراء حقوقيون إن الحكومة التونسية لا تبذل أي جهد لمعرفة مصير 13 تونسيا فقدوا في خطوط القتال الروسية-الأوكرانية، فيما تقول عائلاتهم إنهم أجبروا على الانخراط في الحرب.",
+"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d9%84%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%a8%d8%aa%d8%ac%d8%a7%d9%87%d9%84-%d9%85%d8%b5%d9%8a%d8%b1-13?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798151079.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-24T19:24:49Z"
 },
 {
 "id": "cd9a71d4514d",
@@ -507,16 +517,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a9bd/live/d0afad10-ffba-11f1-b462-6bbda1ac84cb.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-24T17:08:40Z"
-},
-{
-"id": "e97b9e721aab",
-"sec": "world",
-"title": "رابع عيد بين الركام.. فما أمنية مسيحيي غزة؟",
-"summary": "بين أضواء شجرة الميلاد وذكريات المنازل المدمرة، يستقبل مسيحيو غزة العيد بفرح ممزوج بالحزن، بعدما فرّقت الحرب عائلاتهم، وغيّبت أحبة، وبدّلت طقوسا اعتادوا عليها لعقود.",
-"link": "https://www.aljazeera.net/politics/2026/12/24/%d9%85%d8%b3%d9%8a%d8%ad%d9%8a%d9%88-%d8%ba%d8%b2%d8%a9-%d8%a3%d8%b9%d9%8a%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/32-1798104163.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-24T17:05:40Z"
 },
 {
 "id": "cbf923bfaa39",
