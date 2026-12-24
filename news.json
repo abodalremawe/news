@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T17:11:09Z",
+"generated_at": "2026-12-24T17:15:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -9,7 +9,7 @@
 {
 "source": "بي بي سي عربي",
 "ok": true,
-"n": 26
+"n": 24
 },
 {
 "source": "فرانس 24",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "9c25c765900f",
+"sec": "world",
+"title": "كيف يستقبل مسيحيو المشرق أعياد الميلاد هذا العام؟",
+"summary": "يحتفل ملايين المسيحيين حول العالم، الجمعة 25 ديسمبر/كانون الأول 2026، بعيد الميلاد، فيما تستقبل مجتمعات مسيحية عدة في منطقة الشرق الأوسط هذه المناسبة وسط تحديات أمنية وسياسية واقتصادية.",
+"link": "https://www.bbc.com/arabic/articles/ckd77nzpxydeo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a9bd/live/d0afad10-ffba-11f1-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-24T17:08:40Z"
+},
 {
 "id": "af8bfe7535b5",
 "sec": "world",
@@ -527,16 +537,6 @@
 "image": "https://s.france24.com/media/display/eadf6140-ff96-11f1-9983-c96e65c7c051/w:1024/p:16x9/AR-20261224-130336-130710-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-24T12:55:09Z"
-},
-{
-"id": "3d237e645ff6",
-"sec": "world",
-"title": "مؤشرات فتح جبهة القضارف تهدد زخم الجيش السوداني في كردفان",
-"summary": "تضع تحشدات عسكرية متقابلة وهجمات بمسيّرات وصواريخ ولاية القضارف السودانية على أعتاب جبهة قتال جديدة محاذية لإثيوبيا، وسط استنفار للجيش السوداني وتعهدات من أديس أبابا بإبعاد الدعم السريع ومنع أي هجوم.",
-"link": "https://www.aljazeera.net/politics/2026/12/24/%d9%85%d8%a4%d8%b4%d8%b1%d8%a7%d8%aa-%d9%81%d8%aa%d8%ad-%d8%ac%d8%a8%d9%87%d8%a9-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%b1%d9%81-%d8%aa%d9%87%d8%af%d8%af-%d8%b2%d8%ae%d9%85-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798126283.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-24T12:53:52Z"
 },
 {
 "id": "68a8864cecb0",
