@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T01:10:48Z",
+"generated_at": "2026-12-24T01:20:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -157,6 +157,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913261/640/360/1-1913261.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T22:40:55Z"
+},
+{
+"id": "30c4f1eb4754",
+"sec": "world",
+"title": "إحراق شجرة الميلاد في بيروت يثير غضبا واسعا ودعوات لنبذ الفتنة",
+"summary": "أثار إحراق شجرة الميلاد وسط بيروت موجة من الاستنكار والجدل على منصات التواصل، وسط تباين في الروايات بشأن خلفيات الحادثة ودعوات لنبذ الفتنة الطائفية، بالتزامن مع اتساع احتجاجات مناصري حزب الله.",
+"link": "https://www.aljazeera.net/news/2026/12/24/%d8%a5%d8%ad%d8%b1%d8%a7%d9%82-%d8%b4%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%8a-%d8%a8%d9%8a%d8%b1%d9%88%d8%aa-%d9%8a%d8%ab%d9%8a%d8%b1-%d8%ba%d8%b6%d8%a8%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/leb-9-1798064064.jpeg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-23T21:53:26Z"
+},
+{
+"id": "c85b95faccc5",
+"sec": "world",
+"title": "أفغانستان تعلن قصف منشأة استخباراتية باكستانية ردا على غارات قتلت مدنيين",
+"summary": "أعلنت وزارة الدفاع الأفغانية شنّ ضربات جوية على منشأة استخباراتية في شمال غربي باكستان رداً على غارات باكستانية استهدفت ولاية باكتيكا وأسفرت عن سقوط قتلى وجرحى.",
+"link": "https://www.aljazeera.net/news/2026/12/24/%d8%a3%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d9%82%d8%b5%d9%81-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d8%a7%d8%b3%d8%aa%d8%ae%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/Kandahar-1773939379.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-23T21:53:21Z"
 },
 {
 "id": "86826da8e503",
@@ -469,16 +489,6 @@
 "time": "2026-12-23T18:19:49Z"
 },
 {
-"id": "4b1d067de0ec",
-"sec": "world",
-"title": "عامان بلا تهمة.. عائلة حسام أبو صفية تطالب بالإفراج الفوري عنه",
-"summary": "في 11 يونيو/حزيران رفضت المحكمة العليا الإسرائيلية طلبا للإفراج عن أبو صفية، ويأتي هذا القرار في وقت تتصاعد فيه التحذيرات الحقوقية، إذ يُعد أبو صفية واحدا من بين 14 طبيبا معتقلا.",
-"link": "https://www.aljazeera.net/news/2026/12/24/%d8%b9%d8%a7%d9%85%d8%a7%d9%86-%d8%a8%d9%84%d8%a7-%d8%aa%d9%87%d9%85%d8%a9-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d8%ad%d8%b3%d8%a7%d9%85-%d8%a3%d8%a8%d9%88-%d8%b5%d9%81%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2024/02/hh77-1708029049.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-23T18:19:37Z"
-},
-{
 "id": "be89725c9a99",
 "sec": "ai",
 "title": "Palo Alto Networks تعتزم شراء Terra Security لمواجهة هجمات الذكاء الاصطناعي",
@@ -487,16 +497,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-1cfd055d7f1b-Nz5R49rm.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T18:10:20Z"
-},
-{
-"id": "65988785bd81",
-"sec": "world",
-"title": "الحكومة اللبنانية توجّه بالتعامل بحزم أكبر مع \"مثيري الشغب\" عقب قطع طرقات في بيروت",
-"summary": "ينظم حزب الله، احتجاجات يومية منذ الأول من ديسمبر/كانون الأول، عندما قررت الحكومة إحالة ملف قضية متفجرات المعروفة بقضية \"ضهر البيدر\" إلى المجلس العدلي.",
-"link": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6371/live/5d773530-fee7-11f1-b9c5-a5d8fb8034de.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-23T18:10:18Z"
 },
 {
 "id": "d4f8b2f719da",
