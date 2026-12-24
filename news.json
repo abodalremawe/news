@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T03:26:16Z",
+"generated_at": "2026-12-24T03:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 82
+"n": 83
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "1c2f30fd7f39",
+"sec": "world",
+"title": "مناورات أميركية قبالة كوبا تثير التشكيك بين سكان الجزيرة",
+"summary": "أثارت مناورات عسكرية أميركية قرب كوبا الخوف والتشكيك والتحدي بين سكان الجزيرة، الأربعاء، وترافقت مع تحذير من الأمم المتحدة بشأن خطر \"تصعيد الخطاب\".",
+"link": "https://www.skynewsarabia.com/world/1913279-%D9%85%D9%86%D8%A7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%83-%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913278/640/360/1-1913278.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-24T03:39:34Z"
+},
+{
+"id": "d23b7749bc77",
+"sec": "tech",
+"title": "متجر itch.io يكشف عن سرقة نسخة من قاعدة بياناته تعود إلى أبريل 2015",
+"summary": "",
+"link": "https://arabhardware.net/news/itch-io-data-breach",
+"image": "https://arabhardware.net/storage/media/2026/12/img-f37a81902b28-wCOkVvem.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T03:23:39Z"
+},
 {
 "id": "09e8d37777e5",
 "sec": "world",
@@ -67,6 +87,16 @@
 "image": "https://s.france24.com/media/display/2abfc43e-ff3e-11f1-af23-216aed18483f/w:1024/p:16x9/2026-12-23T184506Z-1790905495-UP1EMCN1FY95G-RTRMADP-3-SOCCER-SAUDI-AHL-NSR.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-24T02:04:08Z"
+},
+{
+"id": "d89f7be19baf",
+"sec": "ai",
+"title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لتنظيم الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/altman-federal-ai-agency",
+"image": "https://arabhardware.net/storage/media/2026/12/img-20ae5ce6c108-hYcKaJWK.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T01:53:28Z"
 },
 {
 "id": "6cfb02019176",
@@ -517,16 +547,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/pics-1-1798054041.jpeg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-23T19:37:55Z"
-},
-{
-"id": "bf837a1f0e5f",
-"sec": "world",
-"title": "بدء سريان هدنة عيد الميلاد بين روسيا وأوكرانيا بعد هجمات روسية أوقعت 20 قتيلا على الأقل",
-"summary": "دخلت هدنة عيد الميلاد بين روسيا وأوكرانيا حيز التنفيذ مساء الأربعاء، لمدة 48 ساعة، في إطار اتفاق بوساطة أمريكية يشمل ثلاث هدن خلال أعياد نهاية العام. وسبقتها هجمات روسية واسعة أوقعت عشرات القتلى والجرحى وأدت إلى اندلاع ح",
-"link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261223-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D8%B1%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9",
-"image": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg",
-"source": "فرانس 24",
-"time": "2026-12-23T19:36:12Z"
 },
 {
 "id": "013994d990fb",
@@ -1089,16 +1109,6 @@
 "time": "2026-12-22T10:45:37Z"
 },
 {
-"id": "ee2796a01277",
-"sec": "tech",
-"title": "مجلس النواب الأمريكي يقر حزمة قيود تصدير الرقائق ويحيلها إلى ترامب",
-"summary": "",
-"link": "https://arabhardware.net/news/us-house-passes-chip-export-package",
-"image": "https://arabhardware.net/storage/media/2026/12/img-5c0f7c03c649-qYTTYTHf.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T10:34:30Z"
-},
-{
 "id": "6c1a3e7ee288",
 "sec": "sports",
 "title": "نيمار يكتب فصلا جديدا في رحلته مع سانتوس",
@@ -1427,16 +1437,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/Ajman-Render-a5277c644e5f.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-17T10:52:05Z"
-},
-{
-"id": "ebc720792130",
-"sec": "ai",
-"title": "الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين",
-"summary": "الهلال للمشاريع الابتكارية تقود جولة تمويل توينتي وتدعم توسع كامي في الإمارات ضمن برنامج استثماري بقيمة 250 مليون درهم. نُشر المقال الهلال للمشاريع الابتكارية تستثمر في شركتي ذكاء اصطناعي إماراتيتين أولًا على البوابة الت",
-"link": "https://aitnews.com/2026/12/17/%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/a_wide_clean_infographic_news_banner_style_image-b8a444c4d2f7.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-17T10:12:55Z"
 },
 {
 "id": "e04336281a58",
