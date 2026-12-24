@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T15:10:50Z",
+"generated_at": "2026-12-24T15:15:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "7daf1c877458",
+"sec": "world",
+"title": "عاجل: 3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
+"summary": "قالت قوى الأمن الداخلي السورية إنها باشرت التحقيق لتحديد طبيعة الانفجار وملابساته، مشيرة إلى أن الجهات المختصة طوقت الموقع.",
+"link": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/64b4/live/b1c8bf90-ffab-11f1-942a-a1fbc94268d0.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-24T15:14:05Z"
+},
+{
 "id": "39e2353a99c0",
 "sec": "world",
 "title": "إثيوبيا تطالب الدعم السريع بالابتعاد عن حدودها مع السودان",
@@ -57,16 +67,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/10/04/1896162/640/360/1-1896162.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-24T14:59:06Z"
-},
-{
-"id": "7daf1c877458",
-"sec": "world",
-"title": "عاجل: 3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
-"summary": "قالت قوى الأمن الداخلي السورية إنها باشرت التحقيق لتحديد طبيعة الانفجار وملابساته، مشيرة إلى أن الجهات المختصة طوقت الموقع.",
-"link": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6af6/live/7f84dfb0-58a4-11ef-8288-f5114e2851cf.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-24T14:56:47Z"
 },
 {
 "id": "a0351396ff51",
