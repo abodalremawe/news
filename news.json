@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T01:31:03Z",
+"generated_at": "2026-12-24T01:40:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,46 @@
 ],
 "items": [
 {
+"id": "9984f571f372",
+"sec": "tech",
+"title": "سامسونج تضاعف رواتب موظفي قطاع أشباه الموصلات",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-semiconductor-employees-100-percent-bonus-h2-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/samsong-VrjP5SFY.png",
+"source": "عرب هاردوير",
+"time": "2026-12-24T01:22:15Z"
+},
+{
+"id": "18ed68b30c41",
+"sec": "tech",
+"title": "شركات صينية توقع صفقات بأكثر من 512 مليون دولار لشراء كروت NVIDIA",
+"summary": "",
+"link": "https://arabhardware.net/news/chinese-firms-nvidia-restricted-ai-chips-512-million-deals",
+"image": "https://arabhardware.net/storage/media/2026/12/cover-20261215-200157-359-aMtyjRG9.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T01:16:49Z"
+},
+{
+"id": "07ac1e4ddab3",
+"sec": "tech",
+"title": "مايكروسوفت تواصل خفض استهلاك Windows 11 للرام عبر تحديثها الجديد",
+"summary": "",
+"link": "https://arabhardware.net/news/microsoft-windows-11-ram-usage-optimizations-january-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/1795084607-windows-11-26h2-bloom-full-KJShej6X.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T01:11:41Z"
+},
+{
+"id": "0811915f8035",
+"sec": "ai",
+"title": "تحقيق مستقل يكشف تلاعب وغش نماذج أنثروبيك!",
+"summary": "",
+"link": "https://arabhardware.net/news/anthropic-ai-models-cheating-deception-safety-monitoring-study",
+"image": "https://arabhardware.net/storage/media/2026/12/2223338-XDJxGqy4.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T01:05:09Z"
+},
+{
 "id": "cb2fb3004590",
 "sec": "world",
 "title": "العراق يستبعد انطلاق الهجمات على ناقلات النفط من أراضيه",
@@ -67,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913269/640/360/1-1913269.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-24T00:38:27Z"
+},
+{
+"id": "4b1e05157814",
+"sec": "tech",
+"title": "آبل تشترط تأكيد ولي الأمر لعمر القاصرين في الحسابات الجديدة بكاليفورنيا",
+"summary": "",
+"link": "https://arabhardware.net/news/apple-age-assurance-california",
+"image": "https://arabhardware.net/storage/media/2026/12/img-f35afee5007f-IoNbsQs5.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-24T00:28:51Z"
 },
 {
 "id": "d7437ded24dd",
@@ -1049,16 +1099,6 @@
 "time": "2026-12-22T09:33:49Z"
 },
 {
-"id": "50129b26fa0e",
-"sec": "tech",
-"title": "Moonshot تطلق نموذج Kimi K3.2 Flash السريع بنافذة سياق مليون رمز",
-"summary": "",
-"link": "https://arabhardware.net/news/kimi-k3-2-flash-launch",
-"image": "https://arabhardware.net/storage/media/2026/12/img-378da9d7c8de-vwmYIQVB.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T09:30:00Z"
-},
-{
 "id": "438cadb48885",
 "sec": "ai",
 "title": "معاينة GPT-Ada في GitHub Copilot.. من يمكنه طلب الوصول؟",
@@ -1069,16 +1109,6 @@
 "time": "2026-12-22T09:25:00Z"
 },
 {
-"id": "26a7661de342",
-"sec": "tech",
-"title": "CES 2027: ASUS ROG تكشف عن 5 شاشات OLED بمعدل تحديث يصل إلى 750 هرتز",
-"summary": "",
-"link": "https://arabhardware.net/news/asus-rog-oled-monitors-ces-2027",
-"image": "https://arabhardware.net/storage/media/2026/12/img-8b85781133f4-NXAbslh3.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T09:15:00Z"
-},
-{
 "id": "3d17344328b4",
 "sec": "ai",
 "title": "من يمكنه استخدام GPT-6.2 Cyber بعد إعلان OpenAI؟",
@@ -1087,26 +1117,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/93329-47St9lFN.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T09:14:00Z"
-},
-{
-"id": "62ea8c3f8f2d",
-"sec": "tech",
-"title": "دعوى أمريكية تتهم Roblox بتضليل الآباء بشأن سلامة الأطفال",
-"summary": "",
-"link": "https://arabhardware.net/news/ftc-lawsuit-roblox-child-safety",
-"image": "https://arabhardware.net/storage/media/2026/12/img-0cfc61e7a7a3-9hguGqhZ.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T09:00:00Z"
-},
-{
-"id": "604967eabdd9",
-"sec": "tech",
-"title": "ليدي غاغا لن تقدم أي أداء غنائي في لعبة The Witcher 4",
-"summary": "",
-"link": "https://arabhardware.net/news/lady-gaga-wont-singing-in-witcher-4",
-"image": "https://arabhardware.net/storage/media/2026/12/l1-JuvWTMZD.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-22T08:48:30Z"
 },
 {
 "id": "c74f818bf138",
@@ -1417,16 +1427,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/a_wide_clean_infographic_news_banner_style_image-b8a444c4d2f7.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-17T10:12:55Z"
-},
-{
-"id": "e5f82ae783e2",
-"sec": "ai",
-"title": "تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية",
-"summary": "تيك توك تعلن حذف أكثر من 16 مليون فيديو في ثماني دول عربية خلال الربع الثاني من 2026، وبلوغ معدل الإزالة الاستباقية عالميًا 99.5%. نُشر المقال تيك توك تحذف أكثر من 16 مليون فيديو مخالف في 8 دول عربية أولًا على البوابة ال",
-"link": "https://aitnews.com/2026/12/17/%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/a_high_detail_digital_illustration_3d_cgi_tech_c-b8ce17556551.png",
-"source": "البوابة التقنية",
-"time": "2026-12-17T10:01:24Z"
 },
 {
 "id": "e04336281a58",
