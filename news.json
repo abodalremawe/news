@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T07:01:02Z",
+"generated_at": "2026-12-24T07:05:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -157,6 +157,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/60d4/live/ccd78cf0-feff-11f1-9fa6-cf13276c3d88.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-24T04:08:31Z"
+},
+{
+"id": "b92a15854702",
+"sec": "world",
+"title": "لويس إنريكي يكشف 3 أسباب وراء ابتعاده عن تدريب برشلونة",
+"summary": "استبعد لويس إنريكي العودة إلى تدريب برشلونة رغم ارتباطه العاطفي بالنادي الكتالوني، متحدثا عن 3 أسباب بينها وضع الفريق الحالي.",
+"link": "https://www.aljazeera.net/sport/2026/12/24/%d9%84%d9%88%d9%8a%d8%b3-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2cabeb86a6-1798089707.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-24T03:43:58Z"
 },
 {
 "id": "1c2f30fd7f39",
@@ -537,16 +547,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913261/640/360/1-1913261.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T22:40:55Z"
-},
-{
-"id": "11543fa5871e",
-"sec": "world",
-"title": "ساندرز يتوعد بعرقلة صفقات ترمب لتسليح إسرائيل",
-"summary": "أعلن السيناتور الأمريكي بيرني ساندرز عزمه التحرك داخل مجلس الشيوخ لمنع صفقات تسليح إسرائيل، بعدما مضت إدارة ترمب في صفقات بقيمة تقارب 7 مليارات دولار رغم اعتراضات عليها من ديمقراطيين في الكونغرس.",
-"link": "https://www.aljazeera.net/news/2026/12/24/%d8%b3%d8%a7%d9%86%d8%af%d8%b1%d8%b2-%d9%8a%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%b9%d8%b1%d9%82%d9%84%d8%a9-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d9%84%d8%aa%d8%b3%d9%84%d9%8a%d8%ad?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2c60ce68-1798070478.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-23T22:24:24Z"
 },
 {
 "id": "c2cb7cfca40a",
