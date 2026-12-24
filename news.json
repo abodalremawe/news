@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-24T07:05:47Z",
+"generated_at": "2026-12-24T07:11:02Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "a288a28f877c",
+"sec": "world",
+"title": "التحالف يعترض صاروخاً أطلقه الحوثيون باتجاه السعودية، والبحرين تعلن زوال الخطر بعد إصدار تنبيه",
+"summary": "اعترض التحالف بقيادة السعودية الخميس صاروخاً باليستياً ‌أُطلقه الحوثيون باتجاه المنطقة الشرقية الغنية بالنفط في المملكة، في حين أعلنت البحرين زوال خطر لم تحدد طبيعته.",
+"link": "https://www.bbc.com/arabic/articles/cm877xjnpgj1o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5a65/live/af48d8d0-ff66-11f1-9898-dd7b9c3a0ba8.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-24T07:05:08Z"
+},
 {
 "id": "de90792e7a64",
 "sec": "world",
@@ -157,16 +167,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/60d4/live/ccd78cf0-feff-11f1-9fa6-cf13276c3d88.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-24T04:08:31Z"
-},
-{
-"id": "b92a15854702",
-"sec": "world",
-"title": "لويس إنريكي يكشف 3 أسباب وراء ابتعاده عن تدريب برشلونة",
-"summary": "استبعد لويس إنريكي العودة إلى تدريب برشلونة رغم ارتباطه العاطفي بالنادي الكتالوني، متحدثا عن 3 أسباب بينها وضع الفريق الحالي.",
-"link": "https://www.aljazeera.net/sport/2026/12/24/%d9%84%d9%88%d9%8a%d8%b3-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2cabeb86a6-1798089707.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T03:43:58Z"
 },
 {
 "id": "1c2f30fd7f39",
