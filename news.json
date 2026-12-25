@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T05:35:51Z",
+"generated_at": "2026-12-25T05:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -97,6 +97,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/02/06/1851277/640/360/1-1851277.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T04:57:05Z"
+},
+{
+"id": "a8840044b3d7",
+"sec": "tech",
+"title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
+"summary": "",
+"link": "https://arabhardware.net/news/trump-sign-chip-export-bill",
+"image": "https://arabhardware.net/storage/media/2026/12/img-11def3180374-rJu8sdCy.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-25T04:43:12Z"
 },
 {
 "id": "05b6d8a042b1",
@@ -1077,16 +1087,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-b8c4ea17b6c0-2wFvxrcc.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T04:45:50Z"
-},
-{
-"id": "fc0ca0f33548",
-"sec": "tech",
-"title": "Xbox توضح سبب عطل 22 ديسمبر: خوادم سحابية فقدت تزامنها",
-"summary": "",
-"link": "https://arabhardware.net/news/xbox-outage-cause",
-"image": "https://arabhardware.net/storage/media/2026/12/img-39a38f62149c-WW8UO0DL.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-23T04:35:33Z"
 },
 {
 "id": "1149ab0d0db2",
