@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T23:35:57Z",
+"generated_at": "2026-12-25T23:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "177e2e790526",
+"sec": "tech",
+"title": "خلل يتسبب في انخفاض صحة Samsung 980 PRO إلى 0%",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-980-pros-ssd-health-dropped-to-0-after-just-129tb-writes",
+"image": "https://arabhardware.net/storage/media/2026/12/samsung-980-pro-1tb-ssd-health-dropped-to-0-percent-1456x819-azwtPEHC.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-25T22:32:54Z"
+},
+{
 "id": "dab21e5bd93d",
 "sec": "world",
 "title": "انفجارات في كييف مع انتهاء هدنة عيد الميلاد",
@@ -47,6 +57,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913728/640/360/1-1913728.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T22:32:12Z"
+},
+{
+"id": "be89b3a1641d",
+"sec": "tech",
+"title": "ثغرة حرجة في Adminer تهدد الخوادم | تأكد من إصدار صورة Docker",
+"summary": "",
+"link": "https://arabhardware.net/news/adminer-critical-rce-fix",
+"image": "https://arabhardware.net/storage/media/2026/12/img-759a32069bbd-rMwCcED0.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-25T22:31:24Z"
+},
+{
+"id": "b4ca29f101c0",
+"sec": "tech",
+"title": "مطور يكسر القيود ويُشغّل ويندوز 11 على أجهزة عمرها أكثر من 20 عامًا",
+"summary": "",
+"link": "https://arabhardware.net/news/windows-11-26h2-can-now-run-on-23-year-old-pc",
+"image": "https://arabhardware.net/storage/media/2026/12/winpopbit-feature-Tsz54rhB.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-25T22:21:03Z"
 },
 {
 "id": "4ccce2e388dd",
@@ -87,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v3/2026/12/16/1911678/95/53/1-1911678.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T20:46:13Z"
+},
+{
+"id": "494c78a02a40",
+"sec": "world",
+"title": "ألغام مضيق هرمز تصيب 4 ناقلات نفط في يوم واحد",
+"summary": "أعلن الحرس الثوري الإيراني ارتفاع عدد ناقلات النفط التي اصطدمت بألغام بحرية في مضيق هرمز إلى 4 ناقلات، وسط استمرار اضطراب حركة الملاحة في المضيق.",
+"link": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%b9%d8%af%d8%af-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%a8%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/HUmT-f9XYAAXPii-1791994960.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-25T20:29:22Z"
 },
 {
 "id": "cba74f18890c",
@@ -351,8 +391,8 @@
 {
 "id": "51b23674f4e7",
 "sec": "world",
-"title": "اليمن مباشر.. غارات مكثفة على مواقع الحوثيين ودعوة لتحرك دولي لفك الحصار عن تعز",
-"summary": "تخوض القوات الحكومية اليمنية مواجهات عنيفة ضد الحوثيين في عدد من الجبهات على رأسها مدينة تعز، فيما تعرضت ناقلة قبالة سواحل مدينة الجبيل بالسعودية لاستهداف بمقذوف.",
+"title": "اليمن مباشر.. اشتباكات ضارية في تعز والحوثيون يعلنون تعرض ميناء رأس عيسى لهجوم",
+"summary": "تخوض القوات الحكومية اليمنية مواجهات عنيفة ضد الحوثيين في عدد من الجبهات على رأسها مدينة تعز، فيما أعلنت الجماعة تعرّض ميناء رأس عيسى في الحديدة إلى هجوم.",
 "link": "https://www.aljazeera.net/news/liveblog/2026/12/26/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%83%d8%ab%d9%81%d8%a9-%d8%b9%d9%84%d9%89-%d9%85%d9%88%d8%a7%d9%82%d8%b9?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b2a84a96601-1797948585.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -459,16 +499,6 @@
 "time": "2026-12-25T17:44:07Z"
 },
 {
-"id": "d9f15f3d5acc",
-"sec": "world",
-"title": "الكويت تدين الهجمات على أراضيها وكتائب حزب الله العراقية تتبناها",
-"summary": "أدانت الكويت، الجمعة، الهجمات التي شنتها جماعات مسلحة من الأراضي العراقية ضدها مساء الخميس باستخدام طائرات مسيّرة، مؤكدة احتفاظها بحقها الكامل في الدفاع عن النفس.",
-"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%aa%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a%d9%87%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/kuw-1798227734.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-25T17:43:09Z"
-},
-{
 "id": "74950831c90a",
 "sec": "ai",
 "title": "دراسة: نماذج ذكاء اصطناعي تتراجع عن النصائح الطبية الآمنة عند إلحاح المستخدم",
@@ -506,7 +536,7 @@
 "link": "https://arabhardware.net/news/deathloop-free-epic-games",
 "image": "https://arabhardware.net/storage/media/2026/12/img-907bf8e6a851-7SUTCk0S.webp",
 "source": "عرب هاردوير",
-"time": "2026-12-25T16:42:06Z"
+"time": "2026-12-25T16:42:00Z"
 },
 {
 "id": "c2a0263fc508",
@@ -1119,26 +1149,6 @@
 "time": "2026-12-23T18:10:20Z"
 },
 {
-"id": "d4f8b2f719da",
-"sec": "tech",
-"title": "متجر Epic Games يقدم لعبة Fortune Seller مجانًا حتى 24 ديسمبر",
-"summary": "",
-"link": "https://arabhardware.net/news/fortune-seller-free-epic-games",
-"image": "https://arabhardware.net/storage/media/2026/12/img-19cd0c00a60c-vUZRcrUs.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-23T16:40:22Z"
-},
-{
-"id": "a38274df7f12",
-"sec": "tech",
-"title": "صندوق مصر السيادي يدرس الاستثمار في أبراج المحمول مع بنية تاورز",
-"summary": "",
-"link": "https://arabhardware.net/news/egypt-sovereign-fund-benya-shared-towers",
-"image": "https://arabhardware.net/storage/media/2026/12/img-15822e41d99d-BUdtc9yR.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-23T15:14:23Z"
-},
-{
 "id": "6668c83dd37d",
 "sec": "sports",
 "title": "قونيا سبور التركي يستغنى عن المصري مصطفى محمد",
@@ -1147,16 +1157,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913199/640/360/1-1913199.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-23T15:09:36Z"
-},
-{
-"id": "f0baa4931ccb",
-"sec": "tech",
-"title": "تسريبات: vivo تطور هاتفًا ببطارية تصل إلى 15000 مللي أمبير",
-"summary": "",
-"link": "https://arabhardware.net/news/vivo-phone-15000mah-battery-leak",
-"image": "https://arabhardware.net/storage/media/2026/12/93625-LXlj9FPi.png",
-"source": "عرب هاردوير",
-"time": "2026-12-23T15:00:16Z"
 },
 {
 "id": "8d0a7d96e3b4",
