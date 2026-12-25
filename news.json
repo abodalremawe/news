@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T17:35:47Z",
+"generated_at": "2026-12-25T17:40:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,6 +117,16 @@
 "image": "https://s.france24.com/media/display/621e15d0-0082-11f2-a8ed-93f4f5b28d02/w:1024/p:16x9/AR-20261225-171028-171152-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-25T16:51:07Z"
+},
+{
+"id": "7738908362bc",
+"sec": "tech",
+"title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
+"summary": "",
+"link": "https://arabhardware.net/news/deathloop-free-epic-games",
+"image": "https://arabhardware.net/storage/media/2026/12/img-907bf8e6a851-7SUTCk0S.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-25T16:42:06Z"
 },
 {
 "id": "c2a0263fc508",
@@ -1137,16 +1147,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-1be2816b063d-GtYPMmR4.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T13:43:54Z"
-},
-{
-"id": "e63a77778c61",
-"sec": "tech",
-"title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
-"summary": "قد تخضع آلات تصنيع الرقاقات لضوابط التصدير الصينية حتى لو صُنعت في بلد آخر. ويتوقف ذلك على خيار تدرسه بكين بشأن منشأ المعادن النادرة في مكوّنات هذه الآلات. نُشر المقال الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقا",
-"link": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/china-rare-earth-magnets-chipmaking-771b015fc47f.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-23T13:13:14Z"
 },
 {
 "id": "8d0a7d96e3b4",
