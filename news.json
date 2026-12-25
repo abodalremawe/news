@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T07:20:50Z",
+"generated_at": "2026-12-25T07:26:14Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 75
+"n": 74
 },
 {
 "source": "فرانس 24 رياضة",
@@ -28,8 +28,8 @@
 },
 {
 "source": "البوابة التقنية",
-"ok": false,
-"err": "HTTPError"
+"ok": true,
+"n": 10
 },
 {
 "source": "عرب هاردوير",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "dd5dc86e7e7c",
+"sec": "world",
+"title": "نفط العراق تحت ضغط الهجمات.. البدائل لا تعوض هرمز",
+"summary": "حذر الخبير السياسي والاستراتيجي سرمد البياتي من تداعيات تصاعد الهجمات على تصدير النفط العراقي منذ العاشر من ديسمبر، معتبرا أنها تهدد موردا يمثل نحو 90 في المئة من إيرادات البلاد، في وقت لا تستطيع فيه مسارات التصدير البدي",
+"link": "https://www.skynewsarabia.com/middle-east/1913558-%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D8%A6%D9%84-%D8%AA%D8%B9%D9%88%D8%B6-%D9%87%D8%B1%D9%85%D8%B2",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913556/640/360/1-1913556.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-25T07:23:19Z"
+},
 {
 "id": "05ce20bd2ba1",
 "sec": "world",
@@ -207,6 +217,26 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-11def3180374-rJu8sdCy.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-25T04:43:12Z"
+},
+{
+"id": "bf91b0b7ecb7",
+"sec": "world",
+"title": "النفط في 2027.. ما توقعات المعروض واتجاهات الأسعار؟",
+"summary": "تدخل سوق النفط عام 2027 وسط معادلة معقدة تجمع بين احتمالات استقرار الإمدادات وزيادة المعروض من جهة، واستمرار المخاطر الجيوسياسية وتباطؤ نمو الطلب من جهة أخرى.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%81%d9%8a-2027-%d9%85%d8%a7-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%88%d8%b6-%d9%88%d8%a7%d8%aa%d8%ac%d8%a7%d9%87%d8%a7%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/04/getty_69d8ed002a-1775824128.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-25T04:00:00Z"
+},
+{
+"id": "a22b39200d83",
+"sec": "world",
+"title": "كيف تختار الأمم المتحدة أمينها العام؟",
+"summary": "يخضع اختيار الأمين العام للأمم المتحدة لآلية تجمع بين مجلس الأمن والجمعية العامة، وفقا لمجموعة من القرارات التي تهدف إلى تنظيم عملية الترشيح والاختيار والتعيين، وتعزيز شفافيتها وشمولها.",
+"link": "https://www.aljazeera.net/encyclopedia/2026/12/25/%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%a3%d9%85%d9%8a%d9%86%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d8%a7%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/GettyImages-2296200149-1797010655.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-25T04:00:00Z"
 },
 {
 "id": "05b6d8a042b1",
@@ -417,36 +447,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913499/640/360/1-1913499.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T01:15:33Z"
-},
-{
-"id": "70bd434dfe9c",
-"sec": "world",
-"title": "المغارة التي يُعتقد أنها مكان ميلاد المسيح تخضع لأول ترميم منذ 600 عام",
-"summary": "من المتوقع أن تكتمل أعمال الترميم في أحد أقدس المواقع المسيحية بحلول منتصف عام 2027.",
-"link": "https://www.bbc.com/arabic/articles/cmn001p4j0xjo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-25T01:09:33Z"
-},
-{
-"id": "edba3b13f997",
-"sec": "world",
-"title": "اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأمريكية",
-"summary": "اليابان ترفع مساهمتها في تكاليف استضافة القوات الأمريكية بأكثر من 50%، لتبلغ 10.25 مليارات دولار خلال السنوات الخمس المقبلة.",
-"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%b9%d9%84%d9%89-%d8%af%d9%81%d8%b9-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/jp2-1795352543.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-25T00:57:26Z"
-},
-{
-"id": "b287e8561b32",
-"sec": "world",
-"title": "كوبا ترد على ترامب: مستعدون لمواجهة أي عملية عسكرية",
-"summary": "أعلنت كوبا، الخميس، أنها مستعدة لمواجهة أي عملية عسكرية أميركية محتملة على أراضيها، في ظل تهديدات واشنطن المستمرة.",
-"link": "https://www.skynewsarabia.com/world/1913498-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D8%B3%D8%AA%D8%B9%D8%AF%D9%88%D9%86-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913497/640/360/1-1913497.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-25T00:54:35Z"
 },
 {
 "id": "d45115282fbc",
