@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T04:06:07Z",
+"generated_at": "2026-12-25T04:10:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,6 +117,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-25T01:09:33Z"
+},
+{
+"id": "edba3b13f997",
+"sec": "world",
+"title": "اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأمريكية",
+"summary": "اليابان ترفع مساهمتها في تكاليف استضافة القوات الأمريكية بأكثر من 50%، لتبلغ 10.25 مليارات دولار خلال السنوات الخمس المقبلة.",
+"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%b9%d9%84%d9%89-%d8%af%d9%81%d8%b9-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/jp2-1795352543.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-25T00:57:26Z"
 },
 {
 "id": "b287e8561b32",
@@ -447,16 +457,6 @@
 "image": "https://s.france24.com/media/display/2a2cc6a4-855d-11eb-bee3-005056a964fe/w:1024/p:16x9/jordan-terrorisme-cell2_0-1.jpg",
 "source": "فرانس 24",
 "time": "2026-12-24T19:28:09Z"
-},
-{
-"id": "2cb82cc97b3a",
-"sec": "world",
-"title": "اتهامات للحكومة التونسية بتجاهل مصير 13 شابا فُقدوا في حرب أوكرانيا",
-"summary": "قال خبراء حقوقيون إن الحكومة التونسية لا تبذل أي جهد لمعرفة مصير 13 تونسيا فُقدوا في خطوط القتال في الحرب الروسية الأوكرانية، فيما تقول عائلاتهم إنهم أُجبروا على الانخراط في الحرب.",
-"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d9%84%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%a8%d8%aa%d8%ac%d8%a7%d9%87%d9%84-%d9%85%d8%b5%d9%8a%d8%b1-13?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798151079.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-24T19:24:49Z"
 },
 {
 "id": "aece440241a9",
