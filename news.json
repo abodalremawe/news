@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T21:35:46Z",
+"generated_at": "2026-12-25T21:40:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -107,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913711/640/360/1-1913711.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T19:50:55Z"
+},
+{
+"id": "8c584334aaf3",
+"sec": "tech",
+"title": "اليابان تكشف عن تسرب محتمل لبيانات نحو 300 ألف شخص من خدمات حكومية",
+"summary": "",
+"link": "https://arabhardware.net/news/japan-mynaportal-breach",
+"image": "https://arabhardware.net/storage/media/2026/12/img-f419393bc668-0sEjOLUe.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-25T19:43:13Z"
 },
 {
 "id": "2ef2e8715cc4",
@@ -1147,16 +1157,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/93625-LXlj9FPi.png",
 "source": "عرب هاردوير",
 "time": "2026-12-23T15:00:16Z"
-},
-{
-"id": "f16a1f2f3b21",
-"sec": "tech",
-"title": "ROG في GITEX 2026 | جهاز Zephyrus Duo للبث وSCAR 18 بشاشة 4K و240 هرتز",
-"summary": "",
-"link": "https://arabhardware.net/articles/asus-rog-gitex-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/202620zephyrus20duo20gx65120scenario20photo-01-e5oAaTOL.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-23T13:47:00Z"
 },
 {
 "id": "8d0a7d96e3b4",
