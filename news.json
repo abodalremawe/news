@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T04:55:45Z",
+"generated_at": "2026-12-25T05:01:08Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 69
+"n": 70
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "91abde8b78cf",
+"sec": "world",
+"title": "أكثر من 60 مليون شخص يحتاجون إلى مساعدات بأفريقيا في 2027",
+"summary": "رسم تقرير صدر عن الأمم المتحدة، الخميس، صورة قاتمة للأوضاع الإنسانية في شرق أفريقيا وجنوبها، إذ توقع أن يحتاج 60.7 مليون شخص إلى مساعدات في عام 2027، مقارنة بنحو 56 مليونا في عام 2026.",
+"link": "https://www.skynewsarabia.com/world/1913522-%D8%A3%D9%83%D8%AB%D8%B1-60-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B4%D8%AE%D8%B5-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC%D9%88%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A8%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-2027",
+"image": "https://images.skynewsarabia.com/images/v1/2026/02/06/1851277/640/360/1-1851277.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-25T04:57:05Z"
+},
 {
 "id": "05b6d8a042b1",
 "sec": "world",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/iraq-oiltankers-3-1797437989.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-24T19:46:10Z"
-},
-{
-"id": "3d87d9687058",
-"sec": "world",
-"title": "غزة حاضرة.. احتفالات عيد الميلاد تعود لكنيسة المهد في بيت لحم",
-"summary": "بدأت مراسم الاحتفال بعيد الميلاد وقدّاس منتصف الليل في كنيسة المهد بمدينة بيت لحم جنوبي الضفة الغربية.",
-"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a8%d8%af%d8%a1-%d9%85%d8%b1%d8%a7%d8%b3%d9%85-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d8%a7%d8%aa-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d9c6b1b60-1798151275.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-24T19:45:41Z"
 },
 {
 "id": "febaf00629f5",
