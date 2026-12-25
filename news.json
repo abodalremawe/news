@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T13:16:01Z",
+"generated_at": "2026-12-25T13:20:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "ce20f35eb370",
+"sec": "world",
+"title": "تدابير إيرانية لضمان عبور سفن صينية مضيق هرمز بأمان، وماكرون يطالب طهران بإنهاء \"الأعمال العدائية\"",
+"summary": "أكد الرئيس الإيراني رغبة طهران في توسيع علاقاتها وتعزيز تفاعلها البنّاء مع دول العالم، مشيراً إلى أن \"الحرب ليست في مصلحة أي من الأطراف أو دول المنطقة\".",
+"link": "https://www.bbc.com/arabic/articles/c54ggm4ve9nzo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/377f/live/fd489a30-0064-11f2-a06d-cf1182b337bc.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-25T13:19:23Z"
+},
 {
 "id": "f7d0d5e6a471",
 "sec": "world",
@@ -447,16 +457,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913576/640/360/1-1913576.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T09:13:30Z"
-},
-{
-"id": "bbc57c4a50a3",
-"sec": "world",
-"title": "موقع والا: هجوم مصري على إسرائيل بسبب لاعب برشلونة أوريان غورين",
-"summary": "تناولت الصحافة الإسرائيلية الهجوم المصري على اللاعب أوريان غورين الذي شارك لدقائق مع برشلونة أمام ريال سرقسطة في كأس ملك إسبانيا.",
-"link": "https://www.aljazeera.net/sport/2026/12/25/%d9%85%d9%88%d9%82%d8%b9-%d9%88%d8%a7%d9%84%d8%a7-%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%b5%d8%b1%d9%8a-%d8%b9%d9%84%d9%89-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%a8%d8%b3%d8%a8%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/reuters_6a86082a-1787168810.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-25T09:12:39Z"
 },
 {
 "id": "f94cd890d18c",
