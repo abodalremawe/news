@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T03:25:49Z",
+"generated_at": "2026-12-25T03:31:01Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -147,16 +147,6 @@
 "image": "https://s.france24.com/media/display/4ec3fdce-fff6-11f1-b117-c96e65c7c051/w:1024/p:16x9/AP26296551585852.jpg",
 "source": "فرانس 24",
 "time": "2026-12-25T00:10:52Z"
-},
-{
-"id": "4b9c56ca3e90",
-"sec": "world",
-"title": "البحث عن صدام حسين والكمين الذي هز الاستخبارات الإسبانية",
-"summary": "بعد 23 عاما، يكشف ضابط استخبارات إسباني سابق تفاصيل كمين قُتل فيه تسعة عملاء من مركز الاستخبارات الوطني الإسباني بالعراق، مرجحا أن تكون تلك المأساة مرتبطة بمخاوف من كشف مخبأ الرئيس صدام حسين.",
-"link": "https://www.aljazeera.net/politics/2026/12/25/%d8%ac%d8%a7%d8%b3%d9%88%d8%b3-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d9%8a%d8%aa%d8%b0%d9%83%d8%b1-%d9%85%d8%a3%d8%b3%d8%a7%d8%a9-%d8%a7%d8%b3%d8%aa%d8%ae%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2004/03/5d28532a-e5d3-4d59-85db-5e0d93598ac2.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-25T00:09:55Z"
 },
 {
 "id": "1583b7ae607a",
@@ -401,7 +391,7 @@
 {
 "id": "3d87d9687058",
 "sec": "world",
-"title": "غزة حاضرة.. احتفالات عيد الميلاد تعود لكنيسة المهد في بيت لحم",
+"title": "غزة حاضرة.. احتفالات عيد الميلاد تتواصل في كنيسة المهد ببيت لحم",
 "summary": "بدأت مراسم الاحتفال بعيد الميلاد وقدّاس منتصف الليل في كنيسة المهد بمدينة بيت لحم جنوبي الضفة الغربية.",
 "link": "https://www.aljazeera.net/news/2026/12/25/%d8%a8%d8%af%d8%a1-%d9%85%d8%b1%d8%a7%d8%b3%d9%85-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d8%a7%d8%aa-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%8a?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d9c6b1b60-1798151275.jpg?resize=640%2C480",
@@ -457,6 +447,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2d8908-1798146312.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-24T19:10:00Z"
+},
+{
+"id": "5be7a4be1fb6",
+"sec": "world",
+"title": "جزء من منحة قطرية.. دخول 6 شاحنات وقود للقطاع الصحي في غزة",
+"summary": "وصلت إلى قطاع غزة أولى شاحنات منحة الوقود القطرية لتجدد الآمال في تفادي توقف الخدمات الصحية، وسط أزمة وقود تهدد عمل المستشفيات، وتضع حياة آلاف المرضى أمام أخطار متزايدة.",
+"link": "https://www.aljazeera.net/news/2026/12/25/%d9%82%d8%b7%d8%b1-%d8%ba%d8%b2%d8%a9-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a7%d8%aa-%d9%88%d9%82%d9%88%d8%af-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/2-1798137709.jpeg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-24T18:56:45Z"
 },
 {
 "id": "aece440241a9",
