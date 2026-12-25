@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T17:40:47Z",
+"generated_at": "2026-12-25T17:51:33Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "20e372c1803a",
+"sec": "world",
+"title": "الجيش السوداني يُعلن صد هجمات من قوات الدعم السريع انطلاقاً من إثيوبيا، ومصر تدين انتهاك حدود السودان",
+"summary": "قُتل ثلاثة أشخاص الجمعة في ضربات بمسيّرات استهدفت مدينة القضارف في شرق السودان، وفق مصدر طبي.",
+"link": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/df65/live/ce4be5b0-0079-11f2-b439-bdddd3825726.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-25T17:46:55Z"
+},
+{
+"id": "fac8390e1ba9",
+"sec": "world",
+"title": "بعد سنوات.. إسرائيل تكشف ملابسات مقتل جندي في غزة",
+"summary": "أعلن الجيش الإسرائيلي، الجمعة، أن أحد جنوده الذين أُخذوا رهائن خلال هجوم حركة حماس على إسرائيل قبل أكثر من ثلاث سنوات، قُتل على الأرجح جراء غارة جوية إسرائيلية على قطاع غزة.",
+"link": "https://www.skynewsarabia.com/middle-east/1913650-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%84%D8%A7%D8%A8%D8%B3%D8%A7%D8%AA-%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D8%AF%D9%8A-%D8%BA%D8%B2%D8%A9",
+"image": "https://images.skynewsarabia.com/images/v2/2026/12/25/1913645/95/53/1-1913645.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-25T17:46:27Z"
+},
 {
 "id": "d25e9ae882c4",
 "sec": "world",
@@ -187,16 +207,6 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/09/11/1891375/95/53/1-1891375.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-25T16:21:30Z"
-},
-{
-"id": "20e372c1803a",
-"sec": "world",
-"title": "الجيش السوداني يُعلن صد هجمات من قوات الدعم السريع انطلاقاً من إثيوبيا، ومصر تدين انتهاك حدود السودان",
-"summary": "قُتل ثلاثة أشخاص الجمعة في ضربات بمسيّرات استهدفت مدينة القضارف في شرق السودان، وفق مصدر طبي.",
-"link": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/df65/live/ce4be5b0-0079-11f2-b439-bdddd3825726.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-25T16:09:06Z"
 },
 {
 "id": "4c4e62c94d71",
@@ -419,6 +429,16 @@
 "time": "2026-12-25T14:28:36Z"
 },
 {
+"id": "30d7a82a3793",
+"sec": "world",
+"title": "آلاف الأمهات والأبناء الغزيين يطالبون بلم شملهم مع ذويهم في الخارج",
+"summary": "طالب عشرات الفلسطينيين العالقين في قطاع غزة بإنهاء ملفات لمّ شملهم مع ذويهم المقيمين في الدول الأخرى، وناشدوا الحكومات التعامل مع هذا الملف كقضية إنسانية لا سياسية.",
+"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a2%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d8%a3%d9%85%d9%87%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a3%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d8%ba%d8%b2%d9%8a%d9%8a%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798219560.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-25T14:26:08Z"
+},
+{
 "id": "e5d3264c9350",
 "sec": "world",
 "title": "المركزي الصيني يحذر من مخاطر سوق السندات",
@@ -557,26 +577,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/07/epa_6a60bb9fcb58-1784724383.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-25T13:20:00Z"
-},
-{
-"id": "ce20f35eb370",
-"sec": "world",
-"title": "تدابير إيرانية لضمان عبور سفن صينية مضيق هرمز بأمان، وماكرون يطالب طهران بإنهاء \"الأعمال العدائية\"",
-"summary": "أكد الرئيس الإيراني رغبة طهران في توسيع علاقاتها وتعزيز تفاعلها البنّاء مع دول العالم، مشيراً إلى أن \"الحرب ليست في مصلحة أي من الأطراف أو دول المنطقة\".",
-"link": "https://www.bbc.com/arabic/articles/c54ggm4ve9nzo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/377f/live/fd489a30-0064-11f2-a06d-cf1182b337bc.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-25T13:19:23Z"
-},
-{
-"id": "ebe8eea2bf7d",
-"sec": "world",
-"title": "الاحتلال يجرف عشرات الأشجار في القنيطرة ويتوغل بريف درعا",
-"summary": "توغلت دورية إسرائيلية في حوض اليرموك بريف درعا، وجرفت 90 شجرة في جباتا الخشب بالقنيطرة، فيما رجحت مصادر لصحيفة \"يسرائيل هيوم\" استئناف الحوار السوري-الإسرائيلي بوساطة أمريكية خلال أسابيع.",
-"link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%8a%d8%ac%d8%b1%d9%81-%d8%b9%d8%b4%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b4%d8%ac%d8%a7%d8%b1-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/43-1791554948.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-25T13:15:53Z"
 },
 {
 "id": "62eecece2312",
@@ -5211,5 +5211,5 @@
 "k": "2027-01-01T15:00:00Z"
 }
 ],
-"matches_at": "2026-12-25T17:35:47Z"
+"matches_at": "2026-12-25T17:51:33Z"
 }
