@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T05:35:43Z",
+"generated_at": "2026-12-26T05:40:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 83
+"n": 81
 },
 {
 "source": "فرانس 24 رياضة",
@@ -97,6 +97,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d146/live/256cbe50-00de-11f2-9c71-3b06e19ceb88.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-26T04:39:45Z"
+},
+{
+"id": "a7331560bf47",
+"sec": "tech",
+"title": "إصدار Ruby 4.1.0 | استهلاك أقل للذاكرة وأداء أسرع للمهام المتوازية",
+"summary": "",
+"link": "https://arabhardware.net/news/ruby-4-1-0-released",
+"image": "https://arabhardware.net/storage/media/2026/12/img-5ef43612e178-EbXzj6lP.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T04:35:41Z"
 },
 {
 "id": "e6fd7aea762a",
@@ -1137,16 +1147,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913276/640/360/1-1913276.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-24T00:13:51Z"
-},
-{
-"id": "c70c84f320dc",
-"sec": "tech",
-"title": "SpaceX توضح سبب تقييد ستارلينك على الأجهزة سريعة الحركة في أوكرانيا",
-"summary": "",
-"link": "https://arabhardware.net/news/spacex-starlink-ukraine-speed-cap",
-"image": "https://arabhardware.net/storage/media/2026/12/img-412a5a699f7f-d04RxuAy.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-23T22:58:09Z"
 },
 {
 "id": "0ec36c9d585b",
