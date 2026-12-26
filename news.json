@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T15:35:44Z",
+"generated_at": "2026-12-26T15:41:05Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -177,6 +177,16 @@
 "image": "https://s.france24.com/media/display/b087e648-012b-11f2-a1ef-c96e65c7c051/w:1024/p:16x9/AR-20261226-130158-130357-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-26T13:56:30Z"
+},
+{
+"id": "f4584bdbeb01",
+"sec": "tech",
+"title": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
+"summary": "",
+"link": "https://arabhardware.net/news/escape-from-tarkov-untar-control",
+"image": "https://arabhardware.net/storage/media/2026/12/img-3602424c8091-plb4mdog.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T13:38:56Z"
 },
 {
 "id": "9f42e6cd979c",
@@ -1127,16 +1137,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-7b9f168bab09-TgfiDaMo.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-24T12:00:00Z"
-},
-{
-"id": "79a56508c0a3",
-"sec": "tech",
-"title": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
-"summary": "",
-"link": "https://arabhardware.net/news/oppo-a7-ultra-china-launch",
-"image": "https://arabhardware.net/storage/media/2026/12/img-8bd102ba0c67-rzFNTB9L.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-24T11:30:38Z"
 },
 {
 "id": "a8b8f035ee49",
