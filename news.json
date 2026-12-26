@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T03:15:53Z",
+"generated_at": "2026-12-26T03:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -47,6 +47,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913740/640/360/1-1913740.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T03:11:50Z"
+},
+{
+"id": "21c9a0bf2a92",
+"sec": "ai",
+"title": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
+"summary": "",
+"link": "https://arabhardware.net/news/grok-3-6t-training-20-days",
+"image": "https://arabhardware.net/storage/media/2026/12/img-fd85fd248349-91vmP2Y5.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T03:00:22Z"
 },
 {
 "id": "945deb91a1c3",
@@ -1377,16 +1387,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/openai-gpt-6-2-cyber-software-repair-a6da667d4c52.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-21T23:04:54Z"
-},
-{
-"id": "59fdf14921f6",
-"sec": "ai",
-"title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
-"summary": "وافق مجلس النواب الأمريكي بأغلبية 331 صوتًا مقابل صفر على مشروع يقيّد شحنات الرقاقات إلى الصين ويمتد إلى استخدام قدراتها عبر السحابة. وينتظر المشروع توقيع ترامب. نُشر المقال الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء ا",
-"link": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/us-congress-ai-chip-export-controls-74d73039d4fb.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-21T23:03:36Z"
 },
 {
 "id": "67890ee4504a",
@@ -4881,5 +4881,5 @@
 "k": "2027-01-02T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-26T03:01:04Z"
+"matches_at": "2026-12-26T03:40:51Z"
 }
