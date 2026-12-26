@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T20:35:50Z",
+"generated_at": "2026-12-26T20:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -197,16 +197,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/278e/live/4a510410-0133-11f2-b23c-992667df8a33.png",
 "source": "بي بي سي عربي",
 "time": "2026-12-26T17:30:24Z"
-},
-{
-"id": "509bb8587e47",
-"sec": "world",
-"title": "نقاش الساعة.. تصعيد في العراق ولبنان ومخاوف من حرب بين السودان وإثيوبيا",
-"summary": "سلط برنامج \"نقاش الساعة\" على الجزيرة الضوء على تصاعد الأزمات في العراق ولبنان والسودان، وسط مخاوف من انزلاق المنطقة إلى مواجهات جديدة، في ظل تداخل الصراعات الداخلية مع حسابات القوى الإقليمية والدولية.",
-"link": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/26/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%88%d9%84%d8%a8%d9%86%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798316345.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-26T17:24:55Z"
 },
 {
 "id": "2344cf7ada09",
@@ -477,6 +467,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2020/07/RTX7LA41.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-26T15:21:23Z"
+},
+{
+"id": "c25206090c71",
+"sec": "world",
+"title": "الشركات الأمريكية تواصل رفع الأسعار وتهدد جهود الفدرالي لكبح التضخم",
+"summary": "تواصل الشركات الأمريكية رفع أسعار منتجاتها وخدماتها مستفيدة من استعداد المستهلكين لتحمل الزيادات، وهو ما يهدد باستمرار التضخم عند مستويات مرتفعة ويعقد جهود الاحتياطي الفدرالي لكبحه دون التسبب في ركود.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/26/%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/ap_6ae1195f022c0-1793136991.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-26T15:20:06Z"
 },
 {
 "id": "f4584bdbeb01",
