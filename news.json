@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T01:31:16Z",
+"generated_at": "2026-12-26T01:40:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "e1b00fd1aee9",
+"sec": "tech",
+"title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
+"summary": "",
+"link": "https://arabhardware.net/news/gog-memoria-free",
+"image": "https://arabhardware.net/storage/media/2026/12/img-35db880399ca-rmiOaLIa.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T01:29:54Z"
+},
+{
 "id": "700d7d42a87c",
 "sec": "world",
 "title": "فنلندا تشتبه في انتهاك روسي جديد لأجوائها مساء عيد الميلاد",
@@ -67,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913732/640/360/1-1913732.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T00:36:50Z"
+},
+{
+"id": "786978369327",
+"sec": "tech",
+"title": "تحديث أمني لنظام Ubuntu 26.10 يعالج بابًا خلفيًا في حزمة anacron",
+"summary": "",
+"link": "https://arabhardware.net/news/anacron-backdoor-ubuntu-fix",
+"image": "https://arabhardware.net/storage/media/2026/12/img-72d7843cedf9-yEAOnwMu.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T00:01:32Z"
 },
 {
 "id": "b9a5542a42fd",
@@ -1107,26 +1127,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-412a5a699f7f-d04RxuAy.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T22:58:09Z"
-},
-{
-"id": "c2cb7cfca40a",
-"sec": "tech",
-"title": "Sansec ترصد برمجية لسرقة بيانات البطاقات في عربة تسوق DigiCert",
-"summary": "",
-"link": "https://arabhardware.net/news/digicert-quickfetch-card-skimmer",
-"image": "https://arabhardware.net/storage/media/2026/12/img-9f74a7f1b4a2-qYDd4hvv.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-23T19:40:49Z"
-},
-{
-"id": "013994d990fb",
-"sec": "tech",
-"title": "شاشات TCL للألعاب تصل إلى الإمارات | 4 طرازات تبدأ من 699 درهمًا",
-"summary": "",
-"link": "https://arabhardware.net/articles/tcl-gaming-monitors-uae",
-"image": "https://arabhardware.net/storage/media/2026/12/landscapejpg-tgP6130z.jpeg",
-"source": "عرب هاردوير",
-"time": "2026-12-23T19:26:00Z"
 },
 {
 "id": "0ec36c9d585b",
