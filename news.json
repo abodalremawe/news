@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T06:16:18Z",
+"generated_at": "2026-12-26T06:20:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -351,10 +351,10 @@
 {
 "id": "79c2b51a831a",
 "sec": "world",
-"title": "حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت",
+"title": "حزب الله العراقي يتبنى هجوماً استهدف الكويت",
 "summary": "يأتي ذلك بعد أن اتهمت طهران واشنطن بالوقوف وراء هجوم نفذ الإثنين بطائرة مسيّرة على سيارة في جنوب العراق أودت بقيادي في الكتائب وثلاثة إيرانيين، وتوعّدت بالردّ عليه.",
 "link": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/08a7/live/3ac4b9a0-00ad-11f2-857b-116d6e26972c.jpg",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3c7b/live/585009c0-00f3-11f2-bc34-a7679c1d976f.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-25T21:52:53Z"
 },
@@ -4881,5 +4881,5 @@
 "k": "2027-01-02T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-26T06:01:26Z"
+"matches_at": "2026-12-26T06:20:47Z"
 }
