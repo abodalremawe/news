@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T22:56:35Z",
+"generated_at": "2026-12-26T23:01:38Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -137,6 +137,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913851/640/360/1-1913851.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T19:51:30Z"
+},
+{
+"id": "4865f8c6b7be",
+"sec": "world",
+"title": "ليبيا.. الدبيبة يبدي استعداده لمغادرة منصبه مقابل ضمانات",
+"summary": "الدبيبة يشترط ضمانات انتخابية وتعهدات مكتوبة قبل توحيد المؤسسات الليبية، ويبدي استعداده لمغادرة منصبه مقابل ضمان الوصول إلى الانتخابات.",
+"link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d9%84%d8%af%d8%a8%d9%8a%d8%a8%d8%a9-%d9%8a%d8%a8%d8%af%d9%8a-%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af%d9%87-%d9%84%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d8%a9-%d9%85%d9%86%d8%b5%d8%a8%d9%87?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2022/09/%D8%B5%D9%88%D8%B1%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84-56.png?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-26T19:50:39Z"
 },
 {
 "id": "2c7cafa14ed0",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2019/06/321b6790-0f62-43a7-aed3-2bc2b523b503.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-26T16:59:55Z"
-},
-{
-"id": "38b7ae5b1f9d",
-"sec": "world",
-"title": "حامل اللقب خارج المنافسة.. الأهلي يعتذر عن المشاركة في السوبر المصري",
-"summary": "الأهلي المصري يعتذر رسميا عن عدم المشاركة في كأس السوبر المصري 2025-2026 المقررة في قطر مطلع عام 2027 دون إعلان الأسباب.",
-"link": "https://www.aljazeera.net/sport/2026/12/26/%d8%a7%d9%84%d8%b3%d9%88%d8%a8%d8%b1-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/468a4sd86a-1795247285.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-26T16:52:32Z"
 },
 {
 "id": "9804f0ef0f68",
