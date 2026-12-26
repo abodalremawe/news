@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T07:35:46Z",
+"generated_at": "2026-12-26T07:40:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "8000912c4ddf",
+"sec": "world",
+"title": "تونس: القضاء يقرر تخفيف عقوبة السجن بحق رئيس سابق لهيئة مكافحة الفساد",
+"summary": "قررت محكمة استئناف تونسية تخفيف عقوبة السجن الصادرة بحق الرئيس السابق لهيئة مكافحة الفساد شوقي الطبيب من عشر سنوات إلى ست سنوات، في قضية يواجه فيها اتهامات تشمل تزوير وثائق، بحسب ما أفاد محاميه الجمعة. كما يلاحق الطبيب ف",
+"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261226-%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A8%D8%AD%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B3%D8%A7%D8%A8%D9%82-%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
+"image": "https://s.france24.com/media/display/6153fde8-0066-11f2-b428-c96e65c7c051/w:1024/p:16x9/188beee6dcd9f55fc2775683654f41358f0329f5.jpg",
+"source": "فرانس 24",
+"time": "2026-12-26T07:37:08Z"
+},
+{
+"id": "846c8380c82b",
+"sec": "ai",
+"title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/china-nda-ai-training-data-rules",
+"image": "https://arabhardware.net/storage/media/2026/12/img-afb9ba479350-gITDnJLQ.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T07:36:59Z"
+},
 {
 "id": "c44721f9ee4e",
 "sec": "world",
@@ -107,6 +127,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1b76/live/a324d850-fcbf-11f1-b63c-8d24fe593558.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-26T06:14:03Z"
+},
+{
+"id": "32bed1a7e38e",
+"sec": "ai",
+"title": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/china-miit-2027-6g-ai-computing",
+"image": "https://arabhardware.net/storage/media/2026/12/img-8973cb40c373-UyQNuIsl.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T06:06:20Z"
 },
 {
 "id": "ba45b67b0625",
@@ -199,36 +229,6 @@
 "time": "2026-12-26T04:19:13Z"
 },
 {
-"id": "173ab8f2172b",
-"sec": "world",
-"title": "رصد سفينة حربية أمريكية قبالة كوبا وتزايد المخاوف من عملية عسكرية",
-"summary": "رصد ركاب سفينة سياحية، في 24 ديسمبر/كانون الأول، السفينة الحربية الأمريكية \"هيرشل وودي ويليامز\" على بعد 12 كيلومترا من سواحل كوبا، وسط مخاوف متصاعدة من ضربة عسكرية أمريكية وتأكيد البنتاغون جاهزيته.",
-"link": "https://www.aljazeera.net/news/2026/12/26/%d8%b1%d8%b5%d8%af-%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%ad%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b3%d9%88%d8%a7%d8%ad%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2f5021-1798262817.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-26T04:16:44Z"
-},
-{
-"id": "99195a2dab15",
-"sec": "world",
-"title": "آيزنكوت وليبرمان يحددان مهلة لتفكيك حماس وتقديرات بتجدد القتال في غزة",
-"summary": "أفادت القناة الـ13 الإسرائيلية بأن آيزنكوت وليبرمان حددا 15 أبريل المقبل موعدا نهائيا لتفكيك حماس، في حين اعتبر مصدر أمني إسرائيلي أن تجدد القتال في غزة أمر حتمي.",
-"link": "https://www.aljazeera.net/news/2026/12/26/%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%88%d9%84%d9%8a%d8%a8%d8%b1%d9%85%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/kyyyyyywmbw-1798262967.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-26T04:16:41Z"
-},
-{
-"id": "e6c84bae095b",
-"sec": "world",
-"title": "من نقاط التفتيش إلى قصر معاشيق.. كيف غيّر الحوثيون المشهد الأمني بعدن؟",
-"summary": "غيّر توغل الحوثيين في لحج وتصاعد هجماتهم على عدن المشهد الأمني في العاصمة اليمنية المؤقتة، وامتدت تداعياته من تشديد الإجراءات الأمنية في شوارع المدينة إلى آلية عمل الحكومة وانتظام اجتماعاتها.",
-"link": "https://www.aljazeera.net/politics/2026/12/26/%d9%85%d9%86-%d9%86%d9%82%d8%a7%d8%b7-%d8%a7%d9%84%d8%aa%d9%81%d8%aa%d9%8a%d8%b4-%d8%a5%d9%84%d9%89-%d9%82%d8%b5%d8%b1-%d9%85%d8%b9%d8%a7%d8%b4%d9%8a%d9%82-%d9%83%d9%8a%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/8y-1798262715.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-26T04:16:30Z"
-},
-{
 "id": "f36b33917d13",
 "sec": "world",
 "title": "أياكس يدرس إعادة شتيغن إلى برشلونة",
@@ -281,8 +281,8 @@
 {
 "id": "ebb66870b2b8",
 "sec": "world",
-"title": "الخرطوم تعتبر \"العدوان الإثيوبي\" إعلان حرب وأديس أبابا ترفض الاتهامات",
-"summary": "اعتبر وزير الخارجية السوداني محيي الدين سالم في تصريحات للجزيرة أن العدوان الإثيوبي على بلاده إعلان حرب، في حين رفضت أديس أبابا اتهامات الخرطوم ودعت إلى وقف إطلاق النار.",
+"title": "عاجل | وزير الخارجية السوداني للجزيرة: العدوان الإثيوبي على أراضينا باستخدام المليشيا الإرهابية إعلان حرب على السودان",
+"summary": "التفاصيل بعد قليل..",
 "link": "https://www.aljazeera.net/news/2026/12/26/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-2?traffic_source=rss",
 "image": "",
 "source": "الجزيرة نت",
@@ -517,6 +517,26 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2ed70f-1798231823.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-25T22:00:00Z"
+},
+{
+"id": "4ccce2e388dd",
+"sec": "world",
+"title": "وزير الري المصري: تحديات المياه تتفاقم في 13 دولة عربية",
+"summary": "أكد وزير الموارد المائية والري المصري، هاني سويلم، أن المنطقة العربية تُعد من أكثر مناطق العالم مواجهة للتحديات المائية، مشيرا إلى أن متوسط نصيب الفرد من المياه يقل عن 500 متر مكعب سنويا في 13 دولة عربية.",
+"link": "https://www.skynewsarabia.com/middle-east/1913727-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%AA%D8%AA%D9%81%D8%A7%D9%82%D9%85-13-%D8%AF%D9%88%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+"image": "https://images.skynewsarabia.com/images/v2/2025/07/03/1806643/95/53/1-1806643.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-25T21:55:10Z"
+},
+{
+"id": "79c2b51a831a",
+"sec": "world",
+"title": "حزب الله العراقي يتبنى هجوماً استهدف الكويت",
+"summary": "يأتي ذلك بعد أن اتهمت طهران واشنطن بالوقوف وراء هجوم نفذ الإثنين بطائرة مسيّرة على سيارة في جنوب العراق أودت بقيادي في الكتائب وثلاثة إيرانيين، وتوعّدت بالردّ عليه.",
+"link": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3c7b/live/585009c0-00f3-11f2-bc34-a7679c1d976f.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-25T21:52:53Z"
 },
 {
 "id": "8c584334aaf3",
@@ -1367,26 +1387,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/93329-47St9lFN.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T09:14:00Z"
-},
-{
-"id": "c74f818bf138",
-"sec": "ai",
-"title": "OpenAI تطلق برنامج Voyager وتتيح نموذج GPT-Ada لشركاء مختارين!",
-"summary": "",
-"link": "https://arabhardware.net/news/openai-voyager-gpt-ada",
-"image": "https://arabhardware.net/storage/media/2026/12/img-e1b6d91b0289-eFcFRfKy.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-21T23:19:34Z"
-},
-{
-"id": "bcf344bf511b",
-"sec": "ai",
-"title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
-"summary": "تشترط OpenAI موافقة إضافية لاستخدام GPT-6.2 Cyber حتى للمؤسسات المنضمّة إلى برنامجها الأمني. وتقول إن النموذج يستطيع اختبار الإصلاحات دون الحاجة إلى الشيفرة المصدرية. نُشر المقال OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات م",
-"link": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/openai-gpt-6-2-cyber-software-repair-a6da667d4c52.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-21T23:04:54Z"
 },
 {
 "id": "67890ee4504a",
