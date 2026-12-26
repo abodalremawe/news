@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T17:25:43Z",
+"generated_at": "2026-12-26T17:31:39Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "59d2d96324d3",
+"sec": "world",
+"title": "أنصار حزب الله يقطعون الطرق المؤدية إلى مطار بيروت، وجعجع يدعو السلطات إلى تحمّل مسؤولياتها",
+"summary": "عاد المسافرون عبر مطار بيروت إلى قطع طريق طويل سيراً على الأقدام يجرّون حقائب السفر، في مشهد بات مألوفاً طوال أسابيع من المظاهرات التي يحشدها حزب الله",
+"link": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/278e/live/4a510410-0133-11f2-b23c-992667df8a33.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-26T17:30:24Z"
+},
 {
 "id": "2344cf7ada09",
 "sec": "sports",
@@ -169,16 +179,6 @@
 "time": "2026-12-26T15:00:34Z"
 },
 {
-"id": "59d2d96324d3",
-"sec": "world",
-"title": "أنصار حزب الله يستأنفون مظاهرات مناوئة للحكومة بعد استراحة قصيرة احتفالاً بعيد الميلاد المجيد",
-"summary": "عاد المسافرون عبر مطار بيروت إلى قطع طريق طويل سيراً على الأقدام يجرّون حقائب السفر، في مشهد بات مألوفاً طوال أسابيع من المظاهرات التي يحشدها حزب الله",
-"link": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/278e/live/4a510410-0133-11f2-b23c-992667df8a33.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-26T14:57:19Z"
-},
-{
 "id": "a92ae6d01fd6",
 "sec": "world",
 "title": "عيد ميلاد حزين في نيجيريا.. عشرات القتلى بحثا عن الطعام",
@@ -207,16 +207,6 @@
 "image": "https://s.france24.com/media/display/4eae6338-012c-11f2-9a6a-c96e65c7c051/w:1024/p:16x9/AR-20261226-132441-132620-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-26T14:32:35Z"
-},
-{
-"id": "0e5c5f964ddb",
-"sec": "world",
-"title": "تلويح متبادل بالمواجهة.. إلى أين تتجه الأمور بين الحكومة العراقية وكتائب حزب الله؟",
-"summary": "توقع محللون أن ينجح الوسطاء في تفكيك الخلاف بين الحكومة العراقية وكتائب حزب الله، رغم التصعيد الكلامي المتبادل والتلويح المتزايد بالمواجهة، مرجحين أن تسعى طهران للتهدئة.",
-"link": "https://www.aljazeera.net/news/2026/12/26/%d8%aa%d9%84%d9%88%d9%8a%d8%ad-%d9%85%d8%aa%d8%a8%d8%a7%d8%af%d9%84-%d8%a8%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%a5%d9%84%d9%89-%d8%a3%d9%8a%d9%86-%d8%aa%d8%aa%d8%ac%d9%87?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798305233.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-26T14:14:00Z"
 },
 {
 "id": "e2256c6502c3",
@@ -557,6 +547,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/hrvce5kdedxykgwynwzktb-lb3cjBOe.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-26T11:57:35Z"
+},
+{
+"id": "9ef7adf531b0",
+"sec": "world",
+"title": "العراق مباشر.. حالة إنذار قصوى وسط تهديدات من كتائب حزب الله إثر حملة اعتقالات",
+"summary": "شهد العراق تطورات أمنية على خلفية حملة اعتقالات نفذتها القوات الأمنية طالت قيادات في كتائب حزب الله وحركة حقوق، وفق ما أفاد مسؤول عراقي للجزيرة، اليوم السبت.",
+"link": "https://www.aljazeera.net/news/liveblog/2026/12/26/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%ad%d8%a7%d9%84%d8%a9-%d8%a5%d9%86%d8%b0%d8%a7%d8%b1-%d9%82%d8%b5%d9%88%d9%89-%d9%88%d8%b3%d8%b7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2fc776-1798293366.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-26T11:49:55Z"
 },
 {
 "id": "ddd510a4f1c3",
