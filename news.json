@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T04:26:14Z",
+"generated_at": "2026-12-26T04:50:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b7a78db0764c",
+"sec": "world",
+"title": "روسيا تشن هجمات على كييف بعد ساعة من انتهاء هدنة عيد الميلاد",
+"summary": "روسيا وأوكرانيا تتبادلان الاتهامات بآلاف الانتهاكات لهدنة عيد الميلاد.",
+"link": "https://www.bbc.com/arabic/articles/cq3990rljxr2o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d146/live/256cbe50-00de-11f2-9c71-3b06e19ceb88.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-26T04:39:45Z"
+},
 {
 "id": "e6fd7aea762a",
 "sec": "world",
@@ -507,16 +517,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798236788.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-25T19:14:50Z"
-},
-{
-"id": "fd61495cfd00",
-"sec": "world",
-"title": "الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق",
-"summary": "دانت دولة الإمارات العربية المتحدة، الجمعة، بأشد العبارات الاعتداءات التي استهدفت دولة الكويت الشقيقة، بعدة طائرات مسيرة قادمة من الأراضي العراقية.",
-"link": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/17/1911930/640/360/1-1911930.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-25T19:04:45Z"
 },
 {
 "id": "90b221e4bac2",
@@ -4881,5 +4881,5 @@
 "k": "2027-01-02T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-26T04:15:51Z"
+"matches_at": "2026-12-26T04:50:45Z"
 }
