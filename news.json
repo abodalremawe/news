@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T19:35:51Z",
+"generated_at": "2026-12-26T19:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "367f9ef0ca6f",
+"sec": "world",
+"title": "مقتل 11 فلسطينيا بينهم طفل بنيران الجيش الإسرائيلي في غزة",
+"summary": "لقي 11 فلسطينيا، بينهم طفل يبلغ 12 عاما، مصرعهم بنيران الجيش الإسرائيلي في غزة، وفق ما أفاد الدفاع المدني. من جانبه، قال الجيش الإسرائيلي إنه شن عدة غارات على مسلحين في غزة، واستهدف قياديا بارزا بحركة حماس. وقتل ما لا يق",
+"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%85%D9%82%D8%AA%D9%84-11-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%A8%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+"image": "https://s.france24.com/media/display/4c42e63c-0163-11f2-9327-b345180e84f4/w:1024/p:16x9/AP26359308296559.jpg",
+"source": "فرانس 24",
+"time": "2026-12-26T19:39:04Z"
+},
+{
 "id": "9d18507c7a79",
 "sec": "world",
 "title": "بسبب فيديو محمد منير.. منع أصالة وجنات من الغناء في مصر",
@@ -47,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913845/640/360/1-1913845.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T19:31:05Z"
+},
+{
+"id": "0456b038f5e0",
+"sec": "tech",
+"title": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
+"summary": "",
+"link": "https://arabhardware.net/news/blackboard-lms-offline-security-incident",
+"image": "https://arabhardware.net/storage/media/2026/12/img-33ded782777d-M4PU2J8C.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-26T19:28:57Z"
 },
 {
 "id": "4094fa0f750f",
@@ -217,16 +237,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913834/640/360/1-1913834.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T16:23:53Z"
-},
-{
-"id": "c527b8577507",
-"sec": "world",
-"title": "بروح بلماضي.. آدم وناس يريد مدربا جزائريا يعيد هيبة محاربي الصحراء",
-"summary": "شكّل حضور آدم وناس في المنتخب الجزائري إضافة نوعية، ولعل أهم فترة برز فيه اسم الجناح المميز كانت في كأس أفريقيا 2019، حيث كان أحد الأسماء المساهمة في التتويج الأفريقي رفقة المدرب بلماضي.",
-"link": "https://www.aljazeera.net/sport/2026/12/26/%d8%a8%d9%84%d9%85%d8%a7%d8%b6%d9%8a-%d8%a3%d8%af%d9%85-%d9%88%d9%86%d8%a7%d8%b3-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2ff041-1798303809.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-26T16:20:12Z"
 },
 {
 "id": "f8f3293e3559",
@@ -1137,16 +1147,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/ai-living-gaming-integrates-extreme-performance-into-everyday-aesthetics-8yhNaWhh.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-24T13:01:00Z"
-},
-{
-"id": "68a8864cecb0",
-"sec": "tech",
-"title": "سامسونج تكشف في معرض CES 2027‏ عن أجهزة Bespoke AI‏ جديدة",
-"summary": "",
-"link": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027-ai",
-"image": "https://arabhardware.net/storage/media/2026/12/press-release-samsung-to-unveil-new-bespoke-ai-appliances-combo-VJbE39Tv.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-24T12:37:00Z"
 },
 {
 "id": "a8b8f035ee49",
