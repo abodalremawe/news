@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T23:05:43Z",
+"generated_at": "2026-12-26T23:15:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "b3103649061b",
+"sec": "world",
+"title": "الجيش الإسرائيلي يعلن استهداف بلال أبو عيسى رئيس أركان حزب الله في غارة جوية بوسط لبنان",
+"summary": "الجيش الإسرائيلي، يقول إنه استهدف، مساء السبت، القيادي البارز في الجناح العسكري لجماعة حزب الله في منطقة جبل لبنان جنوبي بيروت من دون الكشف ما إذا كان قُتل.",
+"link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5bfb/live/77c5ca50-0171-11f2-b118-b398feeac5c9.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-26T23:13:48Z"
+},
+{
 "id": "494d25184784",
 "sec": "world",
 "title": "إسرائيل.. عشرات الإصابات جراء اشتباكات وأعمال شغب في تل أبيب",
@@ -67,16 +77,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913862/640/360/1-1913862.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T22:34:35Z"
-},
-{
-"id": "b3103649061b",
-"sec": "world",
-"title": "الجيش الإسرائيلي يعلن استهداف مسؤول عسكري كبير في حزب الله بوسط لبنان",
-"summary": "الجيش الإسرائيلي، يقول إنه استهدف، مساء السبت، قيادياً كبيراً في الجناح العسكري لجماعة حزب الله في منطقة جبل لبنان جنوبي بيروت من دون الكشف عن هويته أو تحديد ما إذا كان قُتل.",
-"link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5bfb/live/77c5ca50-0171-11f2-b118-b398feeac5c9.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-26T21:58:49Z"
 },
 {
 "id": "5bf5a686c5b9",
@@ -147,6 +147,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913851/640/360/1-1913851.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-26T19:51:30Z"
+},
+{
+"id": "4865f8c6b7be",
+"sec": "world",
+"title": "ليبيا.. الدبيبة يبدي استعداده لمغادرة منصبه مقابل ضمانات",
+"summary": "الدبيبة يشترط ضمانات انتخابية وتعهدات مكتوبة قبل توحيد المؤسسات الليبية، ويبدي استعداده لمغادرة منصبه مقابل ضمان الوصول إلى الانتخابات.",
+"link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d9%84%d8%af%d8%a8%d9%8a%d8%a8%d8%a9-%d9%8a%d8%a8%d8%af%d9%8a-%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af%d9%87-%d9%84%d9%85%d8%ba%d8%a7%d8%af%d8%b1%d8%a9-%d9%85%d9%86%d8%b5%d8%a8%d9%87?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2022/09/%D8%B5%D9%88%D8%B1%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84-56.png?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-26T19:50:39Z"
 },
 {
 "id": "2c7cafa14ed0",
@@ -457,16 +467,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/07/getty_6a4b76df38-1783330527.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-26T17:12:42Z"
-},
-{
-"id": "ab5f1be2d091",
-"sec": "world",
-"title": "اتهامات سودانية ونفي إثيوبي.. من أين جاءت مسيّرات الدعم السريع؟",
-"summary": "تنفي الحكومة الإثيوبية تورطها في الهجوم الذي شنته قوات الدعم السريع على الجانب السوداني من الحدود بين البلدين، لكن محللين يقولون إن ما يجري هو جزء من نزاع متداخل بين أديس أبابا والخرطوم ودول أخرى.",
-"link": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d9%86%d9%81%d9%8a-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a-%d9%85%d9%86-%d8%a3%d9%8a%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2019/06/321b6790-0f62-43a7-aed3-2bc2b523b503.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-26T16:59:55Z"
 },
 {
 "id": "9804f0ef0f68",
@@ -5181,5 +5181,5 @@
 "k": "2027-01-03T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-26T22:50:59Z"
+"matches_at": "2026-12-26T23:15:54Z"
 }
