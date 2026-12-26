@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T15:20:57Z",
+"generated_at": "2026-12-26T15:25:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 65
+"n": 64
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "2c7cafa14ed0",
+"sec": "world",
+"title": "عاجل: الدفاع المدني السعودي يعلن مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض",
+"summary": "كشف الدفاع المدني السعودي بأن القتيلتين إحداهما مصرية والأخرى سورية، مشيراً إلى تضرّر منشآت مدنية في العاصمة السعودية.",
+"link": "https://www.bbc.com/arabic/articles/cm200w28pj07o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6af6/live/7f84dfb0-58a4-11ef-8288-f5114e2851cf.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-26T15:21:30Z"
+},
 {
 "id": "f9bc1d66632e",
 "sec": "world",
@@ -527,16 +537,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798273353.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-26T11:15:07Z"
-},
-{
-"id": "dc3c940d3702",
-"sec": "world",
-"title": "كيف يؤدي الحمل إلى تقلص حجم الدماغ؟",
-"summary": "يمكن أن يؤدي الحمل إلى انخفاض المادة الرمادية في الدماغ بنحو 5%. ويعتقد العلماء أن هذا التغيير قد يكون جزءاً من استعداد الدماغ للتحول إلى مرحلة الأبوة والأمومة.",
-"link": "https://www.bbc.com/arabic/watch/cw777jer7e4yo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5ad2/live/38cb2990-011b-11f2-83aa-1be806eb3ef7.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-26T11:10:48Z"
 },
 {
 "id": "ddd510a4f1c3",
