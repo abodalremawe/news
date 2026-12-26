@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T15:41:05Z",
+"generated_at": "2026-12-26T15:45:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -319,16 +319,6 @@
 "time": "2026-12-26T12:11:15Z"
 },
 {
-"id": "95a5e6b33541",
-"sec": "world",
-"title": "بعد 5 أشهر محبطة.. هل ينجح دومفريس في إقناع مورينيو؟",
-"summary": "دومفريس محبط من قلة مشاركاته مع ريال مدريد بعد خسارته مكانه الأساسي لصالح فالفيردي، لكنه متمسك بالتحدي وواثق من قدرته على إثبات نفسه.",
-"link": "https://www.aljazeera.net/sport/2026/12/26/%d8%a8%d8%b9%d8%af-5-%d8%a3%d8%b4%d9%87%d8%b1-%d9%85%d8%ad%d8%a8%d8%b7%d8%a9-%d9%87%d9%84-%d9%8a%d9%86%d8%ac%d8%ad-%d8%af%d9%88%d9%85%d9%81%d8%b1%d9%8a%d8%b3-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b2fd5f4a8-1798297076.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-26T12:10:38Z"
-},
-{
 "id": "22e7b2fef8ef",
 "sec": "tech",
 "title": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
@@ -547,6 +537,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798273353.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-26T11:15:07Z"
+},
+{
+"id": "dc3c940d3702",
+"sec": "world",
+"title": "كيف يؤدي الحمل إلى تقلص حجم الدماغ؟",
+"summary": "يمكن أن يؤدي الحمل إلى انخفاض المادة الرمادية في الدماغ بنحو 5%. ويعتقد العلماء أن هذا التغيير قد يكون جزءاً من استعداد الدماغ للتحول إلى مرحلة الأبوة والأمومة.",
+"link": "https://www.bbc.com/arabic/watch/cw777jer7e4yo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5ad2/live/38cb2990-011b-11f2-83aa-1be806eb3ef7.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-26T11:10:48Z"
 },
 {
 "id": "ddd510a4f1c3",
