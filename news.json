@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T22:36:10Z",
+"generated_at": "2026-12-27T22:40:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 61
+"n": 60
 },
 {
 "source": "فرانس 24 رياضة",
@@ -57,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914022/640/360/1-1914022.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T22:15:23Z"
+},
+{
+"id": "da6d089dca1d",
+"sec": "ai",
+"title": "السعودية تطلق برنامجًا لتأهيل مهندسي تنفيذ حلول الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/saudi-fde-ai-engineers-program",
+"image": "https://arabhardware.net/storage/media/2026/12/img-2edd7cad044f-O0FLALDp.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T21:59:24Z"
 },
 {
 "id": "2b2b2412a73a",
@@ -99,6 +109,16 @@
 "time": "2026-12-27T21:01:17Z"
 },
 {
+"id": "8c5e28ec7065",
+"sec": "tech",
+"title": "تسريب: الكود المصدري لنظام Windows 3.1 يظهر بعد 34 عامًا!",
+"summary": "",
+"link": "https://arabhardware.net/news/windows-31-source-code-leak",
+"image": "https://arabhardware.net/storage/media/2026/12/img-d14dcb7b06cd-X08nfyVf.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T20:59:33Z"
+},
+{
 "id": "95f733c06596",
 "sec": "sports",
 "title": "بيراميدز يطيح الزمالك ويبتعد بصدارة الدوري المصري",
@@ -127,6 +147,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1914011/640/360/1-1914011.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T19:37:37Z"
+},
+{
+"id": "e488d62d209a",
+"sec": "world",
+"title": "صربيا.. مرشح \"قائمة الطلاب\" يفوز بالرئاسة",
+"summary": "قائمة الطلاب تعلن فوز مرشحها رادومير سايتشيتش بالرئاسة الصربية بنسبة تجاوزت 80%، في انتخابات شهدت مقاطعة الحزب التقدمي وتراجع المشاركة إلى 33.2%.",
+"link": "https://www.aljazeera.net/news/2026/12/28/%d8%b5%d8%b1%d8%a8%d9%8a%d8%a7-%d9%85%d8%b1%d8%b4%d8%ad-%d8%ad%d8%b1%d9%83%d8%a9-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%b7%d9%84%d8%a7%d8%a8-%d9%8a%d9%81%d9%88%d8%b2?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b3187f8544d-1798408184.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T19:15:58Z"
 },
 {
 "id": "0bd9e5e1f5bc",
@@ -497,16 +527,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913987/640/360/1-1913987.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T16:45:25Z"
-},
-{
-"id": "5bd9923294a2",
-"sec": "world",
-"title": "أرباح شركات السيارات الصينية تهبط 28.5% رغم تجاوز الصادرات 10 ملايين سيارة لأول مرة",
-"summary": "تراجعت أرباح شركات السيارات الصينية 28.5% خلال أول 11 شهرا من عام 2026، رغم ارتفاع الصادرات بأكثر من 62% وتجاوزها 10 ملايين سيارة لأول مرة، بفعل ضعف الطلب المحلي وحرب الأسعار.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d8%aa%d9%87%d8%a8%d8%b7-28-5?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/AP26020717933802-1796572269.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-27T16:43:05Z"
 },
 {
 "id": "27876df01e36",
@@ -1099,16 +1119,6 @@
 "time": "2026-12-25T15:18:44Z"
 },
 {
-"id": "0e0d31730734",
-"sec": "tech",
-"title": "باحثون يخترقون آيفون عبر AirDrop من دون أن يلمس المستخدم الشاشة",
-"summary": "فتح هاتف آيفون بطاقة تهنئة تلقائيًا رغم ضبط AirDrop على «جهات الاتصال فقط». وفي تجربة ثانية اختبر الباحثون حدود الحماية بعد تثبيت تحديث آبل. نُشر المقال باحثون يخترقون آيفون عبر AirDrop من دون أن يلمس المستخدم الشاشة أول",
-"link": "https://aitnews.com/2026/12/25/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/airdrop-iphone-security-test-f0205412a796.png",
-"source": "البوابة التقنية",
-"time": "2026-12-25T15:18:22Z"
-},
-{
 "id": "73929082031f",
 "sec": "ai",
 "title": "كوريا الجنوبية تشتبه في اختراق بالذكاء الاصطناعي لبيانات 860 ألف مسافر",
@@ -1357,16 +1367,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-8414c9da1702-3etpESda.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T22:27:32Z"
-},
-{
-"id": "d12733a31b5d",
-"sec": "ai",
-"title": "مهارات مزيفة لوكلاء الذكاء الاصطناعي تسرق كلمات المرور على ويندوز!",
-"summary": "",
-"link": "https://arabhardware.net/news/skills-sh-malicious-agent-skills",
-"image": "https://arabhardware.net/storage/media/2026/12/img-af56c86363e8-VRUrH5qt.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-22T19:36:22Z"
 },
 {
 "id": "5b0ca1f6a743",
