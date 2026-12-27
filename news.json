@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T20:55:18Z",
+"generated_at": "2026-12-27T21:05:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -9,7 +9,7 @@
 {
 "source": "بي بي سي عربي",
 "ok": true,
-"n": 23
+"n": 24
 },
 {
 "source": "فرانس 24",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 60
+"n": 61
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "0823d0822e6a",
+"sec": "world",
+"title": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
+"summary": "قالت جماعة الحوثي كذلك إنها هاجمت محطة كهرباء، وما وصفته بأنه \"هدف حساس\" في العاصمة الرياض.",
+"link": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2358/live/3a7113e0-0238-11f2-bac9-dbd0300bebc7.png",
+"source": "بي بي سي عربي",
+"time": "2026-12-27T21:03:05Z"
+},
+{
+"id": "aeb31a6ad6ba",
+"sec": "world",
+"title": "مصرع طفلة إثر سقوطها من لعبة ملاهي في فرنسا",
+"summary": "لقيت طفلة مصرعها إثر سقوطها من إحدى ألعاب الملاهي في بلدة لا غراند موت جنوبي فرنسا، الأحد، حسبما أعلن مسؤول محلي.",
+"link": "https://www.skynewsarabia.com/varieties/1914017-%D9%85%D8%B5%D8%B1%D8%B9-%D8%B7%D9%81%D9%84%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%B3%D9%82%D9%88%D8%B7%D9%87%D8%A7-%D9%84%D8%B9%D8%A8%D8%A9-%D9%85%D9%84%D8%A7%D9%87%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914016/640/360/1-1914016.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-27T21:01:17Z"
+},
 {
 "id": "95f733c06596",
 "sec": "sports",
@@ -477,26 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/99-1798297654.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-27T15:40:00Z"
-},
-{
-"id": "d27fb90d67ce",
-"sec": "world",
-"title": "من \"الحاج أبو عيسى\" القيادي في حزب الله الذي اغتالته إسرائيل؟",
-"summary": "قيادي عسكري في حزب الله، تدرّج في المناصب داخله، وتولى قيادة قوة الرضوان عام 2024، قبل تعيينه قائدا عسكريا عام 2025. أشرف على العمليات والتخطيط وإعادة بناء القدرات العسكرية.",
-"link": "https://www.aljazeera.net/encyclopedia/2026/12/27/%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%a7%d8%ac-%d8%a3%d8%a8%d9%88-%d8%b9%d9%8a%d8%b3%d9%89-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%af%d9%8a-%d9%81%d9%8a-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1-1798374032.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-27T15:33:35Z"
-},
-{
-"id": "c352e2d58545",
-"sec": "world",
-"title": "من تطبيق سيغنال إلى إسقاط إف-15.. تقرير يكشف كواليس ارتباك أمريكي في سماء إيران",
-"summary": "نشرت صحيفة نيويورك تايمز تقريرا عن تحقيق سري، أعدته مؤسسة بحثية مستقلة، يفيد بأن إخفاقات كبيرة رافقت أداء القوات الجوية الأمريكية في الحرب مع إيران.",
-"link": "https://www.aljazeera.net/politics/2026/12/27/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3%d8%b1%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d9%86-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/10/C-17A-1793336653.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-27T15:30:34Z"
 },
 {
 "id": "099114dd747b",
