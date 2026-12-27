@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T05:05:46Z",
+"generated_at": "2026-12-27T05:11:00Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b3103649061b",
+"sec": "world",
+"title": "جماعة حزب الله تعلن مقتل القيادي البارز بلال أبو عيسى في غارة إسرائيلية",
+"summary": "الجيش الإسرائيلي، يقول إنه استهدف، مساء السبت، القيادي البارز في الجناح العسكري لجماعة حزب الله في منطقة جبل لبنان جنوبي بيروت من دون الكشف ما إذا كان قُتل.",
+"link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5bfb/live/77c5ca50-0171-11f2-b118-b398feeac5c9.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-27T05:09:25Z"
+},
 {
 "id": "074cd2848473",
 "sec": "sports",
@@ -97,16 +107,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913876/640/360/1-1913876.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T02:48:08Z"
-},
-{
-"id": "b3103649061b",
-"sec": "world",
-"title": "الجيش الإسرائيلي يعلن استهداف بلال أبو عيسى رئيس أركان حزب الله في غارة جوية بوسط لبنان",
-"summary": "الجيش الإسرائيلي، يقول إنه استهدف، مساء السبت، القيادي البارز في الجناح العسكري لجماعة حزب الله في منطقة جبل لبنان جنوبي بيروت من دون الكشف ما إذا كان قُتل.",
-"link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5bfb/live/77c5ca50-0171-11f2-b118-b398feeac5c9.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-27T01:45:16Z"
 },
 {
 "id": "863a062a0d37",
@@ -5181,5 +5181,5 @@
 "k": "2027-01-03T20:30:00Z"
 }
 ],
-"matches_at": "2026-12-27T04:50:50Z"
+"matches_at": "2026-12-27T05:11:00Z"
 }
