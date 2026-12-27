@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T21:11:17Z",
+"generated_at": "2026-12-27T21:25:58Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 60
+"n": 59
 },
 {
 "source": "فرانس 24 رياضة",
@@ -157,6 +157,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913998/640/360/1-1913998.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T18:21:41Z"
+},
+{
+"id": "669ee47aa291",
+"sec": "world",
+"title": "مستوى مترنح ومنافسة منعدمة.. دوناروما 2020 بات من الماضي",
+"summary": "أخطاء عديدة في الآونة الأخيرة ارتكبها جيانلويجي دوناروما حارس مانشستر سيتي دفعت المتابعين والمتخصصين لاستحضار أفضل نسخه ومقارنة الواقع الحالي بما كان.",
+"link": "https://www.aljazeera.net/sport/2026/12/28/%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d9%85%d8%aa%d8%b1%d9%86%d8%ad-%d9%88%d9%85%d9%86%d8%a7%d9%81%d8%b3%d8%a9-%d9%85%d9%86%d8%b9%d8%af%d9%85%d8%a9-%d8%af%d9%88%d9%86%d8%a7%d8%b1%d9%88%d9%85%d8%a7-2020?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b317cc44082-1798405316.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T18:08:36Z"
 },
 {
 "id": "bae79481729c",
@@ -487,16 +497,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b315dab-1798397355.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-27T15:55:23Z"
-},
-{
-"id": "a59535670e2e",
-"sec": "world",
-"title": "إصابات عديدة في اشتباكات بين متظاهرين مؤيدين لنتنياهو والشرطة الإسرائيلية",
-"summary": "استخدمت شرطة مكافحة الشغب قنابل صوتية بينما اخترق مئات المتظاهرين الحواجز ووصلوا إلى الطريق السريع الرئيسي في تل أبيب.",
-"link": "https://www.bbc.com/arabic/articles/c6zxx88x22wyo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-27T15:53:57Z"
 },
 {
 "id": "099114dd747b",
