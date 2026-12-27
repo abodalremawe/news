@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T22:40:48Z",
+"generated_at": "2026-12-27T22:50:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 60
+"n": 59
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0823d0822e6a",
+"sec": "world",
+"title": "الحوثيون يعلنون مسؤوليتهم عن هجوم استهدف محطة كهرباء سعودية",
+"summary": "جماعة أنصار الله الحوثية تقول إنها هاجمت محطة كهرباء، وما وصفته بأنه \"هدف حساس\" في العاصمة الرياض.",
+"link": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d613/live/37dd84d0-0245-11f2-b82a-15cbc7edc5a2.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-27T22:49:12Z"
+},
 {
 "id": "c08c1036a908",
 "sec": "sports",
@@ -87,16 +97,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913961/640/360/1-1913961.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T21:29:37Z"
-},
-{
-"id": "0823d0822e6a",
-"sec": "world",
-"title": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
-"summary": "جماعة أنصار الله الحوثية تقول إنها هاجمت محطة كهرباء، وما وصفته بأنه \"هدف حساس\" في العاصمة الرياض.",
-"link": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2358/live/3a7113e0-0238-11f2-bac9-dbd0300bebc7.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-27T21:03:05Z"
 },
 {
 "id": "febc2ec1f870",
