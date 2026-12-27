@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T12:05:43Z",
+"generated_at": "2026-12-27T12:10:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "a0c3a93c859c",
+"sec": "tech",
+"title": "ألعاب 2027 التي تدعم اللغة العربية | 20 لعبة بالمواعيد ونوع الدعم",
+"summary": "",
+"link": "https://arabhardware.net/articles/games-2027-arabic-support",
+"image": "https://arabhardware.net/storage/media/2026/12/img-8f7311563edd-PMO4ueVw.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T12:00:00Z"
+},
 {
 "id": "2c2aaadc86c1",
 "sec": "world",
@@ -269,6 +279,36 @@
 "time": "2026-12-27T09:00:29Z"
 },
 {
+"id": "93d292a084a2",
+"sec": "world",
+"title": "حرب أوكرانيا تتواصل وسط تعثر وساطة واشنطن لإنهائها",
+"summary": "رغم عودة أكثر من 2000 أسير والتوافق على 3 هدن مؤقتة، لا تزال حرب أوكرانيا مستعرة مع تعثر مساعي ترمب لإنهائها وارتفاع ضحاياها المدنيين بنسبة 61% هذا العام.",
+"link": "https://www.aljazeera.net/video/2026/12/27/%d8%ad%d8%b1%d8%a8-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d9%88%d8%b3%d8%b7-%d8%aa%d8%b9%d8%ab%d8%b1-%d9%88%d8%b3%d8%a7%d8%b7%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798372471.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-27T08:54:41Z"
+},
+{
+"id": "f39c9ec44edb",
+"sec": "world",
+"title": "كسوف القرن.. هكذا يستعد العالم العربي لأطول دقائق الظلام في 2027",
+"summary": "كشف الدكتور حميد النعيمي للجزيرة نت عن استعدادات عربية لكسوف القرن عام 2027، تشمل حملة رصد موحدة وبعثة علمية مشتركة، وتوجها لعقد مؤتمر دولي في مصر أو السعودية.",
+"link": "https://www.aljazeera.net/science/2026/12/27/%d9%83%d8%b3%d9%88%d9%81-%d8%a7%d9%84%d9%82%d8%b1%d9%86-2027-%d9%87%d9%83%d8%b0%d8%a7-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/kswf-alshms-5-1786458781.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T08:48:19Z"
+},
+{
+"id": "d905b409bc8f",
+"sec": "world",
+"title": "الكاف يحتفي بألوكو.. أول مدرب أفريقي يقود فريقا في الدوري الإنجليزي",
+"summary": "أصبح النيجيري سوني ألوكو أول مدرب أفريقي في تاريخ الدوري الإنجليزي الممتاز، ويبدأ مهمته المؤقتة مع إيبسويتش بتعادل سلبي أمام برينتفورد.",
+"link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a7%d9%84%d9%83%d8%a7%d9%81-%d9%8a%d8%ad%d8%aa%d9%81%d9%8a-%d8%a8%d8%a3%d9%84%d9%88%d9%83%d9%88-%d8%a3%d9%88%d9%84-%d9%85%d8%af%d8%b1%d8%a8-%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b30f8c920-1798371529.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T08:44:33Z"
+},
+{
 "id": "32e3b583fac5",
 "sec": "world",
 "title": "غارة إسرائيلية شرقي لبنان.. وعون يندد بخرق الاتفاق",
@@ -447,36 +487,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2025/11/13/1833713/640/360/1-1833713.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T07:46:30Z"
-},
-{
-"id": "ad8bfd5e708b",
-"sec": "world",
-"title": "عشاء \"ثعابين البحر\" يضع نجم أتلتيكو مدريد في مرمى الانتقادات",
-"summary": "لم تعد حياة نجوم كرة القدم خاصة وبعيدة عن الأنظار؛ فكل ما يلبسونه ويأكلونه ويفعلونه تحت الأعين وعلى المنصات، مما يجعلهم عرضة للانتقادات والتفاعل مع أبسط سلوك.",
-"link": "https://www.aljazeera.net/sport/2026/12/27/%d9%85%d8%a7%d8%b1%d9%83%d9%88%d8%b3-%d9%84%d9%8a%d9%88%d8%b1%d8%a7%d9%86%d8%aa%d9%8a-%d8%ab%d8%b9%d8%a7%d8%a8%d9%8a%d9%86-%d9%88%d8%ac%d8%a8%d8%a9-%d8%b9%d8%b4%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/llo-1798308735.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-27T07:35:43Z"
-},
-{
-"id": "5e1882b42e21",
-"sec": "world",
-"title": "اعتداء عنصري على سائق حافلة عربي بإسرائيل يفجر غضبا وإدانات",
-"summary": "أثار اعتداء مجموعة من الشبان الحريديم على سائق حافلة عربي (فلسطيني) بالضفة الغربية موجة غضب وإدانات في الأوساط السياسية بإسرائيل، وسط مطالبات بمحاسبة المعتدين وتوفير الحماية للسائقين العرب.",
-"link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%86%d8%b5%d8%b1%d9%8a-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%ad%d8%a7%d9%81%d9%84%d8%a9-%d8%b9%d8%b1%d8%a8%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1sh35s1y8shs31y-1798363216.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-27T07:35:43Z"
-},
-{
-"id": "e40c2c9ea59a",
-"sec": "world",
-"title": "معارك في تعز ولحج وغارات على صنعاء والتحالف يعترض مسيرتين غرب السعودية",
-"summary": "قالت القوات الحكومية اليمنية إنها صدت هجمات للحوثيين شرقي مدينة تعز، فيما أعلنت الجماعة السيطرة على مناطق جديدة، بينما شهدت العاصمة صنعاء غارات جوية في حين أفاد التحالف باعتراض مسيرتين غرب السعودية.",
-"link": "https://www.aljazeera.net/news/2026/12/27/%d9%85%d8%b9%d8%a7%d8%b1%d9%83-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-%d9%88%d9%84%d8%ad%d8%ac-%d9%88%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%b5%d9%86%d8%b9%d8%a7%d8%a1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b30d6da2fdb-1798362842.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-27T07:26:10Z"
 },
 {
 "id": "074cd2848473",
@@ -1117,16 +1127,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/australia-government-online-services-pause.png",
 "source": "البوابة التقنية",
 "time": "2026-12-24T14:40:52Z"
-},
-{
-"id": "7dc1b5086f3e",
-"sec": "tech",
-"title": "واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود الرقاقات",
-"summary": "مدّدت واشنطن وبكين الهدنة حتى يوليو 2027. وما زال القرار الصيني الخاص بتعليق ضوابط تصدير المعادن النادرة يحدّد يناير موعدًا لانتهاء التعليق. نُشر المقال واشنطن وبكين تمدّدان الهدنة التجارية والصين تجدّد تحذيرها من قيود ا",
-"link": "https://aitnews.com/2026/12/24/%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/us-china-trade-truce-chip-controls-1130x753.png",
-"source": "البوابة التقنية",
-"time": "2026-12-24T14:40:17Z"
 },
 {
 "id": "b70b9c951978",
