@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T18:46:24Z",
+"generated_at": "2026-12-27T18:50:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -187,6 +187,16 @@
 "image": "https://s.france24.com/media/display/feb8a530-01d7-11f2-96fc-b345180e84f4/w:1024/p:16x9/AFP-20261227-E3FN4C3-v1-HighRes-CameroonMusicDisaster.jpg",
 "source": "فرانس 24",
 "time": "2026-12-27T15:53:39Z"
+},
+{
+"id": "4168a8b72081",
+"sec": "world",
+"title": "حين تسقط الريشة بثقل يشبهنا.. حوار مع تبارك الياسين عن الهامش والذاكرة",
+"summary": "حوار مع الروائية الأردنية تبارك الياسين حول رواية «ثقل الريشة» ودور الفن التشكيلي والسخرية السوداء",
+"link": "https://www.aljazeera.net/culture/2026/12/27/%d8%ad%d9%8a%d9%86-%d8%aa%d8%b3%d9%82%d8%b7-%d8%a7%d9%84%d8%b1%d9%8a%d8%b4%d8%a9-%d8%a8%d8%ab%d9%82%d9%84-%d9%8a%d8%b4%d8%a8%d9%87%d9%86%d8%a7-%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/99-1798297654.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-27T15:40:00Z"
 },
 {
 "id": "d27fb90d67ce",
@@ -487,16 +497,6 @@
 "image": "https://s.france24.com/media/display/4b2550a2-01f7-11f2-94ed-93f4f5b28d02/w:1024/p:16x9/AR-20261227-120841-121012-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-27T13:50:10Z"
-},
-{
-"id": "d729b4fa81f6",
-"sec": "world",
-"title": "\"الأهلي نادي القرن في أفريقيا\".. القضاء المصري يرفض طعن الزمالك",
-"summary": "رفض القضاء المصري طعن نادي الزمالك، وأثبت أحقية الأهلي في لقب \"نادي القرن\" داخل القارة الأفريقية الذي منحه إياه الاتحاد الدولي لكرة القدم في مطلع الألفية.",
-"link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d9%86-%d9%81%d9%8a-%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/02/1-1771200663.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-27T13:48:40Z"
 },
 {
 "id": "7f8dedeb7b1b",
