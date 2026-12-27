@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T09:30:50Z",
+"generated_at": "2026-12-27T09:40:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 58
+"n": 57
 },
 {
 "source": "فرانس 24 رياضة",
@@ -137,6 +137,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913895/640/360/1-1913895.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T07:57:50Z"
+},
+{
+"id": "4dfe8a2600ca",
+"sec": "tech",
+"title": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
+"summary": "",
+"link": "https://arabhardware.net/news/sk-hynix-hbm4e-mass-production",
+"image": "https://arabhardware.net/storage/media/2026/12/img-2ba45c63399d-cOCWYbLg.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T07:55:31Z"
 },
 {
 "id": "27f537452042",
@@ -1127,16 +1137,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-f22a3f024ed7-Sz69kvE1.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-24T13:49:29Z"
-},
-{
-"id": "27277f6c3bf8",
-"sec": "tech",
-"title": "هواوي FreeClip 2 Color Play ترتقي بأناقة السماعات المفتوحة بألوان جريئة",
-"summary": "",
-"link": "https://arabhardware.net/news/huawei-freeclip-2-color-play",
-"image": "https://arabhardware.net/storage/media/2026/12/fc2-cp-S3K3gxre.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-24T13:05:00Z"
 },
 {
 "id": "b173d2300255",
