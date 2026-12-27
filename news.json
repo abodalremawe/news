@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T06:45:54Z",
+"generated_at": "2026-12-27T06:50:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "b3103649061b",
+"sec": "world",
+"title": "حزب الله يعلن مقتل قائده العسكري \"أبو عيسى\" في غارة إسرائيلية",
+"summary": "قال الجيش الإسرائيلي إن \"أبو عيسى\" الذي اغتالته عمل على إعادة تأهيل قدرات حزب الله والإعداد للمواجهة المقبلة",
+"link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5bfb/live/77c5ca50-0171-11f2-b118-b398feeac5c9.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-27T06:48:51Z"
+},
+{
 "id": "ec9f19257e1e",
 "sec": "world",
 "title": "مباشر: حزب الله يؤكد مقتل أحد قيادييه العسكريين في غارة إسرائيلية ويعلق إغلاق طريق مطار بيروت",
@@ -67,16 +77,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909341/640/360/1-1909341.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T05:18:47Z"
-},
-{
-"id": "b3103649061b",
-"sec": "world",
-"title": "جماعة حزب الله تعلن مقتل القيادي البارز بلال أبو عيسى في غارة إسرائيلية",
-"summary": "جماعة حزب الله تعلن، اليوم الأحد، مقتل رئيس أركان الجماعة في أول غارة إسرائيلية قرب العاصمة اللبنانية منذ تولي القيادة الإسرائيلية الجديدة.",
-"link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5bfb/live/77c5ca50-0171-11f2-b118-b398feeac5c9.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-27T05:14:41Z"
 },
 {
 "id": "074cd2848473",
