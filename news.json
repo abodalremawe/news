@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T20:35:46Z",
+"generated_at": "2026-12-27T20:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -47,6 +47,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914014/640/360/1-1914014.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T20:31:30Z"
+},
+{
+"id": "b70a23721d5c",
+"sec": "tech",
+"title": "شركات دفع صينية تؤكد تعرضها لهجمات سيبرانية | نصائح لحماية الحسابات",
+"summary": "",
+"link": "https://arabhardware.net/news/china-payment-firms-cyberattacks",
+"image": "https://arabhardware.net/storage/media/2026/12/img-67ad0a60e139-Ken1KxAd.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T19:59:03Z"
 },
 {
 "id": "93aa36323390",
@@ -97,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1914007/640/360/1-1914007.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T18:53:20Z"
+},
+{
+"id": "5609a8e713f3",
+"sec": "ai",
+"title": "OpenAI تزعم إثبات تخمين BSD الرياضي بصيغته الكاملة هذه المرة",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-full-bsd-claim",
+"image": "https://arabhardware.net/storage/media/2026/12/img-3b5909a009bd-aklWPwjl.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T18:39:22Z"
 },
 {
 "id": "80db0a421050",
@@ -177,6 +197,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909524/640/360/1-1909524.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T17:13:52Z"
+},
+{
+"id": "b0d1bdfde29c",
+"sec": "world",
+"title": "هجوم بالمسيّرات على معسكر للمعارضة الإيرانية في كردستان العراق",
+"summary": "قال قيادي في حزب الحرية الكردستاني الإيراني المعارض، للجزيرة، إن 6 مسيّرات استهدفت مقارّهم في إقليم كردستان العراق انطلاقا من مدينة بيران شهر الإيرانية.",
+"link": "https://www.aljazeera.net/news/2026/12/27/%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7-%d9%84%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%b6%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/HaTTENJWoAIp_Ez-1798177095.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T17:09:38Z"
+},
+{
+"id": "ef01af27c7ac",
+"sec": "world",
+"title": "لاعبو الرجاء وأمل تيزنيت يؤدون الصلاة في ملعب البشير قبل صافرة البداية (فيديو)",
+"summary": "تداولت حسابات مغربية على مواقع التواصل الاجتماعي، الأحد، مشاهد للاعبي فريقي الرجاء الرياضي وأمل تيزنيت وهم يؤدون الصلاة جماعة داخل ملعب البشير بمدينة المحمدية.",
+"link": "https://www.aljazeera.net/sport/2026/12/27/%d8%b5%d9%84%d8%a7%d8%a9-%d9%84%d8%a7%d8%b9%d8%a8%d9%88%d9%86-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a3%d9%85%d9%84-%d8%aa%d9%8a%d8%b2%d9%86%d9%8a%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/58-1798399239.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-27T17:00:00Z"
 },
 {
 "id": "1c539c6ac09e",
@@ -459,16 +499,6 @@
 "time": "2026-12-27T14:58:02Z"
 },
 {
-"id": "baa10b766eb2",
-"sec": "world",
-"title": "متجر \"بي إتش في\" العريق في باريس يغلق أبوابه بعد 170 عاما",
-"summary": "متجر \"بي إتش في\" الشهير في باريس يغلق أبوابه نهائيا مساء الأحد، بعد 170 عاما على تأسيسه، إثر إخفاق محاولات العثور على مشتر يضمن استمراره.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%85%d8%aa%d8%ac%d8%b1-%d8%a8%d9%8a-%d8%a5%d8%aa%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d9%8a%d9%82-%d9%81%d9%8a-%d8%a8%d8%a7%d8%b1%d9%8a%d8%b3-%d9%8a%d8%ba%d9%84%d9%82?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b3134fd5c46-1798386941.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-27T14:53:23Z"
-},
-{
 "id": "099114dd747b",
 "sec": "sports",
 "title": "وكلاء اللاعبين.. أباطرة المليارات في كرة القدم",
@@ -477,16 +507,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913965/640/360/1-1913965.png",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T14:51:36Z"
-},
-{
-"id": "8527395b7006",
-"sec": "world",
-"title": "العراق يكلّف قائدين جديدين للقوات البحرية والدفاع الجوي غداة تهديدات من \"كتائب حزب الله\"",
-"summary": "تكليف القائدين الجديدين يأتي غداة رفع العراق درجة التأهب الأمني والعسكري رداً على تهديدات وجّهتْها كتائب حزب الله العراقية للسفارة الأمريكية في بغداد ولرئيس الحكومة علي الزيدي...",
-"link": "https://www.bbc.com/arabic/articles/c6d99xvn94l9o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/8deb/live/735f6c10-01f7-11f2-9859-e70c1162d62b.png",
-"source": "بي بي سي عربي",
-"time": "2026-12-27T14:38:49Z"
 },
 {
 "id": "55f66304660e",
@@ -1089,16 +1109,6 @@
 "time": "2026-12-25T13:41:16Z"
 },
 {
-"id": "62eecece2312",
-"sec": "tech",
-"title": "أسعار الرامات ووحدات SSD في مصر والسعودية | هل تشتري الآن أم تنتظر؟",
-"summary": "",
-"link": "https://arabhardware.net/articles/ram-ssd-prices-egypt-saudi",
-"image": "https://arabhardware.net/storage/uploads/2026-07/6a4bc905ccfba.cudimm-vengeance-image1.pngmain6a4bc905d609f.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-25T12:00:00Z"
-},
-{
 "id": "443b902e50cb",
 "sec": "ai",
 "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
@@ -1347,16 +1357,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-af56c86363e8-VRUrH5qt.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-22T19:36:22Z"
-},
-{
-"id": "846e5046dc58",
-"sec": "ai",
-"title": "«LAB7» يختار 10 شركات ناشئة للذكاء الاصطناعي الصناعي وأشباه الموصلات",
-"summary": "اختار «LAB7» التابع لأرامكو 10 شركات من أكثر من 2500 شركة ناشئة، ضمن تحدي الذكاء الاصطناعي الصناعي وأشباه الموصلات، بالتعاون مع منصة «UpLink». نُشر المقال «LAB7» يختار 10 شركات ناشئة للذكاء الاصطناعي الصناعي وأشباه الموص",
-"link": "https://aitnews.com/2026/12/22/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d9%88%d8%a3%d8%b4%d8%a8%d8%a7%d9%87-%d8%a7%d9%84%d9%85%d9%88%d8%b5%d9%84%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/lab7-industrial-ai-semiconductors-32712ab0665b.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-22T16:43:56Z"
 },
 {
 "id": "5b0ca1f6a743",
