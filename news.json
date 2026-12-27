@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T07:30:51Z",
+"generated_at": "2026-12-27T07:35:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -157,6 +157,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4357/live/0d62a570-fa37-11f1-9ac5-d55a3ed42023.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-27T04:54:08Z"
+},
+{
+"id": "026b717ebac8",
+"sec": "world",
+"title": "صربيا بين تحدي تشكيل الحكومة والانتخابات الرئاسية",
+"summary": "تواجه صربيا مرحلة سياسية جديدة بعد فوز القائمة الطلابية في الانتخابات البرلمانية، وسط استمرار تأخر تشكيل الحكومة، وتحديات داخلية تتعلق بمكافحة الفساد والأوضاع الاقتصادية.",
+"link": "https://www.aljazeera.net/video/2026/12/27/%d8%b5%d8%b1%d8%a8%d9%8a%d8%a7-%d8%a8%d9%8a%d9%86-%d8%aa%d8%ad%d8%af%d9%8a-%d8%aa%d8%b4%d9%83%d9%8a%d9%84-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798356290.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-27T04:24:59Z"
 },
 {
 "id": "b758db50918d",
@@ -437,16 +447,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/06/89087cabf-1782741478.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-26T23:09:20Z"
-},
-{
-"id": "494d25184784",
-"sec": "world",
-"title": "إسرائيل.. عشرات الإصابات جراء اشتباكات وأعمال شغب في تل أبيب",
-"summary": "شهدت مدينة تل أبيب في إسرائيل، مساء السبت، اشتباكات بين مؤيدين لرئيس الوزراء السابق بنيامين نتنياهو والشرطة، ما أسفر عن وقوع عشرات الإصابات.",
-"link": "https://www.skynewsarabia.com/world/1913867-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D9%88%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B4%D8%BA%D8%A8-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913866/640/360/1-1913866.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-26T22:59:23Z"
 },
 {
 "id": "6eb11d7a80b9",
