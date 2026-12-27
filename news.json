@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T14:05:52Z",
+"generated_at": "2026-12-27T14:10:56Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -64,7 +64,7 @@
 "title": "إصابات عديدة في اشتباكات بين متظاهرين مؤيدين لنتنياهو والشرطة الإسرائيلية",
 "summary": "استخدمت شرطة مكافحة الشغب قنابل صوتية بينما اخترق مئات المتظاهرين الحواجز ووصلوا إلى الطريق السريع الرئيسي في تل أبيب.",
 "link": "https://www.bbc.com/arabic/articles/c6zxx88x22wyo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1136/live/0b2fb5e0-01f8-11f2-9859-e70c1162d62b.jpg",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-27T13:42:07Z"
 },
@@ -339,6 +339,26 @@
 "time": "2026-12-27T11:00:54Z"
 },
 {
+"id": "b006f4d587df",
+"sec": "world",
+"title": "الشعاب المرجانية في مصر تحت الضغط.. ما الذي ينتظر مصايد الأسماك؟",
+"summary": "تبحث دراسة مصرية في التداعيات المحتملة لارتفاع درجات حرارة مياه البحر الأحمر على الشعاب المرجانية ومصايد الأسماك المرتبطة بها، من خلال دراسة حالة محمية جزر شمال البحر الأحمر.",
+"link": "https://www.aljazeera.net/science/2026/12/27/%d8%a7%d9%84%d8%b4%d8%b9%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%b1%d8%ac%d8%a7%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-%d9%85%d8%b5%d8%b1-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d9%85%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/02/getty_698c3ef817-1770798840.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T10:59:15Z"
+},
+{
+"id": "c2fc5565ba9a",
+"sec": "world",
+"title": "غزة.. نداء استغاثة عاجل بعد توقف مولدين رئيسيين للكهرباء بالقطاع الصحي",
+"summary": "أعلنت وزارة الصحة في قطاع غزة توقف المولد الكهربائي الرئيسي بمستشفى شهداء الأقصى بعد ساعات من توقف مولد رئيسي بمجمع ناصر.",
+"link": "https://www.aljazeera.net/news/2026/12/27/%d8%ba%d8%b2%d8%a9-%d9%86%d8%af%d8%a7%d8%a1-%d8%a7%d8%b3%d8%aa%d8%ba%d8%a7%d8%ab%d8%a9-%d8%b9%d8%a7%d8%ac%d9%84-%d8%a8%d8%b9%d8%af-%d8%aa%d9%88%d9%82%d9%81-%d9%85%d9%88%d9%84%d8%af%d9%8a%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/50-1798106839.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T10:58:08Z"
+},
+{
 "id": "6021236b54e8",
 "sec": "world",
 "title": "إسرائيل: تظاهرات ضد حكومة آيزنكوت ونتنياهو يتّهمها بتقييد حرية التعبير",
@@ -517,26 +537,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Pangram-1798354898.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-27T10:11:15Z"
-},
-{
-"id": "6cf0e738139f",
-"sec": "world",
-"title": "دمار في النبي شيت وغارات على البقاع.. ماذا رصدت الجزيرة شرقي لبنان؟",
-"summary": "أفاد مراسل الجزيرة إيهاب العقدي بتدمير منزل وتضرر آخر في بلدة النبي شيت بالبقاع شرقي لبنان، إثر غارة إسرائيلية بـ3 صواريخ، أعقبتها غارات مكثفة على جبال الشعرة.",
-"link": "https://www.aljazeera.net/video/2026/12/27/%d8%af%d9%85%d8%a7%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d9%86%d8%a8%d9%8a-%d8%b4%d9%8a%d8%aa-%d9%88%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a8%d9%82%d8%a7%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798377033.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-27T10:10:42Z"
-},
-{
-"id": "43da2594d10b",
-"sec": "world",
-"title": "إيران تعلن اصطدام ناقلتي نفط بلغم بحري شرق هرمز",
-"summary": "أعلن الجيش الإيراني الأحد، اشتعال النيران في ناقلتي نفط مخالفتين شرق مضيق هرمز، إثر اصطدامهما بلغم بحري.",
-"link": "https://www.skynewsarabia.com/world/1913903-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%B4%D8%B1%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
-"image": "https://images.skynewsarabia.com/images/v2/2026/11/05/1902940/95/53/1-1902940.png",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-27T10:08:03Z"
 },
 {
 "id": "4dfe8a2600ca",
