@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T22:20:51Z",
+"generated_at": "2026-12-27T22:25:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -137,6 +137,26 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/81e1/live/b36aafc0-021c-11f2-bd56-651598cca0c5.png",
 "source": "بي بي سي عربي",
 "time": "2026-12-27T19:04:21Z"
+},
+{
+"id": "f80fc91aac24",
+"sec": "world",
+"title": "هل تفتح موريتانيا الباب أمام ولاية رئاسية ثالثة للغزواني؟",
+"summary": "جدل واسع يدور حاليا في موريتانيا بشأن دعوات تمكين الرئيس محمد ولد الشيخ الغزواني من ولاية ثالثة، رغم القيود الدستورية ورفض المعارضة، فيما تترقب البلاد انطلاق حوار وطني.",
+"link": "https://www.aljazeera.net/politics/2026/12/28/%d9%87%d9%84-%d8%aa%d9%81%d8%aa%d8%ad-%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%a7%d8%a8-%d8%a3%d9%85%d8%a7%d9%85-%d9%88%d9%84%d8%a7%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798408733.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-27T19:01:35Z"
+},
+{
+"id": "0e468c934062",
+"sec": "world",
+"title": "صلاح في طرابزون سبور.. تحدي استغلال الشعبية يواجه النادي والمدينة",
+"summary": "بقدر ما أصبحت حقيقة تأثير محمد صلاح الإيجابي في مسار فريق طرابزون التركي، وعلى مدينة الفريق نفسها لانقاش فيها، فإن شهادة أهل المدينة ومشجعي فريق عاصفة البحر الأسود تعبر فعليا عن ظاهرة استثنائية.",
+"link": "https://www.aljazeera.net/sport/2026/12/28/%d8%b5%d9%84%d8%a7%d8%ad-%d9%81%d9%8a-%d8%b7%d8%b1%d8%a7%d8%a8%d8%b2%d9%88%d9%86-%d8%b3%d8%a8%d9%88%d8%b1-%d8%aa%d8%ad%d8%af%d9%8a-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/getty_6af74885a0-1794590853.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T19:00:00Z"
 },
 {
 "id": "c2f012bae08b",
@@ -479,16 +499,6 @@
 "time": "2026-12-27T16:43:05Z"
 },
 {
-"id": "3f628a692b51",
-"sec": "world",
-"title": "مسؤول عراقي للجزيرة: اعتقال 14 من كتائب حزب الله والمرجعية الشيعية تتدخل للتهدئة",
-"summary": "تدخلت المرجعية الشيعية بالنجف للتهدئة بعد توترات بين الحكومة العراقية وكتائب حزب الله، اندلعت عقب تهديدات من الكتائب ضد رئيس الوزراء علي الزيدي.",
-"link": "https://www.aljazeera.net/news/2026/12/27/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a-%d8%b1%d9%81%d9%8a%d8%b9-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%b9%d9%85%d9%84%d9%8a%d8%a9?traffic_source=rss",
-"image": "",
-"source": "الجزيرة نت",
-"time": "2026-12-27T16:40:42Z"
-},
-{
 "id": "27876df01e36",
 "sec": "tech",
 "title": "لعبة Monument Valley 3 مجانًا على Epic Games Store حتى 28 ديسمبر!",
@@ -497,16 +507,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-7c752bc45f6d-mCpLgWGS.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-27T16:38:40Z"
-},
-{
-"id": "63271bc29e99",
-"sec": "world",
-"title": "نجمة رياضية مقابل جاسوس.. صفقة تبادلية بين روسيا والبرازيل",
-"summary": "سلّمت البرازيل الجاسوس الروسي سيرغي تشيركاسوف إلى موسكو مقابل عودة نجمة كرة القدم الشاطئية ليتيسيا فيلار إلى البرازيل.",
-"link": "https://www.aljazeera.net/sport/2026/12/27/%d9%84%d9%8a%d8%aa%d9%8a%d8%b3%d9%8a%d8%a7-%d9%81%d9%8a%d9%84%d8%a7%d8%b1-%d8%a5%d9%81%d8%b1%d8%a7%d8%ac-%d8%b3%d8%ac%d9%85-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/brazil-1798399057.jpeg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-27T16:38:27Z"
 },
 {
 "id": "099114dd747b",
