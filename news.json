@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T02:40:49Z",
+"generated_at": "2026-12-28T02:45:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "c5b2936d46a0",
+"sec": "world",
+"title": "نائب في حزب الله: تفاعل مواد كيميائية بمعمل أدى إلى حصول انفجارات في الضاحية الجنوبية لبيروت",
+"summary": "النائب في حزب الله إبراهيم الموسوي يقول إن سبب الانفجارات في ضاحية بيروت الجنوبية حريقاً نتج عن \"تفاعل مواد كيميائية\" داخل معمل، مشيراً إلى عدم وقوع إصابات.",
+"link": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4655/live/052a4610-025c-11f2-9081-17f93e14a6a4.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-28T02:40:28Z"
+},
+{
 "id": "21feab3a32a5",
 "sec": "world",
 "title": "استقالة وزير ياباني بعد \"فضيحة التبرعات\"",
@@ -57,16 +67,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-33d44db2418f-IuqiV5r6.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T02:14:24Z"
-},
-{
-"id": "c5b2936d46a0",
-"sec": "world",
-"title": "نائب في حزب الله: تفاعل مواد كيميائية في معمل أدى إلى حصول انفجارات في الضاحية الجنوبية لبيروت",
-"summary": "النائب في حزب الله إبراهيم الموسوي يقول إن سبب الانفجارات في ضاحية بيروت الجنوبية حريقاً نتج عن \"تفاعل مواد كيميائية\" داخل معمل، مشيراً إلى عدم وقوع إصابات.",
-"link": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4655/live/052a4610-025c-11f2-9081-17f93e14a6a4.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-28T02:00:51Z"
 },
 {
 "id": "a7cfa62a1e45",
