@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T20:06:00Z",
+"generated_at": "2026-12-28T20:16:04Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "d8bba5e113c3",
+"sec": "world",
+"title": "الرئيس الكوبي يؤكد أن بلاده \"لن تهاجم الولايات المتحدة أبداً\"، وترامب يهدد بالمضي \"حتى النهاية\"",
+"summary": "قال الرئيس الأمريكي إن الضربة كانت \"ناجحة تماماً\"، مؤكداً تدمير \"المنشأة العسكرية وحوض بناء السفن البحرية حيث كان يتم تصنيع وتجميع واختبار أنواع مختلفة من الطائرات المسيّرة الهجومية\"",
+"link": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3dcb/live/9e041460-02cf-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-28T20:12:12Z"
+},
 {
 "id": "42d9eaf90340",
 "sec": "world",
@@ -57,16 +67,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/471a/live/bf91c7d0-02f2-11f2-b462-6bbda1ac84cb.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-28T19:42:55Z"
-},
-{
-"id": "d8bba5e113c3",
-"sec": "world",
-"title": "الرئيس الكوبي يؤكد أن بلاده \"لن تهاجم الولايات المتحدة أبداً\"، وترامب يهدد بالمضي \"حتى النهاية\"",
-"summary": "قال الرئيس الأمريكي إن الضربة كانت \"ناجحة تماماً\"، مؤكداً تدمير \"المنشأة العسكرية وحوض بناء السفن البحرية حيث كان يتم تصنيع وتجميع واختبار أنواع مختلفة من الطائرات المسيّرة الهجومية\"",
-"link": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3dcb/live/9e041460-02cf-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-28T19:09:25Z"
 },
 {
 "id": "aaeb52fe639a",
@@ -177,6 +177,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/12/28/1914254/95/53/1-1914254.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T17:06:39Z"
+},
+{
+"id": "529bed1738df",
+"sec": "world",
+"title": "\"خديعة دبلوماسية\" وفرضية غازات سامة.. ما الذي كشفه علي حسن خليل عن اغتيال نصر الله؟",
+"summary": "كشف علي حسن خليل المعاون السياسي لرئيس مجلس النواب اللبناني، عن \"مكيدة دبلوماسية\" سبقت اغتيال الأمين العام لحزب الله حسن نصر الله، بعد أيام من إبدائه الجدية في التوصل إلى وقف لإطلاق النار.",
+"link": "https://www.aljazeera.net/video/uthir/2026/12/28/%d8%ae%d8%af%d9%8a%d8%b9%d8%a9-%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a%d8%a9-%d9%88%d9%81%d8%b1%d8%b6%d9%8a%d8%a9-%d8%ba%d8%a7%d8%b2%d8%a7%d8%aa-%d8%b3%d8%a7%d9%85%d8%a9-%d9%85%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/115-1798482122.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-28T16:57:42Z"
 },
 {
 "id": "4a23ddc17a19",
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798477668.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-28T15:42:24Z"
-},
-{
-"id": "ed780b072b1b",
-"sec": "world",
-"title": "غارات إسرائيلية تدمر منزلا وتلحق أضرارا بمسجد في بلدة النبي شيت بالبقاع",
-"summary": "شنت القوات الإسرائيلية 3 غارات بمسيّرة وطائرات حربية على منزل ضمن نطاق سكني في بلدة النبي شيت بالبقاع شرقي لبنان عقب تهديد بإخلائه.",
-"link": "https://www.aljazeera.net/video/2026/12/28/%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%af%d9%85%d8%b1-%d9%85%d9%86%d8%b2%d9%84%d8%a7-%d9%88%d8%aa%d9%84%d8%ad%d9%82-2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798477711.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-28T15:41:58Z"
 },
 {
 "id": "7fd054f2101d",
