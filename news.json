@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T18:30:56Z",
+"generated_at": "2026-12-28T18:41:18Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,12 +19,12 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 86
+"n": 85
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": false,
-"err": "HTTPError"
+"ok": true,
+"n": 30
 },
 {
 "source": "البوابة التقنية",
@@ -67,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914250/640/360/1-1914250.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T18:19:17Z"
+},
+{
+"id": "b674ef19fa98",
+"sec": "tech",
+"title": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
+"summary": "",
+"link": "https://arabhardware.net/news/pentagon-removes-cxmt-1260h-list",
+"image": "https://arabhardware.net/storage/media/2026/12/img-0c4d0652ec13-SYIwxcL5.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-28T18:05:27Z"
 },
 {
 "id": "31b7e734af13",
@@ -299,26 +309,6 @@
 "time": "2026-12-28T15:19:43Z"
 },
 {
-"id": "35a0fee21c7f",
-"sec": "world",
-"title": "رونالدو: تسجيل ألف هدف أهم من الفوز بالكرة الذهبية ودوري أبطال أوروبا",
-"summary": "يكشف كريستيانو رونالدو عن الضغوط التي يواجهها مع اقترابه من تسجيل هدفه الألف، ويتحدث عن قيمة الإنجاز المرتقب والصفة التي يتمنى امتلاكها من كيليان مبابي.",
-"link": "https://www.aljazeera.net/sport/2026/12/28/%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a3%d9%84%d9%81-%d9%87%d8%af%d9%81-%d8%a3%d9%87%d9%85-%d9%85%d9%86-%d8%a7%d9%84%d9%81%d9%88%d8%b2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2c274c-1798055756.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-28T15:13:45Z"
-},
-{
-"id": "56eba1a92b8b",
-"sec": "world",
-"title": "كوبا تحت اختبار \"دونرو\".. هل تكفي الضربة الأمريكية لإخضاع هافانا؟",
-"summary": "يضع الهجوم الأمريكي على كوبا \"عقيدة دونرو\" أمام اختبار جديد، وسط تقديرات خبراء تحدثوا للجزيرة نت بشأن صعوبة تكرار النموذج الفنزويلي وحدود قدرة واشنطن على تحقيق أهدافها السياسية بالقوة العسكرية.",
-"link": "https://www.aljazeera.net/news/2026/12/28/%d9%83%d9%88%d8%a8%d8%a7-%d8%aa%d8%ad%d8%aa-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%af%d9%88%d9%86%d8%b1%d9%88-%d9%87%d9%84-%d8%aa%d9%83%d9%81%d9%8a-%d8%a7%d9%84%d8%b6%d8%b1%d8%a8%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b327f40bc52-1798471488.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-28T15:13:22Z"
-},
-{
 "id": "cd955a7250b9",
 "sec": "world",
 "title": "شاهد.. ملاكم كوبي يحتفي بالهجوم الأمريكي على بلاده ويتعهد بوشم ترمب",
@@ -477,6 +467,26 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914223/640/360/1-1914223.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T14:44:17Z"
+},
+{
+"id": "4604c65cf899",
+"sec": "world",
+"title": "موجة إدانات دولية للهجوم الأمريكي على كوبا ودعوات أوروبية للتهدئة",
+"summary": "أثارت الضربة العسكرية الأمريكية الدقيقة التي استهدفت منشآت عسكرية وحوضاً لبناء السفن في العاصمة الكوبية هافانا موجة من ردود الفعل الدولية المتباينة. بينما سارعت موسكو إلى وصف الهجوم بـ\"العدوان السافر وغير المبرر\" سادت حا",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D9%85%D9%88%D8%AC%D8%A9-%D8%A5%D8%AF%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%87%D8%AF%D8%A6%D8%A9",
+"image": "https://s.france24.com/media/display/f1ba820e-02c2-11f2-8313-93f4f5b28d02/w:1024/p:16x9/AR-20261228-140157-140351-CS.jpg",
+"source": "فرانس 24",
+"time": "2026-12-28T14:40:14Z"
+},
+{
+"id": "416938fefd3b",
+"sec": "world",
+"title": "بفتاوى حاخامات.. حين تصبح سرقة زيتون الفلسطينيين واجبا دينيا",
+"summary": "بدأ المستوطنون استهداف الفلسطينيين في الضفة الغربية ومنعهم من الوصول إلى محاصيل الزيتون المملوكة لهم وذلك عملا بفتوى رجال دين تجعل الاستيلاء على هذه المحاصيل واجبا دينيا.",
+"link": "https://www.aljazeera.net/news/2026/12/28/%d8%a8%d9%81%d8%aa%d8%a7%d9%88%d9%89-%d8%ad%d8%a7%d8%ae%d8%a7%d9%85%d8%a7%d8%aa-%d8%ad%d9%8a%d9%86-%d8%aa%d8%b5%d8%a8%d8%ad-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b2%d9%8a%d8%aa%d9%88%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798474495.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-28T14:35:20Z"
 },
 {
 "id": "f61963e2ba1a",
@@ -1077,16 +1087,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-8932e09d5c79-gwhv5tfj.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-26T12:00:00Z"
-},
-{
-"id": "c69a3a4ac181",
-"sec": "tech",
-"title": "مُستخدم يكسر سرعة Ryzen 5 3500X بلوحة B450 وتبريد مائي عادي",
-"summary": "",
-"link": "https://arabhardware.net/news/overclocker-to-achieve-4-825-ghz-on-ryzen-5-3500x-using-b450",
-"image": "https://arabhardware.net/storage/media/2026/12/hrvce5kdedxykgwynwzktb-lb3cjBOe.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-26T11:57:35Z"
 },
 {
 "id": "846c8380c82b",
