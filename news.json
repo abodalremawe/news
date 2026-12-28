@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T00:35:47Z",
+"generated_at": "2026-12-28T00:40:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -46,7 +46,7 @@
 "link": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6af6/live/7f84dfb0-58a4-11ef-8288-f5114e2851cf.png",
 "source": "بي بي سي عربي",
-"time": "2026-12-28T00:31:58Z"
+"time": "2026-12-28T00:38:49Z"
 },
 {
 "id": "7f983d80b0a2",
@@ -77,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914031/640/360/1-1914031.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T23:34:42Z"
+},
+{
+"id": "be84e76dab0b",
+"sec": "tech",
+"title": "جيديا السعودية تعلن عودة أجهزة نقاط البيع التابعة لها للعمل بعد عطل تقني",
+"summary": "",
+"link": "https://arabhardware.net/news/geidea-pos-outage-saudi-arabia",
+"image": "https://arabhardware.net/storage/media/2026/12/img-5caca6eb544a-3h4KG0tV.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-27T23:21:15Z"
 },
 {
 "id": "c4f4cb1e0b8a",
@@ -1087,16 +1097,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/linux-anacron-scheduler-backdoor-da4e6a1f4964.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-25T15:20:14Z"
-},
-{
-"id": "94795b52508d",
-"sec": "tech",
-"title": "ZeroTier توصي مستخدميها بإعادة إنشاء شبكاتهم بعد اختراق أنظمتها",
-"summary": "طال الاختراق شبكة ZeroTier الداخلية وقواعد بياناتها وبعض بيانات الفوترة. وتوصي الشركة بنقل الأجهزة إلى شبكات جديدة احترازًا، مع غياب دليل على وصول المهاجم إلى مفاتيح التحكّم. نُشر المقال ZeroTier توصي مستخدميها بإعادة إن",
-"link": "https://aitnews.com/2026/12/25/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%85%d8%b2%d9%88%d8%af-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d9%81%d8%aa%d8%b1%d8%a7%d8%b6%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/zerotier-network-controller-keys-b8eee92f5791.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-25T15:20:05Z"
 },
 {
 "id": "b2a09d0e3172",
@@ -4911,5 +4911,5 @@
 "k": "2027-01-04T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-28T00:21:25Z"
+"matches_at": "2026-12-28T00:40:48Z"
 }
