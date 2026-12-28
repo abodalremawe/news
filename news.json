@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T05:25:47Z",
+"generated_at": "2026-12-28T05:31:10Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -177,6 +177,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-33d44db2418f-IuqiV5r6.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T02:14:24Z"
+},
+{
+"id": "ed93a15e942d",
+"sec": "world",
+"title": "هل يشيخ جهازك المناعي أسرع منك؟",
+"summary": "اكتشف باحثون أن بعض كبار السن يحتفظون بخصائص مناعية تشبه تلك التي يتمتع بها شباب يصغرونهم بعقود. فما الذي يحدد عمر جهازك المناعي؟ وهل تستطيع إبطاء شيخوخته؟",
+"link": "https://www.aljazeera.net/health/2026/12/28/%d9%87%d9%84-%d9%8a%d8%b4%d9%8a%d8%ae-%d8%ac%d9%87%d8%a7%d8%b2%d9%83-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b9%d9%8a-%d8%a3%d8%b3%d8%b1%d8%b9-%d9%85%d9%86%d9%83?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/a5s9d5as9d5-1797854652.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-28T02:09:00Z"
 },
 {
 "id": "3450e9ee685f",
@@ -547,16 +557,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798408733.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-27T19:01:35Z"
-},
-{
-"id": "0e468c934062",
-"sec": "world",
-"title": "صلاح في طرابزون سبور.. تحدي استغلال الشعبية يواجه النادي والمدينة",
-"summary": "بقدر ما أصبحت حقيقة تأثير محمد صلاح الإيجابي في مسار فريق طرابزون التركي، وعلى مدينة الفريق نفسها لا نقاش فيها، فإن شهادة أهل المدينة ومشجعي فريق عاصفة البحر الأسود تعبر فعليا عن ظاهرة استثنائية.",
-"link": "https://www.aljazeera.net/sport/2026/12/28/%d8%b5%d9%84%d8%a7%d8%ad-%d9%81%d9%8a-%d8%b7%d8%b1%d8%a7%d8%a8%d8%b2%d9%88%d9%86-%d8%b3%d8%a8%d9%88%d8%b1-%d8%aa%d8%ad%d8%af%d9%8a-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/getty_6af74885a0-1794590853.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-27T19:00:00Z"
 },
 {
 "id": "5609a8e713f3",
