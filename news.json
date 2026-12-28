@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T21:01:09Z",
+"generated_at": "2026-12-28T21:05:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 85
+"n": 84
 },
 {
 "source": "فرانس 24 رياضة",
@@ -157,6 +157,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-0c4d0652ec13-SYIwxcL5.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T18:05:27Z"
+},
+{
+"id": "0125a7827db3",
+"sec": "world",
+"title": "\"ما وراء الخبر\".. ما تداعيات منع تصدير الرقائق الأمريكية إلى الصين؟",
+"summary": "ناقشت حلقة 28 ديسمبر/كانون الأول 2026 من برنامج \"ما وراء الخبر\" الأسباب التي دفعت الرئيس دونالد ترمب للتحذير من حرب عالمية ثالثة إذا مُنع تصدير رقائق أمريكية متطورة إلى الصين.",
+"link": "https://www.aljazeera.net/video/behindthenews/2026/12/28/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1-%d9%85%d8%a7-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a%d8%a7%d8%aa-%d9%85%d9%86%d8%b9-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798491040.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-28T17:53:43Z"
 },
 {
 "id": "31b7e734af13",
@@ -497,16 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b3282c8b495-1798472392.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-28T16:01:27Z"
-},
-{
-"id": "3b9ce1141268",
-"sec": "world",
-"title": "بينهم حكيمي وديمبيلي.. نجوم الكرة يؤدون العمرة في عطلة أعياد الميلاد (صور وفيديو)",
-"summary": "اختار عدد من لاعبي كرة القدم ونجم سلة شهير قضاء إجازة أعياد الميلاد في مكة المكرمة، فأدوا العمرة ووثقوا زياراتهم عبر مواقع التواصل الاجتماعي.",
-"link": "https://www.aljazeera.net/sport/2026/12/28/%d9%84%d8%a7%d8%b9%d8%a8%d9%88%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d8%b1%d8%a9-%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d8%af%d9%8a%d9%85%d8%a8%d9%8a%d9%84%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/83-1798476456.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-28T16:00:00Z"
 },
 {
 "id": "7fd054f2101d",
