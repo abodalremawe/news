@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T05:56:05Z",
+"generated_at": "2026-12-28T06:01:13Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -187,16 +187,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914044/640/360/1-1914044.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T02:32:52Z"
-},
-{
-"id": "9c104127d764",
-"sec": "world",
-"title": "6 أطباق تقليدية تحكي حكاية عيد الميلاد حول العالم",
-"summary": "خلف كل طبق تقليدي على مائدة العيد حكاية تتجاوز مذاقه، ووصفة تتناقلها الأجيال، وطقوس تعكس الموروث الثقافي والديني للمجتمعات. وبين المكونات وطرق الإعداد والتقديم، تحتفظ أطباق عيد الميلاد بذاكرة الشعوب.",
-"link": "https://www.aljazeera.net/lifestyle/2026/12/28/6-%d8%a3%d8%b7%d8%a8%d8%a7%d9%82-%d8%aa%d9%82%d9%84%d9%8a%d8%af%d9%8a%d8%a9-%d8%aa%d8%ad%d9%83%d9%8a-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/897-19107325-1798427528.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-28T02:32:49Z"
 },
 {
 "id": "c426cd811743",
@@ -537,6 +527,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-d14dcb7b06cd-X08nfyVf.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-27T20:59:33Z"
+},
+{
+"id": "40bed5f08f01",
+"sec": "world",
+"title": "حزب الله يكشف سبب انفجارات الضاحية الجنوبية",
+"summary": "هزت 3 انفجارات متتالية منطقة حي ماضي في الضاحية الجنوبية لبيروت، ونفى حزب الله رصد أي اعتداء إسرائيلي على المنطقة مقدما روايته الخاصة لما جرى.",
+"link": "https://www.aljazeera.net/news/2026/12/28/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-3-%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/6523-1798423693.png?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T20:32:05Z"
 },
 {
 "id": "95f733c06596",
