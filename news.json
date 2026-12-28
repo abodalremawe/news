@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T15:36:05Z",
+"generated_at": "2026-12-28T15:40:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,9 +39,19 @@
 ],
 "items": [
 {
+"id": "d8bba5e113c3",
+"sec": "world",
+"title": "ترامب يعلن نجاح الضربات على كوبا ويتهم نظامها بالتجسس على الولايات المتحدة",
+"summary": "قال الرئيس الأمريكي إن الضربة كانت \"ناجحة تماماً\"، مؤكداً تدمير \"المنشأة العسكرية وحوض بناء السفن البحرية حيث كان يتم تصنيع وتجميع واختبار أنواع مختلفة من الطائرات المسيّرة الهجومية\"",
+"link": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3dcb/live/9e041460-02cf-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-28T15:37:08Z"
+},
+{
 "id": "d5ff57905684",
 "sec": "world",
-"title": "ما الذي قد يحدث بعد أن شنت الولايات المتحدة \"ضربة دقيقة\" على كوبا؟",
+"title": "ما الذي قد يحدث بعد أن شنّت الولايات المتحدة \"ضربة دقيقة\" على كوبا؟",
 "summary": "شنت الولايات المتحدة هجوماً على قاعدة عسكرية كوبية بعد أسابيع من تنبؤات ترامب بانهيار النظام، نستمع إلى آراء الخبراء حول ما قد يعنيه ذلك بالنسبة للبلاد.",
 "link": "https://www.bbc.com/arabic/articles/cr0qqwxq01e7o?at_medium=RSS&at_campaign=rss",
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg",
@@ -57,16 +67,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914237/640/360/1-1914237.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T15:19:43Z"
-},
-{
-"id": "d8bba5e113c3",
-"sec": "world",
-"title": "ترامب يعلن نجاح الضربات على كوبا ويتهم نظامها بالتجسس على الولايات المتحدة",
-"summary": "قال الرئيس الأمريكي إن الضربة كانت \"ناجحة تماماً\"، مؤكداً تدمير \"المنشأة العسكرية وحوض بناء السفن البحرية حيث كان يتم تصنيع وتجميع واختبار أنواع مختلفة من الطائرات المسيّرة الهجومية\"",
-"link": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3dcb/live/9e041460-02cf-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-28T15:16:47Z"
 },
 {
 "id": "10728a28a32a",
