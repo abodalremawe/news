@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T19:50:56Z",
+"generated_at": "2026-12-28T19:55:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -207,6 +207,26 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-89e4045958a4-oW94KJt1.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T16:34:54Z"
+},
+{
+"id": "a87620853a83",
+"sec": "world",
+"title": "سياحة الظلام.. لماذا يسافر الناس بحثا عن النجوم؟",
+"summary": "يقطع بعض المسافرين اليوم آلاف الكيلومترات للوصول إلى أماكن نائية، ويقضون لياليهم في قلب الصحراء أو فوق قمم الجبال، بعيدا عن صخب المدن، بحثا عن مشهد كان متاحا للبشر منذ آلاف السنين: سماء مرصعة بالنجوم.",
+"link": "https://www.aljazeera.net/lifestyle/2026/12/28/%d8%b3%d9%8a%d8%a7%d8%ad%d8%a9-%d8%a7%d9%84%d8%b8%d9%84%d8%a7%d9%85-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b3%d8%a7%d9%81%d8%b1-%d8%a7%d9%84%d9%86%d8%a7%d8%b3-%d8%a8%d8%ad%d8%ab%d8%a7-%d8%b9%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/87908-1798485606.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-28T16:33:31Z"
+},
+{
+"id": "74fe3c0c741d",
+"sec": "world",
+"title": "لم يمنحوه سوى 42 دقيقة في فرنسا.. كيف غزا المغربي زابيري الدوري الإسباني؟",
+"summary": "وصل ياسر الزبيري إلى سانتاندير وهو لاعب مغمور تماما. فرغم تألقه في كأس العالم دون 20 عاماً مع المغرب، فإن أداءه مع رين لم ينبئ بما سيأتي.",
+"link": "https://www.aljazeera.net/sport/2026/12/28/%d9%8a%d8%a7%d8%b3%d8%b1-%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d8%b3%d8%a7%d9%86%d8%aa%d8%a7%d9%86%d8%af%d9%8a%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/2306355576-1798471812.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-28T16:30:00Z"
 },
 {
 "id": "b18fb9c8ab47",
@@ -459,16 +479,6 @@
 "time": "2026-12-28T15:39:33Z"
 },
 {
-"id": "b00880c443db",
-"sec": "world",
-"title": "مجلس الذهب العالمي.. هيئة دولية لتعزيز سوق الذهب واستدامته",
-"summary": "منظمة دولية تضم عددا من أبرز شركات تعدين الذهب في العالم، تأسست عام 1987 لتطوير سوق الذهب وتعزيز فهم استخداماته وإمكاناته، من خلال البحوث والتحليلات المتخصصة، وتوفير البيانات والمعلومات.",
-"link": "https://www.aljazeera.net/encyclopedia/2026/12/28/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d9%87%d9%8a%d8%a6%d8%a9-%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/27-1798462793.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-28T15:38:48Z"
-},
-{
 "id": "7fd054f2101d",
 "sec": "tech",
 "title": "Insta360 تخطط لأول كاميرا عديمة المرآة بعدسات قابلة للتبديل",
@@ -477,16 +487,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-19389d7b62b1-b2J87n2t.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T15:38:25Z"
-},
-{
-"id": "d5ff57905684",
-"sec": "world",
-"title": "ما الذي قد يحدث بعد أن شنّت الولايات المتحدة \"ضربة دقيقة\" على كوبا؟",
-"summary": "شنت الولايات المتحدة هجوماً على قاعدة عسكرية كوبية بعد أسابيع من تنبؤات ترامب بانهيار النظام، نستمع إلى آراء الخبراء حول ما قد يعنيه ذلك بالنسبة للبلاد.",
-"link": "https://www.bbc.com/arabic/articles/cr0qqwxq01e7o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-28T15:33:54Z"
 },
 {
 "id": "f61963e2ba1a",
