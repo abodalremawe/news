@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T22:35:47Z",
+"generated_at": "2026-12-28T22:41:21Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2026-12-28T22:00:43Z"
 },
 {
+"id": "cb19b40e09c7",
+"sec": "tech",
+"title": "Nothing تكشف عن هاتف Phone 4c في الهند بسعر 23999 روبية",
+"summary": "",
+"link": "https://arabhardware.net/news/nothing-phone-4c-specs-price-india",
+"image": "https://arabhardware.net/storage/media/2026/12/img-86df108e4719-6QOWKsQO.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-28T21:42:40Z"
+},
+{
 "id": "1ef8677bcca6",
 "sec": "world",
 "title": "هل تشكّل كوبا تهديدا فعليا لقوة عظمى بحجم الولايات المتحدة؟",
@@ -87,6 +97,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/29/1914272/640/360/1-1914272.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T20:51:51Z"
+},
+{
+"id": "db3a59d1a51c",
+"sec": "tech",
+"title": "مستخدمون يعيدون تفعيل أنوية CUDA المعطلة في بعض كروت RTX 40!",
+"summary": "",
+"link": "https://arabhardware.net/news/rtx-40-disabled-cores-unlock",
+"image": "https://arabhardware.net/storage/media/2026/12/img-d802a66d0641-qnj54g9M.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-28T20:42:50Z"
 },
 {
 "id": "cfcd65e081f2",
@@ -1077,26 +1097,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/mlkhs-4-6Mo5xuL8.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-26T12:59:37Z"
-},
-{
-"id": "cdcd6eb45ac5",
-"sec": "tech",
-"title": "تعديل جديد يقلل وقت تحميل GTA 6 بنسبة 67% ويشغلها خلال 12.5 ثانية",
-"summary": "",
-"link": "https://arabhardware.net/news/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds",
-"image": "https://arabhardware.net/storage/media/2026/12/5xubciu6hrr3fjzjd7pxpb-ZWQ1GIiN.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-26T12:25:42Z"
-},
-{
-"id": "22e7b2fef8ef",
-"sec": "tech",
-"title": "هواوي تكشف عن شريحة Hi3322V بمعمارية RISC-V للساعات الذكية",
-"summary": "",
-"link": "https://arabhardware.net/news/hisilicon-hi3322v-risc-v-chip",
-"image": "https://arabhardware.net/storage/media/2026/12/img-c4f4a365075b-F32sKhi7.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-26T12:08:28Z"
 },
 {
 "id": "846c8380c82b",
@@ -2310,7 +2310,7 @@
 "al": "1437",
 "hs": "",
 "as": "",
-"s": "مباشر",
+"s": "انتهت",
 "st": "استاد دراجاو (البرتغال)",
 "ch": null,
 "k": "2026-12-28T20:45:00Z"
@@ -4431,5 +4431,5 @@
 "k": "2027-01-05T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-28T22:25:51Z"
+"matches_at": "2026-12-28T22:41:21Z"
 }
