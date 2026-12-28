@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T02:35:52Z",
+"generated_at": "2026-12-28T02:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2026-12-28T02:32:52Z"
 },
 {
+"id": "13774c5377df",
+"sec": "tech",
+"title": "ترامب يتراجع ولن يوقع مشروع قيود تصدير الرقائق لكنه سيسمح بمروره!",
+"summary": "",
+"link": "https://arabhardware.net/news/trump-chip-bill-no-signature",
+"image": "https://arabhardware.net/storage/media/2026/12/img-33d44db2418f-IuqiV5r6.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-28T02:14:24Z"
+},
+{
 "id": "c5b2936d46a0",
 "sec": "world",
 "title": "نائب في حزب الله: تفاعل مواد كيميائية في معمل أدى إلى حصول انفجارات في الضاحية الجنوبية لبيروت",
@@ -77,6 +87,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914038/640/360/1-1914038.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T01:28:54Z"
+},
+{
+"id": "267cf1903855",
+"sec": "tech",
+"title": "فودافون تؤكد اختراق بيانات عملاء في بريطانيا، وإشعار يذكر حسابات بنكية",
+"summary": "",
+"link": "https://arabhardware.net/news/vodafone-uk-data-breach",
+"image": "https://arabhardware.net/storage/media/2026/12/img-252215294ffd-PUObTTpJ.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-28T00:51:16Z"
 },
 {
 "id": "049ffbf2608d",
@@ -147,6 +167,16 @@
 "image": "https://s.france24.com/media/display/654f5e10-0246-11f2-ba5c-c96e65c7c051/w:1024/p:16x9/AFP-20261226-E3FE663-v2-HighRes-TopshotLebanonPoliticsProtestHezbollah.jpg",
 "source": "فرانس 24",
 "time": "2026-12-27T23:19:12Z"
+},
+{
+"id": "e9366014002a",
+"sec": "world",
+"title": "ليست روسيا أو الصين.. ترمب: هذا هو أكبر عدو للولايات المتحدة",
+"summary": "جدد الرئيس الأمريكي دونالد ترمب انتقاداته للاحتياطي الفدرالي، متهما إياه بعرقلة النمو الاقتصادي بسبب أسعار الفائدة، وسط تصاعد للضغوط على استقلالية البنك المركزي وترقب الأسواق محضر اجتماعه الأخير.",
+"link": "https://www.aljazeera.net/news/2026/12/28/%d8%a3%d9%83%d8%a8%d8%b1-%d8%b9%d8%af%d9%88-%d9%84%d9%84%d9%88%d9%84%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d9%87%d8%a7%d8%ac%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/211212-1790077238.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-27T23:17:17Z"
 },
 {
 "id": "e1cfd63a1d9d",
@@ -302,7 +332,7 @@
 "id": "40bed5f08f01",
 "sec": "world",
 "title": "حزب الله يكشف سبب انفجارات الضاحية الجنوبية",
-"summary": "هزت 3 انفجارات متتالية منطقة حي ماضي في الضاحية الجنوبية لبيروت، ونفى حزب الله رصد أي اعتداء لإسرائيل على المنطقة مقدما روايته الخاصة عن ما جرى.",
+"summary": "هزت 3 انفجارات متتالية منطقة حي ماضي في الضاحية الجنوبية لبيروت، ونفى حزب الله رصد أي اعتداء إسرائيلي على المنطقة مقدما روايته الخاصة لما جرى.",
 "link": "https://www.aljazeera.net/news/2026/12/28/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-3-%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b30c45da3c8-1798358109.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -527,16 +557,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/09/Image-1789050031.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-27T18:01:00Z"
-},
-{
-"id": "fdd11dbc2ad9",
-"sec": "world",
-"title": "الذكاء الاصطناعي يرفع صفقات الاندماج والاستحواذ العالمية إلى 5.61 تريليونات دولار",
-"summary": "ارتفعت قيمة صفقات الاندماج والاستحواذ العالمية 9% في عام 2026 إلى 5.61 تريليونات دولار، مسجلة ثاني أعلى مستوى تاريخيا، بدعم من استثمارات الذكاء الاصطناعي والصفقات الكبرى.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b1%d9%81%d8%b9-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d9%86%d8%af%d9%85%d8%a7%d8%ac?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/57-1798398585.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-27T17:57:26Z"
 },
 {
 "id": "da15c67b6e94",
@@ -1077,26 +1097,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/japan-semiconductor-plan.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-25T16:29:57Z"
-},
-{
-"id": "d890eaba9586",
-"sec": "tech",
-"title": "«كوين بيس» تؤكد سرقة جزء من أموالها عبر خلل في معالجة الإيداعات",
-"summary": "قالت «سالوس» إنها نسّقت مع «باي بت» لتجميد نحو 604 آلاف وحدة من USDC مرتبطة بسرقة أموال «كوين بيس». ولم تعلن «كوين بيس» قيمة خسارتها أو المبلغ الذي استردّته. نُشر المقال «كوين بيس» تؤكد سرقة جزء من أموالها عبر خلل في معا",
-"link": "https://aitnews.com/2026/12/25/%d9%83%d9%88%d9%8a%d9%86-%d8%a8%d9%8a%d8%b3-%d8%ae%d9%84%d9%84-%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a%d8%af%d8%a7%d8%b9%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/coinbase-deposit-processing.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-25T16:29:07Z"
-},
-{
-"id": "d6636ebf6b28",
-"sec": "tech",
-"title": "باحث في جوجل يكتشف بابًا خلفيًا في أداة مدمجة بأوبونتو 26.10",
-"summary": "أصدر فريق أوبونتو تحديثًا أمنيًا يزيل الباب الخلفي من أداة جدولة المهام «Anacron» في أوبونتو 26.10. ولا يشمل الخلل الإصدار 26.04 المخصّص للدعم الطويل الأمد. نُشر المقال باحث في جوجل يكتشف بابًا خلفيًا في أداة مدمجة بأوبو",
-"link": "https://aitnews.com/2026/12/25/%d8%a8%d8%a7%d8%a8-%d8%ae%d9%84%d9%81%d9%8a-%d8%a3%d9%88%d8%a8%d9%88%d9%86%d8%aa%d9%88-%d9%84%d9%8a%d9%86%d9%83%d8%b3/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/linux-anacron-scheduler-backdoor-da4e6a1f4964.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-25T15:20:14Z"
 },
 {
 "id": "b2a09d0e3172",
