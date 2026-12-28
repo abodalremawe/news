@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T07:10:46Z",
+"generated_at": "2026-12-28T07:15:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -207,6 +207,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e777/live/b0c87d70-fdc5-11f1-8c8e-ed077b981fa9.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-28T04:15:02Z"
+},
+{
+"id": "eb2021407eb7",
+"sec": "world",
+"title": "النفط يتأرجح مع ترقب محادثات أمريكية إيرانية وهجمات بالمنطقة",
+"summary": "تباينت أسعار النفط مع ترقب المستثمرين احتمال استئناف المحادثات بين واشنطن وطهران، وسط استمرار الهجمات على منشآت نفطية وناقلات في الشرق الأوسط، ومخاوف من تأثيرها على الإمدادات.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/28/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%aa%d8%a3%d8%b1%d8%ac%d8%ad-%d9%85%d8%b9-%d8%aa%d8%b1%d9%82%d8%a8-%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2a21af-1797923247.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-28T04:09:44Z"
 },
 {
 "id": "e513d4bce8d5",
@@ -497,16 +507,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-5caca6eb544a-3h4KG0tV.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-27T23:21:15Z"
-},
-{
-"id": "c4f4cb1e0b8a",
-"sec": "world",
-"title": "تجدد احتجاجات حزب الله في بيروت واستمرار الهجمات المتبادلة بين السعودية والحوثيين",
-"summary": "تصاعد التوتر في لبنان مع تجدد احتجاجات مناصري حزب الله وقطع طرق في بيروت عقب مقتل قائده العسكري محمد علي شرف بغارة إسرائيلية، فيما أثارت ضربات جديدة على شرق البلاد تنديدا رسميا. وفي اليمن، أعلن الحوثيون مقتل 18 شخصا في ق",
-"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
-"image": "https://s.france24.com/media/display/654f5e10-0246-11f2-ba5c-c96e65c7c051/w:1024/p:16x9/AFP-20261226-E3FE663-v2-HighRes-TopshotLebanonPoliticsProtestHezbollah.jpg",
-"source": "فرانس 24",
-"time": "2026-12-27T23:19:12Z"
 },
 {
 "id": "c08c1036a908",
