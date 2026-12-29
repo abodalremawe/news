@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T02:25:49Z",
+"generated_at": "2026-12-29T02:41:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 85
+"n": 84
 },
 {
 "source": "فرانس 24 رياضة",
@@ -67,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/29/1914286/640/360/1-1914286.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-29T02:08:27Z"
+},
+{
+"id": "c68e7cccdf25",
+"sec": "tech",
+"title": "مطور يرصد خللًا في تحديث AirPods Pro 3 يلتهم مساحة تخزين آيفون",
+"summary": "",
+"link": "https://arabhardware.net/news/airpods-pro-3-storage-bug",
+"image": "https://arabhardware.net/storage/media/2026/12/img-be19665eea3b-e9Bgo1Eu.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T02:02:14Z"
 },
 {
 "id": "f32251673e75",
@@ -1077,16 +1087,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/nexi-payment-card-security-code-bb71b3c521a6.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-26T13:20:42Z"
-},
-{
-"id": "5dce76e50e22",
-"sec": "tech",
-"title": "BYD تخطط لمضاعفة عدد محطات الشحن الفائق على طرق الصين السريعة",
-"summary": "بعد افتتاح محطتها رقم 3000 على طرق الصين السريعة، تستهدف BYD إضافة 3000 محطة أخرى في 2027. وتمتد شبكتها حاليًا على 294 طريقًا سريعًا. نُشر المقال BYD تخطط لمضاعفة عدد محطات الشحن الفائق على طرق الصين السريعة أولًا على ال",
-"link": "https://aitnews.com/2026/12/26/%d8%a7%d9%84%d8%b4%d8%ad%d9%86-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d9%82-%d8%b7%d8%b1%d9%82-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/byd-highway-ev-flash-charging-99a5feacfa44.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-26T13:19:23Z"
 },
 {
 "id": "372357263de9",
@@ -4431,5 +4431,5 @@
 "k": "2027-01-05T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-29T02:15:49Z"
+"matches_at": "2026-12-29T02:41:41Z"
 }
