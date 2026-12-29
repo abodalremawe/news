@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T10:36:00Z",
+"generated_at": "2026-12-29T10:40:56Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "4b580c4edb18",
+"sec": "world",
+"title": "الجزائر.. ناشطون يهدون سائقة أجرة سيارة جديدة، ما القصة؟",
+"summary": "تستعرض هذه الحلقة من باب الويب العناوين التالية: مصر.. سائق شاحنة يهدي سائحة اليوسفي. الجزائر.. ناشطون يهدون سائقة أجرة سيارة جديدة. الأردن.. شاب يدّخر 750 دينارا بعد إقلاعه عن التدخين. السعودية.. زوجان تركيان يسافران إل",
+"link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D9%8A%D8%A8/20261229-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%86%D8%A7%D8%B4%D8%B7%D9%88%D9%86-%D9%8A%D9%87%D8%AF%D9%88%D9%86-%D8%B3%D8%A7%D8%A6%D9%82%D8%A9-%D8%A3%D8%AC%D8%B1%D8%A9-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D8%B3%D9%81%D9%8A",
+"image": "https://s.france24.com/media/display/52c47926-0370-11f2-82d3-b345180e84f4/w:1024/p:16x9/capture-35a4ae3c.jpg",
+"source": "فرانس 24",
+"time": "2026-12-29T10:32:57Z"
+},
 {
 "id": "711933ffece3",
 "sec": "world",
@@ -179,6 +189,16 @@
 "time": "2026-12-29T09:21:28Z"
 },
 {
+"id": "462ac8a00b29",
+"sec": "tech",
+"title": "تقارير: TSMC قد ترفع أسعار الرقائق المتقدمة بنسبة 5% إلى 10% في 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/tsmc-advanced-node-price-2027",
+"image": "https://arabhardware.net/storage/uploads/2026-07/6a619f9bc8650.tsmc1400main6a619f9bd44b3.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T09:20:25Z"
+},
+{
 "id": "3f25480569ca",
 "sec": "world",
 "title": "كيف تحول سقوط الأسد إلى \"طوق نجاة\" حزب الله؟",
@@ -296,7 +316,7 @@
 "link": "https://arabhardware.net/news/claude-fraud-prevention-test-removed",
 "image": "https://arabhardware.net/storage/media/2026/12/img-5cd1d9b0b64c-qtVsJEzh.webp",
 "source": "عرب هاردوير",
-"time": "2026-12-29T07:50:04Z"
+"time": "2026-12-29T07:50:00Z"
 },
 {
 "id": "d72c74e29f11",
@@ -437,16 +457,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913304/640/360/1-1913304.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-29T06:44:16Z"
-},
-{
-"id": "d57de4efeb01",
-"sec": "world",
-"title": "مباشر ميركاتو الشتاء 2027.. تابع كل الصفقات الرسمية والكواليس لحظة بلحظة",
-"summary": "تغطية مباشرة ومستمرة للانتقالات والصفقات الرسمية في سوق الانتقالات الشتوية لعام 2026 لحظة بلحظة.",
-"link": "https://www.aljazeera.net/sport/liveblog/2026/12/29/%d8%a7%d9%84%d9%85%d9%8a%d8%b1%d9%83%d8%a7%d8%aa%d9%88-%d8%a7%d9%84%d8%b4%d8%aa%d9%88%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b337e3b-1798536763.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-29T06:44:04Z"
 },
 {
 "id": "2450c65c0486",
@@ -1057,16 +1067,6 @@
 "image": "https://arabhardware.net/storage/uploads/2026-11/6af71cbb45dd5.pu1.jpgmain6af71cbb5555d.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-26T16:26:17Z"
-},
-{
-"id": "f4584bdbeb01",
-"sec": "tech",
-"title": "Escape from Tarkov تبدأ موسمها الثاني UNTAR Control دون تأمين للمعدات",
-"summary": "",
-"link": "https://arabhardware.net/news/escape-from-tarkov-untar-control",
-"image": "https://arabhardware.net/storage/media/2026/12/img-3602424c8091-plb4mdog.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-26T13:38:56Z"
 },
 {
 "id": "93f2a80202ee",
