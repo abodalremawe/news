@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T12:35:50Z",
+"generated_at": "2026-12-29T12:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -67,6 +67,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f2f7/live/74b557a0-0382-11f2-bee4-d9097f1e3b0d.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-29T12:25:38Z"
+},
+{
+"id": "359d248fe4e2",
+"sec": "ai",
+"title": "دار الإفتاء المصرية تطلق منصة حصين للفتوى بالذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/dar-alifta-haseen-ai-platform",
+"image": "https://arabhardware.net/storage/media/2026/12/img-673595a6a6aa-ZJpuWCTM.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T12:18:46Z"
 },
 {
 "id": "d23f0ccee911",
@@ -219,6 +229,16 @@
 "time": "2026-12-29T11:04:22Z"
 },
 {
+"id": "5ef30d628010",
+"sec": "tech",
+"title": "اروِ قصتك الخاصة من خلال الفن مع HUAWEI GoPaint",
+"summary": "",
+"link": "https://arabhardware.net/news/huawei-gopaint-2026-competition",
+"image": "https://arabhardware.net/storage/media/2026/12/huawei-gopaint-2026-cover-EJ1cVaFQ.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-29T10:58:06Z"
+},
+{
 "id": "c4fd0e19ac96",
 "sec": "world",
 "title": "لماذا يستهدف ترامب كوبا؟ الأهداف المعلنة والحسابات الخفية",
@@ -227,6 +247,16 @@
 "image": "https://s.france24.com/media/display/a6c38820-0364-11f2-a87c-59ec80bf33d0/w:1024/p:16x9/AR-20261229-090726-091309-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-29T10:48:37Z"
+},
+{
+"id": "491e3ab78a4c",
+"sec": "ai",
+"title": "الشرطة الصينية تحذر من هجمات بالذكاء الاصطناعي تستهدف أموال الشركات",
+"summary": "",
+"link": "https://arabhardware.net/news/china-police-ai-bank-attacks",
+"image": "https://arabhardware.net/storage/media/2026/12/img-9275dda77880-hKma1I1K.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T10:48:06Z"
 },
 {
 "id": "4b580c4edb18",
@@ -359,26 +389,6 @@
 "time": "2026-12-29T09:31:43Z"
 },
 {
-"id": "20e498f99920",
-"sec": "world",
-"title": "طهران تتحدث عن \"سوء تفاهم\" مع بغداد وسط مساع عراقية لحصر السلاح",
-"summary": "دعا وزير الخارجية الإيراني الأطراف العراقية إلى تسوية خلافاتها بالحوار، في حين وجّه رئيس الوزراء العراقي بفك ارتباط تشكيلين عسكريين بحركة النجباء ودمجهما في الحشد الشعبي.",
-"link": "https://www.aljazeera.net/news/2026/12/29/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%82%d8%b1-%d8%a8%d9%80%d8%b3%d9%88%d8%a1-%d8%aa%d9%81%d8%a7%d9%87%d9%85-%d9%85%d8%b9-%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d9%88%d8%b3%d8%b7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b23e299e496b-1797513881.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-29T09:26:16Z"
-},
-{
-"id": "6e4cd29648f2",
-"sec": "world",
-"title": "أغلى من الجديدة.. سيارة عمرها 19 عاما تثير جدلا في مصر",
-"summary": "مليون و50 ألف جنيه (نحو 21 ألف دولار) مقابل سيارة عمرها 19 عاما، في وقت يمكن فيه شراء سيارة جديدة بأقل من هذا المبلغ. فكيف تُحدَّد أسعار السيارات المستعملة في مصر؟ وهل تقترب السوق من موجة تراجع كبيرة؟",
-"link": "https://www.aljazeera.net/motors/2026/12/29/%d8%a3%d8%ba%d9%84%d9%89-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b3%d9%8a%d8%a7%d8%b1%d8%a9-%d8%b9%d9%85%d8%b1%d9%87%d8%a7-19-%d8%b9%d8%a7%d9%85%d8%a7-%d8%aa%d8%ab%d9%8a%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/4684384-1798274242.jpeg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-29T09:24:00Z"
-},
-{
 "id": "d14b095d6d92",
 "sec": "world",
 "title": "الضربات الأمريكية على كوبا تثير موجة احتجاجات وانقساما سياسيا في واشنطن",
@@ -422,7 +432,7 @@
 "id": "7c0659377c60",
 "sec": "world",
 "title": "الذكاء الاصطناعي يعزز هيمنة الشركات الأمريكية على الترتيب العالمي",
-"summary": "عززت طفرة الذكاء الاصطناعي حضورا أمريكيا في قائمة أكبر 100 شركة عالميا من حيث القيمة السوقية، بعدما ارتفع عددها إلى 64 شركة أمريكية، واستحوذت على 9 من المراكز العشرة الأولى.",
+"summary": "عززت طفرة الذكاء الاصطناعي حضور الشركات الأمريكية في قائمة أكبر 100 شركة عالميا من حيث القيمة السوقية، بعدما ارتفع عددها إلى 64 شركة، واستحوذت على 9 من المراكز العشرة الأولى.",
 "link": "https://www.aljazeera.net/ebusiness/2026/12/29/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b9%d8%b2%d8%b2-%d9%87%d9%8a%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b33850e-1798538510.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -467,6 +477,26 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/79as7d9asd-1798540505.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-29T08:59:51Z"
+},
+{
+"id": "6eb1274b9037",
+"sec": "world",
+"title": "أحكام في العراق بالسجن المؤبد على 15 أجنبيا بتهمة الانتماء إلى تنظيم الدولة",
+"summary": "أصدر القضاء العراقي، اليوم الثلاثاء، أحكاما بالسجن المؤبد بحق 15 أجنبيا بتهمة الانتماء إلى تنظيم الدولة الإسلامية.",
+"link": "https://www.aljazeera.net/news/2026/12/29/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d8%a3%d8%ad%d9%83%d8%a7%d9%85-%d8%a8%d8%a7%d9%84%d8%b3%d8%ac%d9%86-%d8%a7%d9%84%d9%85%d8%a4%d8%a8%d8%af-%d8%a8%d8%ad%d9%82-15?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2023/09/2-1693546730.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-29T08:57:48Z"
+},
+{
+"id": "8d094defbed6",
+"sec": "world",
+"title": "تكامل ومسار سريع للصناعات.. دمشق تحتضن أول ملتقى أعمال سوري مصري",
+"summary": "يجمع ملتقى أعمال سوري مصري بدمشق 290 من رجال الأعمال، ومناقشات وزارية. رشح عنهما توقيع مذكرتي تفاهم، ووضع ملامح أولية لإطلاق مسار سريع للصناعات ذات الأولوية وخطة لمتابعة 5 مشاريع استثمارية خلال شهر.",
+"link": "https://www.aljazeera.net/news/2026/12/29/%d8%aa%d9%83%d8%a7%d9%85%d9%84-%d9%88%d9%85%d8%b3%d8%a7%d8%b1-%d8%b3%d8%b1%d9%8a%d8%b9-%d9%84%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa-%d8%af%d9%85%d8%b4%d9%82-%d8%aa%d8%ad%d8%aa%d8%b6%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/2thlghhf-1798539280.jpeg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-29T08:57:46Z"
 },
 {
 "id": "86cbd3315b4d",
@@ -1069,16 +1099,6 @@
 "time": "2026-12-26T16:26:37Z"
 },
 {
-"id": "c63a67e2be49",
-"sec": "tech",
-"title": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
-"summary": "",
-"link": "https://arabhardware.net/articles/pubg-mobile-flash-impressions",
-"image": "https://arabhardware.net/storage/uploads/2026-11/6af71cbb45dd5.pu1.jpgmain6af71cbb5555d.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-26T16:26:17Z"
-},
-{
 "id": "93f2a80202ee",
 "sec": "ai",
 "title": "مجلس النواب الأمريكي يخطّط لتوسيع فريق الصياغة مع تدفّق مسودات الذكاء الاصطناعي",
@@ -1357,26 +1377,6 @@
 "image": "https://s.france24.com/media/display/2abfc43e-ff3e-11f1-af23-216aed18483f/w:1024/p:16x9/2026-12-23T184506Z-1790905495-UP1EMCN1FY95G-RTRMADP-3-SOCCER-SAUDI-AHL-NSR.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-24T02:04:08Z"
-},
-{
-"id": "d89f7be19baf",
-"sec": "ai",
-"title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لتنظيم الذكاء الاصطناعي",
-"summary": "",
-"link": "https://arabhardware.net/news/altman-federal-ai-agency",
-"image": "https://arabhardware.net/storage/media/2026/12/img-20ae5ce6c108-hYcKaJWK.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-24T01:53:28Z"
-},
-{
-"id": "0811915f8035",
-"sec": "ai",
-"title": "تحقيق مستقل يكشف تلاعب وغش نماذج أنثروبيك!",
-"summary": "",
-"link": "https://arabhardware.net/news/anthropic-ai-models-cheating-deception-safety-monitoring-study",
-"image": "https://arabhardware.net/storage/media/2026/12/2223338-XDJxGqy4.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-24T01:05:09Z"
 },
 {
 "id": "24c7437c1889",
@@ -2325,7 +2325,7 @@
 "al": "815",
 "hs": "",
 "as": "",
-"s": "بعد قليل",
+"s": "الشوط الاول",
 "st": "ملعب Club One بالمعادي (مصر)",
 "ch": "On Sport Plus",
 "k": "2026-12-29T12:30:00Z"
@@ -4686,5 +4686,5 @@
 "k": "2027-01-05T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-29T12:20:58Z"
+"matches_at": "2026-12-29T12:40:51Z"
 }
