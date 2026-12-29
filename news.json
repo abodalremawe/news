@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T00:35:52Z",
+"generated_at": "2026-12-29T00:40:48Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "8727aa53db3a",
+"sec": "tech",
+"title": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
+"summary": "",
+"link": "https://arabhardware.net/news/tesla-fsd-saudi-arabia",
+"image": "https://arabhardware.net/storage/media/2026/12/img-056949fe8e8c-CD323zZR.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T00:36:54Z"
+},
 {
 "id": "80f6bb82316d",
 "sec": "world",
@@ -87,6 +97,16 @@
 "image": "https://s.france24.com/media/display/7ae442d6-0304-11f2-b5d3-b345180e84f4/w:1024/p:16x9/2026-12-28T155437Z-2091283468-RC23HPAP1QWU-RTRMADP-3-USA-TRUMP.jpg",
 "source": "فرانس 24",
 "time": "2026-12-28T23:13:40Z"
+},
+{
+"id": "9afed9a14b20",
+"sec": "ai",
+"title": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
+"summary": "",
+"link": "https://arabhardware.net/news/openai-codex-cloud-iphone-previews",
+"image": "https://arabhardware.net/storage/media/2026/12/img-f879f9ffc3b7-Xqxmejdk.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-28T23:07:01Z"
 },
 {
 "id": "4dcfda1da729",
@@ -157,16 +177,6 @@
 "image": "https://s.france24.com/media/display/a4f93ca2-02f5-11f2-89b6-b345180e84f4/w:1024/p:16x9/AR-20261228-200401-200956-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-28T21:21:08Z"
-},
-{
-"id": "a7eb95a0b710",
-"sec": "world",
-"title": "الهجوم على كوبا.. 5 سيناريوهات تنذر بانفجار مواجهة إقليمية",
-"summary": "تطرح الضربات الأمريكية على كوبا خمسة احتمالات، وفق صحيفة الإندبندنت البريطانية، تتمثل في مواجهة عسكرية أوسع، وإسقاط النظام، والعودة إلى الدبلوماسية، أو استمرار التوتر وتفاقم الأزمة الإنسانية والهجرة.",
-"link": "https://www.aljazeera.net/politics/2026/12/29/%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85-%d8%b9%d9%84%d9%89-%d9%83%d9%88%d8%a8%d8%a7-5-%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88%d9%87%d8%a7%d8%aa-%d8%aa%d9%86%d8%b0%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/6a8446as8d4as-1798446548.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-28T21:20:10Z"
 },
 {
 "id": "ea87931090fe",
@@ -497,6 +507,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798484159.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-28T17:54:49Z"
+},
+{
+"id": "0125a7827db3",
+"sec": "world",
+"title": "\"ما وراء الخبر\".. ما تداعيات منع تصدير الرقائق الأمريكية إلى الصين؟",
+"summary": "ناقشت حلقة 28 ديسمبر/كانون الأول 2026 من برنامج \"ما وراء الخبر\" الأسباب التي دفعت الرئيس دونالد ترمب للتحذير من حرب عالمية ثالثة إذا مُنع تصدير رقائق أمريكية متطورة إلى الصين.",
+"link": "https://www.aljazeera.net/video/behindthenews/2026/12/28/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1-%d9%85%d8%a7-%d8%aa%d8%af%d8%a7%d8%b9%d9%8a%d8%a7%d8%aa-%d9%85%d9%86%d8%b9-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798491040.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-28T17:53:43Z"
 },
 {
 "id": "ebbcc86679fe",
@@ -1089,16 +1109,6 @@
 "time": "2026-12-26T13:03:08Z"
 },
 {
-"id": "b8b25bd013b7",
-"sec": "tech",
-"title": "ملخص الأسبوع | عطل خوادم Xbox، هواتف أوبو جديدة، والمزيد",
-"summary": "",
-"link": "https://arabhardware.net/articles/weekly-news-4-december-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/mlkhs-4-6Mo5xuL8.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-26T12:59:37Z"
-},
-{
 "id": "846c8380c82b",
 "sec": "ai",
 "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
@@ -1357,16 +1367,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-1cfd055d7f1b-Nz5R49rm.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-23T18:10:20Z"
-},
-{
-"id": "8d0a7d96e3b4",
-"sec": "ai",
-"title": "إعادة ضبط استهلاك Claude تنتهي صباح 25 ديسمبر بتوقيت القاهرة",
-"summary": "",
-"link": "https://arabhardware.net/news/claude-usage-reset-deadline",
-"image": "https://arabhardware.net/storage/media/2026/12/93568-f1aoYdpX.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-23T11:29:00Z"
 },
 {
 "id": "24c7437c1889",
