@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T06:35:57Z",
+"generated_at": "2026-12-29T06:40:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -139,6 +139,16 @@
 "time": "2026-12-29T05:03:01Z"
 },
 {
+"id": "2450c65c0486",
+"sec": "tech",
+"title": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
+"summary": "",
+"link": "https://arabhardware.net/news/moore-threads-mtt-s180-96gb",
+"image": "https://arabhardware.net/storage/media/2026/12/img-6b7f538de7f0-FRgImHXv.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T05:02:28Z"
+},
+{
 "id": "abd7ff49f4dd",
 "sec": "world",
 "title": "دبي بعد الحرب: هل تستعيد المدينة صورتها التي تضررت مع عودة السياح؟",
@@ -177,6 +187,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/06/15/1875275/95/53/1-1875275.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-29T03:13:16Z"
+},
+{
+"id": "f687eb8cd8c4",
+"sec": "world",
+"title": "ضربات كوبا \"بلا تهديد وشيك\".. روبيو يبرر وتحركات في الكونغرس للمساءلة",
+"summary": "ذكرت تقارير إخبارية أن وزير الخارجية الأمريكي ماركو روبيو برر الهجوم على كوبا خلال إحاطة هاتفية بعد الضربات لمجموعة بارزة من أعضاء الكونغرس، قائلا إن الإدارة لا تحتاج إلى أدلة على هجوم كوبي وشيك.",
+"link": "https://www.aljazeera.net/news/2026/12/29/%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d8%b1%d9%88%d8%a8%d9%8a%d9%88-%d8%a8%d8%b1%d8%b1-%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85-%d8%b9%d9%84%d9%89?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/CUBA-1-1798521739.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-29T03:12:10Z"
 },
 {
 "id": "3d51fb47a123",
@@ -467,16 +487,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-f879f9ffc3b7-Xqxmejdk.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T23:07:01Z"
-},
-{
-"id": "4dcfda1da729",
-"sec": "world",
-"title": "مبرر ترامب لضرب كوبا.. مسيّرة \"عاجزة\" سعرها 40 دولارا",
-"summary": "شكك خبراء ومحللون عسكريون في صحة تصريحات أطلقها الرئيس الأميركي دونالد ترامب، بشأن قدرات كوبا العسكرية، لا سيما الطائرات المسيّرة.",
-"link": "https://www.skynewsarabia.com/world/1914278-%D9%85%D8%A8%D8%B1%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B9%D8%A7%D8%AC%D8%B2%D8%A9-%D8%B3%D8%B9%D8%B1%D9%87%D8%A7-40-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/29/1914277/640/360/1-1914277.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-28T23:00:57Z"
 },
 {
 "id": "cb19b40e09c7",
@@ -1077,16 +1087,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/china-ai-training-data-permissions-36bbee598f83.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-26T13:21:56Z"
-},
-{
-"id": "c33257918470",
-"sec": "tech",
-"title": "الصين تعتزم ضبط الطاقة الإنتاجية لبطاريات الليثيوم والألواح الشمسية في 2027",
-"summary": "وضعت بكين ضبط الطاقة الإنتاجية لقطاعَي البطاريات والطاقة الشمسية ضمن أولوياتها الصناعية لعام 2027، ولم تحدد سقوفًا للمصانع أو نسبًا لخفض الإنتاج. نُشر المقال الصين تعتزم ضبط الطاقة الإنتاجية لبطاريات الليثيوم والألواح ال",
-"link": "https://aitnews.com/2026/12/26/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d8%b4%d9%85%d8%b3%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/china-solar-battery-manufacturing-capacity-4964845063d2.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-26T13:21:37Z"
 },
 {
 "id": "372357263de9",
