@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T08:35:49Z",
+"generated_at": "2026-12-29T08:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 82
+"n": 84
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "e3a779a8f425",
+"sec": "world",
+"title": "الشركات الأميركية تبتلع قائمة أكبر 100 شركة في العالم",
+"summary": "عززت طفرة الذكاء الاصطناعي هيمنة الشركات الأميركية على قائمة أكبر 100 شركة مدرجة في البورصات العالمية من حيث القيمة السوقية، إذ يقع المقر الرئيسي لـ64 شركة منها حاليا في الولايات المتحدة، وفقا لتحليل أجرته شركة الاستشارا",
+"link": "https://www.skynewsarabia.com/business/1914355-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AA%D9%84%D8%B9-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A3%D9%83%D8%A8%D8%B1-100-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+"image": "https://images.skynewsarabia.com/images/v1/2026/07/24/1882603/640/360/1-1882603.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-29T08:36:33Z"
+},
+{
+"id": "c5f250f0535b",
+"sec": "world",
+"title": "ناقلات القطرية تعلن استهداف إحدى سفنها في مضيق هرمز",
+"summary": "أعلنت شركة قطر لنقل الغاز \"ناقلات\"، الثلاثاء، تعرض ناقلة الغاز الطبيعي المسال \"بو سمرة\" التابعة لها للاستهداف بعدة أجسام مجهولة أثناء عبورها مضيق هرمز، الاثنين، ما أسفر عن تعرض السفينة لأضرار.",
+"link": "https://www.skynewsarabia.com/business/1914354-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D8%AD%D8%AF%D9%89-%D8%B3%D9%81%D9%86%D9%87%D8%A7-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+"image": "https://images.skynewsarabia.com/images/v1/2022/12/27/1583744/640/360/1-1583744.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-29T08:35:08Z"
+},
 {
 "id": "876cc84c20ef",
 "sec": "world",
@@ -67,6 +87,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/16/1911632/640/360/1-1911632.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-29T08:11:50Z"
+},
+{
+"id": "86cbd3315b4d",
+"sec": "ai",
+"title": "أنثروبيك أوقفت اختبارًا لمكافحة الاحتيال في Claude وتحذف ما جمعه",
+"summary": "",
+"link": "https://arabhardware.net/news/claude-fraud-prevention-test-removed",
+"image": "https://arabhardware.net/storage/media/2026/12/img-5cd1d9b0b64c-qtVsJEzh.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T07:50:04Z"
 },
 {
 "id": "d72c74e29f11",
@@ -381,7 +411,7 @@
 {
 "id": "4890a3e9437c",
 "sec": "world",
-"title": "لماذا أثارت زيارة الإعلامي المصري \"الديهي\" إلى دمشق جدلا بين السوريين؟",
+"title": "لماذا أثارت زيارة الإعلامي المصري نشأت الديهي إلى دمشق جدلا بين السوريين؟",
 "summary": "أثارت زيارة الإعلامي المصري نشأت الديهي إلى دمشق جدلا بين السوريين، وأعادت تصريحاته السابقة المسيئة لهم ومطالبته بترحيلهم من مصر إلى الواجهة.",
 "link": "https://www.aljazeera.net/news/2026/12/29/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a3%d8%ab%d8%a7%d8%b1%d8%aa-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/a46s8d4as68d-1798525359.jpg?resize=640%2C480",
@@ -427,26 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/07/65464-1783538155.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-29T04:19:35Z"
-},
-{
-"id": "8779e72ce1de",
-"sec": "world",
-"title": "75 ألف شهيد في غزة.. مسؤول صحي يتساءل: هل اعتاد العالم موتنا؟",
-"summary": "تساءل مدير عام وزارة الصحة في غزة منير البرش عما إذا كان العالم قد اعتاد موت الفلسطينيين، مع بلوغ حصيلة شهداء حرب الإبادة الإسرائيلية 75 ألفا، مطالبا بالتحرك لوقف معاناة سكان القطاع.",
-"link": "https://www.aljazeera.net/news/2026/12/29/75-%d8%a3%d9%84%d9%81-%d8%b4%d9%87%d9%8a%d8%af-%d9%81%d9%8a-%d8%ba%d8%b2%d8%a9-%d9%88%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%b5%d8%ad%d9%8a-%d9%8a%d8%aa%d8%b3%d8%a7%d8%a1%d9%84-%d9%87%d9%84?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2025/09/ITE92mp4-1-1758092153.png?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-29T04:19:31Z"
-},
-{
-"id": "a61808ae53d1",
-"sec": "world",
-"title": "هرب من القفص أم جاء ليقيم؟ حكاية \"البلبل الأبيض الأذن\" في طرابلس",
-"summary": "وثق باحثون أول تسجيل علمي لظهور البلبل الأبيض الأذن في ليبيا، ورجحوا أن الطائر الذي يتخذ من جنوب غرب آسيا موطنا له قد وصل إلى طرابلس عبر تجارة الطيور في سيناريو أشبه بطائر المينا.",
-"link": "https://www.aljazeera.net/science/2026/12/29/%d9%87%d8%b1%d8%a8-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d9%81%d8%b5-%d8%a3%d9%85-%d8%ac%d8%a7%d8%a1-%d9%84%d9%8a%d9%82%d9%8a%d9%85-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/aaa-2-1798475248.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-29T04:18:58Z"
 },
 {
 "id": "f0674caa46e2",
@@ -1357,16 +1367,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/2223338-XDJxGqy4.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-24T01:05:09Z"
-},
-{
-"id": "be89725c9a99",
-"sec": "ai",
-"title": "Palo Alto Networks تعتزم شراء Terra Security لمواجهة هجمات الذكاء الاصطناعي",
-"summary": "",
-"link": "https://arabhardware.net/news/palo-alto-networks-terra-security",
-"image": "https://arabhardware.net/storage/media/2026/12/img-1cfd055d7f1b-Nz5R49rm.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-23T18:10:20Z"
 },
 {
 "id": "24c7437c1889",
