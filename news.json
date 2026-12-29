@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T13:45:46Z",
+"generated_at": "2026-12-29T13:50:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "6332faa16f7d",
+"sec": "tech",
+"title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
+"summary": "يشمل التحقيق الأمريكي خمسة طرز من تسلا بعدما أبلغ أهالٍ عن تعذّر فتح الأبواب من الخارج للوصول إلى أطفالهم. ولم يصدر قرار استدعاء في هذا الملف. نُشر المقال تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة ت",
+"link": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/tesla-electronic-door-handle-investigation-3d7caa92b783.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-29T13:50:12Z"
+},
+{
+"id": "de32eba283cc",
+"sec": "ai",
+"title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
+"summary": "أوقفت أنثروبيك اختبارًا شمل أقل من 10% من الحسابات الشخصية في «كلود» للحاسوب. وظهرت تحديثات لآيفون وأندرويد لم توضّح الشركة إن كانت تزيل شفرة الفحص. نُشر المقال أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من ال",
+"link": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/claude-device-fingerprint-privacy-816118effb3d.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-29T13:45:48Z"
+},
 {
 "id": "c36a572b84b5",
 "sec": "tech",
@@ -1099,16 +1119,6 @@
 "time": "2026-12-27T07:55:31Z"
 },
 {
-"id": "0456b038f5e0",
-"sec": "tech",
-"title": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
-"summary": "",
-"link": "https://arabhardware.net/news/blackboard-lms-offline-security-incident",
-"image": "https://arabhardware.net/storage/media/2026/12/img-33ded782777d-M4PU2J8C.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-26T19:28:57Z"
-},
-{
 "id": "93f2a80202ee",
 "sec": "ai",
 "title": "مجلس النواب الأمريكي يخطّط لتوسيع فريق الصياغة مع تدفّق مسودات الذكاء الاصطناعي",
@@ -1357,16 +1367,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/ai-living-gaming-integrates-extreme-performance-into-everyday-aesthetics-8yhNaWhh.jpg",
 "source": "عرب هاردوير",
 "time": "2026-12-24T13:01:00Z"
-},
-{
-"id": "7869ef61fdd6",
-"sec": "ai",
-"title": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
-"summary": "",
-"link": "https://arabhardware.net/news/openai-chatgpt-sound-generation",
-"image": "https://arabhardware.net/storage/media/2026/12/img-2a7cc1166dbb-y4VXtbIn.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-24T09:59:58Z"
 },
 {
 "id": "32d7b131f6fa",
