@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T13:40:49Z",
+"generated_at": "2026-12-29T13:45:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -57,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/29/1914418/640/360/1-1914418.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-29T13:35:43Z"
+},
+{
+"id": "7260ff626832",
+"sec": "world",
+"title": "العلاقات السامة: كيف تحمي نفسك من علاقاتك العائلية وصداقاتك التي تسرع شيخوختك؟",
+"summary": "في إحدى الدراسات، أدى مجرد معرفة المشاركين بوجود شخص تربطهم به علاقة متناقضة المشاعر في الغرفة المجاورة إلى ارتفاع ضغط دمهم.",
+"link": "https://www.bbc.com/arabic/articles/cv2dd4ewgnzlo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/6568/live/85750850-0360-11f2-a3f2-9da47e927ae1.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-29T13:35:00Z"
 },
 {
 "id": "b4c92c288bab",
@@ -497,16 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Emergence-Worl-1798498843.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-29T09:59:35Z"
-},
-{
-"id": "333adb39d28e",
-"sec": "world",
-"title": "\"الهجوم على كوبا يُظهر كيف تأخذ القوة مكان القانون الدولي\" - صحيفة الإندبندنت",
-"summary": "في جولة الصحف البريطانية اليوم تعليقات وآراء حول الهجوم الأمريكي على كوبا، إضافة إلى مقال عن فوائد القيلولة",
-"link": "https://www.bbc.com/arabic/articles/cqj667r15lplo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/fadf/live/6780b630-0367-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-29T09:58:28Z"
 },
 {
 "id": "462ac8a00b29",
