@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T00:01:01Z",
+"generated_at": "2026-12-29T00:05:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,11 +39,21 @@
 ],
 "items": [
 {
-"id": "c60a5992c76d",
+"id": "e0ddc18cc39c",
 "sec": "world",
-"title": "مصرع 3 أشخاص وإصابة 13 بعد انهيار منزل في مصر",
+"title": "اجتماع طارئ لمجلس الأمن الثلاثاء بشأن الضربات الأمريكية على كوبا، والرئيس الكوبي: \"لن نتحاور مع واشنطن تحت الترهيب\"",
+"summary": "يعقد مجلس الأمن اجتماعاً طارئاً الثلاثاء لبحث الضربات الأمريكية على كوبا، التي قالت الولايات المتحدة إنها استهدفت منشأة عسكرية، وردّت عليها كوبا بقطع علاقاتها مع واشنطن.",
+"link": "https://www.bbc.com/arabic/articles/ckeddl1jen8qo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1ffc/live/0d48b180-030e-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-29T00:03:05Z"
+},
+{
+"id": "9da2f4c5dfd2",
+"sec": "world",
+"title": "مصرع 3 أشخاص وإصابة 13 إثر انهيار منزل في مصر",
 "summary": "لقي 3 أشخاص مصرعهم وأصيب 13، في انهيار منزل من 3 طوابق بمحافظة أسيوط في صعيد مصر، مساء الاثنين.",
-"link": "https://www.skynewsarabia.com/varieties/1914280-%D9%85%D8%B5%D8%B1%D8%B9-3-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-13-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D9%85%D9%86%D8%B2%D9%84-%D9%85%D8%B5%D8%B1",
+"link": "https://www.skynewsarabia.com/varieties/1914280-%D9%85%D8%B5%D8%B1%D8%B9-3-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-13-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D9%85%D9%86%D8%B2%D9%84-%D9%85%D8%B5%D8%B1",
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/29/1914279/640/360/1-1914279.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T23:57:18Z"
@@ -177,16 +187,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/29/1914270/640/360/1-1914270.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-28T20:31:22Z"
-},
-{
-"id": "d8bba5e113c3",
-"sec": "world",
-"title": "الرئيس الكوبي يؤكد أن بلاده \"لن تهاجم الولايات المتحدة أبداً\"، وترامب يهدد بالمضي \"حتى النهاية\"",
-"summary": "قال الرئيس الأمريكي إن الضربة كانت \"ناجحة تماماً\"، مؤكداً تدمير \"المنشأة العسكرية وحوض بناء السفن البحرية حيث كان يتم تصنيع وتجميع واختبار أنواع مختلفة من الطائرات المسيّرة الهجومية\"",
-"link": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3dcb/live/9e041460-02cf-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-28T20:12:12Z"
 },
 {
 "id": "be841a739ab6",
