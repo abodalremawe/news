@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T04:25:42Z",
+"generated_at": "2026-12-29T04:41:14Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 84
+"n": 82
 },
 {
 "source": "فرانس 24 رياضة",
@@ -47,6 +47,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/a678/live/fe8380a0-02d4-11f2-b462-6bbda1ac84cb.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-29T04:11:27Z"
+},
+{
+"id": "f0674caa46e2",
+"sec": "tech",
+"title": "Moonshot تتيح واجهة Kimi K3.2 Flash البرمجية للمطورين رسميًا",
+"summary": "",
+"link": "https://arabhardware.net/news/kimi-k3-2-flash-api",
+"image": "https://arabhardware.net/storage/media/2026/12/img-7a6999254809-G9zXWqX0.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T03:32:06Z"
 },
 {
 "id": "54decc2ecff1",
@@ -1077,16 +1087,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/china-solar-battery-manufacturing-capacity-4964845063d2.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-26T13:21:37Z"
-},
-{
-"id": "9f42e6cd979c",
-"sec": "tech",
-"title": "اختراق «نيكسي» يطال بيانات بطاقات مرتبطة بنحو 42 ألف معاملة دفع",
-"summary": "قالت شركة المدفوعات الإيطالية إن المهاجمين سرقوا رموز التحقّق من البطاقات في حالات محدودة. وأبلغت عملاءها المتأثرين من دون أن تعلن عدد البطاقات التي طالتها السرقة. نُشر المقال اختراق «نيكسي» يطال بيانات بطاقات مرتبطة بنح",
-"link": "https://aitnews.com/2026/12/26/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%86%d9%8a%d9%83%d8%b3%d9%8a-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d9%82%d8%a7%d8%aa/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/nexi-payment-card-security-code-bb71b3c521a6.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-26T13:20:42Z"
 },
 {
 "id": "372357263de9",
@@ -4431,5 +4431,5 @@
 "k": "2027-01-05T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-29T04:16:07Z"
+"matches_at": "2026-12-29T04:41:14Z"
 }
