@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T20:25:43Z",
+"generated_at": "2026-12-30T20:31:00Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "0dffe52febd6",
+"sec": "ai",
+"title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
+"summary": "تطابق سقف التمويل وموعد انتهاء السحب في إفصاحي أوراكل وبرودكوم، فيما نسب «ذا إنفورميشن» إلى مصدرين أن القرض مخصّص لشراء رقاقات «هالابينو». نُشر المقال تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء",
+"link": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+"image": "https://aitnews.com/wp-content/uploads/2026/12/oracle-broadcom-ai-chip-financing-e888590d70f1.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-30T20:30:09Z"
+},
 {
 "id": "45b7ed132e60",
 "sec": "tech",
@@ -217,6 +227,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-1051c0c801b7-sVbR7mmY.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-30T17:00:26Z"
+},
+{
+"id": "6a41c8405643",
+"sec": "world",
+"title": "\"الاستبداد الرقمي\".. كيف صارت الخوارزميات رقيبا في الجامعات العربية؟",
+"summary": "كتاب \"«الاستبداد الرقمي في الجامعات العربية\" لنديم منصوري؛ يرصد تحوّل الخوارزميات والمنصات الغربية إلى رقيب يقيد الحرية الأكاديمية ويحوّل الباحث إلى مزوّد بيانات.",
+"link": "https://www.aljazeera.net/culture/2026/12/30/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%a8%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%83%d9%8a%d9%81-%d8%b5%d8%a7%d8%b1%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/81-1798630061.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-30T16:53:00Z"
 },
 {
 "id": "aaef09a6f413",
@@ -507,16 +527,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/08/afp_6a88b4359ebd-1787343925.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-30T15:00:00Z"
-},
-{
-"id": "fed688ce8769",
-"sec": "world",
-"title": "\"لعبة السياسة\".. كيف استثمرت سوريا صراع القوى العظمى لانتزاع الجلاء؟",
-"summary": "بينما كانت عواصم أوروبا تتهاوى تحت وطأة الحرب العالمية الثانية، انفتحت أمام السوريين ثغرة تاريخية غير متوقعة وسط صراع القوى العظمى لينجزوا استقلالهم.",
-"link": "https://www.aljazeera.net/video/syria-now-tv/2026/12/30/%d9%84%d8%b9%d8%a8%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d9%83%d9%8a%d9%81-%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%b1%d8%aa-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%b5%d8%b1%d8%a7%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798652102.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-30T14:58:19Z"
 },
 {
 "id": "8003a730af79",
@@ -1367,16 +1377,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/independent-ai-safety-audits.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-24T18:09:24Z"
-},
-{
-"id": "4adcc6e20436",
-"sec": "ai",
-"title": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
-"summary": "",
-"link": "https://arabhardware.net/news/papercut-ai-assisted-attacks-warning",
-"image": "https://arabhardware.net/storage/media/2026/12/img-fd95fd59b1af-1D54x8zm.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-24T17:57:16Z"
 },
 {
 "id": "32d7b131f6fa",
