@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T23:15:50Z",
+"generated_at": "2026-12-30T23:20:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -167,16 +167,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/snapchat-teen-time-limits-e0066f82d874.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-30T20:14:54Z"
-},
-{
-"id": "a40e744d25ec",
-"sec": "world",
-"title": "يزن أكثر من 200 كيلوغرام.. أكبر رغيف شباتي في العالم يدخل موسوعة غينيس",
-"summary": "صانع محتوى ينجح في إعداد رغيف شباتي عملاق في كينيا، مستخدما معدات ورافعات صُممت خصيصا لهذه المهمة.",
-"link": "https://www.aljazeera.net/misc/2026/12/31/%d9%8a%d8%b2%d9%86-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-200-%d9%83%d9%8a%d9%84%d9%88%d8%ba%d8%b1%d8%a7%d9%85-%d8%a3%d9%83%d8%a8%d8%b1-%d8%b1%d8%ba%d9%8a%d9%81-%d8%b4%d8%a8%d8%a7%d8%aa%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/yout-1798669975.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-30T20:01:10Z"
 },
 {
 "id": "ba9722dd8bb3",
@@ -527,6 +517,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/2309058996-1798662405.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-30T17:27:38Z"
+},
+{
+"id": "c59c715e332f",
+"sec": "world",
+"title": "رسالة تصل إلى عنوانها بعد 59 عاما من إرسالها",
+"summary": "رحلة عبر الزمن خاصتها مالكة متجر كندي بعد أن وصلت رسالة من عام 1967 إلى المتجر بعد نحو 6 عقود من إرسالها، لتطرح تساؤلات عن أسباب ضياعها طوال هذه الفترة.",
+"link": "https://www.aljazeera.net/misc/2026/12/30/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d8%b9%d9%86%d9%88%d8%a7%d9%86%d9%87%d8%a7-%d8%a8%d8%b9%d8%af-59-%d8%b9%d8%a7%d9%85%d8%a7-%d9%85%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/capost-2-1798661385.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-30T17:25:41Z"
 },
 {
 "id": "d2c37b3e2a49",
