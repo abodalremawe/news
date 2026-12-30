@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T00:25:43Z",
+"generated_at": "2026-12-30T00:35:47Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -167,6 +167,16 @@
 "image": "https://s.france24.com/media/display/37163e62-03cf-11f2-9fe6-595a5dbdf734/w:1024/p:16x9/AR-20261229-221002-221424-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-29T21:47:47Z"
+},
+{
+"id": "bd6e00cf0248",
+"sec": "world",
+"title": "الزيدي يلتقي أمين عام كتائب حزب الله وحديث عن مخرجات إيجابية",
+"summary": "قالت جماعة كتائب حزب الله إن رئيس الوزراء العراقي علي الزيدي عقد اجتماعا مع أبو حسين الحميداوي الأمين العام للجماعة المتحالفة مع ‌‌‌‌إيران أسفر عن \"مخرجات إيجابية\".",
+"link": "https://www.aljazeera.net/news/2026/12/30/%d9%83%d8%aa%d8%a7%d8%a6%d8%a8-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87-%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d9%85%d8%ae%d8%b1%d8%ac%d8%a7%d8%aa-%d8%a5%d9%8a%d8%ac%d8%a7%d8%a8%d9%8a%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/afp_6afe9ec2bccf-1795071682.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-29T21:23:52Z"
 },
 {
 "id": "59498d47ef19",
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798577454.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-29T17:53:08Z"
-},
-{
-"id": "7211dd7198aa",
-"sec": "world",
-"title": "بين الثلج ودفء القرى.. اكتشف سحر الشتاء في جبال لبنان",
-"summary": "تتنوع السياحة الشتوية في لبنان بين منتجعات التزلج والمرتفعات المغطاة بالثلوج، والقرى الجبلية التي تستقطب الزوار بأجوائها الريفية ومطاعمها وبيوت الضيافة، لتقدم تجارب تجمع بين المغامرة والاستجمام.",
-"link": "https://www.aljazeera.net/travel/2026/12/29/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%ab%d9%84%d8%ac-%d9%88%d8%af%d9%81%d8%a1-%d8%a7%d9%84%d9%82%d8%b1%d9%89-%d8%a7%d9%83%d8%aa%d8%b4%d9%81-%d8%b3%d8%ad%d8%b1-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/6576980-1798567424.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-29T17:37:42Z"
 },
 {
 "id": "09d0e4c5fc71",
