@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T12:36:04Z",
+"generated_at": "2026-12-30T12:40:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -149,6 +149,16 @@
 "time": "2026-12-30T11:53:33Z"
 },
 {
+"id": "094c11bed632",
+"sec": "ai",
+"title": "كوريا الجنوبية تقر خطة لإطلاق شركة ذكاء اصطناعي بأكثر من 9 تريليونات وون",
+"summary": "",
+"link": "https://arabhardware.net/news/south-korea-frontier-ai-plan",
+"image": "https://arabhardware.net/storage/media/2026/12/img-81781adcf5ff-S2YesOqN.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T11:49:28Z"
+},
+{
 "id": "b539e60ff354",
 "sec": "world",
 "title": "التحالف يعلن اعتراض صاروخين ومسيرتين، ويتوعد بالرد عسكرياً على \"مصادر التهديد\"",
@@ -287,6 +297,16 @@
 "image": "https://s.france24.com/media/display/232618dc-f50b-11f1-b54a-efe0e62d6892/w:1024/p:16x9/AFP-20261210-E23A7G4-v3-HighRes-TopshotPalestinianIsraelConflictGaza.jpg",
 "source": "فرانس 24",
 "time": "2026-12-30T10:59:34Z"
+},
+{
+"id": "ad5a1cb7ee80",
+"sec": "tech",
+"title": "شركة SK hynix تشتري معدات من ASML بقيمة 6.53 مليار يورو لإنتاج الذاكرة",
+"summary": "",
+"link": "https://arabhardware.net/news/sk-hynix-asml-duv-order",
+"image": "https://arabhardware.net/storage/media/2026/12/img-4508df6716da-VUprNtMp.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T10:48:46Z"
 },
 {
 "id": "4b0041e18878",
@@ -449,6 +469,16 @@
 "time": "2026-12-30T09:31:15Z"
 },
 {
+"id": "2f2ff9f5a8c1",
+"sec": "world",
+"title": "80 عاما من فيراري.. من \"الفشل الواعد\" إلى أسطورة السرعة",
+"summary": "بدأ حصانها الجامح على طائرة حربية، وانتهى سباقها الأول بعطل ميكانيكي. وبعد 80 عاما تستعد فيراري للاحتفال بتاريخها بشعار جديد يثير التساؤلات حول مفاجآت 2027.",
+"link": "https://www.aljazeera.net/motors/2026/12/30/%d9%87%d9%84-%d8%aa%d8%ae%d8%a8%d8%a6-%d9%81%d9%8a%d8%b1%d8%a7%d8%b1%d9%8a-%d9%85%d9%81%d8%a7%d8%ac%d8%a3%d8%a9-%d9%84%d8%b9%d8%b4%d8%a7%d9%82%d9%87%d8%a7-%d9%81%d9%8a-%d8%b9%d9%8a%d8%af%d9%87%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/1Ferrari-1798363905.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-30T09:26:00Z"
+},
+{
 "id": "4b6a01e7f64b",
 "sec": "world",
 "title": "العراق يعلن دمج \"كتائب حزب الله\" في الحشد الشعبي",
@@ -467,16 +497,6 @@
 "image": "https://s.france24.com/media/display/105b255e-042d-11f2-ad2d-c96e65c7c051/w:1024/p:16x9/AR-20261230-080204-080406-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-30T09:24:51Z"
-},
-{
-"id": "37ed5a8b8aa1",
-"sec": "world",
-"title": "بكين تفرد أجنحتها العسكرية فوق بحر جنوب الصين.. مدرج جديد لتطويق فيتنام",
-"summary": "يرى خبراء أن المدرج الجديد التي توشك بكين على استكمال بنائه في بحر جنوب الصين لا يمثل مجرد توسع عسكري، بل أداة إضافية لتعزيز نفوذها وفرض واقع إستراتيجي جديد في واحد من أكثر الممرات البحرية حساسية.",
-"link": "https://www.aljazeera.net/politics/2026/12/30/%d8%a8%d9%83%d9%8a%d9%86-%d8%aa%d9%81%d8%b1%d8%af-%d8%a3%d8%ac%d9%86%d8%ad%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d9%81%d9%88%d9%82-%d8%a8%d8%ad%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/07/4-1784549071.png?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-30T09:22:36Z"
 },
 {
 "id": "d50fcf151d4c",
@@ -1079,16 +1099,6 @@
 "time": "2026-12-28T05:08:46Z"
 },
 {
-"id": "85d338fc5dc9",
-"sec": "tech",
-"title": "البريد المصري يطلق منصة \"بريدي\" رسميًا | بديل رقمي للبريد المسجل",
-"summary": "",
-"link": "https://arabhardware.net/news/bareedi-egypt-bahrain-registered-email",
-"image": "https://arabhardware.net/storage/media/2026/12/img-5ee168ff5e25-sKwcTV1R.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T03:44:05Z"
-},
-{
 "id": "135a663070ef",
 "sec": "sports",
 "title": "ألوكو.. كيف دخل مدرب نيجيري تاريخ \"البريميرليغ\"؟",
@@ -1367,16 +1377,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-8fd2605f3158-VBHAQyap.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-24T15:19:50Z"
-},
-{
-"id": "5e6773fb66f6",
-"sec": "ai",
-"title": "مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سيبرانية استهدفت مؤسسات مالية",
-"summary": "أكثر من 17 ألف طلب إلى نماذج الذكاء الاصطناعي خلال خمسة أيام. وتكشف سجلات خوادم المهاجمين كيف فوّضوا بعض القرارات إلى الوكلاء، وأين أخطأت هذه الأنظمة. نُشر المقال مايكروسوفت: 30 دولارًا لتشغيل الذكاء الاصطناعي في حملة سي",
-"link": "https://aitnews.com/2026/12/24/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%a7%d9%84%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/microsoft-ai-inference-financial-sector-1130x753.png",
-"source": "البوابة التقنية",
-"time": "2026-12-24T14:41:59Z"
 },
 {
 "id": "32d7b131f6fa",
