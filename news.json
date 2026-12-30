@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T06:35:43Z",
+"generated_at": "2026-12-30T06:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "dbe16fb4c5f9",
+"sec": "tech",
+"title": "إطلاق توزيعة deepin 27 رسميًا | شريط مهام جديد وإملاء صوتي دون إنترنت",
+"summary": "",
+"link": "https://arabhardware.net/news/deepin-27-release",
+"image": "https://arabhardware.net/storage/media/2026/12/img-73994b1a9316-MzLZ6EzU.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T06:34:25Z"
+},
 {
 "id": "25cace5d9262",
 "sec": "world",
@@ -227,6 +237,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914509/640/360/1-1914509.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T05:07:26Z"
+},
+{
+"id": "3c83d4f2ad2b",
+"sec": "tech",
+"title": "CES 2027: سامسونج تكشف عن 6 شاشات Odyssey للألعاب بحجم يصل إلى 57 بوصة",
+"summary": "",
+"link": "https://arabhardware.net/news/samsung-odyssey-ces-2027-monitors",
+"image": "https://arabhardware.net/storage/media/2026/12/img-c2fa6889712e-6TKuRLe0.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T05:03:53Z"
 },
 {
 "id": "11511c804acc",
@@ -1059,16 +1079,6 @@
 "time": "2026-12-27T21:41:09Z"
 },
 {
-"id": "8c5e28ec7065",
-"sec": "tech",
-"title": "تسريب: الكود المصدري لنظام Windows 3.1 يظهر بعد 34 عامًا!",
-"summary": "",
-"link": "https://arabhardware.net/news/windows-31-source-code-leak",
-"image": "https://arabhardware.net/storage/media/2026/12/img-d14dcb7b06cd-X08nfyVf.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-27T20:59:33Z"
-},
-{
 "id": "95f733c06596",
 "sec": "sports",
 "title": "بيراميدز يطيح الزمالك ويبتعد بصدارة الدوري المصري",
@@ -1077,16 +1087,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914014/640/360/1-1914014.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-27T20:31:30Z"
-},
-{
-"id": "b70a23721d5c",
-"sec": "tech",
-"title": "شركات دفع صينية تؤكد تعرضها لهجمات سيبرانية | نصائح لحماية الحسابات",
-"summary": "",
-"link": "https://arabhardware.net/news/china-payment-firms-cyberattacks",
-"image": "https://arabhardware.net/storage/media/2026/12/img-67ad0a60e139-Ken1KxAd.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-27T19:59:03Z"
 },
 {
 "id": "5609a8e713f3",
@@ -4506,5 +4506,5 @@
 "k": "2027-01-06T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-30T06:20:52Z"
+"matches_at": "2026-12-30T06:40:51Z"
 }
