@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T18:35:51Z",
+"generated_at": "2026-12-30T18:40:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -57,6 +57,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5975/live/19d88df0-041a-11f2-a84e-25f0ef83c790.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-30T18:18:08Z"
+},
+{
+"id": "29b2bb87d927",
+"sec": "tech",
+"title": "تسوية تجعل 90 دقيقة حدًا يوميًا افتراضيًا لمراهقي سناب شات في أمريكا",
+"summary": "",
+"link": "https://arabhardware.net/news/snapchat-teen-limits-settlement",
+"image": "https://arabhardware.net/storage/media/2026/12/img-59174c802057-XzooW0LV.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T18:01:06Z"
 },
 {
 "id": "4ed6513a6237",
@@ -139,6 +149,16 @@
 "time": "2026-12-30T17:01:56Z"
 },
 {
+"id": "58cf0d799d4d",
+"sec": "tech",
+"title": "لعبة Another Crab's Treasure مجانًا على Epic Games Store حتى 31 ديسمبر",
+"summary": "",
+"link": "https://arabhardware.net/news/another-crabs-treasure-free-epic-games",
+"image": "https://arabhardware.net/storage/media/2026/12/img-1051c0c801b7-sVbR7mmY.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T17:00:26Z"
+},
+{
 "id": "aaef09a6f413",
 "sec": "world",
 "title": "ترامب بعد اتصال ببوتين: لدي شعور قوي بأنه يريد إنهاء الحرب",
@@ -147,6 +167,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2025/10/22/1828853/640/360/1-1828853.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T16:46:42Z"
+},
+{
+"id": "cc3523308684",
+"sec": "tech",
+"title": "Ubiquiti تصلح 10 ثغرات في UniFi OS بينها 3 حرجة | حدّث جهازك الآن!",
+"summary": "",
+"link": "https://arabhardware.net/news/ubiquiti-unifi-os-critical-flaws",
+"image": "https://arabhardware.net/storage/media/2026/12/img-542b2a7e2657-dk8LCDSx.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T16:43:04Z"
 },
 {
 "id": "518bfb91092b",
@@ -249,26 +279,6 @@
 "time": "2026-12-30T15:32:14Z"
 },
 {
-"id": "a81963795872",
-"sec": "world",
-"title": "بعد نقل \"إس-400\" إلى الخارج.. ماذا تنتظر تركيا من إدارة ترمب؟",
-"summary": "تخلت تركيا عن منظومة الصواريخ الروسية إس-400 تمهيدا للعودة إلى برنامج المقاتلة الأمريكية إف-35، مما يفتح الباب لمكاسب متوقعة ترتبط برفع العقوبات ومشتريات الدفاع والتعاون المستقبلي مع واشنطن.",
-"link": "https://www.aljazeera.net/news/2026/12/30/%d8%a8%d8%b9%d8%af-%d9%86%d9%82%d9%84-%d8%a5%d8%b3-400-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b206d0e97d0-1797287182.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-30T15:25:47Z"
-},
-{
-"id": "0f1625d3cf23",
-"sec": "world",
-"title": "بيتكوين تسجل أسوأ منذ 2022 وسط مخاوف اختراق التشفير",
-"summary": "تراجعت قيمة عملة البيتكوين بنسبة 45% خلال عام 2026 لتصبح أسوأ الأصول الرئيسية من حيث الأداء، وسط مخاوف واسعة بين المستثمرين من اختراق التشفير.",
-"link": "https://www.aljazeera.net/ebusiness/2026/12/30/%d8%a8%d9%8a%d8%aa%d9%83%d9%88%d9%8a%d9%86-%d8%aa%d8%b3%d8%ac%d9%84-%d8%a3%d8%b3%d9%88%d8%a3-%d9%85%d9%86%d8%b0-2022-%d9%88%d8%b3%d8%b7-%d9%85%d8%ae%d8%a7%d9%88%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/ap_6ab1137fa97d0-1789989759.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-30T15:15:50Z"
-},
-{
 "id": "f55662190c7a",
 "sec": "world",
 "title": "اليمن يودع 2026 تحت وطأة الانكماش.. تحسن نقدي هش وتدهور في القوة الشرائية",
@@ -321,7 +331,7 @@
 {
 "id": "4d436ab5d374",
 "sec": "world",
-"title": "متهم بارتكاب تجاوزات.. إسرائيل تستدعي سفيرها في أبوظبي لإجراء مشاورات",
+"title": "متهم بارتكاب تجاوزات.. إسرائيل تستدعي سفيرها في أبو ظبي لإجراء مشاورات",
 "summary": "استدعى وزير الخارجية الإسرائيلي يائير لبيد سفير إسرائيل لدى الإمارات يوسي شيلي لإجراء مشاورات، في وقت تجري فيه دراسة إنهاء ولايته وسط \"أزمة ثقة حادة\"، بحسب تقارير صحفية إسرائيلية.",
 "link": "https://www.aljazeera.net/news/2026/12/30/%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d8%a7%d8%b1%d8%aa%d9%83%d8%a7%d8%a8-%d8%aa%d8%ac%d8%a7%d9%88%d8%b2%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%aa%d8%b3%d8%aa%d8%af%d8%b9%d9%8a?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/wiki-1798645492.jpg?resize=640%2C480",
@@ -477,6 +487,26 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b34f901f040-1798633729.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-30T14:14:08Z"
+},
+{
+"id": "3414a965fabb",
+"sec": "world",
+"title": "ذاكرة الجزيرة.. كواليس ساعة الصفر لغزو العراق عام 2003",
+"summary": "يستعيد وثائقي \"ذاكرة الجزيرة\" كواليس تغطية غزو العراق عام 2003، كاشفا عبر شهادات صحفيين ومصورين تفاصيل الاستعداد للحرب وتحديات الرقابة والتهديدات.",
+"link": "https://www.aljazeera.net/video/%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9/2026/12/30/%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b5%d9%81%d8%b1-%d9%84%d8%ba%d8%b2%d9%88?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798649003.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-30T14:14:02Z"
+},
+{
+"id": "43441df5720b",
+"sec": "world",
+"title": "الغندور وعثمان يستقيلان من لجنة الحكام المصرية.. الفيفا والدوري السعودي وراء الأزمة",
+"summary": "استقال كل من جمال الغندور وسمير عثمان من لجنة الحكام المصرية، بعدما تم تخييرهما بين العضوية والتحليل التحكيمي للمباريات وفقا لتقارير صحفية.",
+"link": "https://www.aljazeera.net/sport/2026/12/30/%d8%a7%d9%84%d8%ba%d9%86%d8%af%d9%88%d8%b1-%d9%88%d8%b9%d8%ab%d9%85%d8%a7%d9%86-%d9%8a%d8%b3%d8%aa%d9%82%d9%8a%d9%84%d8%a7%d9%86-%d9%85%d9%86-%d9%84%d8%ac%d9%86%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/07/alghndwr-1785230913.png?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-30T14:00:00Z"
 },
 {
 "id": "cd1c654a5462",
@@ -1057,36 +1087,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/unsigned-us-china-chip-export-bill-4b9193816694.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-28T14:05:32Z"
-},
-{
-"id": "375fe01a1f12",
-"sec": "tech",
-"title": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
-"summary": "",
-"link": "https://arabhardware.net/news/singapore-megaspeed-charges",
-"image": "https://arabhardware.net/storage/media/2026/12/img-b601e9a4984b-ZbhGbXmi.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T12:42:22Z"
-},
-{
-"id": "40e16c15178b",
-"sec": "tech",
-"title": "سامسونج Galaxy S27 | كل ما نعرفه عن الموعد والمواصفات والسعر",
-"summary": "",
-"link": "https://arabhardware.net/articles/samsung-galaxy-s27-everything-we-know",
-"image": "https://arabhardware.net/storage/media/2026/12/img-db0015b4f68b-oaBmAjgo.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T12:00:00Z"
-},
-{
-"id": "e81e0528ecac",
-"sec": "tech",
-"title": "الصين تطالب أمريكا بعدم تنفيذ مشروع قيود الرقائق وتتعهد بالرد",
-"summary": "",
-"link": "https://arabhardware.net/news/china-response-chip-bill-law",
-"image": "https://arabhardware.net/storage/media/2026/12/img-9f764c7f40de-GeKvYwyT.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T11:42:13Z"
 },
 {
 "id": "41bee8264129",
