@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T21:50:47Z",
+"generated_at": "2026-12-30T21:55:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -177,6 +177,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914716/640/360/1-1914716.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T18:52:40Z"
+},
+{
+"id": "5186ba043c6b",
+"sec": "world",
+"title": "جائزة الشيخ حمد للترجمة تفتح الترشح لدورتها الـ13",
+"summary": "جائزة الشيخ حمد للترجمة والتفاهم الدولي تعلن فتح باب الترشح لدورتها الـ13.",
+"link": "https://www.aljazeera.net/culture/2026/12/31/%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%ad%d9%85%d8%af-%d9%84%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%aa%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d8%aa%d8%b1%d8%b4%d8%ad?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2022/02/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AD%D9%85%D8%AF-%D9%84%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A9.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-30T18:29:00Z"
 },
 {
 "id": "dd09c3da44bd",
@@ -527,16 +537,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/97807-1798656754.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-30T17:00:00Z"
-},
-{
-"id": "6a41c8405643",
-"sec": "world",
-"title": "\"الاستبداد الرقمي\".. كيف صارت الخوارزميات رقيبا في الجامعات العربية؟",
-"summary": "كتاب \"الاستبداد الرقمي في الجامعات العربية\" لنديم منصوري يرصد تحوّل الخوارزميات والمنصات الغربية إلى رقيب يقيد الحرية الأكاديمية ويحوّل الباحث إلى مزوّد بيانات.",
-"link": "https://www.aljazeera.net/culture/2026/12/30/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%a8%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%83%d9%8a%d9%81-%d8%b5%d8%a7%d8%b1%d8%aa?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/81-1798630061.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-30T16:53:00Z"
 },
 {
 "id": "cc3523308684",
