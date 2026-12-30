@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T14:35:44Z",
+"generated_at": "2026-12-30T14:40:52Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 91
+"n": 90
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "7347299626e1",
+"sec": "tech",
+"title": "إتاحة شرائح eSIM للمصريين بالخارج دون الحاجة إلى العودة لمصر",
+"summary": "",
+"link": "https://arabhardware.net/news/egypt-esim-abroad-banks",
+"image": "https://arabhardware.net/storage/media/2026/12/img-0b69068b567b-Ikw7wrwk.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T14:19:50Z"
+},
 {
 "id": "12a288a521a2",
 "sec": "world",
@@ -127,6 +137,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/07/08/1879748/640/360/1-1879748.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T13:12:51Z"
+},
+{
+"id": "35dd74f24a3d",
+"sec": "tech",
+"title": "Alibaba تطلق Qwen-Image-3.5 لتوليد الصور وتعديلها بما يصل إلى 10 صور مرجعية",
+"summary": "",
+"link": "https://arabhardware.net/news/qwen-image-3-5-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/img-c01a808ebe79-2msEnEP6.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-30T12:49:28Z"
 },
 {
 "id": "c060ff52c06b",
@@ -287,6 +307,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914579/640/360/1-1914579.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T11:31:18Z"
+},
+{
+"id": "0267df69bad6",
+"sec": "world",
+"title": "مشروع قانون إسرائيلي يستهدف قطر.. بينيت يحرض الكنيست ويكشف البنود",
+"summary": "دعا رئيس الوزراء الإسرائيلي الأسبق نفتالي بينيت الحكومة إلى دعم مشروع قانون يصنف قطر دولة معادية ويحظر التعاملات المالية والتجارية معها، رغم الدور القطري في الوساطة بين إسرائيل وحركة حماس.",
+"link": "https://www.aljazeera.net/news/2026/12/30/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%82%d8%b7%d8%b1-%d8%a8%d9%8a%d9%86%d9%8a%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b3515ff51b6-1798641151.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-30T11:31:08Z"
 },
 {
 "id": "8bf58f121fb8",
@@ -497,16 +527,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2025/09/05/1818407/640/360/1-1818407.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T10:39:36Z"
-},
-{
-"id": "6160ca59d23c",
-"sec": "world",
-"title": "الإمارات: محاكمة مساعد طيار عُماني في \"فلاي دبي\" بتهم الخطف والشروع في القتل",
-"summary": "أمر النائب العام الإماراتي، الأربعاء، بإحالة مساعد طيار عُماني يعمل ​لدى ‌شركة فلاي دبي إلى المحاكمة بتهم تتعلق بخطف طائرة ‌والشروع في القتل والترويج للإرهاب.",
-"link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261230-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D8%B7%D9%8A%D8%A7%D8%B1-%D8%B9%D9%8F%D9%85%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D9%81%D9%84%D8%A7%D9%8A-%D8%AF%D8%A8%D9%8A-%D8%A8%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D8%AE%D8%B7%D9%81-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%AA%D9%84",
-"image": "https://s.france24.com/media/display/0b2703be-be5f-11f1-a4e8-13e372f41e70/w:1024/p:16x9/388d5070dc7c907de91183db3099925f1fc278c0.jpg",
-"source": "فرانس 24",
-"time": "2026-12-30T10:35:30Z"
 },
 {
 "id": "90938e797025",
@@ -1069,16 +1089,6 @@
 "time": "2026-12-28T11:42:13Z"
 },
 {
-"id": "3c42bfafce10",
-"sec": "tech",
-"title": "سامسونج تكشف عن مستشعر ISOCELL HPU بدقة 200 ميجابكسل وبكسلات أكبر",
-"summary": "",
-"link": "https://arabhardware.net/news/samsung-isocell-hpu-200mp-sensor",
-"image": "https://arabhardware.net/storage/media/2026/12/img-4842d6d25e8d-n4OLeL7B.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T10:41:40Z"
-},
-{
 "id": "41bee8264129",
 "sec": "ai",
 "title": "الصين تحذر من برمجية خبيثة تستهدف بيئات تطوير الذكاء الاصطناعي على ويندوز",
@@ -1087,16 +1097,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-dad8f805d5c0-hxombBGM.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T08:08:59Z"
-},
-{
-"id": "0d84e0c855dc",
-"sec": "tech",
-"title": "شركة Winbond تكشف عن اختراق بعض أنظمتها | احتمال تسرب البيانات قيد التحقيق",
-"summary": "",
-"link": "https://arabhardware.net/news/winbond-cyber-incident",
-"image": "https://arabhardware.net/storage/media/2026/12/img-475735f88007-M6cSoxBk.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T06:38:28Z"
 },
 {
 "id": "1c670db620d7",
