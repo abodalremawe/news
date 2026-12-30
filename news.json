@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T00:35:47Z",
+"generated_at": "2026-12-30T00:40:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "7f1d37b1560e",
+"sec": "world",
+"title": "أخطر انتهاك للسيادة.. كيم جونغ أون يدين هجوم أميركا على كوبا",
+"summary": "دان زعيم كوريا الشمالية كيم جونغ أون، الأربعاء، الهجوم الأميركي على كوبا ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفاد الإعلام الرسمي.",
+"link": "https://www.skynewsarabia.com/world/1914472-%D8%A3%D8%AE%D8%B7%D8%B1-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%83%D9%88%D8%A8%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914471/640/360/1-1914471.JPG",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-30T00:37:00Z"
+},
+{
 "id": "e0f49d189d94",
 "sec": "world",
 "title": "ترامب يقول إن الانقسام بين الجمهوريين والديمقراطيين يدفع إيران إلى \"المماطلة\" في التوصل لاتفاق",
@@ -67,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914469/640/360/1-1914469.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-29T23:50:56Z"
+},
+{
+"id": "6072c11e4f18",
+"sec": "tech",
+"title": "ثغرة في glibc تمنح صلاحيات root على Linux | الإصلاح صدر في 8 ديسمبر",
+"summary": "",
+"link": "https://arabhardware.net/news/glibc-local-root-flaw",
+"image": "https://arabhardware.net/storage/media/2026/12/img-c493f2b734f4-gE9y4RMP.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T23:42:00Z"
 },
 {
 "id": "3271a65108bb",
@@ -127,6 +147,16 @@
 "image": "https://s.france24.com/media/display/ec8e7898-cc9f-11f1-bd31-d1d2c32ebb87/w:1024/p:16x9/2026-10-20T122744Z-1330954664-RC2W6OA7AZTI-RTRMADP-3-SOUTHSUDAN-SUDAN-SECURITY.jpg",
 "source": "فرانس 24",
 "time": "2026-12-29T22:44:34Z"
+},
+{
+"id": "5e1ae58bb6c2",
+"sec": "tech",
+"title": "ثغرة ConfusedTCP في نواة Linux تسمح بتعطيل خوادم عن بُعد",
+"summary": "",
+"link": "https://arabhardware.net/news/confusedtcp-linux-kernel-flaw",
+"image": "https://arabhardware.net/storage/media/2026/12/img-24dcfca474de-1yl9BJ9g.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-29T22:41:20Z"
 },
 {
 "id": "dad23cb8aa4e",
@@ -467,16 +497,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c1c1/live/42c2b250-03b0-11f2-83aa-1be806eb3ef7.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-29T17:56:04Z"
-},
-{
-"id": "aa0d4a77feca",
-"sec": "world",
-"title": "وهم الهروب من الفقر في نيجيريا.. ربع السكان يلعبون القمار",
-"summary": "في أبريل/نيسان 2014، أعلن مكتب الإحصاء النيجيري أن حجم اقتصاد البلاد في عام 2013 بلغ 510 مليارات دولار، ليصبح الأكبر في القارة الأفريقية متجاوزا جنوب أفريقيا.",
-"link": "https://www.aljazeera.net/video/%d8%a7%d9%84%d9%85%d8%ae%d8%a8%d8%b1-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a/2026/12/29/%d9%88%d9%87%d9%85-%d8%a7%d9%84%d9%87%d8%b1%d9%88%d8%a8-%d9%85%d9%86-%d8%a7%d9%84%d9%81%d9%82%d8%b1-%d9%81%d9%8a-%d9%86%d9%8a%d8%ac%d9%8a%d8%b1%d9%8a%d8%a7-%d8%b1%d8%a8%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798577454.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-29T17:53:08Z"
 },
 {
 "id": "09d0e4c5fc71",
@@ -1069,16 +1089,6 @@
 "time": "2026-12-27T16:38:40Z"
 },
 {
-"id": "55f66304660e",
-"sec": "tech",
-"title": "مفاجآت ACER في GITEX 2026: شاشة 1000 هرتز وعودة Packard Bell",
-"summary": "",
-"link": "https://arabhardware.net/articles/acer-gitex-dubai-products-highlights",
-"image": "https://arabhardware.net/storage/media/2026/12/93669-f0oLfNYx.png",
-"source": "عرب هاردوير",
-"time": "2026-12-27T14:25:28Z"
-},
-{
 "id": "1d0d3ba3bf19",
 "sec": "ai",
 "title": "أنثروبيك تحذّر من احتمال فقدان ملفات أو تلفها بعد عطل في «كلود»",
@@ -1097,16 +1107,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-40ccede8c2df-aTJZd2c4.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-27T13:51:26Z"
-},
-{
-"id": "7f8dedeb7b1b",
-"sec": "tech",
-"title": "انقطاع «بلاك بورد» يتجاوز 24 ساعة ويشمل خدمتها السحابية في السعودية",
-"summary": "أوقفت «بلاك بورد» منصّتها التعليمية عالميًا للتحقيق في حادث أمني. وأتاحت جامعة لوفان البلجيكية أرشيفًا مؤقتًا للمقرّرات والتسجيلات، وأبقت مواعيد الاختبارات والتسليم من دون تغيير. نُشر المقال انقطاع «بلاك بورد» يتجاوز 24 ",
-"link": "https://aitnews.com/2026/12/27/%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/blackboard-learning-platform-outage-ae33dd82c928.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-27T13:38:12Z"
 },
 {
 "id": "63affe684605",
@@ -4506,5 +4506,5 @@
 "k": "2027-01-06T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-30T00:25:43Z"
+"matches_at": "2026-12-30T00:40:49Z"
 }
