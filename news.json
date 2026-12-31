@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T22:36:53Z",
+"generated_at": "2026-12-31T22:40:51Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -167,16 +167,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5b6c/live/72e8f920-0550-11f2-83aa-1be806eb3ef7.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-31T19:38:01Z"
-},
-{
-"id": "a6c5dd167d99",
-"sec": "world",
-"title": "\"لديهم المال\".. سائق يخدع مسنة ويستولي على 26 ألف دولار أجرا لرحلة قصيرة",
-"summary": "رحلة قصيرة إلى المنزل تكلف مسنة أكثر من 26 ألف دولار والشرطة تقبض على السائق المحتال.",
-"link": "https://www.aljazeera.net/misc/2027/1/1/%d9%84%d8%af%d9%8a%d9%87%d9%85-%d8%a7%d9%84%d9%85%d8%a7%d9%84-%d8%b3%d8%a7%d8%a6%d9%82-%d9%8a%d8%ae%d8%af%d8%b9-%d9%85%d8%b3%d9%86%d8%a9-%d9%88%d9%8a%d8%b3%d8%aa%d9%88%d9%84%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/twsyl-ttbyqat-1798755161.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T19:22:51Z"
 },
 {
 "id": "704dfa82dbee",
@@ -507,6 +497,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ccscscs-1798451416.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-31T17:12:15Z"
+},
+{
+"id": "a073a3bd6bc5",
+"sec": "world",
+"title": "إجراء البعوضة.. لماذا يخشى جنود إسرائيل وقادتها كشف المستور؟",
+"summary": "يثير \"إجراء البعوضة\" الذي استخدمه جيش الاحتلال -ويتمثل في اتخاذه مدنيين فلسطينيين دروعا بشرية- أزمة في إسرائيل، لا لفظاعة الإجراء، بل على خلفية بدء تحقيقات مع 3 ضباط بشأنه.. إليك القصة.",
+"link": "https://www.aljazeera.net/news/2026/12/31/%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d8%b9%d9%88%d8%b6%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ae%d8%b4%d9%89-%d8%ac%d9%86%d9%88%d8%af-%d9%88%d9%82%d8%a7%d8%af%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2025/08/afp_68a33225ad11-1755525669.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T17:06:50Z"
 },
 {
 "id": "230526e2aa0e",
