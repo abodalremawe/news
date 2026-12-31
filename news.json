@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T12:05:57Z",
+"generated_at": "2026-12-31T12:10:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 79
+"n": 80
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "2b4c6065b533",
+"sec": "world",
+"title": "الأطعمة فائقة المعالجة وصحة القلب.. أرقام قد تفهمها خطأ",
+"summary": "أظهرت دراسات غذائية أن تناول 100 غرام إضافية يوميا من الأطعمة فائقة المعالجة يرتبط بارتفاع خطر الإصابة بمشكلات القلب بنسبة 14 بالمئة، لكن ماذا تعني هذه النسبة لصحة الفرد؟",
+"link": "https://www.skynewsarabia.com/technology/1914522-%D8%A7%D9%84%D8%A3%D8%B7%D8%B9%D9%85%D8%A9-%D9%81%D8%A7%D8%A6%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9-%D9%88%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%A8-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D8%AA%D9%81%D9%87%D9%85%D9%87%D8%A7-%D8%AE%D8%B7%D8%A3",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914521/640/360/1-1914521.png",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-31T12:07:57Z"
+},
+{
+"id": "35159c07174f",
+"sec": "world",
+"title": "مصرع 23 شخصاً وإصابة 25 آخرين في سقوط حافلة سياحية في تركيا",
+"summary": "ذكرت الحكومة أن الحافلة سقطت من ارتفاع 50 متراً في منطقة جبلية شرقي تركيا.",
+"link": "https://www.bbc.com/arabic/articles/c6x22w5w40ygo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-31T12:07:40Z"
+},
 {
 "id": "913d71d6f001",
 "sec": "world",
@@ -419,16 +439,6 @@
 "time": "2026-12-31T08:42:07Z"
 },
 {
-"id": "35159c07174f",
-"sec": "world",
-"title": "سقوط حافلة سياحية في تركيا يودي بحياة 23 شخصاً",
-"summary": "ذكرت الحكومة أن الحافلة سقطت من ارتفاع 50 متراً في منطقة جبلية شرقي تركيا.",
-"link": "https://www.bbc.com/arabic/articles/c6x22w5w40ygo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-31T08:38:26Z"
-},
-{
 "id": "938b9202c78f",
 "sec": "world",
 "title": "السماء تضبط ساعاتنا.. كيف أصبحت غرينتش نقطة الصفر في العالم؟",
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b362889-1798711433.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-31T08:18:44Z"
-},
-{
-"id": "4ead5fd94252",
-"sec": "world",
-"title": "في الـ48.. بوفون يعود إلى مقاعد الدراسة لتصحيح خطأ من الماضي",
-"summary": "قرر أسطورة حراسة المرمى الإيطالية جيانلويجي بوفون استكمال دراسته الثانوية بعد سنوات طويلة من انقطاعه عنها، تحقيقا لوعد وحادثة قديمة.",
-"link": "https://www.aljazeera.net/sport/2026/12/31/%d8%a8%d9%88%d9%81%d9%88%d9%86-%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a7-%d9%85%d9%82%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%88%d8%b9%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b36339d-1798714269.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T08:16:06Z"
 },
 {
 "id": "20c03f091494",
