@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T06:20:51Z",
+"generated_at": "2026-12-31T06:30:56Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -217,6 +217,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-543fde44ad73-8mewIR7O.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-31T03:17:53Z"
+},
+{
+"id": "15d5826d0e45",
+"sec": "world",
+"title": "أنصار حزب الله يغلقون شارع المصارف وسط بيروت",
+"summary": "أغلق مناصرون لحزب الله شارع المصارف والطرق المؤدية إلى مصرف لبنان المركزي في بيروت، في تجدد للاحتجاجات التي تشهدها العاصمة اللبنانية منذ مطلع الشهر",
+"link": "https://www.aljazeera.net/news/2026/12/31/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%85%d9%86%d8%a7%d8%b5%d8%b1%d9%88-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87-4?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b18f36c-1796797292.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T02:56:23Z"
 },
 {
 "id": "e32ba272ef2c",
@@ -487,16 +497,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914731/640/360/1-1914731.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-30T21:35:41Z"
-},
-{
-"id": "f31bea74d923",
-"sec": "world",
-"title": "استشهاد مصور الجزيرة الطيب حسن باستهداف مسيّرة في القضارف بالسودان والجيش يفتح تحقيقا",
-"summary": "استشهد مصور قناة الجزيرة الطيب حسن إثر استهداف مسيّرة انقضاضية لفندق الربوة في مدينة القضارف جنوب شرقي السودان.",
-"link": "https://www.aljazeera.net/news/2026/12/31/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d8%b3%d8%aa%d8%b4%d9%87%d8%a7%d8%af-%d9%85%d8%b5%d9%88%d8%b1-%d9%82%d9%86%d8%a7%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d9%8a%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/mswr-aljzyrt-altyb-hsn-1798677067.png?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-30T21:22:57Z"
 },
 {
 "id": "8b30ceda694b",
