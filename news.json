@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T16:35:48Z",
+"generated_at": "2026-12-31T16:41:09Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 83
+"n": 81
 },
 {
 "source": "فرانس 24 رياضة",
@@ -57,6 +57,16 @@
 "image": "https://s.france24.com/media/display/b7725f8e-0454-11f2-9c47-dda51d11c6f2/w:1024/p:16x9/AR-20261230-130807-131302-CS.jpg",
 "source": "فرانس 24",
 "time": "2026-12-31T16:18:17Z"
+},
+{
+"id": "6224d8c75b89",
+"sec": "tech",
+"title": "دليل اختيار لابتوب ROG في موسم الأعياد | من RTX 5050 حتى RTX 5090",
+"summary": "",
+"link": "https://arabhardware.net/articles/rog-laptops-holiday-buying-guide-2026",
+"image": "https://arabhardware.net/storage/media/2026/12/91596-nGtTeApq.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T16:14:59Z"
 },
 {
 "id": "4e44b2e12093",
@@ -346,7 +356,7 @@
 "link": "https://arabhardware.net/articles/asus-e-shop-holiday-gaming-rewards",
 "image": "https://arabhardware.net/storage/media/2026/12/91584-fXA8qiWL.jpg",
 "source": "عرب هاردوير",
-"time": "2026-12-31T13:15:37Z"
+"time": "2026-12-31T13:15:00Z"
 },
 {
 "id": "89de044568db",
@@ -1107,16 +1117,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-9275dda77880-hKma1I1K.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-29T10:48:06Z"
-},
-{
-"id": "462ac8a00b29",
-"sec": "tech",
-"title": "تقارير: TSMC قد ترفع أسعار الرقائق المتقدمة بنسبة 5% إلى 10% في 2027",
-"summary": "",
-"link": "https://arabhardware.net/news/tsmc-advanced-node-price-2027",
-"image": "https://arabhardware.net/storage/uploads/2026-07/6a619f9bc8650.tsmc1400main6a619f9bd44b3.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T09:20:25Z"
 },
 {
 "id": "86cbd3315b4d",
@@ -5106,5 +5106,5 @@
 "k": "2027-01-07T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-31T16:25:54Z"
+"matches_at": "2026-12-31T16:41:09Z"
 }
