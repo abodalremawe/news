@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T18:30:54Z",
+"generated_at": "2026-12-31T18:40:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -69,6 +69,16 @@
 "time": "2026-12-31T18:05:42Z"
 },
 {
+"id": "7f4954d113a8",
+"sec": "tech",
+"title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
+"summary": "",
+"link": "https://arabhardware.net/news/haseen-ai-questions-paused",
+"image": "https://arabhardware.net/storage/media/2026/12/img-1c5914856f9d-Q4pTRFLd.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T17:46:39Z"
+},
+{
 "id": "efc357abe395",
 "sec": "sports",
 "title": "أولى صفقات الشتاء.. الأهلي المصري يضم صانع ألعاب لـ5 مواسم",
@@ -117,6 +127,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-31T17:06:30Z"
+},
+{
+"id": "230526e2aa0e",
+"sec": "tech",
+"title": "لعبة PAYDAY 3 مجانًا على Epic Games Store حتى 7 يناير 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/payday-3-free-epic-games",
+"image": "https://arabhardware.net/storage/media/2026/12/img-9a6722a94dae-PlRRCxT2.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T16:45:48Z"
 },
 {
 "id": "4c1e13f54017",
@@ -1059,16 +1079,6 @@
 "time": "2026-12-29T13:45:48Z"
 },
 {
-"id": "c36a572b84b5",
-"sec": "tech",
-"title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
-"summary": "نسخ مهاجم بيانات بعض عملاء خدمة «سيتريكس» لإدارة الأجهزة. ودعت الشركة جميع مستخدمي النسخة السحابية إلى استبدال مفاتيح الوصول ومراجعة نشاط الحسابات منذ 24 ديسمبر. نُشر المقال سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اخترا",
-"link": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/citrix-cloud-device-management-keys-99dc33ab3735.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-29T13:38:55Z"
-},
-{
 "id": "314f5352b992",
 "sec": "ai",
 "title": "«هيومين شات» يتصدر سرعة استجابة خدمات الذكاء الاصطناعي في السعودية",
@@ -1097,16 +1107,6 @@
 "image": "https://s.france24.com/media/display/ba79cbbe-0377-11f2-8a79-c96e65c7c051/w:1024/p:16x9/AP26251595895182.jpg",
 "source": "فرانس 24 رياضة",
 "time": "2026-12-29T11:34:59Z"
-},
-{
-"id": "5ef30d628010",
-"sec": "tech",
-"title": "اروِ قصتك الخاصة من خلال الفن مع HUAWEI GoPaint",
-"summary": "",
-"link": "https://arabhardware.net/news/huawei-gopaint-2026-competition",
-"image": "https://arabhardware.net/storage/media/2026/12/huawei-gopaint-2026-cover-EJ1cVaFQ.jpg",
-"source": "عرب هاردوير",
-"time": "2026-12-29T10:58:06Z"
 },
 {
 "id": "491e3ab78a4c",
