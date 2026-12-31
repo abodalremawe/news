@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T07:31:00Z",
+"generated_at": "2026-12-31T07:35:49Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -279,6 +279,26 @@
 "time": "2026-12-31T04:49:05Z"
 },
 {
+"id": "90dd7ae27f73",
+"sec": "world",
+"title": "عشرات القتلى والجرحى إثر سقوط حافلة سياحية من منحدر في تركيا",
+"summary": "حافلة سياحية كانت تقل 48 شخصا انقلبت على طريق سريع في شرق تركيا وسقطت من ارتفاع 50 مترا، ما أسفر عن مقتل ما لا يقل عن 23 شخصا وإصابة 25 آخرين.",
+"link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%82%d8%aa%d9%84-23-%d8%b4%d8%ae%d8%b5%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-25-%d8%a5%d8%ab%d8%b1-%d8%b3%d9%82%d9%88%d8%b7-%d8%ad%d8%a7%d9%81%d9%84%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/9trkya-1798697859.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T04:16:16Z"
+},
+{
+"id": "e5f14c8bc47b",
+"sec": "world",
+"title": "ترمب يوقع تشريعا يحظر السيارات الصينية بأمريكا حتى عام 2042",
+"summary": "وقع الرئيس الأمريكي دونالد ترمب، أمس الأربعاء، تشريعا يحظر السيارات الصينية حتى عام 2042 على الأقل، وذلك بعد أن دقّ مشرعون أمريكيون ناقوس الخطر بشأن الأمن القومي ومصير الوظائف بالولايات المتحدة.",
+"link": "https://www.aljazeera.net/news/2026/12/31/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d9%88%d9%82%d8%b9-%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9%d8%a7-%d9%8a%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Donald-Trump-1798697778.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T04:14:59Z"
+},
+{
 "id": "89e7486e77e2",
 "sec": "world",
 "title": "الجزيرة تدين هجوما أدى إلى استشهاد المصور الطيب حسن في السودان",
@@ -457,26 +477,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914743/640/360/1-1914743.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T02:45:51Z"
-},
-{
-"id": "68552325043e",
-"sec": "world",
-"title": "أسطورة الكرة النيجيرية أوكوتشا ينجو بأعجوبة من حادث تحطم طائرة مميت",
-"summary": "ارتبط اسم أسطورة الكرة النيجيرية جاي جاي أوكوتشا بحادث تحطم طائرة مأساوي في بلاده، خلّف خمسة قتلى، في واقعة كشفت عنها وسائل الإعلام.",
-"link": "https://www.aljazeera.net/sport/2026/12/31/%d8%a3%d9%88%d9%83%d9%88%d8%b4%d8%a7-%d9%86%d9%8a%d8%ac%d9%8a%d8%b1%d9%8a%d8%a7-%d8%ad%d8%a7%d8%af%d8%ab-%d8%aa%d8%ad%d8%b7%d9%85-%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b35ec41-1798696001.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T02:40:49Z"
-},
-{
-"id": "250bfb68b3e5",
-"sec": "world",
-"title": "كيف يدفع العراق نحو سيطرة الدولة على جميع المعابر الحدودية؟",
-"summary": "حملة رئيس الوزراء العراقي علي الزيدي تواجه تحديات كثيرة بين نفوذ المنظمات المسلحة وصعوبة السيطرة على معابر غير رسمية",
-"link": "https://www.bbc.com/arabic/articles/c5m224991ry4o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/ade3/live/a98ff5a0-049c-11f2-857b-116d6e26972c.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-31T02:10:13Z"
 },
 {
 "id": "c2571bd7d629",
