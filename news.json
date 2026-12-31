@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T04:25:38Z",
+"generated_at": "2026-12-31T04:40:56Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -67,6 +67,16 @@
 "image": "https://s.france24.com/media/display/e68505d2-0225-11f2-96bb-dda51d11c6f2/w:1024/p:16x9/AP26342646389150.jpg",
 "source": "فرانس 24",
 "time": "2026-12-31T03:23:47Z"
+},
+{
+"id": "bf845b54d8b0",
+"sec": "tech",
+"title": "CISA تؤكد استغلال ثغرة في VMware vCenter: إليك إصدارات الإصلاح",
+"summary": "",
+"link": "https://arabhardware.net/news/vmware-vcenter-exploited-cve-2026-149566",
+"image": "https://arabhardware.net/storage/media/2026/12/img-543fde44ad73-8mewIR7O.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T03:17:53Z"
 },
 {
 "id": "e32ba272ef2c",
@@ -1097,16 +1107,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-89e4045958a4-oW94KJt1.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-28T16:34:54Z"
-},
-{
-"id": "7fd054f2101d",
-"sec": "tech",
-"title": "Insta360 تخطط لأول كاميرا عديمة المرآة بعدسات قابلة للتبديل",
-"summary": "",
-"link": "https://arabhardware.net/news/insta360-first-mirrorless-camera",
-"image": "https://arabhardware.net/storage/media/2026/12/img-19389d7b62b1-b2J87n2t.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-28T15:38:25Z"
 },
 {
 "id": "58b46661caaf",
@@ -4776,5 +4776,5 @@
 "k": "2027-01-07T20:00:00Z"
 }
 ],
-"matches_at": "2026-12-31T04:10:58Z"
+"matches_at": "2026-12-31T04:40:56Z"
 }
