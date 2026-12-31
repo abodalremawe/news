@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T14:35:46Z",
+"generated_at": "2026-12-31T14:40:57Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 83
+"n": 85
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "bf6692a7e36d",
+"sec": "world",
+"title": "في ذكرى مقتل سليماني.. فيديو إيراني يحاكي اغتيال ترامب",
+"summary": "نشرت وسائل إعلام إيرانية رسمية مقطع فيديو موّلدا بالذكاء الاصطناعي يحاكي محاولة لاغتيال الرئيس الأميركي دونالد ترامب.",
+"link": "https://www.skynewsarabia.com/world/1914876-%D8%B0%D9%83%D8%B1%D9%89-%D9%85%D9%82%D8%AA%D9%84-%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%8A%D8%AD%D8%A7%D9%83%D9%8A-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914878/640/360/1-1914878.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-31T14:37:42Z"
+},
+{
+"id": "b459aba96488",
+"sec": "world",
+"title": "فيديو لحادث سير بطله حصان.. وكاميرا توثق المشهد",
+"summary": "أثار مشهد غير مألوف، وثقته كاميرا مراقبة، في مدينة مانواسو، بمنطقة زونا دا ماتا في ولاية ميناس جيرايس البرازيلية، لحظة اصطدام حصان جامح بشاحنة صغيرة متوقفة في شارع.",
+"link": "https://www.skynewsarabia.com/varieties/1914883-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AD%D8%A7%D8%AF%D8%AB-%D8%B3%D9%8A%D8%B1-%D8%A8%D8%B7%D9%84%D9%87-%D8%AD%D8%B5%D8%A7%D9%86-%D9%88%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D8%AB%D9%82-%D8%A7%D9%84%D9%85%D8%B4%D9%87%D8%AF",
+"image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914885/640/360/1-1914885.jpeg",
+"source": "سكاي نيوز عربية",
+"time": "2026-12-31T14:33:45Z"
+},
 {
 "id": "a6a0435d4ccf",
 "sec": "world",
@@ -87,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2024/12/26/1764758/640/360/1-1764758.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T14:12:26Z"
+},
+{
+"id": "660c4211d645",
+"sec": "tech",
+"title": "أسعار عقود DRAM للحواسيب تستقر في ديسمبر | شريحة DDR5 تهبط 9.8%!",
+"summary": "",
+"link": "https://arabhardware.net/news/dram-contract-prices-december",
+"image": "https://arabhardware.net/storage/media/2026/12/img-fa49dba19546-5aER9uAq.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T14:07:13Z"
 },
 {
 "id": "5599f419812b",
@@ -187,6 +217,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/969f/live/7ffc83d0-0504-11f2-857b-116d6e26972c.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-31T13:25:30Z"
+},
+{
+"id": "9410eca21284",
+"sec": "tech",
+"title": "ASUS E-Shop في موسم الأعياد.. أجهزة ألعاب وهدايا ومكافآت",
+"summary": "",
+"link": "https://arabhardware.net/articles/asus-e-shop-holiday-gaming-rewards",
+"image": "https://arabhardware.net/storage/media/2026/12/91584-fXA8qiWL.jpg",
+"source": "عرب هاردوير",
+"time": "2026-12-31T13:15:37Z"
 },
 {
 "id": "89de044568db",
@@ -419,6 +459,16 @@
 "time": "2026-12-31T11:42:59Z"
 },
 {
+"id": "2026327bfdf8",
+"sec": "world",
+"title": "ربع قرن من اليورو.. عملة موحدة تبحث عن اتحاد مكتمل",
+"summary": "في 1 يناير/كانون الثاني 2027، يكمل اليورو 25 عاما في جيوب الأوروبيين، بعد أن طُرِح للتداول في 2002، تمكن أثناءها من تجاوز أزمات كبيرة، لكنه لا يزال يواجه تحديات واسعة.",
+"link": "https://www.aljazeera.net/ebusiness/2026/12/31/%d8%b1%d8%a8%d8%b9-%d9%82%d8%b1%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d9%8a%d9%88%d8%b1%d9%88-%d8%b9%d9%85%d9%84%d8%a9-%d9%85%d9%88%d8%ad%d8%af%d8%a9-%d8%aa%d8%a8%d8%ad%d8%ab-%d8%b9%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/euro-2-1798561315.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T11:35:47Z"
+},
+{
 "id": "b1a74a432a29",
 "sec": "sports",
 "title": "رواية بطولية.. حارس سانتوس حاول إنقاذ رضيعه فغرق معه",
@@ -427,6 +477,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914597/640/360/1-1914597.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T11:35:17Z"
+},
+{
+"id": "c3ae2bd036d3",
+"sec": "world",
+"title": "تحت مظلة نووية هشة.. لماذا تسعى أوروبا الشرقية لاستضافة القنابل الأميركية؟",
+"summary": "على تخوم روسيا، تبحث دول في أوروبا الشرقية عن الأمان تحت المظلة النووية الأمريكية، في مفارقة تختصر قلق القارة: رغبة متزايدة في استضافة قنابل حليف تراجعت الثقة في تعهداته.",
+"link": "https://www.aljazeera.net/politics/2026/12/31/%d8%aa%d8%ad%d8%aa-%d9%85%d8%b8%d9%84%d8%a9-%d9%86%d9%88%d9%88%d9%8a%d8%a9-%d9%87%d8%b4%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b3%d8%b9%d9%89-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2021/10/1047552982.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T11:30:18Z"
 },
 {
 "id": "29d85ec6cba2",
@@ -489,16 +549,6 @@
 "time": "2026-12-31T11:09:05Z"
 },
 {
-"id": "8c842981ae54",
-"sec": "world",
-"title": "216 مليار دولار لإعمار سوريا.. أين تقف مصر من السباق؟",
-"summary": "لم تتجاوز صادرات مصر إلى سوريا 423 مليون دولار في عام 2025، وفق بيانات قاعدة الأمم المتحدة لإحصاءات التجارة، وهو رقم يطرح سؤالا مباشرا بعد زيارة وزير الخارجية المصري بدر عبد العاطي إلى دمشق: هل تستطيع مصر أن تنتقل من شري",
-"link": "https://www.skynewsarabia.com/business/1914869-216-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%82%D9%81-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D9%82",
-"image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914164/640/360/1-1914164.png",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-31T11:08:14Z"
-},
-{
 "id": "351b4ba1644c",
 "sec": "ai",
 "title": "دعوى قضائية تتهم أنثروبيك بفحص حواسيب مستخدمي Claude دون إذنهم",
@@ -507,36 +557,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-cb39ea0bd4c0-gGAbQZyM.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-31T11:06:22Z"
-},
-{
-"id": "d38e36ffcd36",
-"sec": "world",
-"title": "أنصار حزب الله يواصلون قطع الطرقات وسط بيروت في اليوم الأخير من العام",
-"summary": "قطع مناصرون لحزب الله صباح الخميس الطرقات المؤدية إلى مبنى مصرف لبنان في شارع الحمرا في بيروت. في سياق تحركاته المتواصلة منذ نحو شهر احتجاجا على قرارات السلطات الهادفة لتجريده من سلاحه. ومنذ ساعات الصباح، عمد مناصرون للح",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%88%D8%A7%D8%B5%D9%84%D9%88%D9%86-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
-"image": "https://s.france24.com/media/display/cf8e398e-04ff-11f2-bc8d-595a5dbdf734/w:1024/p:16x9/AR-20261231-103543-103708-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-31T10:56:00Z"
-},
-{
-"id": "c965ab7bd812",
-"sec": "world",
-"title": "كيف سيغير الذكاء الاصطناعي حياتنا في 2027؟.. 6 توقعات ترسم ملامح العام الجديد",
-"summary": "من تراجع فرص العمل أمام الخريجين الجدد إلى اتساع دور الآلة في اختيار الأهداف العسكرية، ترصد الصحافة الأمريكية 6 توقعات لما قد يغيره الذكاء الاصطناعي في حياتنا خلال عام 2027.",
-"link": "https://www.aljazeera.net/news/2026/12/31/%d9%83%d9%8a%d9%81-%d8%b3%d9%8a%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%ad%d9%8a%d8%a7%d8%aa%d9%86%d8%a7-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b36371e-1798715166.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T10:38:18Z"
-},
-{
-"id": "faa723f828fe",
-"sec": "world",
-"title": "\"اليونيفيل\" تستعد لمغادرة لبنان ومخاوف شعبية من الفراغ الأمني",
-"summary": "بعد نحو خمسة عقود من الوجود في جنوب لبنان، تستعد قوات الأمم المتحدة المؤقتة \"اليونيفيل\" لإنهاء مهمتها، في قرار يثير مخاوف سكان اعتادوا وجودها، وسط تساؤلات بشأن الجهة التي ستملأ الفراغ الأمني الذي قد يخلفه انسحابها، في وق",
-"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%BA-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A",
-"image": "https://s.france24.com/media/display/39b66468-04ff-11f2-94dc-c96e65c7c051/w:1024/p:16x9/AR-20261231-083402-083610-CS.jpg",
-"source": "فرانس 24",
-"time": "2026-12-31T10:36:45Z"
 },
 {
 "id": "feaf44009b78",
@@ -1107,26 +1127,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-5cd1d9b0b64c-qtVsJEzh.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-29T07:50:00Z"
-},
-{
-"id": "2450c65c0486",
-"sec": "tech",
-"title": "شركة Moore Threads تكشف عن كارت MTT S180 بذاكرة 96 جيجابايت!",
-"summary": "",
-"link": "https://arabhardware.net/news/moore-threads-mtt-s180-96gb",
-"image": "https://arabhardware.net/storage/media/2026/12/img-6b7f538de7f0-FRgImHXv.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T05:02:28Z"
-},
-{
-"id": "f0674caa46e2",
-"sec": "tech",
-"title": "Moonshot تتيح واجهة Kimi K3.2 Flash البرمجية للمطورين رسميًا",
-"summary": "",
-"link": "https://arabhardware.net/news/kimi-k3-2-flash-api",
-"image": "https://arabhardware.net/storage/media/2026/12/img-7a6999254809-G9zXWqX0.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T03:32:06Z"
 },
 {
 "id": "9afed9a14b20",
