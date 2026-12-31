@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T04:10:58Z",
+"generated_at": "2026-12-31T04:16:26Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,16 +117,6 @@
 "image": "https://images.skynewsarabia.com/images/v3/2021/09/11/1463030/95/53/1-1463030.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T01:27:14Z"
-},
-{
-"id": "519a93440cbf",
-"sec": "world",
-"title": "4400 قتيل ومفقود في رحلات الهجرة البحرية خلال عام",
-"summary": "أظهرت بيانات مفوضية الأمم المتحدة لشؤون اللاجئين أن نحو 90 شخصا كانوا يلقون حتفهم أو يصبحون في عداد المفقودين كل أسبوع، أثناء محاولات محفوفة بالأخطار لعبور البحر في عام 2026.",
-"link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-4400-%d9%82%d8%aa%d9%8a%d9%84-%d8%a3%d9%88-%d9%85%d9%81%d9%82%d9%88%d8%af-%d9%81%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b35cd2fdd-1798688047.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T00:50:12Z"
 },
 {
 "id": "c736feada1da",
@@ -537,6 +527,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2022/02/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AD%D9%85%D8%AF-%D9%84%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A9.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-30T18:29:00Z"
+},
+{
+"id": "dd09c3da44bd",
+"sec": "world",
+"title": "حزب الله ينفي وجود أسلحة في حافلة استهدفتها إسرائيل شمال لبنان والجيش اللبناني يعلن نتائج الكشف الأولي",
+"summary": "أعلن الجيش الإسرائيلي استهداف شحنة أسلحة قال إنها كانت مخصصة لحزب الله في منطقة طرابلس شمال لبنان، فيما أفادت الوكالة الوطنية للإعلام اللبنانية باستهداف حافلة لنقل الركاب في منطقة البداوي، من دون تسجيل إصابات.",
+"link": "https://www.bbc.com/arabic/articles/cvx220g5zzkeo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4e72/live/cdfe14b0-0467-11f2-bf77-69cfcc2b6d8b.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-30T18:24:45Z"
 },
 {
 "id": "29b2bb87d927",
