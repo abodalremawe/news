@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T05:00:59Z",
+"generated_at": "2026-12-31T05:06:19Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 91
+"n": 90
 },
 {
 "source": "فرانس 24 رياضة",
@@ -117,6 +117,16 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-64d7ffc474ee-Z8NkBG1S.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-31T01:47:21Z"
+},
+{
+"id": "9bcc126c7a41",
+"sec": "world",
+"title": "بالفيديو.. الجزائري جوان حجام يوجه رسالة لجماهير برايتون‬ الإنجليزي",
+"summary": "وجّه الدولي الجزائري جوان حجام رسالة إلى جماهير برايتون، عقب ظهوره أساسيا للمرة الأولى في الدوري الإنجليزي الممتاز أمام توتنهام، في مباراة خطف خلالها الأضواء بأرقام دفاعية لافتة.",
+"link": "https://www.aljazeera.net/sport/2026/12/31/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%ac%d9%88%d8%a7%d9%86-%d8%ad%d8%ac%d8%a7%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b35db39bbf2-1798691641.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T01:37:14Z"
 },
 {
 "id": "883b6a51a667",
@@ -537,16 +547,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b35662c-1798661676.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-30T18:33:18Z"
-},
-{
-"id": "5186ba043c6b",
-"sec": "world",
-"title": "جائزة الشيخ حمد للترجمة تفتح الترشح لدورتها الـ13",
-"summary": "جائزة الشيخ حمد للترجمة والتفاهم الدولي تعلن فتح باب الترشح لدورتها الـ13.",
-"link": "https://www.aljazeera.net/culture/2026/12/31/%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%ad%d9%85%d8%af-%d9%84%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%aa%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d8%aa%d8%b1%d8%b4%d8%ad?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2022/02/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AD%D9%85%D8%AF-%D9%84%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A9.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-30T18:29:00Z"
 },
 {
 "id": "29b2bb87d927",
