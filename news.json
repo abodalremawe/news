@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T20:36:42Z",
+"generated_at": "2026-12-31T20:40:54Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -77,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v3/2026/02/20/1854189/95/53/1-1854189.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T18:49:03Z"
+},
+{
+"id": "2b4f0d7c0b0f",
+"sec": "tech",
+"title": "أسعار جديدة لنموذجي Gemini 3.8 Flash و3.6 Flash من 1 يناير 2027",
+"summary": "",
+"link": "https://arabhardware.net/news/gemini-flash-api-price-2027",
+"image": "https://arabhardware.net/storage/media/2026/12/img-90b597b20107-qpL9bqjY.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T18:46:09Z"
 },
 {
 "id": "ae35b6c9590d",
@@ -1057,16 +1067,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/tesla-electronic-door-handle-investigation-3d7caa92b783.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-29T13:50:12Z"
-},
-{
-"id": "299bc09de11b",
-"sec": "tech",
-"title": "3 بنوك مصرية تشترط شريحة مصرية بالتجوال لاستخدام تطبيقاتها من الخارج",
-"summary": "",
-"link": "https://arabhardware.net/news/egypt-banks-apps-abroad-sim",
-"image": "https://arabhardware.net/storage/media/2026/12/img-ab638d6da10b-m5XsvyMT.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T13:48:29Z"
 },
 {
 "id": "de32eba283cc",
