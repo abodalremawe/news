@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T20:45:56Z",
+"generated_at": "2026-12-31T20:50:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -157,6 +157,16 @@
 "image": "https://s.france24.com/media/display/5c912b8e-f880-11f1-8ed1-5f8a868ba42f/w:1024/p:16x9/03b51a4dbb81790acf034bbc8e26503f2cc89e3c.jpg",
 "source": "فرانس 24",
 "time": "2026-12-31T17:32:41Z"
+},
+{
+"id": "e593cb200e7a",
+"sec": "world",
+"title": "غياب طويل يلوح في الأفق.. إندريك يتعرض لكسر في القدم ويستعد للخضوع لجراحة",
+"summary": "أعلن ريال مدريد إصابة مهاجمه البرازيلي إندريك بكسر في قدمه اليسرى يستدعي تدخلا جراحيا، دون تحديد موعد عودته إلى الملاعب.",
+"link": "https://www.aljazeera.net/sport/2026/12/31/%d8%ba%d9%8a%d8%a7%d8%a8-%d8%b7%d9%88%d9%8a%d9%84-%d9%8a%d9%84%d9%88%d8%ad-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d9%81%d9%82-%d8%a5%d9%86%d8%af%d8%b1%d9%8a%d9%83-%d9%8a%d8%aa%d8%b9%d8%b1%d8%b6?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b36aea43d-1798745764.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T17:30:00Z"
 },
 {
 "id": "4cc9aeb19a74",
@@ -477,16 +487,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/homealone-1-1798739290.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-31T15:10:10Z"
-},
-{
-"id": "db68a6178498",
-"sec": "world",
-"title": "الأسهم الأوروبية تختتم 2026 بمكاسب تقارب 12 بالمئة",
-"summary": "اختتمت الأسهم الأوروبية تداولات عام 2026 بمكاسب سنوية بلغت 11.9 بالمئة، مسجلة ارتفاعها السنوي الرابع على التوالي، رغم التقلبات التي شهدتها الأسواق العالمية نتيجة ارتفاع تكاليف الاقتراض وأسعار الطاقة والتوترات الجيوسياسية",
-"link": "https://www.skynewsarabia.com/business/1914919-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-2026-%D8%A8%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D8%AA%D9%82%D8%A7%D8%B1%D8%A8-12-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9",
-"image": "https://images.skynewsarabia.com/images/v1/2026/06/15/1875182/640/360/1-1875182.JPG",
-"source": "سكاي نيوز عربية",
-"time": "2026-12-31T15:08:39Z"
 },
 {
 "id": "660c4211d645",
