@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T22:10:49Z",
+"generated_at": "2026-12-31T22:15:57Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -147,16 +147,6 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5b6c/live/72e8f920-0550-11f2-83aa-1be806eb3ef7.jpg",
 "source": "بي بي سي عربي",
 "time": "2026-12-31T19:38:01Z"
-},
-{
-"id": "b49736d13bb1",
-"sec": "world",
-"title": "من يدفع فاتورة طلاق أوروبا والغاز الروسي؟",
-"summary": "يحظر الاتحاد الأوروبي استيراد الغاز الروسي المسال بموجب العقود طويلة الأجل بدءا من 2027، دون إلغائها تلقائيا، ما يهدد الشركات الأوروبية بنزاعات تحكيم ومطالبات مالية بمليارات اليورو.",
-"link": "https://www.aljazeera.net/ebusiness/2027/1/1/%d9%85%d9%86-%d9%8a%d8%af%d9%81%d8%b9-%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%b7%d9%84%d8%a7%d9%82-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%88%d8%a7%d9%84%d8%ba%d8%a7%d8%b2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2025/02/2201301369-1740496919.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T19:02:45Z"
 },
 {
 "id": "90aa82125388",
@@ -517,6 +507,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/7809-1798735469.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-31T16:44:26Z"
+},
+{
+"id": "917d24893d8d",
+"sec": "world",
+"title": "باكستان تعلن مقتل 23 جنديا و45 مسلحا في عمليتين ببلوشستان وخيبر بختونخوا",
+"summary": "قُتل 18 جنديا باكستانيا في هجوم بمسيّرات على نقطة أمنية شمالي نوشكي قرب الحدود الأفغانية، و5 آخرون في وزيرستان الجنوبية، وأعلن الجيش مقتل قيادي مطلوب في خيبر بختونخوا.",
+"link": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d9%85%d9%82%d8%aa%d9%84-23-%d8%ac%d9%86%d8%af%d9%8a%d8%a7-%d9%8845-%d9%85%d8%b3%d9%84%d8%ad%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b18cc1e4741-1796787230.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T16:40:24Z"
 },
 {
 "id": "6224d8c75b89",
