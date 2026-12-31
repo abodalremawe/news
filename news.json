@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T08:16:15Z",
+"generated_at": "2026-12-31T08:20:53Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 86
+"n": 85
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "35159c07174f",
+"sec": "world",
+"title": "سقوط حافلة سياحية في تركيا يودي بحياة 23 شخصاً",
+"summary": "ذكرت الحكومة أن الحافلة سقطت من ارتفاع 50 متراً في منطقة جبلية شرقي تركيا.",
+"link": "https://www.bbc.com/arabic/articles/c6x22w5w40ygo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-31T08:15:36Z"
+},
 {
 "id": "068e7a75eae0",
 "sec": "world",
@@ -307,16 +317,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-fbaf68e55bf9-2o62Zx4S.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-31T04:49:05Z"
-},
-{
-"id": "05377fba92b4",
-"sec": "world",
-"title": "مسنة غزية كفيفة تحفظ القرآن كاملا وتواصل تلاوته في خيام النزوح",
-"summary": "رغم فقدانها البصر وقسوة النزوح، تواصل المسنة الفلسطينية كريمة أبو شحمة تلاوة القرآن الكريم الذي تحفظه كاملا، داخل خيمتها بقطاع غزة، في قصة تجسد الصبر وقوة التمسك بكتاب الله وسط الحرب.",
-"link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d8%b3%d9%86%d8%a9-%d8%ba%d8%b2%d9%8a%d8%a9-%d9%83%d9%81%d9%8a%d9%81%d8%a9-%d8%aa%d8%ad%d9%81%d8%b8-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d9%83%d8%a7%d9%85%d9%84%d8%a7?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/46shs84y6sh8sy-1798698483.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-31T04:47:56Z"
 },
 {
 "id": "0e740a975dca",
