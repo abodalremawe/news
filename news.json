@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T21:31:12Z",
+"generated_at": "2026-12-31T21:35:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "bac55ccf224a",
+"sec": "tech",
+"title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+"summary": "تُلزم واشنطن «ستار كلاود» بتشغيل أول قمر بحلول نهاية 2033، وتمنحها حتى نهاية 2040 لاستكمال شبكة حوسبة تعتمد على وصلات ضوئية بين الأقمار. نُشر المقال واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+"link": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
+"image": "https://aitnews.com/wp-content/uploads/2027/01/starcloud-orbital-computing-6b7c9809ddfc.webp",
+"source": "البوابة التقنية",
+"time": "2026-12-31T21:30:15Z"
+},
 {
 "id": "1ef6781c6609",
 "sec": "tech",
@@ -271,7 +281,7 @@
 {
 "id": "fcb66e660ef8",
 "sec": "world",
-"title": "آخرهم امرأة وطفل اليوم.. 1436 شهيدا في غزة خلال 2026 رغم \"وقف إطلاق النار\"",
+"title": "آخرهم امرأة وطفل اليوم.. 1436 شهيدا في غزة خلال 2026 رغم وقف إطلاق النار",
 "summary": "رغم سريان وقف إطلاق النار، فإن قطاع غزة يودّع عام 2026 بحصيلة 1436 شهيدا بينهم 236 طفلا، و1.4 مليون نازح في الخيام، ونقص حاد في الدواء والغذاء.",
 "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a2%d8%ae%d8%b1%d9%87%d9%85-%d8%a7%d9%85%d8%b1%d8%a3%d9%87-%d9%88%d8%b7%d9%81%d9%84-%d8%a7%d9%84%d9%8a%d9%88%d9%85-1436-%d8%b4%d9%87%d9%8a%d8%af%d8%a7-%d9%81%d9%8a-%d8%ba%d8%b2%d8%a9?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b368405516bd-1798734853.jpg?resize=640%2C480",
@@ -1067,16 +1077,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-d5be368d3a30-46MjoH9W.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-29T16:58:41Z"
-},
-{
-"id": "63f12e7793e3",
-"sec": "tech",
-"title": "ثغرة حرجة في Livewire 4 تهدد تطبيقات Laravel | الإصلاح في الإصدار 4.4.14",
-"summary": "",
-"link": "https://arabhardware.net/news/livewire-critical-rce-pagination",
-"image": "https://arabhardware.net/storage/media/2026/12/img-c0febe63e567-XdSuN7tt.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T15:19:09Z"
 },
 {
 "id": "de32eba283cc",
