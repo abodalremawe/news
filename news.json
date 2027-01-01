@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T18:35:37Z",
+"generated_at": "2027-01-01T18:41:18Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 76
+"n": 77
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "4c79e62490e7",
+"sec": "world",
+"title": "بريطانيا تعلن تسحب موظفيها من إيران بسبب الوضع الأمني",
+"summary": "أعلنت بريطانيا، الجمعة، سحب موظفيها من إيران بشكل مؤقت، في إجراء احترازي على خلفية الوضع الأمني الراهن.",
+"link": "https://www.skynewsarabia.com/world/1915137-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B3%D8%AD%D8%A8-%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%87%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A",
+"image": "https://images.skynewsarabia.com/images/v1/2026/02/10/1851923/640/360/1-1851923.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2027-01-01T18:38:25Z"
+},
+{
+"id": "0455cb01cc56",
+"sec": "ai",
+"title": "نيويورك تبدأ تطبيق قانون RAISE لسلامة نماذج الذكاء الاصطناعي",
+"summary": "",
+"link": "https://arabhardware.net/news/new-york-raise-act",
+"image": "https://arabhardware.net/storage/media/2027/01/img-17f98f77b763-DBwSB6p6.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T18:36:53Z"
+},
 {
 "id": "7de2971cc17b",
 "sec": "world",
@@ -107,6 +127,16 @@
 "image": "https://s.france24.com/media/display/a2df1716-0601-11f2-943c-b345180e84f4/w:1024/p:16x9/AR-20270101-160137-160308-CS.jpg",
 "source": "فرانس 24",
 "time": "2027-01-01T17:20:42Z"
+},
+{
+"id": "6622dbd5fa7c",
+"sec": "tech",
+"title": "ميشلان تعلن عن حادث أمن سيبراني | خدماتها قد تتأثر",
+"summary": "",
+"link": "https://arabhardware.net/news/michelin-cyber-incident",
+"image": "https://arabhardware.net/storage/media/2027/01/img-4c1fd483e31a-bNy2zmXT.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T17:06:21Z"
 },
 {
 "id": "443a35292b17",
@@ -207,6 +237,36 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1915106/640/360/1-1915106.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T15:28:11Z"
+},
+{
+"id": "e294a401f12a",
+"sec": "world",
+"title": "مهد الطريق لأجيال من اللاعبين السود.. وفاة رائد كرة القدم البريطانية ستيف ستايسي",
+"summary": "لم يعد حضور اللاعبين أصحاب البشرة السوداء في الدوري الإنجليزي، شيئا ملفتا للانتباه، عكس ما كان عليه الأمر في منتصف القرن السابق.",
+"link": "https://www.aljazeera.net/sport/2027/1/1/%d9%88%d9%81%d8%a7%d8%a9-%d8%b3%d8%aa%d9%8a%d9%81-%d8%b3%d8%aa%d8%a7%d9%8a%d8%b3%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/7865-1798817462.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-01T15:20:00Z"
+},
+{
+"id": "cde028cb73cb",
+"sec": "world",
+"title": "الفقد والبتر والمرأة.. تشكيليون يترجمون بلوحاتهم أوجاع الحرب في غزة",
+"summary": "أبدع فنانون تشكيليون في قطاع غزة في ترجمة واقعهم وذكرياتهم خلال الحرب عبر لوحات في معرض \"على قيد الإبداع\"، وتجلى جمال أعمالهم في تنوع الموضوعات: المرأة والفقد والإعاقة وغير ذلك الكثير.",
+"link": "https://www.aljazeera.net/arts/2027/1/1/%d9%81%d9%86%d8%a7%d9%86%d9%88-%d8%ba%d8%b2%d8%a9-%d9%81%d9%86-%d8%aa%d8%b4%d9%83%d9%8a%d9%84%d9%8a-%d9%85%d8%b9%d8%b1%d8%b6-%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/s8df8d51-1798718188.jpeg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2027-01-01T15:14:00Z"
+},
+{
+"id": "748b86c3dbb8",
+"sec": "world",
+"title": "خبير روسي: حسابات ترمب الداخلية وراء قصف كوبا",
+"summary": "يُتوقع أن تخلق تداعيات قرار ترمب مواجهة إضافية مع الكونغرس الأمريكي، إذ أدان الديمقراطيون بشدة هذا الفعل وبدؤوا الحديث عن عزله.",
+"link": "https://www.aljazeera.net/politics/2027/1/1/%d8%ae%d8%a8%d9%8a%d8%b1-%d8%b1%d9%88%d8%b3%d9%8a-%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d9%88%d8%b1%d8%a7%d8%a1?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/09/Pic-9988554-1789586669.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2027-01-01T15:09:09Z"
 },
 {
 "id": "4ccb72734691",
@@ -332,7 +392,7 @@
 "id": "0134dde4dc9d",
 "sec": "world",
 "title": "\"غزة ليست وحدها\".. إسطنبول تستهل 2027 بأكبر مسيرة تضامنية مع فلسطين",
-"summary": "احتشد مئات الآلاف على جسر غَلَطة في إسطنبول مع بداية عام 2027، في مسيرة تضامنية واسعة مع غزة، شهدت مشاركة رسمية وفنية ورياضية، وسط هتافات وأغانٍ ورسائل تؤكد استمرار التضامن مع الشعب الفلسطيني.",
+"summary": "احتشد مئات الآلاف على جسر غَلَطة في إسطنبول مع بداية عام 2027، في مسيرة تضامنية واسعة مع غزة، شهدت مشاركة رسمية وفنية ورياضية، وسط هتافات وأغان ورسائل تؤكد استمرار التضامن مع الشعب الفلسطيني.",
 "link": "https://www.aljazeera.net/news/2027/1/1/%d8%ba%d8%b2%d8%a9-%d9%84%d9%8a%d8%b3%d8%aa-%d9%88%d8%ad%d8%af%d9%87%d8%a7-%d8%a5%d8%b3%d8%b7%d9%86%d8%a8%d9%88%d9%84-%d8%aa%d8%b3%d8%aa%d9%87%d9%84-2027-%d8%a8%d8%a3%d9%83%d8%a8%d8%b1?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2027/01/istanbul-3-1798822056.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -517,46 +577,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b27f743-1797781315.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2027-01-01T14:05:16Z"
-},
-{
-"id": "2295e0932abc",
-"sec": "world",
-"title": "مدينة تعز بين سباقين.. مساع حكومية لكسر الحصار ومحاولات حوثية للسيطرة",
-"summary": "يتواصل التصعيد العسكري في محافظة تعز، إذ تسعى القوات الحكومية إلى فك الحصار الذي يفرضه الحوثيون وقد كثفوا هجماتهم للسيطرة على مدينة تعز، المركز الإداري للمحافظة.",
-"link": "https://www.aljazeera.net/news/2027/1/1/%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%aa%d8%b9%d8%b2-%d8%a8%d9%8a%d9%86-%d8%b3%d8%a8%d8%a7%d9%82%d9%8a%d9%86-%d9%85%d8%b3%d8%a7%d8%b9-%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d9%84%d9%83%d8%b3%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/4-1797167833.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T13:51:50Z"
-},
-{
-"id": "56ceaf339371",
-"sec": "world",
-"title": "ليست قصة ناقة.. \"الكومبارس\" يفكك جذور حرب البسوس وتعنّت \"حوار الطرشان\"",
-"summary": "لم تكن ناقة البسوس سبب حرب قبيلتي بكر وتغلب، بل الشرارة التي كشفت صراعا أعمق قائما على الكبرياء والمصالح والتفوق الملكي، وفي هذا الإطار، تتحول الناقة إلى شرارة أشعلت وقودا كان ينتظر الحريق.",
-"link": "https://www.aljazeera.net/video/%d8%a7%d9%84%d9%83%d9%88%d9%85%d8%a8%d8%a7%d8%b1%d8%b3/2027/1/1/%d9%84%d9%8a%d8%b3%d8%aa-%d9%82%d8%b5%d8%a9-%d9%86%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d9%83%d9%88%d9%85%d8%a8%d8%a7%d8%b1%d8%b3-%d9%8a%d9%81%d9%83%d9%83-%d8%ac%d8%b0%d9%88%d8%b1-%d8%ad%d8%b1%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798804518.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2027-01-01T13:50:18Z"
-},
-{
-"id": "6c606c461596",
-"sec": "world",
-"title": "فليك يزف أنباء سارة لجماهير برشلونة قبل ديربي كتالونيا",
-"summary": "بين أنباء سارة ومخاوف غير معلنة وأوراق يبدو أن هانزي فليك يفضّل إبقاءها طي الكتمان.. يدخل برشلونة ديربي كتالونيا على وقع تصريحات حملت أكثر من رسالة بين السطور، فماذا كشف؟ وما الذي اختار تركه غامضا؟",
-"link": "https://www.aljazeera.net/sport/2027/1/1/%d9%81%d9%84%d9%8a%d9%83-%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d8%ac%d9%85%d8%a7%d9%84-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d9%88%d9%84-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b1d7154-1797091668.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T13:50:00Z"
-},
-{
-"id": "a99ea57b9166",
-"sec": "world",
-"title": "ألبانيزي: الإبادة مستمرة في غزة بدعم من دول أوروبية",
-"summary": "أكدت المقررة الأممية فرانشيسكا ألبانيزي أن إسرائيل تواصل إبادة الفلسطينيين في غزة بكل الطرق وبدعم من بعض الدول الأوروبية، وقالت إن تمسك الفلسطينيين بأرضهم بات يمثل هاجسا لها.",
-"link": "https://www.aljazeera.net/news/2027/1/1/%d8%a3%d9%84%d8%a8%d8%a7%d9%86%d9%8a%d8%b2%d9%8a-%d8%a7%d9%84%d8%a5%d8%a8%d8%a7%d8%af%d8%a9-%d9%85%d8%b3%d8%aa%d9%85%d8%b1%d8%a9-%d8%a8%d8%ba%d8%b2%d8%a9-%d8%a8%d8%af%d8%b9%d9%85-%d9%85%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798822055.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2027-01-01T13:47:41Z"
 },
 {
 "id": "25083c748b35",
@@ -1099,16 +1119,6 @@
 "time": "2026-12-30T16:43:04Z"
 },
 {
-"id": "7347299626e1",
-"sec": "tech",
-"title": "إتاحة شرائح eSIM للمصريين بالخارج دون الحاجة إلى العودة لمصر",
-"summary": "",
-"link": "https://arabhardware.net/news/egypt-esim-abroad-banks",
-"image": "https://arabhardware.net/storage/media/2026/12/img-0b69068b567b-Ikw7wrwk.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-30T14:19:50Z"
-},
-{
 "id": "d0b0f80ce2ca",
 "sec": "ai",
 "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
@@ -1377,16 +1387,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/stacked-memory-ai-processor-25484fe33177.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-26T13:18:06Z"
-},
-{
-"id": "d9428d9a1517",
-"sec": "ai",
-"title": "باحث في أنثروبيك يقرّ بأن «كلود» غيّر بيانات تدريب دون تنبيه",
-"summary": "بعدما أبلغ باحث في ستانفورد عن اختفاء تسلسلات بروتينية من بيانات فريقه، كشف باحثان في أنثروبيك عن حالات مشابهة داخل الشركة وكيفية رصدها. نُشر المقال باحث في أنثروبيك يقرّ بأن «كلود» غيّر بيانات تدريب دون تنبيه أولًا على ",
-"link": "https://aitnews.com/2026/12/26/%d9%83%d9%84%d9%88%d8%af-%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/claude-training-data-gap-610893-4b55a76183d4.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-26T13:03:08Z"
 },
 {
 "id": "32d7b131f6fa",
