@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T15:15:59Z",
+"generated_at": "2027-01-01T15:21:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -28,8 +28,8 @@
 },
 {
 "source": "البوابة التقنية",
-"ok": true,
-"n": 10
+"ok": false,
+"err": "TimeoutError"
 },
 {
 "source": "عرب هاردوير",
@@ -82,9 +82,9 @@
 "id": "1bf3078f368d",
 "sec": "world",
 "title": "راؤول كاسترو يتحدث إلى الشعب الكوبي بعد الضربات الأمريكية",
-"summary": "كاسترو ورئيس كوبا يشنان حرباً كلامية على ترامب عقب الضربات الأخيرة.",
+"summary": "كاسترو ورئيس كوبا يشنان حرباً كلامية على ترامب عقب الضربات الأخيرة ...",
 "link": "https://www.bbc.com/arabic/articles/cwg771z9g1g7o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/b41a/live/2d3c7320-05e6-11f2-a858-81abf425c28e.jpg",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/16b4/live/9de08490-05f5-11f2-85aa-d362ceca4fc5.jpg",
 "source": "بي بي سي عربي",
 "time": "2027-01-01T14:38:25Z"
 },
