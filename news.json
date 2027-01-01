@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T02:40:41Z",
+"generated_at": "2027-01-01T02:45:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914969/640/360/1-1914969.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T23:31:07Z"
+},
+{
+"id": "117dbb7bf0a1",
+"sec": "world",
+"title": "تهديد أمريكي بهجوم محتمل وطهران تتوعد وإسرائيل تفتح ملاجئها",
+"summary": "تُواصل إيران الرد على تهديدات ترمب من خلال رسائل تحذير وجهها وزير الخارجية الإيراني عباس عراقجي في مدرسة ميناب بمحافظة هرمزجان جنوبي إيران، مؤكدا جاهزية القوات المسلحة لصد أي هجمات أمريكية.",
+"link": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a8%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%ad%d8%aa%d9%85%d9%84-%d9%88%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/epa_6b36feb432d4-1798766260.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T23:15:33Z"
 },
 {
 "id": "5c27fbc553bd",
@@ -517,16 +527,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/PIc-9988744-1797616648.png?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2026-12-31T18:01:02Z"
-},
-{
-"id": "54440d8f513c",
-"sec": "world",
-"title": "إيران مباشر.. ترمب يلوح بالتصعيد وإسرائيل ترفع جاهزيتها",
-"summary": "يبحث الرئيس الأمريكي دونالد ترمب إمكانية استئناف العمليات العسكرية ضد إيران، في حين أكد وزير الخارجية الإيراني عباس عراقجي أن بلاده مستعدة للحرب أكثر من أي وقت مضى.",
-"link": "https://www.aljazeera.net/news/liveblog/2027/1/1/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-4-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/46shs8y4sh-1798528788.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T18:01:00Z"
 },
 {
 "id": "7f4954d113a8",
