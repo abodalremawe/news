@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T06:35:54Z",
+"generated_at": "2027-01-01T06:40:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "075c84114289",
+"sec": "tech",
+"title": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
+"summary": "",
+"link": "https://arabhardware.net/news/river-1-base-open-weight-model",
+"image": "https://arabhardware.net/storage/media/2027/01/img-d1871bb895a6-umtQ4vm7.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T06:37:17Z"
+},
 {
 "id": "207b919a0a1b",
 "sec": "world",
@@ -87,6 +97,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914927/640/360/1-1914927.png",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T05:12:01Z"
+},
+{
+"id": "d07d2d16301f",
+"sec": "ai",
+"title": "أنثروبيك تقر بإرسال عناوين محادثات Claude بالخطأ إلى شركة خارجية",
+"summary": "",
+"link": "https://arabhardware.net/news/anthropic-claude-titles-shared-sift",
+"image": "https://arabhardware.net/storage/media/2027/01/img-eb2109529918-nQylSKUC.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T05:07:35Z"
 },
 {
 "id": "15fddeab2b54",
@@ -1089,16 +1109,6 @@
 "time": "2026-12-29T23:42:00Z"
 },
 {
-"id": "5e1ae58bb6c2",
-"sec": "tech",
-"title": "ثغرة ConfusedTCP في نواة Linux تسمح بتعطيل خوادم عن بُعد",
-"summary": "",
-"link": "https://arabhardware.net/news/confusedtcp-linux-kernel-flaw",
-"image": "https://arabhardware.net/storage/media/2026/12/img-24dcfca474de-1yl9BJ9g.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T22:41:20Z"
-},
-{
 "id": "de32eba283cc",
 "sec": "ai",
 "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
@@ -1377,16 +1387,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/ai-shopping-agents-2d4ef988660e.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-25T17:09:13Z"
-},
-{
-"id": "c2a0263fc508",
-"sec": "ai",
-"title": "«ديب سيك» تتيح للمطوّرين البحث بصورة كاملة أو بجزء منها بسعر البحث النصي",
-"summary": "يمكن للتطبيقات البحث عن صور على الويب بوصف نصي أو بصورة مرجعية، وتحديد عنصر داخلها للعثور على صور مشابهة. وتتقاضى «ديب سيك» 75 سنتًا لكل ألف طلب يعيد نتائج. نُشر المقال «ديب سيك» تتيح للمطوّرين البحث بصورة كاملة أو بجزء ",
-"link": "https://aitnews.com/2026/12/25/%d8%af%d9%8a%d8%a8-%d8%b3%d9%8a%d9%83-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%84%d9%84%d9%85%d8%b7%d9%88%d8%b1%d9%8a%d9%86/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/deepseek-visual-search.jpg",
-"source": "البوابة التقنية",
-"time": "2026-12-25T16:40:59Z"
 },
 {
 "id": "32d7b131f6fa",
