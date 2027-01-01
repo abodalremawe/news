@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T07:35:40Z",
+"generated_at": "2027-01-01T07:41:37Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -187,6 +187,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914858/640/360/1-1914858.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T04:55:22Z"
+},
+{
+"id": "ce0893452eea",
+"sec": "world",
+"title": "إيران تعتزم استضافة اجتماع يضم 6 دول إقليمية لبحث أمن المنطقة",
+"summary": "أعلنت إيران عزمها استضافة اجتماع لوزراء خارجية 6 دول إقليمية، في الأيام المقبلة، لبحث الأمن وتعزيز الثقة والتعاون، بعد أقل من شهر على اجتماع جمع الدول نفسها في الدوحة لبحث خفض التصعيد.",
+"link": "https://www.aljazeera.net/news/2027/1/1/%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%a7%d8%b3%d8%aa%d8%b6%d8%a7%d9%81%d8%a9-%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9-%d9%88%d8%b2%d8%a7%d8%b1%d9%8a?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/8708-1796553702.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-01T04:26:33Z"
 },
 {
 "id": "aa3156a8c91e",
@@ -467,16 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2021/02/2C9A0353.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2027-01-01T01:05:04Z"
-},
-{
-"id": "77c405aef956",
-"sec": "world",
-"title": "ماكرون يستعرض إنجازاته وعثراته ويترك للتاريخ الحكم على رئاسته",
-"summary": "قال الرئيس الفرنسي إيمانويل ماكرون -في خطاب للفرنسيين بمناسبة العام الجديد- إن \"التاريخ سيحكم\" على عهد رئاسته، مضيفا \"حاولت كل يوم الوفاء بالالتزامات التي قطعتها لكم\".",
-"link": "https://www.aljazeera.net/news/2027/1/1/%d9%81%d9%8a-%d8%ae%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d8%a7%d9%83%d8%b1%d9%88%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/afp_6b370038a63b-1798766648.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T00:49:23Z"
 },
 {
 "id": "37abeb191f04",
