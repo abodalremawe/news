@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T00:15:45Z",
+"generated_at": "2027-01-01T00:40:55Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "2508652590a2",
+"sec": "world",
+"title": "هيئة بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بسلطنة عمان",
+"summary": "ذكرت ​هيئة ⁠عمليات التجارة البحرية البريطانية الجمعة، أن ناقلة أبلغت عن انفجار قبالة صحار في سلطنة عمان.",
+"link": "https://www.skynewsarabia.com/world/1914972-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A3%D8%A8%D9%84%D8%BA%D8%AA-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A8%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
+"image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914971/640/360/1-1914971.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2027-01-01T00:39:09Z"
+},
+{
 "id": "138eeafcc6bd",
 "sec": "world",
 "title": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
@@ -47,6 +57,16 @@
 "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/22aa/live/22b5a350-056d-11f2-b462-6bbda1ac84cb.jpg",
 "source": "بي بي سي عربي",
 "time": "2027-01-01T00:04:48Z"
+},
+{
+"id": "23f352aab950",
+"sec": "ai",
+"title": "OpenAI تعترف بخلل في Codex أرسل تعديلات الكود رغم إيقاف التحليلات",
+"summary": "",
+"link": "https://arabhardware.net/news/codex-git-diffs-analytics-bug",
+"image": "https://arabhardware.net/storage/media/2026/12/img-3bc6430f242e-XA1eGepf.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T23:47:39Z"
 },
 {
 "id": "1fbba91966d8",
@@ -67,6 +87,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914967/640/360/1-1914967.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T23:09:47Z"
+},
+{
+"id": "5542e7d356af",
+"sec": "tech",
+"title": "SpaceX تطلق نسخة تجريبية محدودة من Grok 5 للبرمجة والهندسة",
+"summary": "",
+"link": "https://arabhardware.net/news/grok-5-beta-launch",
+"image": "https://arabhardware.net/storage/media/2026/12/img-0b45691dcf67-vUFG14nk.webp",
+"source": "عرب هاردوير",
+"time": "2026-12-31T22:47:08Z"
 },
 {
 "id": "97225d019158",
@@ -137,6 +167,26 @@
 "image": "https://aitnews.com/wp-content/uploads/2027/01/starcloud-orbital-computing-6b7c9809ddfc.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-31T21:30:15Z"
+},
+{
+"id": "07233e3bc6c8",
+"sec": "world",
+"title": "حصر سلاح الفصائل.. هل تفقد إيران ذراعها العسكرية في العراق؟",
+"summary": "بين القبول المشروط بدمج الفصائل العراقية والتحفظ على نزع سلاحها، تواجه إيران تحديات إعادة تشكيل نفوذها العسكري والسياسي في العراق.",
+"link": "https://www.aljazeera.net/politics/2027/1/1/%d8%ad%d8%b5%d8%b1-%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%81%d8%b5%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d8%a9-%d9%87%d9%84-%d8%aa%d9%81%d9%82%d8%af?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/PIc-9988746-1797435807.png?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2026-12-31T21:27:21Z"
+},
+{
+"id": "c27283de5bdf",
+"sec": "world",
+"title": "أمريكا على صفيح ساخن.. 2027 عام الحسم السياسي وخلافة ترمب",
+"summary": "تتوقع وسائل إعلام أمريكية أن يشهد عام 2027 صداما بين ترمب والكونغرس حول الصلاحيات والحريات، وتنافسا على خلافته داخل الحزبين، بالتزامن مع تداعيات أزمات إيران وأوكرانيا وتحديات الذكاء الاصطناعي.",
+"link": "https://www.aljazeera.net/politics/2027/1/1/%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%b9%d9%84%d9%89-%d8%b5%d9%81%d9%8a%d8%ad-%d8%b3%d8%a7%d8%ae%d9%86-2027-%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%ad%d8%b3%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/11/ap_6b00e1f31da97-1795219955.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2026-12-31T21:18:55Z"
 },
 {
 "id": "1ef6781c6609",
@@ -421,7 +471,7 @@
 {
 "id": "54440d8f513c",
 "sec": "world",
-"title": "إيران مباشر.. انفجار 4 ناقلات نفط في هرمز وترمب يبحث استئناف الحرب",
+"title": "إيران مباشر.. ترمب يلوح بالتصعيد وإسرائيل ترفع جاهزيتها",
 "summary": "يبحث الرئيس الأمريكي دونالد ترمب إمكانية استئناف العمليات العسكرية ضد إيران، في حين أكد وزير الخارجية الإيراني عباس عراقجي أن بلاده مستعدة للحرب أكثر من أي وقت مضى.",
 "link": "https://www.aljazeera.net/news/liveblog/2027/1/1/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-4-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/46shs8y4sh-1798528788.jpg?resize=640%2C480",
@@ -459,16 +509,6 @@
 "time": "2026-12-31T17:54:00Z"
 },
 {
-"id": "761d340fcf2d",
-"sec": "world",
-"title": "كيف غزت ويكيبيديا العالم..؟ كتاب \"الملاذ الأخير الأفضل على الإنترنت\" لريتشارد كوك",
-"summary": "في الذكرى الـ25 لويكيبيديا: قراءة في مراجعة دوريان لينسكي لكتاب \"الملاذ الأخير الأفضل على الإنترنت\"، وأعباء الذكاء الاصطناعي على الموسوعة ونسختها العربية.",
-"link": "https://www.aljazeera.net/culture/2026/12/31/%d9%83%d9%8a%d9%81-%d8%ba%d8%b2%d8%aa-%d9%88%d9%8a%d9%83%d9%8a%d8%a8%d9%8a%d8%af%d9%8a%d8%a7-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%83%d8%aa%d8%a7%d8%a8?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/68708-1798735248.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2026-12-31T17:48:00Z"
-},
-{
 "id": "7f4954d113a8",
 "sec": "tech",
 "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
@@ -477,26 +517,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-1c5914856f9d-Q4pTRFLd.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-31T17:46:39Z"
-},
-{
-"id": "fcb66e660ef8",
-"sec": "world",
-"title": "آخرهم امرأة وطفل اليوم.. 1436 شهيدا في غزة خلال 2026 رغم وقف إطلاق النار",
-"summary": "رغم سريان وقف إطلاق النار، فإن قطاع غزة يودّع عام 2026 بحصيلة 1436 شهيدا بينهم 236 طفلا، و1.4 مليون نازح في الخيام، ونقص حاد في الدواء والغذاء.",
-"link": "https://www.aljazeera.net/news/2026/12/31/%d8%a2%d8%ae%d8%b1%d9%87%d9%85-%d8%a7%d9%85%d8%b1%d8%a3%d9%87-%d9%88%d8%b7%d9%81%d9%84-%d8%a7%d9%84%d9%8a%d9%88%d9%85-1436-%d8%b4%d9%87%d9%8a%d8%af%d8%a7-%d9%81%d9%8a-%d8%ba%d8%b2%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b368405516bd-1798734853.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T17:46:03Z"
-},
-{
-"id": "85b8e530956f",
-"sec": "world",
-"title": "من القاهرة إلى هوليود: خريطة سينما 2027 بين الحنين والمغامرة",
-"summary": "تراهن هوليود في 2027 على عودة سلاسل سينمائية شهيرة، وسط توقعات بإيرادات عالمية تبلغ 34.9 مليار دولار، فهل ينجح الحنين إلى الأعمال المألوفة في استقطاب الجمهور مجددا؟",
-"link": "https://www.aljazeera.net/arts/2026/12/31/%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d8%a5%d9%84%d9%89-%d9%87%d9%88%d9%84%d9%8a%d9%88%d8%af-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%b3%d9%8a%d9%86%d9%85%d8%a7-2027-%d8%a8%d9%8a%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/AdobeStock_189677235-1798749564.jpeg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T17:43:21Z"
 },
 {
 "id": "efc357abe395",
@@ -1079,16 +1099,6 @@
 "time": "2026-12-29T17:59:22Z"
 },
 {
-"id": "09d0e4c5fc71",
-"sec": "tech",
-"title": "لعبة The Survivalists مجانًا على Epic Games Store حتى 30 ديسمبر",
-"summary": "",
-"link": "https://arabhardware.net/news/the-survivalists-free-epic-games",
-"image": "https://arabhardware.net/storage/media/2026/12/img-d5be368d3a30-46MjoH9W.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T16:58:41Z"
-},
-{
 "id": "de32eba283cc",
 "sec": "ai",
 "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
@@ -1377,16 +1387,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/deepseek-visual-search.jpg",
 "source": "البوابة التقنية",
 "time": "2026-12-25T16:40:59Z"
-},
-{
-"id": "b2a09d0e3172",
-"sec": "ai",
-"title": "الهند تقترح خيارًا لتعطيل توصيات المنصات وتبحث صلاحيات وكلاء الذكاء الاصطناعي",
-"summary": "تشمل المقترحات إتاحة عرض المنشورات بترتيب زمني، واشتراط موافقة بشرية على إجراءات محدّدة ينفّذها وكلاء الذكاء الاصطناعي نيابةً عن المستخدمين. نُشر المقال الهند تقترح خيارًا لتعطيل توصيات المنصات وتبحث صلاحيات وكلاء الذكاء",
-"link": "https://aitnews.com/2026/12/25/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d8%aa%d9%88%d8%b5%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%88%d9%83%d9%84%d8%a7%d8%a1/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/india-feed-controls-ai-agents-35663893ccf6.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-25T15:18:56Z"
 },
 {
 "id": "32d7b131f6fa",
@@ -4986,5 +4986,5 @@
 "k": "2027-01-08T19:30:00Z"
 }
 ],
-"matches_at": "2027-01-01T00:11:32Z"
+"matches_at": "2027-01-01T00:40:55Z"
 }
