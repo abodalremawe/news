@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T00:40:55Z",
+"generated_at": "2027-01-01T00:45:43Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -39,6 +39,16 @@
 ],
 "items": [
 {
+"id": "138eeafcc6bd",
+"sec": "world",
+"title": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
+"summary": "بدأ المحتفلون في أنحاء العالم يوم الخميس توديع عام 2026 واستقبال العام الجديد 2027.",
+"link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/22aa/live/22b5a350-056d-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2027-01-01T00:45:07Z"
+},
+{
 "id": "2508652590a2",
 "sec": "world",
 "title": "هيئة بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بسلطنة عمان",
@@ -47,16 +57,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914971/640/360/1-1914971.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T00:39:09Z"
-},
-{
-"id": "138eeafcc6bd",
-"sec": "world",
-"title": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
-"summary": "بدأ المحتفلون في أنحاء العالم يوم الخميس توديع عام 2026 واستقبال العام الجديد 2027.",
-"link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/22aa/live/22b5a350-056d-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2027-01-01T00:04:48Z"
 },
 {
 "id": "23f352aab950",
