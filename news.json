@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T12:51:15Z",
+"generated_at": "2027-01-01T12:55:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 75
+"n": 76
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "138eeafcc6bd",
+"sec": "world",
+"title": "بالصور: كيف استقبل العالم سنة 2027؟",
+"summary": "بدأ المحتفلون في أنحاء العالم يوم الخميس توديع عام 2026 واستقبال العام الجديد 2027.",
+"link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/86fa/live/e4e06b80-05e1-11f2-857b-116d6e26972c.jpg",
+"source": "بي بي سي عربي",
+"time": "2027-01-01T12:55:06Z"
+},
+{
+"id": "035244e0ae0c",
+"sec": "world",
+"title": "دراسة: النمل يسعف جرحاه في أتون المعارك",
+"summary": "كشفت دراسة علمية حديثة أجراها باحثون في جامعة فورتسبورغ الألمانية ونُشرت في دورية \"Proceedings of the National Academy of Sciences\"، أن فصيلة النمل المحارب تطبق منظومة إسعافات أولية متكاملة لرعاية جرحاها في قلب ساحة القت",
+"link": "https://www.skynewsarabia.com/technology/1915062-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%86%D9%85%D9%84-%D9%8A%D8%B3%D8%B9%D9%81-%D8%AC%D8%B1%D8%AD%D8%A7%D9%87-%D8%A3%D8%AA%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83",
+"image": "https://images.skynewsarabia.com/images/v1/2024/07/03/1726450/640/360/1-1726450.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2027-01-01T12:51:17Z"
+},
 {
 "id": "35ae2d87e580",
 "sec": "world",
@@ -457,26 +477,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2025/11/%D9%85%D9%88%D8%B2%D9%85%D8%A8%D9%8A%D9%82-1763027963.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2027-01-01T09:36:10Z"
-},
-{
-"id": "f5dcb88759c0",
-"sec": "world",
-"title": "تحليل تكتيكي.. كيف يتطور أداء مانشستر يونايتد مع بوتشيتينو؟",
-"summary": "تطور أداء مانشستر يونايتد بشكل واضح مع ماوريسيو بوتشيتينو رغم البداية المترنحة، إلا أن المدرب الأرجنتيني بدأ يضع يده على مواطن القوة والضعف بوضوح.",
-"link": "https://www.aljazeera.net/sport/2027/1/1/%d8%aa%d8%ad%d9%84%d9%8a%d9%84-%d8%aa%d9%83%d8%aa%d9%8a%d9%83%d9%8a-%d9%83%d9%8a%d9%81-%d9%8a%d8%aa%d8%b7%d9%88%d8%b1-%d8%a3%d8%af%d8%a7%d8%a1-%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/getty_6b37770cd5-1798797068.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T09:30:00Z"
-},
-{
-"id": "013a21e00178",
-"sec": "world",
-"title": "في عالم يفيض بالغذاء.. لماذا تتسع رقعة الجوع والمجاعة؟",
-"summary": "تحوّل الجوع إلى سلاح حرب في عام 2026، مع مجاعات معلنة في غزة والسودان، وفي حين يعاني 35.5 مليون طفل سوء تغذية حادا، يفيض الكوكب بالطعام.",
-"link": "https://www.aljazeera.net/politics/2027/1/1/3-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b7%d9%86-%d8%ad%d8%b5%d8%a7%d8%af-%d8%ba%d8%b0%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-2026?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/8909-1798796440.jpg?resize=640%2C480&quality=80",
-"source": "الجزيرة نت",
-"time": "2027-01-01T09:19:08Z"
 },
 {
 "id": "7a0590c48b9b",
