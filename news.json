@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T04:31:07Z",
+"generated_at": "2027-01-01T04:41:07Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "234f588cb5e8",
+"sec": "tech",
+"title": "ولاية فيرجينيا تعلن حالة الطوارئ بعد هجمات سيبرانية على جهات حكومية",
+"summary": "",
+"link": "https://arabhardware.net/news/virginia-state-of-emergency-ai-cyberattacks",
+"image": "https://arabhardware.net/storage/media/2027/01/img-7b2881ce5e7b-He0uDbZw.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T03:42:54Z"
+},
 {
 "id": "8c0e3868d364",
 "sec": "world",
@@ -1087,16 +1097,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-24dcfca474de-1yl9BJ9g.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-29T22:41:20Z"
-},
-{
-"id": "479e090ded43",
-"sec": "tech",
-"title": "تأجيل لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027",
-"summary": "",
-"link": "https://arabhardware.net/news/warhammer-40000-dark-heresy-delayed",
-"image": "https://arabhardware.net/storage/media/2026/12/img-8aeacef06fa8-X8jxgwsS.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T20:29:35Z"
 },
 {
 "id": "de32eba283cc",
