@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T21:20:43Z",
+"generated_at": "2027-01-01T21:25:40Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -147,26 +147,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1915136/640/360/1-1915136.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T18:10:00Z"
-},
-{
-"id": "ff994deebe4e",
-"sec": "world",
-"title": "إيران مباشر.. ترمب يدرس خيارات التصعيد بشأن إيران واستنفار عسكري في إسرائيل",
-"summary": "يعقد ترمب مساء اليوم اجتماعا حول إيران مع كبار مسؤولي الأمن القومي في إدارته لدراسة خيارات التصعيد. وقالت مصادر إن الجيش الإسرائيلي في حالة تأهب قصوى ومستعد لاحتمال شن ضربات ضد إيران.",
-"link": "https://www.aljazeera.net/news/liveblog/2027/1/2/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%af%d8%b1%d8%b3-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d8%b9%d9%8a%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b3226bb61f15-1798448827.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T18:07:10Z"
-},
-{
-"id": "76bf3ecc357e",
-"sec": "world",
-"title": "اليمن مباشر.. القوات الحكومية تعلن صد هجوم في تعز والتحالف يدمر زورقا مفخخا جنوب البحر الأحمر",
-"summary": "يشهد اليمن تصعيدا متسارعا على وقع المواجهات المستمرة بين القوات الحكومية وجماعة أنصار الله (الحوثيين)، فيما تتصدر مدينة تعز ومحيطها واجهة التطورات وسط اشتباكات وقصف متبادل.",
-"link": "https://www.aljazeera.net/news/liveblog/2027/1/2/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b5%d8%af?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b351623-1798641187.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T18:01:49Z"
 },
 {
 "id": "c0cd22b6a2d6",
@@ -487,6 +467,26 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798829657.jpg?resize=640%2C480&quality=80",
 "source": "الجزيرة نت",
 "time": "2027-01-01T16:09:02Z"
+},
+{
+"id": "affbcb96e981",
+"sec": "world",
+"title": "الأقصى يودع عاما شهد أطول فترة إغلاق.. ماذا ينتظره في 2027؟",
+"summary": "على وقع تصعيد إسرائيلي ملحوظ يودع المسجد الأقصى عاما شهد أطول فترة إغلاق منذ احتلاله، ويدخل عاما جديدا مفتوحا على المجهول، وسط تحذيرات من مضي الاحتلال في نهج إبعاد المصلين وتكثيف اقتحامات المستوطنين.",
+"link": "https://www.aljazeera.net/politics/2027/1/1/%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89-%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%88%d9%86-%d8%a7%d9%82%d8%aa%d8%ad%d8%a7%d9%85-2?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2023/10/001-1697138508.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-01T15:43:44Z"
+},
+{
+"id": "371848d57c8b",
+"sec": "world",
+"title": "شجار سيدتين في السينما ينتهي بطعن",
+"summary": "خلاف بسيط بشأن آداب مشاهدة الأفلام في الأماكن العامة يتحول إلى حادثة عنف خطيرة، فماذا حدث؟",
+"link": "https://www.aljazeera.net/misc/2027/1/1/%d8%b4%d8%ac%d8%a7%d8%b1-%d8%b3%d9%8a%d8%af%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7-%d9%8a%d9%86%d8%aa%d9%87%d9%8a-%d8%a8%d8%b7%d8%b9%d9%86?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/skyn-1798828600.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2027-01-01T15:42:35Z"
 },
 {
 "id": "c2e09e40d92a",
