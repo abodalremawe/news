@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T06:10:44Z",
+"generated_at": "2027-01-01T06:15:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -137,16 +137,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914978/640/360/1-1914978.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T03:14:18Z"
-},
-{
-"id": "7f5795c664ed",
-"sec": "world",
-"title": "مدرب كاراتيه باكستاني ينهال باللكمات على لاعبة.. والأخيرة تخرج عن صمتها (فيديو)",
-"summary": "لكمات متتالية أمام الكاميرات أشعلت موجة غضب في باكستان، بعدما بدا أن اللاعبة تتلقى الضربات وسط أجواء أثارت علامات استفهام، قبل أن تخرج بتوضيح يكشف روايتها لما حدث.",
-"link": "https://www.aljazeera.net/sport/2027/1/1/%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d9%84%d8%a7%d8%b9%d8%a8%d8%a9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/sh3s51y3sshy-1798783129.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T03:06:24Z"
 },
 {
 "id": "968996cfa5dc",
@@ -527,6 +517,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/31/1914942/640/360/1-1914942.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T19:40:54Z"
+},
+{
+"id": "b797eba0a735",
+"sec": "world",
+"title": "ليبرمان يضع مهلة أمام مجلس السلام لنزع سلاح حماس، أو \"التدخل عسكرياً\"",
+"summary": "في حين لم يحدّد مجلس السلام موعداً لتجريد حماس من سلاحها، أفادت وسائل إعلام إسرائيلية الأسبوع الماضي بأن حكومة غادي آيزنكوت حدّدت في مباحثات مع ممثلي المجلس، الخامس عشر من نيسان/أبريل موعداً نهائيا لذلك.",
+"link": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5b6c/live/72e8f920-0550-11f2-83aa-1be806eb3ef7.jpg",
+"source": "بي بي سي عربي",
+"time": "2026-12-31T19:38:01Z"
 },
 {
 "id": "2b4f0d7c0b0f",
