@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T03:30:51Z",
+"generated_at": "2027-01-01T03:35:59Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "10eb5934722f",
+"sec": "world",
+"title": "ترامب يتوقع رحيل عائلة كاسترو عن كوبا",
+"summary": "قال الرئيس الأميركي دونالد ترامب، الخميس، إنه يتوقع رحيل عائلة كاسترو عن كوبا، بعد أيام من هجوم أميركي على الجزيرة.",
+"link": "https://www.skynewsarabia.com/world/1914984-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%83%D8%A7%D8%B3%D8%AA%D8%B1%D9%88-%D9%83%D9%88%D8%A8%D8%A7",
+"image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914983/640/360/1-1914983.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2027-01-01T03:30:21Z"
+},
 {
 "id": "e57dd04bb0be",
 "sec": "world",
@@ -517,16 +527,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/06/ap_6a2275129575f-1780643090.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-31T18:08:58Z"
-},
-{
-"id": "ff520f2abcb2",
-"sec": "world",
-"title": "الجيش اللبناني يؤكد \"احترام استقلال القضاء\" وأنصار حزب الله يقطعون عدة طرق",
-"summary": "قيادة الجيش اللبناني أكدت احترامها الكامل لاستقلال القضاء وثقتها بالمجلس العدلي الذي بات المرجع المختص للفصل في قضية تفجير مرفأ بيروت",
-"link": "https://www.bbc.com/arabic/articles/cq8jjewzmzk9o?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7ea4/live/ef443990-0513-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2026-12-31T18:07:40Z"
 },
 {
 "id": "7f4954d113a8",
