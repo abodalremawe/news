@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T02:16:01Z",
+"generated_at": "2027-01-01T02:40:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -49,6 +49,16 @@
 "time": "2027-01-01T02:14:41Z"
 },
 {
+"id": "04b443933ccc",
+"sec": "tech",
+"title": "قواعد IATA الجديدة تمنع المسافرين من حمل باور بانك أعلى من 100 واط ساعة",
+"summary": "",
+"link": "https://arabhardware.net/news/iata-power-bank-flight-rules",
+"image": "https://arabhardware.net/storage/uploads/2025-09/68d53520ea667.dsc8995.jpgmain68d535216e739.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T02:12:53Z"
+},
+{
 "id": "473bc903e4fc",
 "sec": "world",
 "title": "منها رأس السنة.. أيام ترتفع خلالها الوفيات بأمراض القلب",
@@ -57,6 +67,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/11/01/1901950/95/53/1-1901950.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T01:48:49Z"
+},
+{
+"id": "37abeb191f04",
+"sec": "tech",
+"title": "اليونان تحظر وسائل التواصل الاجتماعي على من هم دون 15 عامًا",
+"summary": "",
+"link": "https://arabhardware.net/news/greece-social-media-ban-under-15",
+"image": "https://arabhardware.net/storage/media/2026/12/img-666fce74ffbe-7TdeYfW7.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T00:47:39Z"
 },
 {
 "id": "138eeafcc6bd",
@@ -1077,26 +1097,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-8aeacef06fa8-X8jxgwsS.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-29T20:29:35Z"
-},
-{
-"id": "21d2d1786164",
-"sec": "tech",
-"title": "لجنة برلمانية مصرية توصي بحظر الترويج للعبة GTA 6 للأطفال",
-"summary": "",
-"link": "https://arabhardware.net/news/egypt-parliament-gta-6-recommendations",
-"image": "https://arabhardware.net/storage/media/2026/12/img-31d1ce34d18a-bJ9KD1nC.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T18:59:03Z"
-},
-{
-"id": "c1864143f78c",
-"sec": "tech",
-"title": "جوجل تكشف عن اختراق بيئة اختبار ونسخ كود يخص نموذجين من Gemini 4",
-"summary": "",
-"link": "https://arabhardware.net/news/google-gemini-code-exfiltration",
-"image": "https://arabhardware.net/storage/media/2026/12/img-79f9cde36579-TGbc4P4V.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T17:59:22Z"
 },
 {
 "id": "de32eba283cc",
@@ -4986,5 +4986,5 @@
 "k": "2027-01-08T19:30:00Z"
 }
 ],
-"matches_at": "2027-01-01T02:16:01Z"
+"matches_at": "2027-01-01T02:40:41Z"
 }
