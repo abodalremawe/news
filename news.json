@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T03:40:55Z",
+"generated_at": "2027-01-01T04:11:14Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -117,6 +117,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/11/01/1901950/95/53/1-1901950.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T01:48:49Z"
+},
+{
+"id": "77c405aef956",
+"sec": "world",
+"title": "ماكرون يستعرض إنجازاته وعثراته ويترك للتاريخ الحكم على رئاسته",
+"summary": "قال الرئيس الفرنسي إيمانويل ماكرون -في خطاب للفرنسيين بمناسبة العام الجديد- إن \"التاريخ سيحكم\" على عهد رئاسته، مضيفا \"حاولت كل يوم الوفاء بالالتزامات التي قطعتها لكم\".",
+"link": "https://www.aljazeera.net/news/2027/1/1/%d9%81%d9%8a-%d8%ae%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d8%a7%d9%83%d8%b1%d9%88%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/afp_6b370038a63b-1798766648.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2027-01-01T00:49:23Z"
 },
 {
 "id": "37abeb191f04",
@@ -517,16 +527,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/09/getty_6ab1135d12-1789989725.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2026-12-31T18:23:42Z"
-},
-{
-"id": "d902c68782b7",
-"sec": "world",
-"title": "شاهد.. لحظة سقوط كورتوا مصابا أمام جماهير ريال مدريد",
-"summary": "تعرض تيبو كورتوا لإصابة في كاحله الأيمن خلال تدريبات ريال مدريد المفتوحة أمام الجماهير، وسط تقديرات بغيابه لأسابيع.",
-"link": "https://www.aljazeera.net/sport/2027/1/1/%d8%b4%d8%a7%d9%87%d8%af-%d9%84%d8%ad%d8%b8%d8%a9-%d8%b3%d9%82%d9%88%d8%b7-%d9%83%d9%88%d8%b1%d8%aa%d9%88%d8%a7-%d9%85%d8%b5%d8%a7%d8%a8%d8%a7-%d8%a3%d9%85%d8%a7%d9%85?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/epa_6b36b0a89e5b-1798746280.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2026-12-31T18:15:00Z"
 },
 {
 "id": "7f4954d113a8",
@@ -4986,5 +4986,5 @@
 "k": "2027-01-08T19:30:00Z"
 }
 ],
-"matches_at": "2027-01-01T03:30:51Z"
+"matches_at": "2027-01-01T04:11:14Z"
 }
