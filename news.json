@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T08:35:40Z",
+"generated_at": "2027-01-01T08:40:46Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -69,11 +69,11 @@
 "time": "2027-01-01T08:15:34Z"
 },
 {
-"id": "4e72e40e9c58",
+"id": "2901fb7caf2a",
 "sec": "world",
-"title": "مقتل 10 فلسطينيين إثر ضربات إسرائيلية في غزة",
-"summary": "قال الدفاع المدني في قطاع غزة إن 10 أشخاص قتلوا إثر هجمات إسرائيلية على قطاع غزة الجمعة، في وقت أعلن فيه الجيش الإسرائيلي أنه قتل اثنين من عناصر حركة حماس في القطاع خلال هجوم شنه الأربعاء.",
-"link": "https://www.skynewsarabia.com/middle-east/1915001-%D9%85%D9%82%D8%AA%D9%84-10-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A5%D8%AB%D8%B1-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9",
+"title": "قتلى فلسطينيون إثر ضربات إسرائيلية في غزة",
+"summary": "قال الدفاع المدني في قطاع غزة إن 14 شخصا قتلوا إثر هجمات إسرائيلية على قطاع غزة الجمعة، في وقت أعلن فيه الجيش الإسرائيلي أنه قتل اثنين من عناصر حركة حماس في القطاع خلال هجوم شنه الأربعاء.",
+"link": "https://www.skynewsarabia.com/middle-east/1915001-%D9%82%D8%AA%D9%84%D9%89-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%88%D9%86-%D8%A5%D8%AB%D8%B1-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9",
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/23/1913027/640/360/1-1913027.JPG",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T08:08:31Z"
@@ -87,6 +87,16 @@
 "image": "https://s.france24.com/media/display/f40780fe-fef1-11f1-b1ee-c96e65c7c051/w:1024/p:16x9/main-evenements-2027.png",
 "source": "فرانس 24",
 "time": "2027-01-01T08:04:03Z"
+},
+{
+"id": "c4deba7c8b52",
+"sec": "tech",
+"title": "CISA تؤكد استغلال ثغرة في HaloPSA | التحديث وحده لا يكفي",
+"summary": "",
+"link": "https://arabhardware.net/news/halopsa-halo2shell-cisa-kev",
+"image": "https://arabhardware.net/storage/media/2027/01/img-c001cfd4e8dc-UfR0eLXJ.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T07:54:08Z"
 },
 {
 "id": "1b6df5cd701f",
@@ -197,16 +207,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914990/640/360/1-1914990.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T05:22:50Z"
-},
-{
-"id": "ed7deda90ef0",
-"sec": "world",
-"title": "ما لا تراه العين البشرية.. هكذا تكشف الأقمار الصناعية الكوارث الطبيعية",
-"summary": "يمكن لمنظومة متكاملة، من الأقمار الصناعية والذكاء الاصطناعي والرادارات وأجهزة الاستشعار والنماذج الحاسوبية، التقاط إشارات \"الغضب الماخي\" قبل وصولها للأرض.",
-"link": "https://www.aljazeera.net/science/2027/1/1/%d9%85%d8%a7-%d9%84%d8%a7-%d8%aa%d8%b1%d8%a7%d9%87-%d8%a7%d9%84%d8%b9%d9%8a%d9%86-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d9%8a%d8%a9-%d9%87%d9%83%d8%b0%d8%a7-%d8%aa%d9%83%d8%b4%d9%81?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Hurricane-Michael.jpg-1798673329.webp?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T05:16:35Z"
 },
 {
 "id": "afd714411510",
@@ -467,6 +467,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1914978/640/360/1-1914978.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T03:14:18Z"
+},
+{
+"id": "45c95d87553d",
+"sec": "world",
+"title": "ترمب يتوقع رحيل عائلة كاسترو عن كوبا ويلمّح لاحتمال ضربات جديدة",
+"summary": "قال الرئيس الأمريكي دونالد ترمب إن عائلة كاسترو ستغادر كوبا، ملمحا إلى احتمال شن هجمات أمريكية جديدة على الجزيرة، في ظل تصاعد الضغوط على الحكومة الشيوعية.",
+"link": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%b1%d8%ad%d9%8a%d9%84-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d9%83%d8%a7%d8%b3%d8%aa%d8%b1%d9%88-%d8%b9%d9%86-%d9%83%d9%88%d8%a8%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2026/08/65465-1786131885.png?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-01T03:13:53Z"
 },
 {
 "id": "04b443933ccc",
@@ -1097,16 +1107,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-a5e419f14485-qI3o323F.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-30T00:41:51Z"
-},
-{
-"id": "6072c11e4f18",
-"sec": "tech",
-"title": "ثغرة في glibc تمنح صلاحيات root على Linux | الإصلاح صدر في 8 ديسمبر",
-"summary": "",
-"link": "https://arabhardware.net/news/glibc-local-root-flaw",
-"image": "https://arabhardware.net/storage/media/2026/12/img-c493f2b734f4-gE9y4RMP.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-29T23:42:00Z"
 },
 {
 "id": "de32eba283cc",
