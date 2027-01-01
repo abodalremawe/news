@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T22:35:44Z",
+"generated_at": "2027-01-01T22:40:44Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 77
+"n": 78
 },
 {
 "source": "فرانس 24 رياضة",
@@ -39,6 +39,26 @@
 ],
 "items": [
 {
+"id": "c55e05bb2b07",
+"sec": "world",
+"title": "انفجار يهز حياً بـ \"أكمله\" في نيويورك ويسفر عن 8 إصابات",
+"summary": "فرضت فرق الإطفاء في نيويورك طوقاً أمنياً حول الشارع الذي وقع فيه الانفجار، ودعوا الناس إلى الابتعاد عن موقع الحادث، فيما واصلوا التحقيق وتفقد الأضرار التي لحقت بمبانٍ مجاورة.",
+"link": "https://www.bbc.com/arabic/articles/cqzjj4km7k4po?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3e50/live/885f9290-0628-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2027-01-01T22:38:19Z"
+},
+{
+"id": "e18e81f75837",
+"sec": "world",
+"title": "ترامب يجتمع بفريق الأمن القومي لمناقشة ضرب إيران",
+"summary": "عقد الرئيس الأميركي دونالد ترامب اجتماعات مع فريقه للأمن القومي، الجمعة، لمناقشة خيارات توجيه ضربات لإيران، وذلك وفق صحيفة \"وول ستريت جورنال\"، في أحدث إشارة على أنه يدرس بجدية استئناف الحرب.",
+"link": "https://www.skynewsarabia.com/middle-east/1915155-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AC%D8%AA%D9%85%D8%B9-%D8%A8%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+"image": "https://images.skynewsarabia.com/images/v1/2027/01/02/1915154/640/360/1-1915154.jpg",
+"source": "سكاي نيوز عربية",
+"time": "2027-01-01T22:36:23Z"
+},
+{
 "id": "ed2a77df53b5",
 "sec": "world",
 "title": "انفجارات في مدينة مشهد الإيرانية",
@@ -47,16 +67,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/02/1915153/640/360/1-1915153.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T22:19:20Z"
-},
-{
-"id": "c55e05bb2b07",
-"sec": "world",
-"title": "انفجار يهز حي بـ \"أكمله\" في نيويورك يسفر عن 8 إصابات",
-"summary": "فرضت فرق الإطفاء في نيويورك طوقاً أمنياً حول الشارع الذي وقع فيه الانفجار، ودعوا الناس إلى الابتعاد عن موقع الحادث، فيما واصلوا التحقيق وتفقد الأضرار التي لحقت بمبانٍ مجاورة.",
-"link": "https://www.bbc.com/arabic/articles/cqzjj4km7k4po?at_medium=RSS&at_campaign=rss",
-"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/3e50/live/885f9290-0628-11f2-b462-6bbda1ac84cb.jpg",
-"source": "بي بي سي عربي",
-"time": "2027-01-01T22:01:06Z"
 },
 {
 "id": "829789e9f34c",
@@ -77,6 +87,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1915119/640/360/1-1915119.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T21:44:58Z"
+},
+{
+"id": "5130a0da2fe7",
+"sec": "tech",
+"title": "الهند تلزم واتساب وتيليجرام بربط الحسابات بشريحة الهاتف بدءًا من 1 يناير",
+"summary": "",
+"link": "https://arabhardware.net/news/india-sim-binding-messaging-apps",
+"image": "https://arabhardware.net/storage/media/2027/01/img-d1be7b720f61-JN1wJqOc.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T21:27:07Z"
 },
 {
 "id": "2dea150be813",
@@ -147,6 +167,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1915133/640/360/1-1915133.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T19:20:26Z"
+},
+{
+"id": "6ccf1cd14985",
+"sec": "world",
+"title": "أُبرم بوساطة قطرية.. الاتحاد الأفريقي يرحب باتفاق الهدنة في الكونغو الديمقراطية",
+"summary": "مفوضية الاتحاد الأفريقي رحبت باتفاق الهدنة الذي تم التوصل إليه لوقف النزاع لمدة شهر في شرقي الكونغو الديمقراطية، بعد وساطة قادتها دولة قطر.",
+"link": "https://www.aljazeera.net/news/2027/1/2/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%8a%d8%b1%d8%ad%d8%a8-%d8%a8%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9?traffic_source=rss",
+"image": "",
+"source": "الجزيرة نت",
+"time": "2027-01-01T19:12:30Z"
 },
 {
 "id": "05a48c5a9ca2",
@@ -221,8 +251,8 @@
 {
 "id": "7425a88ceaf5",
 "sec": "world",
-"title": "وسائل إعلام سورية: انفجار يهز مدينة نوى بريف درعا الغربي تزامنا مع تحليق لطائرات الاحتلال فوق المحافظة",
-"summary": "التفاصيل بعد قليل..",
+"title": "انفجار يهز مدينة نوى بريف درعا وأنباء عن تصدي الاحتلال لمسيرة مجهولة",
+"summary": "هز انفجار قوي مدينة نوى بريف درعا الغربي تزامنا مع تحليق لطائرات الاحتلال فوق المحافظة. وقالت الإخبارية السورية إن الانفجار ناجم عن تصدي الاحتلال لطائرة مسيّرة.",
 "link": "https://www.aljazeera.net/news/2027/1/2/%d9%88%d8%b3%d8%a7%d8%a6%d9%84-%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%b3%d9%88%d8%b1%d9%8a%d8%a9-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%8a%d9%87%d8%b2-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%86%d9%88%d9%89?traffic_source=rss",
 "image": "",
 "source": "الجزيرة نت",
@@ -477,26 +507,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/11/afp_6b0b2f307d36-1795895088.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2027-01-01T16:42:14Z"
-},
-{
-"id": "c75984968c4b",
-"sec": "world",
-"title": "فيديو لحادث مروّع في الهند يسفر عن سقوط قتلى",
-"summary": "استُهل العام الجديد بمأساة في الهند، إثر مصرع ثلاث مهندسات برمجيات شابات وإصابة شخصين آخرين في حادث سير وقع، فجر الجمعة، بمنطقة تيروباتي في ولاية أندرا براديش.",
-"link": "https://www.skynewsarabia.com/varieties/1915078-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B3%D9%82%D9%88%D8%B7-%D9%82%D8%AA%D9%84%D9%89",
-"image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1915077/640/360/1-1915077.jpeg",
-"source": "سكاي نيوز عربية",
-"time": "2027-01-01T16:34:10Z"
-},
-{
-"id": "ae4c91970cbf",
-"sec": "world",
-"title": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز",
-"summary": "قال مفوض الطاقة الأوروبي دان يورغنسن إن روسيا استخدمت الطاقة سلاحا للضغط والابتزاز، لكن هذا سوف ينتهي مع الحظر على استيراد الغاز الطبيعي المسال الروسي.",
-"link": "https://www.aljazeera.net/ebusiness/2027/1/1/%d9%85%d9%81%d9%88%d8%b6-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%ba%d8%a7%d8%b2-%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/epa_6b37d8d5ccd8-1798822101.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T16:33:44Z"
 },
 {
 "id": "c2e09e40d92a",
@@ -1107,16 +1117,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-59174c802057-XzooW0LV.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-30T18:01:06Z"
-},
-{
-"id": "58cf0d799d4d",
-"sec": "tech",
-"title": "لعبة Another Crab's Treasure مجانًا على Epic Games Store حتى 31 ديسمبر",
-"summary": "",
-"link": "https://arabhardware.net/news/another-crabs-treasure-free-epic-games",
-"image": "https://arabhardware.net/storage/media/2026/12/img-1051c0c801b7-sVbR7mmY.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-30T17:00:26Z"
 },
 {
 "id": "d0b0f80ce2ca",
@@ -5016,5 +5016,5 @@
 "k": "2027-01-09T19:00:00Z"
 }
 ],
-"matches_at": "2027-01-01T22:25:43Z"
+"matches_at": "2027-01-01T22:40:44Z"
 }
