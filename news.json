@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T20:26:12Z",
+"generated_at": "2027-01-01T20:41:15Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -19,7 +19,7 @@
 {
 "source": "سكاي نيوز عربية",
 "ok": true,
-"n": 78
+"n": 77
 },
 {
 "source": "فرانس 24 رياضة",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b9b39bf32cdc",
+"sec": "tech",
+"title": "جوجل ترفع أسعار هواتف Pixel 11 في أمريكا بما يصل إلى 350 دولارًا",
+"summary": "",
+"link": "https://arabhardware.net/news/google-pixel-11-price-increase",
+"image": "https://arabhardware.net/storage/media/2027/01/img-0c183b4e8c4c-jkwOCSuq.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-01T19:56:34Z"
+},
 {
 "id": "938206ea431b",
 "sec": "world",
@@ -469,11 +479,11 @@
 "time": "2027-01-01T15:20:00Z"
 },
 {
-"id": "cde028cb73cb",
+"id": "0fb537d2dd89",
 "sec": "world",
 "title": "الفقد والبتر والمرأة.. تشكيليون يترجمون بلوحاتهم أوجاع الحرب في غزة",
 "summary": "أبدع فنانون تشكيليون في قطاع غزة في ترجمة واقعهم وذكرياتهم خلال الحرب عبر لوحات في معرض \"على قيد الإبداع\"، وتجلى جمال أعمالهم في تنوع الموضوعات: المرأة والفقد والإعاقة وغير ذلك الكثير.",
-"link": "https://www.aljazeera.net/arts/2027/1/1/%d9%81%d9%86%d8%a7%d9%86%d9%88-%d8%ba%d8%b2%d8%a9-%d9%81%d9%86-%d8%aa%d8%b4%d9%83%d9%8a%d9%84%d9%8a-%d9%85%d8%b9%d8%b1%d8%b6-%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9?traffic_source=rss",
+"link": "https://www.aljazeera.net/culture/2027/1/1/%d9%81%d9%86%d8%a7%d9%86%d9%88-%d8%ba%d8%b2%d8%a9-%d9%81%d9%86-%d8%aa%d8%b4%d9%83%d9%8a%d9%84%d9%8a-%d9%85%d8%b9%d8%b1%d8%b6-%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/s8df8d51-1798718188.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2027-01-01T15:14:00Z"
@@ -1107,16 +1117,6 @@
 "image": "https://arabhardware.net/storage/media/2026/12/img-1051c0c801b7-sVbR7mmY.webp",
 "source": "عرب هاردوير",
 "time": "2026-12-30T17:00:26Z"
-},
-{
-"id": "cc3523308684",
-"sec": "tech",
-"title": "Ubiquiti تصلح 10 ثغرات في UniFi OS بينها 3 حرجة | حدّث جهازك الآن!",
-"summary": "",
-"link": "https://arabhardware.net/news/ubiquiti-unifi-os-critical-flaws",
-"image": "https://arabhardware.net/storage/media/2026/12/img-542b2a7e2657-dk8LCDSx.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-30T16:43:04Z"
 },
 {
 "id": "d0b0f80ce2ca",
@@ -5181,5 +5181,5 @@
 "k": "2027-01-08T19:30:00Z"
 }
 ],
-"matches_at": "2027-01-01T20:16:13Z"
+"matches_at": "2027-01-01T20:41:15Z"
 }
