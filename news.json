@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T16:35:53Z",
+"generated_at": "2027-01-02T16:40:41Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -23,8 +23,8 @@
 },
 {
 "source": "فرانس 24 رياضة",
-"ok": true,
-"n": 30
+"ok": false,
+"err": "HTTPError"
 },
 {
 "source": "البوابة التقنية",
@@ -38,6 +38,26 @@
 }
 ],
 "items": [
+{
+"id": "8776363f256b",
+"sec": "tech",
+"title": "تسلا تعلن رقمًا قياسيًا بتسليم 511 ألف سيارة في الربع الرابع من 2026",
+"summary": "",
+"link": "https://arabhardware.net/news/tesla-q4-2026-deliveries-record",
+"image": "https://arabhardware.net/storage/media/2027/01/img-d5189f9311c7-6sWPpnjd.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-02T16:37:14Z"
+},
+{
+"id": "3ee5244b21ca",
+"sec": "world",
+"title": "حرب متجددة على إيران.. كيف سيتعامل ترامب مع ضغط الديمقراطيين في الكونغرس؟",
+"summary": "قال الرئيس دونالد ترامب السبت إن الحرب في الشرق الأوسط ستستمر حتى \"تدمير آلة الحرب الإيرانية\"، وذلك غداة تجدد الضربات الأميركية الإسرائيلية على الجمهورية الإسلامية.",
+"link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%AD%D8%B1%D8%A8-%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%83%D9%8A%D9%81-%D8%B3%D9%8A%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D8%B9-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3",
+"image": "https://s.france24.com/media/display/fdac4cc2-06c9-11f2-896b-595a5dbdf734/w:1024/p:16x9/AR-20270102-172049-172605-CS.jpg",
+"source": "فرانس 24",
+"time": "2027-01-02T16:35:58Z"
+},
 {
 "id": "6a9fd0c8a098",
 "sec": "world",
@@ -87,6 +107,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/04/28/1866609/95/53/1-1866609.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-02T16:09:38Z"
+},
+{
+"id": "fc3ae3b91fb3",
+"sec": "tech",
+"title": "فودافون مصر تتيح دقائق مجانية للمكالمات الدولية والتجوال في 7 دول عربية",
+"summary": "",
+"link": "https://arabhardware.net/news/vodafone-egypt-free-calls-roaming",
+"image": "https://arabhardware.net/storage/uploads/2021-11/vodafonemain618ba0533588c.jpg",
+"source": "عرب هاردوير",
+"time": "2027-01-02T16:07:36Z"
 },
 {
 "id": "2fe44024e584",
@@ -187,6 +217,16 @@
 "image": "https://s.france24.com/media/display/3277cbd0-06ba-11f2-a2ac-b345180e84f4/w:1024/p:16x9/AFP-20270102-E3UW77E-v1-HighRes-UsIsraelIranPoliticsTrump.jpg",
 "source": "فرانس 24",
 "time": "2027-01-02T15:12:07Z"
+},
+{
+"id": "96f97aa378df",
+"sec": "tech",
+"title": "AlmaLinux تؤكد اختراق نظام تتبع الأخطاء وتغير كلمات مرور مستخدميه",
+"summary": "",
+"link": "https://arabhardware.net/news/almalinux-bug-tracker-breach",
+"image": "https://arabhardware.net/storage/media/2027/01/img-1edf7cfa727b-Kf4SLdaB.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-02T15:08:22Z"
 },
 {
 "id": "4c1eb13d4300",
@@ -427,16 +467,6 @@
 "image": "https://s.france24.com/media/display/72daafb4-06ae-11f2-8a05-b345180e84f4/w:1024/p:16x9/AR-20270102-140848-141045-CS.jpg",
 "source": "فرانس 24",
 "time": "2027-01-02T13:19:23Z"
-},
-{
-"id": "dcd8afacca74",
-"sec": "world",
-"title": "حين تدوي صفارات الإنذار.. كيف نطمئن أطفالنا؟",
-"summary": "حين تدوي صفارات الإنذار، لا يحتاج الطفل إلى من يبدد مخاوفه بوعود لا يمكن ضمانها، بل إلى من يساعده على التعامل مع الخوف ويمنحه الشعور بالأمان وسط أجواء القلق.",
-"link": "https://www.aljazeera.net/family/2027/1/2/%d8%ad%d9%8a%d9%86-%d8%aa%d8%af%d9%88%d9%8a-%d8%b5%d9%81%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%86%d8%b0%d8%a7%d8%b1-%d9%83%d9%8a%d9%81-%d9%86%d8%b7%d9%85%d8%a6%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/4491-1798905342.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-02T13:18:08Z"
 },
 {
 "id": "b4a39c5d2be2",
@@ -1049,16 +1079,6 @@
 "time": "2026-12-31T18:46:09Z"
 },
 {
-"id": "7f4954d113a8",
-"sec": "tech",
-"title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
-"summary": "",
-"link": "https://arabhardware.net/news/haseen-ai-questions-paused",
-"image": "https://arabhardware.net/storage/media/2026/12/img-1c5914856f9d-Q4pTRFLd.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-31T17:46:39Z"
-},
-{
 "id": "efc357abe395",
 "sec": "sports",
 "title": "أولى صفقات الشتاء.. الأهلي المصري يضم صانع ألعاب لـ5 مواسم",
@@ -1067,26 +1087,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914260/640/360/1-1914260.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2026-12-31T17:32:46Z"
-},
-{
-"id": "230526e2aa0e",
-"sec": "tech",
-"title": "لعبة PAYDAY 3 مجانًا على Epic Games Store حتى 7 يناير 2027",
-"summary": "",
-"link": "https://arabhardware.net/news/payday-3-free-epic-games",
-"image": "https://arabhardware.net/storage/media/2026/12/img-9a6722a94dae-PlRRCxT2.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-31T16:45:48Z"
-},
-{
-"id": "6224d8c75b89",
-"sec": "tech",
-"title": "دليل اختيار لابتوب ROG في موسم الأعياد | من RTX 5050 حتى RTX 5090",
-"summary": "",
-"link": "https://arabhardware.net/articles/rog-laptops-holiday-buying-guide-2026",
-"image": "https://arabhardware.net/storage/media/2026/12/91596-nGtTeApq.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-31T16:14:59Z"
 },
 {
 "id": "4ae946132845",
