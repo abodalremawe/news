@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T02:35:39Z",
+"generated_at": "2027-01-02T02:40:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -77,6 +77,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2026/09/03/1889702/640/360/1-1889702.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-02T01:46:00Z"
+},
+{
+"id": "dbf64f3cb3e2",
+"sec": "tech",
+"title": "كارت RTX 3060 يعود إلى صدارة كروت الشاشة على Steam في ديسمبر",
+"summary": "",
+"link": "https://arabhardware.net/news/steam-hardware-survey-december-2026",
+"image": "https://arabhardware.net/storage/media/2027/01/img-5392e3bb6634-V9sP1rUA.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-02T01:40:10Z"
 },
 {
 "id": "e16fec53c3ec",
@@ -1107,16 +1117,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/grok-claude-ai-model-training-3430771e7dcb.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-30T19:21:24Z"
-},
-{
-"id": "29b2bb87d927",
-"sec": "tech",
-"title": "تسوية تجعل 90 دقيقة حدًا يوميًا افتراضيًا لمراهقي سناب شات في أمريكا",
-"summary": "",
-"link": "https://arabhardware.net/news/snapchat-teen-limits-settlement",
-"image": "https://arabhardware.net/storage/media/2026/12/img-59174c802057-XzooW0LV.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-30T18:01:06Z"
 },
 {
 "id": "d0b0f80ce2ca",
@@ -5016,5 +5016,5 @@
 "k": "2027-01-09T19:00:00Z"
 }
 ],
-"matches_at": "2027-01-02T02:21:04Z"
+"matches_at": "2027-01-02T02:40:45Z"
 }
