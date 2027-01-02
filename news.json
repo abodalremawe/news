@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T04:10:46Z",
+"generated_at": "2027-01-02T04:15:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b9d06edccdd6",
+"sec": "world",
+"title": "ما هي \"أم القنابل\"؟",
+"summary": "نقلت شبكة \"سي إن إن\" عن مصادر مطلعة قولها إن الجيش يدرس الاستخدام المحتمل لقنبلة \"جي بي يو-43/بي\" والمعروفة باسم \"أم القنابل\" ضد البنية التحتية للطاقة والمواقع النووية الإيرانية.",
+"link": "https://www.bbc.com/arabic/articles/c6ly0gdxd5jlo?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1649/live/7ce8c290-0661-11f2-85c0-1b240d488de3.jpg",
+"source": "بي بي سي عربي",
+"time": "2027-01-02T04:10:35Z"
+},
 {
 "id": "1ff9d6428d42",
 "sec": "world",
@@ -447,16 +457,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/Routes-1797337195.png?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2027-01-01T21:39:11Z"
-},
-{
-"id": "feb38178c211",
-"sec": "world",
-"title": "مشهد كانت البداية.. ما الأهداف التي قصفتها أمريكا وإسرائيل في إيران؟",
-"summary": "أطلقت الولايات المتحدة وإسرائيل هجوما مشتركا واسعا على إيران ليل الجمعة/السبت، حيث دوّت الانفجارات في طهران ومدن عدة وسط أنباء عن استهداف المرشد الإيراني مجتبى خامنئي.",
-"link": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d9%86%d8%a8%d8%a7%d8%a1-%d8%b9%d9%86-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a9-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%b1%d8%b4%d8%af-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/afp_6b383cc1180d-1798847681.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T21:32:20Z"
 },
 {
 "id": "5130a0da2fe7",
