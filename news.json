@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T00:05:37Z",
+"generated_at": "2027-01-02T00:16:11Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -177,16 +177,6 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/01/1915052/640/360/1-1915052.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-01T21:00:12Z"
-},
-{
-"id": "ab3a8ae54959",
-"sec": "world",
-"title": "اتفاق مبدئي وعقبتان أمام استحواذ تركي آل الشيخ على ديربي كاونتي",
-"summary": "تزايد الاستثمار العربي في أندية إنجلترا، فبعد سيتي ونيوكاسل، يأتي الدور على نادي دربي كاونتي",
-"link": "https://www.aljazeera.net/sport/2027/1/2/%d8%aa%d8%b1%d9%83%d9%8a-%d8%a2%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%af%d9%8a%d8%b1%d8%a8%d9%8a-%d9%83%d8%a7%d9%88%d9%86%d8%aa%d9%8a?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/getty_6b38015779-1798832471.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-01T21:00:00Z"
 },
 {
 "id": "c22bc5da9da9",
@@ -497,6 +487,16 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2027/01/epa_6b37f850ed47-1798830160.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2027-01-01T17:55:00Z"
+},
+{
+"id": "948b9e21567a",
+"sec": "world",
+"title": "طائرات التزود بالوقود في إسرائيل.. ماذا تكشف عن احتمالات ضرب إيران؟",
+"summary": "تتصاعد مؤشرات المواجهة العسكرية بين الولايات المتحدة وإيران، وسط تحركات جوية أمريكية وتأهب إسرائيلي وتهديدات إيرانية برد واسع النطاق.",
+"link": "https://www.aljazeera.net/politics/2027/1/1/%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b2%d9%88%d8%af-%d8%a8%d8%a7%d9%84%d9%88%d9%82%d9%88%d8%af-%d9%81%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%85%d8%a7%d8%b0%d8%a7?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798835800.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-01T17:48:42Z"
 },
 {
 "id": "6622dbd5fa7c",
@@ -5016,5 +5016,5 @@
 "k": "2027-01-09T19:00:00Z"
 }
 ],
-"matches_at": "2027-01-01T23:50:41Z"
+"matches_at": "2027-01-02T00:16:11Z"
 }
