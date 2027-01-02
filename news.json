@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T10:35:58Z",
+"generated_at": "2027-01-02T10:40:42Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -147,6 +147,16 @@
 "image": "https://images.skynewsarabia.com/images/v2/2026/12/08/1909637/95/53/1-1909637.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-02T09:48:15Z"
+},
+{
+"id": "c407950f6ec8",
+"sec": "tech",
+"title": "شركة Loongson تعرض معالج 3B6600 لأول مرة وتقارنه بالجيل 15 من Intel",
+"summary": "",
+"link": "https://arabhardware.net/news/loongson-3b6600-first-look",
+"image": "https://arabhardware.net/storage/media/2027/01/img-f8da13fd360d-l2mO3RNa.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-02T09:44:21Z"
 },
 {
 "id": "8b91591130d9",
@@ -299,6 +309,26 @@
 "time": "2027-01-02T07:12:23Z"
 },
 {
+"id": "6f8be6bdfacb",
+"sec": "world",
+"title": "طفرة الذكاء الاصطناعي تدفع صناعة الرقائق العالمية إلى مستويات قياسية",
+"summary": "تواصل صناعة أشباه الموصلات العالمية نموها القياسي مدفوعة بالطلب على رقائق الذكاء الاصطناعي ومراكز البيانات، إذ تجاوزت مبيعاتها تريليون دولار في الأشهر الثمانية الأولى من عام 2026.",
+"link": "https://www.aljazeera.net/video/2027/1/2/%d8%b7%d9%81%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%af%d9%81%d8%b9-%d8%b5%d9%86%d8%a7%d8%b9%d8%a9?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798884720.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-02T07:12:15Z"
+},
+{
+"id": "992f3267d51c",
+"sec": "world",
+"title": "8 أرقام قياسية يطاردها لامين جمال في 2027",
+"summary": "يقدم الإسباني لامين جمال مستويات مرموقة مع برشلونة، وبعد أن عاد من الإصابة تنتظره فرص كبيرة للتألق في عام 2027.",
+"link": "https://www.aljazeera.net/sport/2027/1/2/8-%d8%a3%d8%b1%d9%82%d8%a7%d9%85-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9-%d9%8a%d8%b7%d8%a7%d8%b1%d8%af%d9%87%d8%a7-%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d8%ac%d9%85%d8%a7%d9%84-%d9%81%d9%8a-2027?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/ap_6b38cbfcc9d21-1798884348.jpg?resize=640%2C480",
+"source": "الجزيرة نت",
+"time": "2027-01-02T07:06:16Z"
+},
+{
 "id": "504d373935a3",
 "sec": "world",
 "title": "تعرف على وثائق \"كارثة تل أبيب\" التي استند إليها ترامب",
@@ -307,6 +337,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/02/1915213/640/360/1-1915213.jpeg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-02T07:04:59Z"
+},
+{
+"id": "12334be6dd72",
+"sec": "world",
+"title": "حكومة آيزنكوت تواصل التصعيد في غزة رغم وعود تغيير نهج الحرب",
+"summary": "تتصاعد العمليات العسكرية في غزة بعد أسابيع من تولي حكومة غادي آيزنكوت مهامها، رغم تعهداتها بتغيير الإستراتيجية الأمنية وإنهاء الحرب.",
+"link": "https://www.aljazeera.net/video/2027/1/2/%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d9%81%d9%8a-%d8%ba%d8%b2%d8%a9-%d8%b1%d8%ba%d9%85?traffic_source=rss",
+"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/image-1798884108.jpg?resize=640%2C480&quality=80",
+"source": "الجزيرة نت",
+"time": "2027-01-02T07:02:19Z"
 },
 {
 "id": "6a2a69f33e03",
@@ -417,36 +457,6 @@
 "image": "https://images.skynewsarabia.com/images/v8/2026/03/09/1857595/95/53/1-1857595.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-02T06:15:08Z"
-},
-{
-"id": "6896f279db99",
-"sec": "world",
-"title": "غارات تستهدف رأس هرم السلطة في إيران.. غموض يحيط بمصير خامنئي وكبار القادة",
-"summary": "أفادت تقارير إسرائيلية وأمريكية باستهداف قيادات سياسية وعسكرية إيرانية بارزة، بينها المرشد مجتبى خامنئي وقائد الحرس الثوري أحمد وحيدي، وسط غموض بشأن مصير عدد من كبار المسؤولين.",
-"link": "https://www.aljazeera.net/news/2027/1/2/%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b1%d8%a3%d8%b3-%d9%87%d8%b1%d9%85-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d8%a9-%d9%81%d9%8a-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2027/01/ap_6b3892b00e940-1798869680.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-02T06:13:56Z"
-},
-{
-"id": "828be8b842cd",
-"sec": "world",
-"title": "إسرائيل تبدأ موجة غارات جديدة على إيران",
-"summary": "الجيش الإسرائيلي يقول إنه بدأ موجة غارات جديدة تستهدف منظومة الصواريخ الباليستية ومنظومات الدفاع الإيرانية",
-"link": "https://www.skynewsarabia.com/middle-east/1915202-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%85%D9%88%D8%AC%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-"image": "https://images.skynewsarabia.com/images/v4/2018/07/12/1163168/95/53/1-1163168.jpg",
-"source": "سكاي نيوز عربية",
-"time": "2027-01-02T06:06:44Z"
-},
-{
-"id": "0e1cd1f90bc9",
-"sec": "world",
-"title": "تعليق جميع العمليات في موانئ قطر للطاقة",
-"summary": "علقت قطر للطاقة جميع العمليات في موانئ رأس لفان ومسيعيد حتى إشعار آخر، ووجهت السفن وناقلات النفط والغاز بالمغادرة فورا، في ظل التهديدات للموانئ الإقليمية مع تجدد الحرب على إيران.",
-"link": "https://www.aljazeera.net/news/2027/1/2/%d8%b9%d8%a7%d8%ac%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%82%d8%b7%d8%b1-%d9%84%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%ac%d9%85%d9%8a%d8%b9?traffic_source=rss",
-"image": "https://www.aljazeera.net/wp-content/uploads/2026/03/QatarEnergy-1772455704.jpg?resize=640%2C480",
-"source": "الجزيرة نت",
-"time": "2027-01-02T06:00:14Z"
 },
 {
 "id": "dbf64f3cb3e2",
@@ -1097,16 +1107,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/france-parliament-websites-cyberattack-62ef944eb20b.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-30T20:22:27Z"
-},
-{
-"id": "c267e2371205",
-"sec": "tech",
-"title": "«سناب» توافق على تقييد تصفّح المراهقين في أمريكا بـ90 دقيقة يوميًا",
-"summary": "تستثني التسوية الأمريكية المراسلات وبعض المقاطع الطويلة من حدّ التصفّح اليومي، وتتيح للوالدين ضبط المدّة التي يقضيها المراهق في سناب شات. نُشر المقال «سناب» توافق على تقييد تصفّح المراهقين في أمريكا بـ90 دقيقة يوميًا أول",
-"link": "https://aitnews.com/2026/12/31/%d8%b3%d9%86%d8%a7%d8%a8-%d8%b4%d8%a7%d8%aa-%d9%88%d9%82%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%87%d9%82%d9%8a%d9%86/",
-"image": "https://aitnews.com/wp-content/uploads/2026/12/snapchat-teen-time-limits-e0066f82d874.webp",
-"source": "البوابة التقنية",
-"time": "2026-12-30T20:14:54Z"
 },
 {
 "id": "f5e482691a59",
