@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T08:35:41Z",
+"generated_at": "2027-01-02T08:40:45Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -57,6 +57,16 @@
 "image": "https://images.skynewsarabia.com/images/v1/2027/01/02/1915226/640/360/1-1915226.jpg",
 "source": "سكاي نيوز عربية",
 "time": "2027-01-02T08:15:28Z"
+},
+{
+"id": "caeee15d9a06",
+"sec": "tech",
+"title": "القيود الأمريكية على تصدير الرقائق تصبح قانونًا دون توقيع ترامب",
+"summary": "",
+"link": "https://arabhardware.net/news/us-chip-export-act-becomes-law",
+"image": "https://arabhardware.net/storage/media/2027/01/img-0cafde24f8a5-x2sXlliL.webp",
+"source": "عرب هاردوير",
+"time": "2027-01-02T08:13:59Z"
 },
 {
 "id": "df06d0a40b1a",
@@ -311,8 +321,8 @@
 {
 "id": "158679873bba",
 "sec": "world",
-"title": "العملات المشفرة تهوي مع تجدد حرب إيران وبتكوين دون 47 ألف دولار",
-"summary": "هوت العملات المشفرة مع تجدد الحرب على إيران، لتفقد السوق أكثر من 70 مليار دولار من قيمتها خلال 24 ساعة، وسط تراجع البيتكوين دون 47 ألف دولار وتصاعد مخاوف المستثمرين.",
+"title": "العملات المشفرة تهوي مع تجدد حرب إيران وبيتكوين دون 47 ألف دولار",
+"summary": "هوت العملات المشفرة مع تجدد الحرب على إيران، لتفقد السوق أكثر من 70 مليار دولار من قيمتها خلال 24 ساعة، وسط تراجع البيتكوين إلى ما دون 47 ألف دولار وتصاعد مخاوف المستثمرين.",
 "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d8%aa%d9%87%d9%88%d9%8a-%d9%85%d8%b9-%d8%aa%d8%ac%d8%af%d8%af-%d8%ad%d8%b1%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86?traffic_source=rss",
 "image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b3536f1-1798649585.jpg?resize=640%2C480",
 "source": "الجزيرة نت",
@@ -1097,16 +1107,6 @@
 "image": "https://aitnews.com/wp-content/uploads/2026/12/snapchat-teen-time-limits-e0066f82d874.webp",
 "source": "البوابة التقنية",
 "time": "2026-12-30T20:14:54Z"
-},
-{
-"id": "a2428e5a325f",
-"sec": "tech",
-"title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
-"summary": "",
-"link": "https://arabhardware.net/news/playstation-plus-january-2027-games",
-"image": "https://arabhardware.net/storage/media/2026/12/img-261780f18146-X9p0Snc2.webp",
-"source": "عرب هاردوير",
-"time": "2026-12-30T19:31:48Z"
 },
 {
 "id": "f5e482691a59",
