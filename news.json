@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T13:25:43Z",
+"generated_at": "2027-01-02T13:30:50Z",
 "feeds": [
 {
 "source": "الجزيرة نت",
@@ -38,6 +38,16 @@
 }
 ],
 "items": [
+{
+"id": "b586eadcbb20",
+"sec": "world",
+"title": "ماذا نعرف عن سعيد جليلي الذي قتل في هجوم أمريكي-إسرائيلي على إيران؟",
+"summary": "كان سعيد جليلي سياسياً إيرانياً محافظاً متشدداً، وشغل منصب كبير المفاوضين في الملف النووي بين عامي 2007 و2013، في عهد الرئيس محمود أحمدي نجاد.",
+"link": "https://www.bbc.com/arabic/watch/cv7006yxexk0o?at_medium=RSS&at_campaign=rss",
+"image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/21c9/live/796bad50-06af-11f2-b462-6bbda1ac84cb.jpg",
+"source": "بي بي سي عربي",
+"time": "2027-01-02T13:26:47Z"
+},
 {
 "id": "9c6dee6c2f10",
 "sec": "world",
@@ -477,16 +487,6 @@
 "image": "https://www.aljazeera.net/wp-content/uploads/2027/01/31-1798888554.jpeg?resize=640%2C480",
 "source": "الجزيرة نت",
 "time": "2027-01-02T09:47:40Z"
-},
-{
-"id": "8ebf5949c814",
-"sec": "world",
-"title": "عاجل | الخارجية القطرية: ندين بشدة العدوان الإيراني على أكاديمية العوسج التابعة لمؤسسة قطر بطائرة مسيرة",
-"summary": "التفاصيل بعد قليل..",
-"link": "https://www.aljazeera.net/news/2027/1/2/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d9%86%d8%af%d9%8a%d9%86-%d8%a8%d8%b4%d8%af%d8%a9-2?traffic_source=rss",
-"image": "",
-"source": "الجزيرة نت",
-"time": "2027-01-02T09:46:36Z"
 },
 {
 "id": "c407950f6ec8",
